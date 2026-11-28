@@ -1,0 +1,2534 @@
+{
+  "title": "What Really Happened to Marilyn Monroe",
+  "star": {
+    "name": "Marilyn Monroe",
+    "era": [
+      1944,
+      1962
+    ]
+  },
+  "look": {
+    "grain": 0.06,
+    "vignette": 0.45
+  },
+  "beats": [
+    {
+      "seg": "hook",
+      "text": "At about three in the morning on August 5th, 1962, a housekeeper in Brentwood, California saw a light under a bedroom door.",
+      "shots": [
+        {
+          "kind": "clip",
+          "q": "Brentwood Los Angeles street night 1962",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "12305 Fifth Helena Drive Brentwood house 1962",
+          "star": false,
+          "at": 6
+        },
+        {
+          "kind": "clip",
+          "q": "Marilyn Monroe 1962 candid home footage",
+          "at": 11
+        },
+        {
+          "kind": "photo",
+          "q": "Marilyn Monroe 1962 portrait close up",
+          "at": 16
+        }
+      ]
+    },
+    {
+      "seg": "hook",
+      "text": "The door was locked.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Marilyn Monroe bedroom door Brentwood police 1962",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "hook",
+      "text": "Nobody answered. Inside was the most famous woman in the world.",
+      "shots": [
+        {
+          "kind": "clip",
+          "q": "police cars outside Marilyn Monroe home August 1962",
+          "star": false
+        },
+        {
+          "kind": "clip",
+          "q": "Marilyn Monroe 1962 premiere smiling crowd",
+          "at": 6
+        }
+      ]
+    },
+    {
+      "seg": "hook",
+      "text": "By sunrise the news was on every radio in America.",
+      "shots": [
+        {
+          "kind": "clip",
+          "q": "Marilyn Monroe death newsreel August 1962",
+          "star": false
+        },
+        {
+          "kind": "print",
+          "q": "Marilyn Monroe dead newspaper front page August 1962",
+          "find": "MARILYN",
+          "at": 5
+        }
+      ]
+    },
+    {
+      "seg": "hook",
+      "text": "Marilyn Monroe was dead at thirty-six.",
+      "shots": [
+        {
+          "kind": "clip",
+          "q": "Marilyn Monroe 1962 laughing close up"
+        },
+        {
+          "kind": "photo",
+          "q": "Marilyn Monroe 1962 Allan Grant Life portrait",
+          "at": 3
+        }
+      ]
+    },
+    {
+      "seg": "hook",
+      "text": "The coroner called it a probable suicide.",
+      "shots": [
+        {
+          "kind": "print",
+          "q": "Marilyn Monroe probable suicide coroner newspaper 1962",
+          "find": "probable suicide"
+        }
+      ]
+    },
+    {
+      "seg": "hook",
+      "text": "Millions of people never believed it.",
+      "shots": [
+        {
+          "kind": "clip",
+          "q": "crowd outside Westwood Village mortuary August 1962",
+          "star": false
+        },
+        {
+          "kind": "clip",
+          "q": "Marilyn Monroe 1960 film scene close up",
+          "at": 3
+        }
+      ]
+    },
+    {
+      "seg": "hook",
+      "text": "This June, she would have turned one hundred.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Marilyn Monroe 1953 studio portrait blonde"
+        },
+        {
+          "kind": "clip",
+          "q": "Marilyn Monroe crypt Westwood flowers fans",
+          "star": false,
+          "at": 4
+        }
+      ]
+    },
+    {
+      "seg": "hook",
+      "text": "And the questions about that night are still with us.",
+      "shots": [
+        {
+          "kind": "clip",
+          "q": "Marilyn Monroe 1962 Something's Got to Give wardrobe test"
+        }
+      ]
+    },
+    {
+      "seg": "chapter",
+      "title": "The Girl Nobody Kept",
+      "year": "1926"
+    },
+    {
+      "seg": "line",
+      "text": "She was born Norma Jeane Mortenson on June 1st, 1926, in the charity ward of Los Angeles General Hospital.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Los Angeles General Hospital 1920s",
+          "star": false,
+          "year": 1926
+        },
+        {
+          "kind": "photo",
+          "q": "Norma Jeane Mortenson baby photo 1926",
+          "at": 10
+        }
+      ],
+      "year": 1926
+    },
+    {
+      "seg": "line",
+      "text": "Her mother, Gladys, cut film negatives at a Hollywood studio.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Gladys Baker Monroe mother of Marilyn Monroe",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Her father was gone before she arrived.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Norma Jeane Baker child photo 1929"
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Gladys was ill, and she spent much of her life in mental hospitals.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Gladys Pearl Baker portrait 1930s",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "Norma Jeane child with mother Gladys 1929",
+          "at": 6
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "So the little girl went from one foster home to the next.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Norma Jeane Baker childhood photo 1930s"
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "For almost two years she lived in an orphanage.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Los Angeles Orphans Home Society building 1930s",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "She would later tell reporters that nobody ever told her she was pretty when she was a little girl.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Norma Jeane Baker girl portrait 1938"
+        },
+        {
+          "kind": "photo",
+          "q": "Norma Jeane Baker school photo 1941",
+          "at": 10
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "In June 1942, eighteen days after her sixteenth birthday, she married the boy next door.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Norma Jeane Dougherty wedding 1942",
+          "year": 1942
+        },
+        {
+          "kind": "photo",
+          "q": "Norma Jeane and James Dougherty wedding photo",
+          "at": 9
+        }
+      ],
+      "year": 1942
+    },
+    {
+      "seg": "line",
+      "text": "His name was Jim Dougherty.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "James Dougherty 1942 portrait",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "He was twenty-one.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Norma Jeane and Jim Dougherty 1943"
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "The marriage kept her out of the orphanage.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Norma Jeane Dougherty 1943 Catalina Island"
+        }
+      ]
+    },
+    {
+      "seg": "chapter",
+      "title": "The Girl on the Assembly Line",
+      "year": "1944"
+    },
+    {
+      "seg": "line",
+      "text": "Then came the war.",
+      "shots": [
+        {
+          "kind": "clip",
+          "q": "Rosie the Riveter women war factory 1944 newsreel",
+          "star": false,
+          "year": 1944
+        }
+      ],
+      "year": 1944
+    },
+    {
+      "seg": "line",
+      "text": "Jim shipped out with the merchant marine.",
+      "shots": [
+        {
+          "kind": "clip",
+          "q": "merchant marine ships leaving port 1944",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Norma Jeane went to work at the Radioplane factory in the San Fernando Valley, spraying and inspecting parts for target drones.",
+      "shots": [
+        {
+          "kind": "clip",
+          "q": "Radioplane factory Van Nuys 1944 women workers",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "Norma Jeane Dougherty Radioplane factory 1944",
+          "at": 11
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "One day an Army photographer named David Conover came through, looking for pretty girls to boost morale.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "David Conover photographer portrait",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "Norma Jeane Radioplane David Conover photo 1944",
+          "at": 9
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "He found her.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Norma Jeane Dougherty 1945 David Conover smiling"
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Within months she was modeling.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Norma Jeane Dougherty modeling 1945 swimsuit"
+        },
+        {
+          "kind": "photo",
+          "q": "Norma Jeane magazine cover 1946",
+          "at": 3
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "She straightened her brown curls and dyed them blonde.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Norma Jeane blonde 1946 portrait"
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "In 1946 she divorced Jim, and Twentieth Century Fox signed her for one hundred and twenty-five dollars a week.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Twentieth Century Fox studio gate 1946",
+          "star": false,
+          "year": 1946
+        },
+        {
+          "kind": "photo",
+          "q": "Marilyn Monroe 1946 Fox screen test",
+          "at": 7
+        }
+      ],
+      "year": 1946
+    },
+    {
+      "seg": "line",
+      "text": "The studio wanted a new name.",
+      "shots": [
+        {
+          "kind": "clip",
+          "q": "Marilyn Monroe 1947 early screen test"
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "She took her mother's maiden name, Monroe.",
+      "shots": [
+        {
+          "kind": "clip",
+          "q": "Marilyn Monroe 1948 newsreel starlet"
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Someone at Fox suggested Marilyn.",
+      "shots": [
+        {
+          "kind": "clip",
+          "q": "Marilyn Monroe 1949 Love Happy scene"
+        }
+      ]
+    },
+    {
+      "seg": "chapter",
+      "title": "The Blonde Fox Built",
+      "year": "1953"
+    },
+    {
+      "seg": "line",
+      "text": "For years the studio gave her small parts.",
+      "shots": [
+        {
+          "kind": "photo",
+          "film": "Ladies of the Chorus",
+          "year": 1948
+        },
+        {
+          "kind": "photo",
+          "film": "A Ticket to Tomahawk",
+          "year": 1950,
+          "at": 4
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "A secretary here, a showgirl there.",
+      "shots": [
+        {
+          "kind": "photo",
+          "film": "Love Happy",
+          "year": 1949
+        },
+        {
+          "kind": "photo",
+          "film": "As Young as You Feel",
+          "year": 1951,
+          "at": 3
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "In 1950 she had two good scenes in two good films, The Asphalt Jungle and All About Eve, and people started to ask who the blonde was.",
+      "shots": [
+        {
+          "kind": "photo",
+          "film": "The Asphalt Jungle",
+          "year": 1950
+        },
+        {
+          "kind": "photo",
+          "film": "All About Eve",
+          "year": 1950,
+          "at": 11
+        },
+        {
+          "kind": "photo",
+          "q": "Marilyn Monroe 1950 publicity photo",
+          "at": 19
+        }
+      ],
+      "year": 1950
+    },
+    {
+      "seg": "line",
+      "text": "Then, in 1952, a reporter found out that the nude model on a popular calendar was Marilyn Monroe.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Golden Dreams calendar 1952 Marilyn Monroe red velvet Tom Kelley",
+          "year": 1952
+        },
+        {
+          "kind": "print",
+          "q": "Marilyn Monroe calendar nude model newspaper 1952",
+          "find": "calendar",
+          "at": 12
+        }
+      ],
+      "year": 1952
+    },
+    {
+      "seg": "line",
+      "text": "Back in 1949, broke and behind on her car payments, she had posed for a photographer named Tom Kelley.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Tom Kelley photographer portrait",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "Marilyn Monroe 1949 portrait",
+          "at": 10
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "He paid her fifty dollars.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Marilyn Monroe 1949 Tom Kelley photo session"
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Fox panicked. The studio wanted her to deny it.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Twentieth Century Fox executives 1952",
+          "star": false
+        },
+        {
+          "kind": "print",
+          "q": "Marilyn Monroe admits calendar pose 1952 newspaper",
+          "find": "Marilyn",
+          "at": 2
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "She refused. She told the press the truth, that she had needed the money.",
+      "shots": [
+        {
+          "kind": "clip",
+          "q": "Marilyn Monroe 1952 interview reporters"
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "And when a reporter asked if she really had nothing on, she had an answer ready.",
+      "shots": [
+        {
+          "kind": "clip",
+          "q": "Marilyn Monroe 1952 press photographers flashbulbs"
+        }
+      ]
+    },
+    {
+      "seg": "quote",
+      "text": "I had the radio on.",
+      "quote": "I had the radio on.",
+      "by": "Marilyn Monroe, 1952"
+    },
+    {
+      "seg": "line",
+      "text": "The public loved her for it.",
+      "shots": [
+        {
+          "kind": "print",
+          "q": "Marilyn Monroe LIFE magazine cover April 1952",
+          "find": "Marilyn Monroe"
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Then, in 1953, everything broke at once.",
+      "shots": [
+        {
+          "kind": "clip",
+          "q": "Marilyn Monroe 1953 premiere arrival",
+          "year": 1953
+        }
+      ],
+      "year": 1953
+    },
+    {
+      "seg": "line",
+      "text": "Niagara. Gentlemen Prefer Blondes.",
+      "shots": [
+        {
+          "kind": "poster",
+          "film": "Niagara",
+          "year": 1953
+        },
+        {
+          "kind": "poster",
+          "film": "Gentlemen Prefer Blondes",
+          "year": 1953,
+          "at": 1
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "How to Marry a Millionaire.",
+      "shots": [
+        {
+          "kind": "poster",
+          "film": "How to Marry a Millionaire",
+          "year": 1953
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Three hits in one year.",
+      "shots": [
+        {
+          "kind": "clip",
+          "q": "Marilyn Monroe Diamonds Are a Girl's Best Friend 1953"
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Theaters were full.",
+      "shots": [
+        {
+          "kind": "clip",
+          "q": "movie theater crowd line 1953 marquee",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Fox was making a fortune.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Twentieth Century Fox lot 1953 aerial",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "And Marilyn was still being paid fifteen hundred dollars a week, a fraction of what her co-stars earned.",
+      "shots": [
+        {
+          "kind": "photo",
+          "film": "Gentlemen Prefer Blondes",
+          "year": 1953
+        },
+        {
+          "kind": "photo",
+          "q": "Jane Russell 1953 portrait",
+          "star": false,
+          "at": 12
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "The studio kept casting her as the same girl.",
+      "shots": [
+        {
+          "kind": "photo",
+          "film": "How to Marry a Millionaire",
+          "year": 1953
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Sweet, breathless, and a little dim.",
+      "shots": [
+        {
+          "kind": "clip",
+          "q": "Marilyn Monroe How to Marry a Millionaire scene 1953"
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "In January 1954 she married the most famous man in baseball, Joe DiMaggio.",
+      "shots": [
+        {
+          "kind": "clip",
+          "q": "Marilyn Monroe Joe DiMaggio wedding San Francisco 1954",
+          "year": 1954
+        },
+        {
+          "kind": "photo",
+          "q": "Joe DiMaggio Yankees 1950 portrait",
+          "star": false,
+          "at": 7
+        }
+      ],
+      "lower": {
+        "name": "Joe DiMaggio",
+        "role": "Second husband"
+      },
+      "year": 1954
+    },
+    {
+      "seg": "line",
+      "text": "On the honeymoon in Japan, the Army asked if she would visit the troops in Korea.",
+      "shots": [
+        {
+          "kind": "clip",
+          "q": "Marilyn Monroe Joe DiMaggio arrive Tokyo 1954"
+        },
+        {
+          "kind": "clip",
+          "q": "Marilyn Monroe Korea 1954 helicopter troops",
+          "at": 8
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Joe stayed behind.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Joe DiMaggio Tokyo 1954 baseball clinic",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "In four days she did ten shows, in the snow, in a thin dress, for more than a hundred thousand soldiers and marines.",
+      "shots": [
+        {
+          "kind": "clip",
+          "q": "Marilyn Monroe Korea 1954 USO show troops"
+        },
+        {
+          "kind": "photo",
+          "q": "Marilyn Monroe Korea 1954 stage soldiers crowd",
+          "at": 9
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "She had never sung for a live crowd before.",
+      "shots": [
+        {
+          "kind": "clip",
+          "q": "Marilyn Monroe singing Korea 1954"
+        }
+      ]
+    },
+    {
+      "seg": "quote",
+      "text": "It was the best thing that ever happened to me. I never felt like a star before in my heart.",
+      "quote": "It was the best thing that ever happened to me. I never felt like a star before in my heart.",
+      "by": "Marilyn Monroe, 1954"
+    },
+    {
+      "seg": "line",
+      "text": "The marriage would last nine months.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Marilyn Monroe Joe DiMaggio 1954 together"
+        }
+      ]
+    },
+    {
+      "seg": "chapter",
+      "title": "The Night on Lexington Avenue",
+      "year": "1954"
+    },
+    {
+      "seg": "line",
+      "text": "At one in the morning on September 15th, 1954, Marilyn stood on a subway grate on Lexington Avenue in New York.",
+      "shots": [
+        {
+          "kind": "clip",
+          "q": "Marilyn Monroe Seven Year Itch Lexington Avenue 1954 filming",
+          "year": 1954
+        },
+        {
+          "kind": "photo",
+          "q": "Marilyn Monroe subway grate 1954 crowd night",
+          "at": 12
+        }
+      ],
+      "year": 1954
+    },
+    {
+      "seg": "line",
+      "text": "A crew member under the street worked a wind machine.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Seven Year Itch subway grate wind machine 1954 crew"
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Her white dress flew up, again and again, take after take, while a crowd of men cheered and photographers pushed for a better angle.",
+      "shots": [
+        {
+          "kind": "clip",
+          "q": "Marilyn Monroe Seven Year Itch skirt scene crowd 1954"
+        },
+        {
+          "kind": "photo",
+          "q": "photographers Marilyn Monroe Lexington 1954",
+          "at": 10
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Joe DiMaggio watched from the edge of the crowd.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Joe DiMaggio watching Seven Year Itch filming 1954",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "By most accounts, he was furious.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Joe DiMaggio 1954 serious face",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "That night, at their hotel, the couple had a terrible fight.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "St. Regis Hotel New York 1954",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Two weeks later, Marilyn filed for divorce.",
+      "shots": [
+        {
+          "kind": "clip",
+          "q": "Marilyn Monroe divorce announcement 1954 crying"
+        },
+        {
+          "kind": "print",
+          "q": "Marilyn Monroe files divorce DiMaggio newspaper 1954",
+          "find": "divorce",
+          "at": 3
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "That photo became the most famous picture of her ever taken.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Marilyn Monroe Seven Year Itch white dress 1954"
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "It also cost her a husband.",
+      "shots": [
+        {
+          "kind": "clip",
+          "q": "Marilyn Monroe DiMaggio divorce reporters 1954"
+        }
+      ]
+    },
+    {
+      "seg": "chapter",
+      "title": "President Monroe",
+      "year": "1955"
+    },
+    {
+      "seg": "line",
+      "text": "Then she did something no Hollywood star of her rank had done.",
+      "shots": [
+        {
+          "kind": "clip",
+          "q": "Marilyn Monroe New York 1955 street footage"
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "In December 1954 she walked out on Fox and flew to New York.",
+      "shots": [
+        {
+          "kind": "clip",
+          "q": "Marilyn Monroe airport New York 1955 arrival",
+          "year": 1955
+        }
+      ],
+      "year": 1955
+    },
+    {
+      "seg": "line",
+      "text": "In January she called a press conference.",
+      "shots": [
+        {
+          "kind": "clip",
+          "q": "Marilyn Monroe press conference January 1955 Milton Greene"
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "She announced Marilyn Monroe Productions, her own company, with herself as president.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Marilyn Monroe Milton Greene 1955"
+        },
+        {
+          "kind": "print",
+          "q": "Marilyn Monroe Productions newspaper 1955",
+          "find": "Marilyn Monroe Productions",
+          "at": 4
+        }
+      ],
+      "lower": {
+        "name": "Milton Greene",
+        "role": "Photographer and business partner"
+      }
+    },
+    {
+      "seg": "line",
+      "text": "The columnists laughed.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Hedda Hopper columnist 1955",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Fox put out statements saying she was under contract and would be back.",
+      "shots": [
+        {
+          "kind": "print",
+          "q": "Fox Marilyn Monroe contract statement Variety 1955",
+          "find": "contract"
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "She enrolled at the Actors Studio with Lee Strasberg and sat in the back of the room with Broadway actors, learning.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Marilyn Monroe Lee Strasberg Actors Studio 1955"
+        },
+        {
+          "kind": "photo",
+          "q": "Actors Studio New York 1955 class",
+          "star": false,
+          "at": 11
+        }
+      ],
+      "lower": {
+        "name": "Lee Strasberg",
+        "role": "The Actors Studio"
+      }
+    },
+    {
+      "seg": "line",
+      "text": "She told the press she wanted serious parts.",
+      "shots": [
+        {
+          "kind": "clip",
+          "q": "Marilyn Monroe 1955 interview New York"
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "The studio held out for a year.",
+      "shots": [
+        {
+          "kind": "clip",
+          "q": "Marilyn Monroe 1955 newsreel New York"
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "On New Year's Eve, 1955, Fox gave in.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Marilyn Monroe 1955 New Year portrait"
+        },
+        {
+          "kind": "print",
+          "q": "Marilyn Monroe Fox new contract 1956 newspaper",
+          "find": "Marilyn",
+          "at": 5
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "A hundred thousand dollars a picture.",
+      "shots": [
+        {
+          "kind": "clip",
+          "q": "Marilyn Monroe 1956 Bus Stop scene"
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Only four films in seven years.",
+      "shots": [
+        {
+          "kind": "print",
+          "q": "Marilyn Monroe wins studio battle 1956 headline",
+          "find": "Marilyn"
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "And the right to approve her own directors.",
+      "shots": [
+        {
+          "kind": "clip",
+          "q": "Marilyn Monroe Bus Stop 1956 film scene"
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "The newspapers said it plainly.",
+      "shots": [
+        {
+          "kind": "print",
+          "q": "Battle with studio won by Marilyn newspaper 1956",
+          "find": "won by Marilyn"
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "The blonde had beaten the studio.",
+      "shots": [
+        {
+          "kind": "clip",
+          "q": "Marilyn Monroe 1956 Hollywood return airport crowd"
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Weeks later she stood beside Sir Laurence Olivier at the Plaza Hotel to announce their film together.",
+      "shots": [
+        {
+          "kind": "clip",
+          "q": "Marilyn Monroe Laurence Olivier Plaza Hotel press conference 1956",
+          "year": 1956
+        }
+      ],
+      "lower": {
+        "name": "Sir Laurence Olivier",
+        "role": "Co-star, The Prince and the Showgirl"
+      },
+      "year": 1956
+    },
+    {
+      "seg": "line",
+      "text": "A reporter asked if she still wanted to be in The Brothers Karamazov.",
+      "shots": [
+        {
+          "kind": "clip",
+          "q": "Marilyn Monroe Olivier press conference 1956 reporters"
+        }
+      ]
+    },
+    {
+      "seg": "soundbite",
+      "who": "Marilyn Monroe",
+      "shots": [
+        {
+          "kind": "soundbite",
+          "find": "I don't want to play the brothers. I want to play Grushenka. She's a girl.",
+          "q": "Marilyn Monroe Laurence Olivier press conference 1956"
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "That same summer, the man she loved was in trouble.",
+      "shots": [
+        {
+          "kind": "clip",
+          "q": "Marilyn Monroe Arthur Miller 1956 newsreel"
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "The playwright Arthur Miller had been called before the House Un-American Activities Committee in Washington.",
+      "shots": [
+        {
+          "kind": "clip",
+          "q": "Arthur Miller HUAC hearing Washington 1956",
+          "star": false
+        }
+      ],
+      "lower": {
+        "name": "Arthur Miller",
+        "role": "Playwright, third husband"
+      }
+    },
+    {
+      "seg": "line",
+      "text": "He refused to name people he had seen at Communist meetings years before.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Arthur Miller testifies House Un-American Activities Committee 1956",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Friends warned her that standing next to him could finish her career.",
+      "shots": [
+        {
+          "kind": "print",
+          "q": "Arthur Miller contempt Congress newspaper 1956",
+          "find": "Miller"
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "She stood next to him anyway.",
+      "shots": [
+        {
+          "kind": "clip",
+          "q": "Marilyn Monroe Arthur Miller reporters 1956 lawn"
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "In June 1956 they were married.",
+      "shots": [
+        {
+          "kind": "clip",
+          "q": "Marilyn Monroe Arthur Miller wedding 1956"
+        },
+        {
+          "kind": "photo",
+          "q": "Marilyn Monroe Arthur Miller wedding photo June 1956",
+          "at": 3
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Then, in 1959, she made Some Like It Hot for Billy Wilder.",
+      "shots": [
+        {
+          "kind": "photo",
+          "film": "Some Like It Hot",
+          "year": 1959
+        },
+        {
+          "kind": "photo",
+          "q": "Billy Wilder 1959 portrait",
+          "star": false,
+          "at": 7
+        }
+      ],
+      "lower": {
+        "name": "Billy Wilder",
+        "role": "Director"
+      },
+      "year": 1959
+    },
+    {
+      "seg": "line",
+      "text": "The shoot was hard.",
+      "shots": [
+        {
+          "kind": "clip",
+          "q": "Some Like It Hot 1959 behind the scenes Marilyn Monroe"
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "She was late, she forgot lines, and one simple line took dozens of takes.",
+      "shots": [
+        {
+          "kind": "clip",
+          "q": "Marilyn Monroe Some Like It Hot 1959 scene"
+        },
+        {
+          "kind": "photo",
+          "film": "Some Like It Hot",
+          "year": 1959,
+          "at": 9
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Wilder was furious.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Billy Wilder directing 1959",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "And then he watched the film.",
+      "shots": [
+        {
+          "kind": "clip",
+          "q": "Some Like It Hot 1959 premiere"
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "It became one of the biggest comedies ever made, and Marilyn won a Golden Globe for it.",
+      "shots": [
+        {
+          "kind": "poster",
+          "film": "Some Like It Hot",
+          "year": 1959
+        },
+        {
+          "kind": "clip",
+          "q": "Marilyn Monroe Golden Globe 1960 award",
+          "at": 10
+        }
+      ]
+    },
+    {
+      "seg": "chapter",
+      "title": "Coming Apart",
+      "year": "1961"
+    },
+    {
+      "seg": "line",
+      "text": "But the wins came with a cost.",
+      "shots": [
+        {
+          "kind": "clip",
+          "q": "Marilyn Monroe Let's Make Love 1960 scene"
+        }
+      ],
+      "year": 1960
+    },
+    {
+      "seg": "line",
+      "text": "She could not sleep.",
+      "shots": [
+        {
+          "kind": "clip",
+          "q": "Marilyn Monroe 1960 home movie"
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Doctors gave her pills to sleep and more pills to wake up.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "prescription pill bottles 1960s",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "She was late to sets by hours, sometimes days.",
+      "shots": [
+        {
+          "kind": "clip",
+          "q": "Marilyn Monroe The Misfits 1960 set arrival"
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Her husband wrote The Misfits for her, and by the time it was finished, their marriage was over.",
+      "shots": [
+        {
+          "kind": "photo",
+          "film": "The Misfits",
+          "year": 1961
+        },
+        {
+          "kind": "photo",
+          "q": "Marilyn Monroe Arthur Miller Misfits set 1960",
+          "at": 8
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Her co-star, Clark Gable, died of a heart attack less than two weeks after filming ended.",
+      "shots": [
+        {
+          "kind": "clip",
+          "q": "Clark Gable Marilyn Monroe The Misfits 1960"
+        },
+        {
+          "kind": "print",
+          "q": "Clark Gable dies heart attack 1960 newspaper",
+          "find": "Gable",
+          "at": 10
+        }
+      ],
+      "lower": {
+        "name": "Clark Gable",
+        "role": "Co-star, The Misfits"
+      }
+    },
+    {
+      "seg": "line",
+      "text": "She had idolized him since she was a child.",
+      "shots": [
+        {
+          "kind": "photo",
+          "film": "The Misfits",
+          "year": 1961
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "In January 1961 she divorced Arthur Miller.",
+      "shots": [
+        {
+          "kind": "clip",
+          "q": "Marilyn Monroe divorce Arthur Miller Mexico 1961",
+          "year": 1961
+        },
+        {
+          "kind": "print",
+          "q": "Marilyn Monroe Arthur Miller divorce newspaper 1961",
+          "find": "divorce",
+          "at": 4
+        }
+      ],
+      "year": 1961
+    },
+    {
+      "seg": "line",
+      "text": "A few weeks later her psychiatrist checked her into the Payne Whitney clinic in New York.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Payne Whitney clinic New York Hospital building",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "She found herself in a locked ward, in a room with padding on the walls.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "hospital corridor 1960s locked ward",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "She called the one man she trusted.",
+      "shots": [
+        {
+          "kind": "clip",
+          "q": "Marilyn Monroe 1961 leaving hospital reporters"
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Joe DiMaggio flew in and got her out.",
+      "shots": [
+        {
+          "kind": "clip",
+          "q": "Marilyn Monroe Joe DiMaggio 1961 Florida"
+        },
+        {
+          "kind": "photo",
+          "q": "Marilyn Monroe Joe DiMaggio 1961",
+          "at": 4
+        }
+      ]
+    },
+    {
+      "seg": "chapter",
+      "title": "Happy Birthday, Mr. President",
+      "year": "1962"
+    },
+    {
+      "seg": "line",
+      "text": "In early 1962 she bought a small Spanish-style house in Brentwood, at 12305 Fifth Helena Drive.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Marilyn Monroe Brentwood house 1962",
+          "year": 1962
+        },
+        {
+          "kind": "photo",
+          "q": "12305 Fifth Helena Drive house",
+          "star": false,
+          "at": 11
+        }
+      ],
+      "year": 1962
+    },
+    {
+      "seg": "line",
+      "text": "It was the first home she had ever owned on her own.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Marilyn Monroe home Brentwood 1962 George Barris"
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Over the door was a tile with a Latin motto.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Cursum Perficio tile Marilyn Monroe house",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "It meant, roughly, I am finishing my course.",
+      "shots": [
+        {
+          "kind": "clip",
+          "q": "Marilyn Monroe 1962 Golden Globe award"
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "In April she started a new comedy at Fox, Something's Got to Give, with Dean Martin and director George Cukor.",
+      "shots": [
+        {
+          "kind": "clip",
+          "q": "Something's Got to Give 1962 Marilyn Monroe Dean Martin"
+        },
+        {
+          "kind": "photo",
+          "q": "George Cukor directing 1962",
+          "star": false,
+          "at": 13
+        }
+      ],
+      "lower": {
+        "name": "George Cukor",
+        "role": "Director"
+      }
+    },
+    {
+      "seg": "line",
+      "text": "She was sick with sinusitis and missed day after day.",
+      "shots": [
+        {
+          "kind": "clip",
+          "q": "Something's Got to Give 1962 wardrobe test Marilyn Monroe"
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Then, in the middle of the shoot, she flew to New York.",
+      "shots": [
+        {
+          "kind": "clip",
+          "q": "Marilyn Monroe airport May 1962 New York"
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "On May 19th, 1962, at Madison Square Garden, fifteen thousand people watched her shrug off a white fur and step to the microphone in a dress so tight she had to be sewn into it.",
+      "shots": [
+        {
+          "kind": "clip",
+          "q": "Madison Square Garden Kennedy birthday gala 1962 crowd",
+          "star": false
+        },
+        {
+          "kind": "clip",
+          "q": "Marilyn Monroe Madison Square Garden 1962 stage",
+          "at": 10
+        },
+        {
+          "kind": "photo",
+          "q": "Marilyn Monroe Jean Louis dress 1962",
+          "at": 22
+        }
+      ]
+    },
+    {
+      "seg": "soundbite",
+      "who": "Marilyn Monroe",
+      "shots": [
+        {
+          "kind": "soundbite",
+          "find": "Happy birthday, Mr. President",
+          "q": "Marilyn Monroe Happy Birthday Mr President 1962"
+        }
+      ]
+    },
+    {
+      "seg": "quote",
+      "text": "I can now retire from politics after having had Happy Birthday sung to me in such a sweet, wholesome way.",
+      "quote": "I can now retire from politics after having had Happy Birthday sung to me in such a sweet, wholesome way.",
+      "by": "John F. Kennedy, 1962"
+    },
+    {
+      "seg": "line",
+      "text": "The crowd loved it.",
+      "shots": [
+        {
+          "kind": "clip",
+          "q": "Madison Square Garden crowd applause 1962",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Her studio did not.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Twentieth Century Fox Spyros Skouras 1962",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Back in Los Angeles, she gave Fox something it could sell.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Something's Got to Give 1962 pool scene Marilyn Monroe"
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "For a scene in the picture she swam in a pool at night, and slipped out of her flesh-colored suit while three photographers worked.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Marilyn Monroe pool 1962 Something's Got to Give Lawrence Schiller"
+        },
+        {
+          "kind": "photo",
+          "q": "Marilyn Monroe pool robe 1962",
+          "at": 13
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "The pictures went around the world.",
+      "shots": [
+        {
+          "kind": "print",
+          "q": "Marilyn Monroe pool photos magazine 1962",
+          "find": "Marilyn"
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "If the film had come out, it would have been the first talking picture with a major star in the nude.",
+      "shots": [
+        {
+          "kind": "clip",
+          "q": "Something's Got to Give 1962 Marilyn Monroe scene"
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "On June 1st, she turned thirty-six on set.",
+      "shots": [
+        {
+          "kind": "clip",
+          "q": "Marilyn Monroe birthday cake Something's Got to Give June 1 1962"
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "It was the last day she would ever work in front of a movie camera.",
+      "shots": [
+        {
+          "kind": "clip",
+          "q": "Marilyn Monroe Dean Martin Something's Got to Give footage"
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "One week later, on June 8th, Fox fired her and sued her for seven hundred and fifty thousand dollars.",
+      "shots": [
+        {
+          "kind": "print",
+          "q": "Marilyn Monroe fired Fox newspaper June 1962",
+          "find": "fired"
+        },
+        {
+          "kind": "print",
+          "q": "Fox sues Marilyn Monroe 750,000 newspaper 1962",
+          "find": "750,000",
+          "at": 10
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Dean Martin said he would not make the picture with anyone else.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Dean Martin 1962 portrait",
+          "star": false
+        }
+      ],
+      "lower": {
+        "name": "Dean Martin",
+        "role": "Co-star"
+      }
+    },
+    {
+      "seg": "line",
+      "text": "In late June, the photographer Bert Stern booked a suite at the Hotel Bel-Air for Vogue.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Bert Stern photographer 1962",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "Hotel Bel-Air Los Angeles 1960s",
+          "star": false,
+          "at": 8
+        }
+      ],
+      "lower": {
+        "name": "Bert Stern",
+        "role": "Photographer, Vogue"
+      }
+    },
+    {
+      "seg": "line",
+      "text": "Over three days he took about two and a half thousand pictures of her.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Marilyn Monroe Bert Stern Last Sitting 1962"
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Some show her laughing.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Marilyn Monroe Last Sitting laughing 1962"
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Some show a tired woman with a scar on her stomach from a recent operation.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Marilyn Monroe Last Sitting 1962 black and white"
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Vogue was getting the pages ready when she died.",
+      "shots": [
+        {
+          "kind": "print",
+          "q": "Vogue September 1962 Marilyn Monroe",
+          "find": "Marilyn"
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "By July, the studio was talking about bringing her back.",
+      "shots": [
+        {
+          "kind": "clip",
+          "q": "Marilyn Monroe 1962 home movie footage"
+        }
+      ]
+    },
+    {
+      "seg": "chapter",
+      "title": "The Last Interview",
+      "year": "1962"
+    },
+    {
+      "seg": "line",
+      "text": "That July she sat down at home with Richard Meryman of Life magazine.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Richard Meryman Life magazine editor",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "Marilyn Monroe Allan Grant Life July 1962 home",
+          "at": 6
+        }
+      ],
+      "lower": {
+        "name": "Richard Meryman",
+        "role": "LIFE magazine"
+      }
+    },
+    {
+      "seg": "line",
+      "text": "Over several days she talked about fame, about the studio, and about being looked at her whole life.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Marilyn Monroe 1962 Allan Grant interview home"
+        },
+        {
+          "kind": "photo",
+          "q": "Marilyn Monroe 1962 Allan Grant laughing",
+          "at": 9
+        }
+      ]
+    },
+    {
+      "seg": "quote",
+      "text": "That's the trouble, a sex symbol becomes a thing. I just hate to be a thing.",
+      "quote": "That's the trouble, a sex symbol becomes a thing. I just hate to be a thing.",
+      "by": "Marilyn Monroe, Life, 1962"
+    },
+    {
+      "seg": "quote",
+      "text": "Fame will go by and, so long, I've had you.",
+      "quote": "Fame will go by and, so long, I've had you.",
+      "by": "Marilyn Monroe, Life, 1962"
+    },
+    {
+      "seg": "line",
+      "text": "The interview ran in the issue dated August 3rd, 1962.",
+      "shots": [
+        {
+          "kind": "print",
+          "q": "Life magazine August 3 1962 Marilyn Monroe",
+          "find": "Marilyn"
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "She had two days left.",
+      "shots": [
+        {
+          "kind": "clip",
+          "q": "Marilyn Monroe 1962 final footage"
+        }
+      ]
+    },
+    {
+      "seg": "chapter",
+      "title": "The Last Night",
+      "year": "1962"
+    },
+    {
+      "seg": "line",
+      "text": "Saturday, August 4th.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Marilyn Monroe house Brentwood 1962 exterior",
+          "star": false,
+          "year": 1962
+        }
+      ],
+      "year": 1962
+    },
+    {
+      "seg": "line",
+      "text": "Her housekeeper, Eunice Murray, was there.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Eunice Murray housekeeper 1962",
+          "star": false
+        }
+      ],
+      "lower": {
+        "name": "Eunice Murray",
+        "role": "Housekeeper"
+      }
+    },
+    {
+      "seg": "line",
+      "text": "So was her psychiatrist, Dr. Ralph Greenson, for part of the afternoon.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Dr. Ralph Greenson psychiatrist",
+          "star": false
+        }
+      ],
+      "lower": {
+        "name": "Dr. Ralph Greenson",
+        "role": "Her psychiatrist"
+      }
+    },
+    {
+      "seg": "line",
+      "text": "At his request, Mrs. Murray stayed the night.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Eunice Murray 1962 press",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "In the early hours of Sunday morning, she saw the light under the bedroom door and found it locked.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Marilyn Monroe bedroom door 1962 police photo",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "She called Dr. Greenson.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "telephone 1960s bedside",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "He came, looked through the window, broke the glass and climbed in.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Marilyn Monroe bedroom broken window 1962",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Marilyn was lying face down on the bed with the telephone in her hand.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Marilyn Monroe bedroom 1962 police photo bed",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "She was gone.",
+      "shots": [
+        {
+          "kind": "clip",
+          "q": "Marilyn Monroe 1962 smiling footage"
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "The police were not called until twenty-five past four.",
+      "shots": [
+        {
+          "kind": "clip",
+          "q": "police Marilyn Monroe house August 5 1962 newsreel",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "The autopsy was done that same Sunday by a young deputy medical examiner named Thomas Noguchi.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Thomas Noguchi coroner 1962",
+          "star": false
+        },
+        {
+          "kind": "print",
+          "q": "Marilyn Monroe autopsy report 1962",
+          "find": "barbiturate",
+          "at": 8
+        }
+      ],
+      "lower": {
+        "name": "Dr. Thomas Noguchi",
+        "role": "Deputy medical examiner"
+      }
+    },
+    {
+      "seg": "line",
+      "text": "The cause was an overdose of sleeping medication.",
+      "shots": [
+        {
+          "kind": "print",
+          "q": "Marilyn Monroe overdose barbiturates newspaper 1962",
+          "find": "overdose"
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "The coroner brought in a team from the Los Angeles Suicide Prevention Center to study her state of mind.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Theodore Curphey coroner press conference 1962",
+          "star": false
+        },
+        {
+          "kind": "clip",
+          "q": "coroner press conference Marilyn Monroe August 1962",
+          "star": false,
+          "at": 11
+        }
+      ],
+      "lower": {
+        "name": "Dr. Theodore Curphey",
+        "role": "Los Angeles County coroner"
+      }
+    },
+    {
+      "seg": "line",
+      "text": "It was one of the first psychological autopsies ever done.",
+      "shots": [
+        {
+          "kind": "print",
+          "q": "Marilyn Monroe psychological autopsy 1962 newspaper",
+          "find": "psychological"
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Their verdict was probable suicide.",
+      "shots": [
+        {
+          "kind": "print",
+          "q": "Marilyn Monroe probable suicide coroner rules 1962",
+          "find": "probable suicide"
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "No note was ever found.",
+      "shots": [
+        {
+          "kind": "clip",
+          "q": "Marilyn Monroe 1961 Misfits scene close up"
+        }
+      ]
+    },
+    {
+      "seg": "chapter",
+      "title": "The Questions That Never Stopped",
+      "year": "1982"
+    },
+    {
+      "seg": "line",
+      "text": "And that was where the doubts began.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Marilyn Monroe 1962 house police investigation",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Why the delay before the police were called?",
+      "shots": [
+        {
+          "kind": "print",
+          "q": "Marilyn Monroe death delay police called newspaper",
+          "find": "police"
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Why did one of the first officers later say the housekeeper was doing laundry when he got there?",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Sergeant Jack Clemons LAPD 1962",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "Marilyn Monroe house police officers August 1962",
+          "star": false,
+          "at": 8
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "And what about the rumors, already whispered in 1962, about Marilyn and the Kennedy brothers?",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "John F. Kennedy Robert Kennedy 1962",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "Marilyn Monroe Robert Kennedy 1962 photo",
+          "at": 8
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "In 1973 the novelist Norman Mailer published a bestselling book about her.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Norman Mailer 1973",
+          "star": false,
+          "year": 1973
+        },
+        {
+          "kind": "photo",
+          "q": "Marilyn biography Norman Mailer 1973 book cover",
+          "star": false,
+          "at": 6
+        }
+      ],
+      "lower": {
+        "name": "Norman Mailer",
+        "role": "Novelist"
+      },
+      "year": 1973
+    },
+    {
+      "seg": "line",
+      "text": "In it he suggested she might have been murdered.",
+      "shots": [
+        {
+          "kind": "print",
+          "q": "Norman Mailer Marilyn murder theory 1973 newspaper",
+          "find": "Mailer"
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Later that year, on 60 Minutes, Mike Wallace pressed him on it.",
+      "shots": [
+        {
+          "kind": "clip",
+          "q": "Mike Wallace 60 Minutes 1973",
+          "star": false
+        }
+      ],
+      "lower": {
+        "name": "Mike Wallace",
+        "role": "60 Minutes"
+      }
+    },
+    {
+      "seg": "line",
+      "text": "Mailer admitted he had written the book for money, and that the murder angle helped it sell.",
+      "shots": [
+        {
+          "kind": "clip",
+          "q": "Norman Mailer interview 1973",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "The theories kept coming anyway.",
+      "shots": [
+        {
+          "kind": "print",
+          "q": "Marilyn Monroe murder theory newspaper 1975",
+          "find": "Marilyn"
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "In 1982, twenty years after her death, the Los Angeles District Attorney ordered a fresh review.",
+      "shots": [
+        {
+          "kind": "print",
+          "q": "Marilyn Monroe death investigation district attorney 1982",
+          "find": "Monroe",
+          "year": 1982
+        },
+        {
+          "kind": "photo",
+          "q": "John Van de Kamp district attorney 1982",
+          "star": false,
+          "at": 10
+        }
+      ],
+      "year": 1982
+    },
+    {
+      "seg": "line",
+      "text": "Investigators spent four months on it.",
+      "shots": [
+        {
+          "kind": "print",
+          "q": "Marilyn Monroe review district attorney report 1982",
+          "find": "Monroe"
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Their twenty-nine page report said they had found no credible evidence supporting a murder theory.",
+      "shots": [
+        {
+          "kind": "print",
+          "q": "no credible evidence Marilyn Monroe murder 1982",
+          "find": "no credible evidence"
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Murder, it said, would have needed a massive conspiracy covering everyone at the house that night.",
+      "shots": [
+        {
+          "kind": "print",
+          "q": "Marilyn Monroe district attorney report conspiracy 1982",
+          "find": "conspiracy"
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Her death, they concluded, was suicide or an accidental overdose.",
+      "shots": [
+        {
+          "kind": "print",
+          "q": "Marilyn Monroe suicide or accidental overdose 1982",
+          "find": "accidental"
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Three years later the journalist Anthony Summers published Goddess, built on hundreds of interviews.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Anthony Summers author Goddess",
+          "star": false,
+          "year": 1985
+        },
+        {
+          "kind": "photo",
+          "q": "Goddess The Secret Lives of Marilyn Monroe book 1985",
+          "star": false,
+          "at": 7
+        }
+      ],
+      "lower": {
+        "name": "Anthony Summers",
+        "role": "Author, Goddess"
+      },
+      "year": 1985
+    },
+    {
+      "seg": "line",
+      "text": "He argued that both Kennedy brothers were involved with her, and that the hours before the police arrived were used to hide that.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "John F. Kennedy Robert F. Kennedy brothers 1961",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "Marilyn Monroe 1962 Peter Lawford",
+          "at": 9
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "In 2012 the FBI released its file on her with most of the black ink removed.",
+      "shots": [
+        {
+          "kind": "print",
+          "q": "FBI Marilyn Monroe file 2012",
+          "find": "Monroe",
+          "year": 2012
+        }
+      ],
+      "year": 2012
+    },
+    {
+      "seg": "line",
+      "text": "There was nothing new in it about how she died.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "FBI file Marilyn Monroe document",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "In 2022, Netflix turned Summers' interview tapes into a documentary, and a new generation started asking the same questions.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Mystery of Marilyn Monroe Unheard Tapes Netflix 2022",
+          "star": false,
+          "year": 2022
+        },
+        {
+          "kind": "photo",
+          "q": "Marilyn Monroe 1962 portrait color",
+          "at": 11
+        }
+      ],
+      "year": 2022
+    },
+    {
+      "seg": "line",
+      "text": "Officially, the answer has never changed.",
+      "shots": [
+        {
+          "kind": "clip",
+          "q": "Marilyn Monroe Gentlemen Prefer Blondes 1953 scene"
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "It is still probable suicide.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Marilyn Monroe death certificate 1962",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "And no investigation has ever proved otherwise.",
+      "shots": [
+        {
+          "kind": "clip",
+          "q": "Marilyn Monroe 1955 Person to Person Murrow"
+        }
+      ]
+    },
+    {
+      "seg": "chapter",
+      "title": "Three Times a Week"
+    },
+    {
+      "seg": "line",
+      "text": "Joe DiMaggio claimed her body and planned the funeral himself.",
+      "shots": [
+        {
+          "kind": "clip",
+          "q": "Joe DiMaggio Marilyn Monroe funeral 1962",
+          "star": false,
+          "year": 1962
+        }
+      ],
+      "year": 1962
+    },
+    {
+      "seg": "line",
+      "text": "He kept the Hollywood crowd out.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Joe DiMaggio funeral Westwood August 1962",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "quote",
+      "text": "Tell them, if it wasn't for them, she'd still be here.",
+      "quote": "Tell them, if it wasn't for them, she'd still be here.",
+      "by": "Joe DiMaggio, 1962"
+    },
+    {
+      "seg": "line",
+      "text": "On August 8th, 1962, a small group of family and friends said goodbye at Westwood Village Memorial Park in Los Angeles.",
+      "shots": [
+        {
+          "kind": "clip",
+          "q": "Marilyn Monroe funeral Westwood Village August 8 1962",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "Westwood Village Memorial Park chapel",
+          "star": false,
+          "at": 12
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Then DiMaggio placed a standing order with a florist.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Joe DiMaggio 1962 portrait",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Six red roses, delivered to her crypt three times a week.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "red roses Marilyn Monroe crypt",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "The roses kept coming for twenty years.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Marilyn Monroe crypt Westwood roses",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "He never married again.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Joe DiMaggio older 1970s portrait",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "This June 1st would have been her hundredth birthday.",
+      "shots": [
+        {
+          "kind": "clip",
+          "q": "Marilyn Monroe 1953 Niagara film scene"
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Every August 5th, people still gather at that crypt.",
+      "shots": [
+        {
+          "kind": "clip",
+          "q": "Marilyn Monroe memorial service Westwood fans August 5",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "They leave flowers.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "flowers Marilyn Monroe crypt fans",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "They leave lipstick on the stone.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "lipstick kisses Marilyn Monroe crypt",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Norma Jeane spent her childhood waiting for someone to come back for her.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Norma Jeane child photo 1930s"
+        },
+        {
+          "kind": "photo",
+          "q": "Norma Jeane Baker girl 1937",
+          "at": 6
+        }
+      ]
+    },
+    {
+      "seg": "outro",
+      "text": "In the end, someone did, three times a week, for twenty years.",
+      "shots": [
+        {
+          "kind": "clip",
+          "q": "Marilyn Monroe 1962 waving goodbye footage"
+        }
+      ]
+    }
+  ],
+  "voice": "aura-2-zeus-en"
+}
