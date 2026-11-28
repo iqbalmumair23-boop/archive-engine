@@ -5,7 +5,8 @@
     "era": [
       1944,
       1962
-    ]
+    ],
+    "tmdb": 3149
   },
   "look": {
     "grain": 0.06,
@@ -25,7 +26,12 @@
           "kind": "photo",
           "q": "12305 Fifth Helena Drive Brentwood house 1962",
           "star": false,
-          "at": 6
+          "at": 6,
+          "src": "assets/b00-1.jpg",
+          "credit": "Los Angeles Business Journal",
+          "source": "https://labusinessjournal.com/real-estate/marilyn-monroes-former-brentwood-home-sells-725-mi/",
+          "w": 1024,
+          "h": 682
         },
         {
           "kind": "clip",
@@ -35,8 +41,44 @@
         {
           "kind": "photo",
           "q": "Marilyn Monroe 1962 portrait close up",
-          "at": 16
+          "at": 16,
+          "src": "assets/b00-3.jpg",
+          "credit": "San Francisco Art Exchange",
+          "source": "https://sfae.com/Artists/Bert-Stern/Marilyn-Monroe-Close-Up-With-Pearls-From-The-Last?srsltid=AY6E9638jJmJnK_DQ07snYaof6y0yln6UjHCgb-B6elwLFB2jorqi_Y_",
+          "w": 800,
+          "h": 554,
+          "focus": {
+            "x": 0.442,
+            "y": 0.471
+          },
+          "face": 0.68
         }
+      ],
+      "vo": "vo/b00.flac",
+      "vo_dur": 8.16,
+      "words": [
+        0.08,
+        0.4,
+        0.72,
+        0.96,
+        1.12,
+        1.2,
+        1.44,
+        1.68,
+        2.667,
+        3.333,
+        4,
+        4.16,
+        4.56,
+        4.8,
+        5.36,
+        5.76,
+        6.08,
+        6.24,
+        6.4,
+        6.72,
+        6.88,
+        7.2
       ]
     },
     {
@@ -48,6 +90,14 @@
           "q": "Marilyn Monroe bedroom door Brentwood police 1962",
           "star": false
         }
+      ],
+      "vo": "vo/b01.flac",
+      "vo_dur": 1.94,
+      "words": [
+        0.08,
+        0.32,
+        0.56,
+        0.72
       ]
     },
     {
@@ -57,13 +107,35 @@
         {
           "kind": "clip",
           "q": "police cars outside Marilyn Monroe home August 1962",
-          "star": false
+          "star": false,
+          "src": "assets/b02-0.mp4",
+          "credit": "G Pollen / Dailymotion",
+          "source": "https://www.dailymotion.com/video/xf1lnx",
+          "src_t": 332.9,
+          "w": 1350,
+          "h": 1080,
+          "dur": 4.97
         },
         {
           "kind": "clip",
           "q": "Marilyn Monroe 1962 premiere smiling crowd",
           "at": 6
         }
+      ],
+      "vo": "vo/b02.flac",
+      "vo_dur": 3.445,
+      "words": [
+        0.08,
+        0.38,
+        0.62,
+        1.02,
+        1.26,
+        1.42,
+        1.58,
+        1.9,
+        2.14,
+        2.38,
+        2.46
       ]
     },
     {
@@ -73,14 +145,48 @@
         {
           "kind": "clip",
           "q": "Marilyn Monroe death newsreel August 1962",
-          "star": false
+          "star": false,
+          "src": "assets/b03-0.mp4",
+          "credit": "Marilyn Monroe World / Dailymotion",
+          "source": "https://www.dailymotion.com/video/x7gbowj",
+          "src_t": 1905,
+          "w": 1440,
+          "h": 1080,
+          "dur": 4.97
         },
         {
           "kind": "print",
           "q": "Marilyn Monroe dead newspaper front page August 1962",
           "find": "MARILYN",
-          "at": 5
+          "at": 5,
+          "src": "assets/b03-1.jpg",
+          "credit": "Wikimedia Commons - Wikimedia.org",
+          "source": "https://commons.wikimedia.org/wiki/File:New_York_Mirror_Front_Page_of_August_6,_1962.jpeg",
+          "w": 1500,
+          "h": 1938,
+          "highlight": [
+            {
+              "x": 0.0293,
+              "y": 0.113,
+              "w": 0.8127,
+              "h": 0.21
+            }
+          ]
         }
+      ],
+      "vo": "vo/b03.flac",
+      "vo_dur": 3.52,
+      "words": [
+        0.08,
+        0.32,
+        0.88,
+        0.96,
+        1.2,
+        1.36,
+        1.64,
+        1.76,
+        2.16,
+        2.4
       ]
     },
     {
@@ -94,8 +200,28 @@
         {
           "kind": "photo",
           "q": "Marilyn Monroe 1962 Allan Grant Life portrait",
-          "at": 3
+          "at": 3,
+          "src": "assets/b04-1.jpg",
+          "credit": "Artsy",
+          "source": "https://www.artsy.net/artwork/allan-grant-marilyn-monroe-the-lost-last-photos-number-xiv-by-allan-grant",
+          "w": 534,
+          "h": 800,
+          "focus": {
+            "x": 0.491,
+            "y": 0.268
+          },
+          "face": 0.6
         }
+      ],
+      "vo": "vo/b04.flac",
+      "vo_dur": 2.72,
+      "words": [
+        0.08,
+        0.56,
+        0.88,
+        1.12,
+        1.36,
+        1.52
       ]
     },
     {
@@ -105,8 +231,38 @@
         {
           "kind": "print",
           "q": "Marilyn Monroe probable suicide coroner newspaper 1962",
-          "find": "probable suicide"
+          "find": "probable suicide",
+          "src": "assets/b05-0.jpg",
+          "credit": "Etsy",
+          "source": "https://www.etsy.com/listing/4306844789/august-6-1962-trenton-evening-times",
+          "w": 2800,
+          "h": 2100,
+          "highlight": [
+            {
+              "x": 0.4473,
+              "y": 0.9187,
+              "w": 0.0117,
+              "h": 0.0124
+            },
+            {
+              "x": 0.4647,
+              "y": 0.3258,
+              "w": 0.153,
+              "h": 0.0564
+            }
+          ]
         }
+      ],
+      "vo": "vo/b05.flac",
+      "vo_dur": 3.3,
+      "words": [
+        0.08,
+        0.32,
+        0.72,
+        0.96,
+        1.12,
+        1.28,
+        1.68
       ]
     },
     {
@@ -121,8 +277,26 @@
         {
           "kind": "clip",
           "q": "Marilyn Monroe 1960 film scene close up",
-          "at": 3
+          "at": 3,
+          "src": "assets/b06-1.mp4",
+          "credit": "Marilyn Monroe World / Dailymotion",
+          "source": "https://www.dailymotion.com/video/x6sbu51",
+          "src_t": 154.5,
+          "w": 1890,
+          "h": 1080,
+          "dur": 4.97,
+          "face": 0.65
         }
+      ],
+      "vo": "vo/b06.flac",
+      "vo_dur": 2.22,
+      "words": [
+        0.08,
+        0.38,
+        0.54,
+        0.7,
+        1.02,
+        1.34
       ]
     },
     {
@@ -131,7 +305,17 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Marilyn Monroe 1953 studio portrait blonde"
+          "q": "Marilyn Monroe 1953 studio portrait blonde",
+          "src": "assets/b07-0.jpg",
+          "credit": "TIME",
+          "source": "https://time.com/3491250/marilyn-monroe-at-home-in-hollywood-color-portraits-1953/",
+          "w": 1920,
+          "h": 2612,
+          "focus": {
+            "x": 0.469,
+            "y": 0.477
+          },
+          "face": 0.76
         },
         {
           "kind": "clip",
@@ -139,6 +323,18 @@
           "star": false,
           "at": 4
         }
+      ],
+      "vo": "vo/b07.flac",
+      "vo_dur": 2.395,
+      "words": [
+        0.08,
+        0.4,
+        0.72,
+        0.8,
+        0.96,
+        1.04,
+        1.2,
+        1.52
       ]
     },
     {
@@ -147,8 +343,30 @@
       "shots": [
         {
           "kind": "clip",
-          "q": "Marilyn Monroe 1962 Something's Got to Give wardrobe test"
+          "q": "Marilyn Monroe 1962 Something's Got to Give wardrobe test",
+          "src": "assets/b08-0.mp4",
+          "credit": "JustWatch / Dailymotion",
+          "source": "https://www.dailymotion.com/video/x8i2ith",
+          "src_t": 28.3,
+          "w": 1440,
+          "h": 1080,
+          "dur": 5,
+          "face": 0.65
         }
+      ],
+      "vo": "vo/b08.flac",
+      "vo_dur": 3.13,
+      "words": [
+        0.08,
+        0.38,
+        0.78,
+        1.02,
+        1.34,
+        1.5,
+        1.74,
+        1.9,
+        2.06,
+        2.3
       ]
     },
     {
@@ -164,7 +382,12 @@
           "kind": "photo",
           "q": "Los Angeles General Hospital 1920s",
           "star": false,
-          "year": 1926
+          "year": 1926,
+          "src": "assets/b10-0.jpg",
+          "credit": "Calisphere",
+          "source": "https://calisphere.org/item/c86b57b956ab1829eede8689c7e9e422/",
+          "w": 999,
+          "h": 999
         },
         {
           "kind": "photo",
@@ -172,7 +395,30 @@
           "at": 10
         }
       ],
-      "year": 1926
+      "year": 1926,
+      "vo": "vo/b10.flac",
+      "vo_dur": 6.32,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.64,
+        1.04,
+        1.52,
+        1.76,
+        1.92,
+        2.507,
+        2.853,
+        3.2,
+        3.44,
+        3.52,
+        3.84,
+        4.08,
+        4.24,
+        4.48,
+        4.8,
+        5.12
+      ]
     },
     {
       "seg": "line",
@@ -181,8 +427,27 @@
         {
           "kind": "photo",
           "q": "Gladys Baker Monroe mother of Marilyn Monroe",
-          "star": false
+          "star": false,
+          "src": "assets/b11-0.jpg",
+          "credit": "The Marilyn Remembered Fan Club",
+          "source": "https://www.marilynrememberedfanclub.com/remembering-gladys-pearl-monroe/",
+          "w": 611,
+          "h": 629
         }
+      ],
+      "vo": "vo/b11.flac",
+      "vo_dur": 3.885,
+      "words": [
+        0.08,
+        0.4,
+        0.72,
+        1.04,
+        1.28,
+        1.52,
+        1.84,
+        2.08,
+        2.24,
+        2.64
       ]
     },
     {
@@ -193,6 +458,17 @@
           "kind": "photo",
           "q": "Norma Jeane Baker child photo 1929"
         }
+      ],
+      "vo": "vo/b12.flac",
+      "vo_dur": 2.72,
+      "words": [
+        0.08,
+        0.32,
+        0.64,
+        0.8,
+        1.04,
+        1.36,
+        1.6
       ]
     },
     {
@@ -202,13 +478,45 @@
         {
           "kind": "photo",
           "q": "Gladys Pearl Baker portrait 1930s",
-          "star": false
+          "star": false,
+          "src": "assets/b13-0.jpg",
+          "credit": "The Vintage News",
+          "source": "https://www.thevintagenews.com/2024/10/08/gladys-pearl-baker-marilyn-monroe/",
+          "w": 960,
+          "h": 615
         },
         {
           "kind": "photo",
           "q": "Norma Jeane child with mother Gladys 1929",
-          "at": 6
+          "at": 6,
+          "src": "assets/b13-1.jpg",
+          "credit": "Biography",
+          "source": "https://www.biography.com/actors/a73640747/marilyn-monroe-mothers-illness",
+          "w": 2800,
+          "h": 2240,
+          "focus": {
+            "x": 0.527,
+            "y": 0.536
+          },
+          "face": 0.38
         }
+      ],
+      "vo": "vo/b13.flac",
+      "vo_dur": 3.86,
+      "words": [
+        0.08,
+        0.48,
+        0.72,
+        1.12,
+        1.2,
+        1.36,
+        1.6,
+        1.84,
+        2,
+        2.08,
+        2.24,
+        2.48,
+        2.8
       ]
     },
     {
@@ -219,6 +527,22 @@
           "kind": "photo",
           "q": "Norma Jeane Baker childhood photo 1930s"
         }
+      ],
+      "vo": "vo/b14.flac",
+      "vo_dur": 3.66,
+      "words": [
+        0.08,
+        0.38,
+        0.62,
+        0.86,
+        1.1,
+        1.34,
+        1.5,
+        1.66,
+        1.98,
+        2.3,
+        2.46,
+        2.62
       ]
     },
     {
@@ -228,8 +552,26 @@
         {
           "kind": "photo",
           "q": "Los Angeles Orphans Home Society building 1930s",
-          "star": false
+          "star": false,
+          "src": "assets/b15-0.jpg",
+          "credit": "Makeup Marilyn",
+          "source": "https://makeupmarilyn.com/marilyn-monroe-orphan/",
+          "w": 567,
+          "h": 542
         }
+      ],
+      "vo": "vo/b15.flac",
+      "vo_dur": 2.905,
+      "words": [
+        0.08,
+        0.32,
+        0.64,
+        0.8,
+        1.12,
+        1.28,
+        1.44,
+        1.6,
+        1.84
       ]
     },
     {
@@ -238,13 +580,56 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Norma Jeane Baker girl portrait 1938"
+          "q": "Norma Jeane Baker girl portrait 1938",
+          "src": "assets/b16-0.jpg",
+          "credit": "Pinterest",
+          "source": "https://www.pinterest.com/pin/482659285046234185/",
+          "w": 500,
+          "h": 664,
+          "focus": {
+            "x": 0.506,
+            "y": 0.38
+          },
+          "face": 0.56
         },
         {
           "kind": "photo",
           "q": "Norma Jeane Baker school photo 1941",
-          "at": 10
+          "at": 10,
+          "src": "assets/b16-1.jpg",
+          "credit": "Reddit",
+          "source": "https://www.reddit.com/r/HistoryPorn/comments/94r6sm/high_school_picture_of_15yearold_norma_jean_later/",
+          "w": 1200,
+          "h": 1730,
+          "focus": {
+            "x": 0.476,
+            "y": 0.478
+          },
+          "face": 0.56
         }
+      ],
+      "vo": "vo/b16.flac",
+      "vo_dur": 4.96,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        0.8,
+        1.04,
+        1.44,
+        1.6,
+        1.92,
+        2.08,
+        2.24,
+        2.4,
+        2.56,
+        2.72,
+        2.88,
+        3.12,
+        3.28,
+        3.36,
+        3.52,
+        3.68
       ]
     },
     {
@@ -254,15 +639,54 @@
         {
           "kind": "photo",
           "q": "Norma Jeane Dougherty wedding 1942",
-          "year": 1942
+          "year": 1942,
+          "src": "assets/b17-0.jpg",
+          "credit": "Reddit",
+          "source": "https://www.reddit.com/r/HistoryPorn/comments/yiwzon/norma_jeanmarilyn_monroe_marries_james_dougherty/",
+          "w": 980,
+          "h": 1470,
+          "focus": {
+            "x": 0.579,
+            "y": 0.304
+          },
+          "face": 0.53
         },
         {
           "kind": "photo",
           "q": "Norma Jeane and James Dougherty wedding photo",
-          "at": 9
+          "at": 9,
+          "src": "assets/b17-1.jpg",
+          "credit": "Click Americana",
+          "source": "https://clickamericana.com/topics/love-marriage/marilyn-monroes-first-husband-waxes-nostalgic-1976",
+          "w": 770,
+          "h": 849,
+          "focus": {
+            "x": 0.698,
+            "y": 0.462
+          },
+          "face": 0.42
         }
       ],
-      "year": 1942
+      "year": 1942,
+      "vo": "vo/b17.flac",
+      "vo_dur": 5.6,
+      "words": [
+        0.08,
+        0.32,
+        1.16,
+        1.68,
+        2,
+        2.24,
+        2.48,
+        2.72,
+        3.12,
+        3.6,
+        3.76,
+        4,
+        4.16,
+        4.4,
+        4.64
+      ]
     },
     {
       "seg": "line",
@@ -271,8 +695,22 @@
         {
           "kind": "photo",
           "q": "James Dougherty 1942 portrait",
-          "star": false
+          "star": false,
+          "src": "assets/b18-0.jpg",
+          "credit": "Wikipedia",
+          "source": "https://en.wikipedia.org/wiki/James_Dougherty_(police_officer)",
+          "w": 1183,
+          "h": 1750
         }
+      ],
+      "vo": "vo/b18.flac",
+      "vo_dur": 2.025,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.64,
+        0.96
       ]
     },
     {
@@ -281,8 +719,25 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Norma Jeane and Jim Dougherty 1943"
+          "q": "Norma Jeane and Jim Dougherty 1943",
+          "src": "assets/b19-0.jpg",
+          "credit": "People.com",
+          "source": "https://people.com/marilyn-monroes-first-husband-found-out-she-was-a-model-from-navy-buddies-pin-up-photo-exclusive-11954489",
+          "w": 1500,
+          "h": 1000,
+          "focus": {
+            "x": 0.63,
+            "y": 0.419
+          },
+          "face": 0.52
         }
+      ],
+      "vo": "vo/b19.flac",
+      "vo_dur": 1.76,
+      "words": [
+        0.08,
+        0.4,
+        0.56
       ]
     },
     {
@@ -291,8 +746,30 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Norma Jeane Dougherty 1943 Catalina Island"
+          "q": "Norma Jeane Dougherty 1943 Catalina Island",
+          "src": "assets/b20-0.jpg",
+          "credit": "YouTube",
+          "source": "https://www.youtube.com/post/UgkxYAS7NFxiA9RWS2bwkOgEFDJJihMgIBCR",
+          "w": 720,
+          "h": 641,
+          "focus": {
+            "x": 0.524,
+            "y": 0.374
+          },
+          "face": 0.37
         }
+      ],
+      "vo": "vo/b20.flac",
+      "vo_dur": 2.67,
+      "words": [
+        0.08,
+        0.32,
+        0.64,
+        0.88,
+        1.04,
+        1.2,
+        1.28,
+        1.44
       ]
     },
     {
@@ -311,7 +788,15 @@
           "year": 1944
         }
       ],
-      "year": 1944
+      "year": 1944,
+      "vo": "vo/b22.flac",
+      "vo_dur": 1.52,
+      "words": [
+        0.08,
+        0.32,
+        0.56,
+        0.8
+      ]
     },
     {
       "seg": "line",
@@ -320,8 +805,26 @@
         {
           "kind": "clip",
           "q": "merchant marine ships leaving port 1944",
-          "star": false
+          "star": false,
+          "src": "assets/b23-0.mp4",
+          "credit": "OK.ru",
+          "source": "https://ok.ru/video/7984524364494",
+          "src_t": 2914,
+          "w": 1484,
+          "h": 1080,
+          "dur": 4.97
         }
+      ],
+      "vo": "vo/b23.flac",
+      "vo_dur": 2.64,
+      "words": [
+        0.08,
+        0.4,
+        0.8,
+        0.96,
+        1.12,
+        1.28,
+        1.6
       ]
     },
     {
@@ -336,8 +839,43 @@
         {
           "kind": "photo",
           "q": "Norma Jeane Dougherty Radioplane factory 1944",
-          "at": 11
+          "at": 11,
+          "src": "assets/b24-1.jpg",
+          "credit": "The New York Times",
+          "source": "https://www.nytimes.com/2014/06/04/upshot/marilyn-monroes-world-war-ii-drone-program.html",
+          "w": 600,
+          "h": 731,
+          "focus": {
+            "x": 0.285,
+            "y": 0.246
+          },
+          "face": 0.52
         }
+      ],
+      "vo": "vo/b24.flac",
+      "vo_dur": 8.945,
+      "words": [
+        0.08,
+        0.56,
+        0.8,
+        1.04,
+        1.2,
+        1.36,
+        1.52,
+        1.68,
+        2.32,
+        2.72,
+        2.96,
+        3.04,
+        3.36,
+        3.84,
+        4.785,
+        5.425,
+        5.585,
+        6.225,
+        7.025,
+        7.345,
+        7.745
       ]
     },
     {
@@ -347,13 +885,49 @@
         {
           "kind": "photo",
           "q": "David Conover photographer portrait",
-          "star": false
+          "star": false,
+          "src": "assets/b25-0.jpg",
+          "credit": "Etsy",
+          "source": "https://www.etsy.com/listing/1718195508/david-conover-norma-jeane-baker-1946",
+          "w": 2700,
+          "h": 2025
         },
         {
           "kind": "photo",
           "q": "Norma Jeane Radioplane David Conover photo 1944",
-          "at": 9
+          "at": 9,
+          "src": "assets/b25-1.jpg",
+          "credit": "Pinterest",
+          "source": "https://www.pinterest.com/pin/1944-norma-jeane-marilyn-monroe-assembles-a-drone-in-a-factory-_-prefame-norma-jeane-assembles-a-oq2-radioplan--531354456036045750/",
+          "w": 629,
+          "h": 630,
+          "focus": {
+            "x": 0.35,
+            "y": 0.235
+          },
+          "face": 0.55
         }
+      ],
+      "vo": "vo/b25.flac",
+      "vo_dur": 6.56,
+      "words": [
+        0.08,
+        0.32,
+        0.56,
+        0.72,
+        0.96,
+        1.52,
+        1.76,
+        2.08,
+        2.56,
+        2.88,
+        3.84,
+        4.08,
+        4.24,
+        4.64,
+        4.96,
+        5.12,
+        5.44
       ]
     },
     {
@@ -362,8 +936,25 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Norma Jeane Dougherty 1945 David Conover smiling"
+          "q": "Norma Jeane Dougherty 1945 David Conover smiling",
+          "src": "assets/b26-0.jpg",
+          "credit": "Pinterest",
+          "source": "https://in.pinterest.com/pin/422423640044584334/",
+          "w": 736,
+          "h": 867,
+          "focus": {
+            "x": 0.453,
+            "y": 0.414
+          },
+          "face": 0.48
         }
+      ],
+      "vo": "vo/b26.flac",
+      "vo_dur": 1.375,
+      "words": [
+        0.08,
+        0.32,
+        0.64
       ]
     },
     {
@@ -372,13 +963,42 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Norma Jeane Dougherty modeling 1945 swimsuit"
+          "q": "Norma Jeane Dougherty modeling 1945 swimsuit",
+          "src": "assets/b27-0.jpg",
+          "credit": "Vintage Everyday",
+          "source": "https://www.vintag.es/2018/06/norma-jean-in-1945.html",
+          "w": 1600,
+          "h": 1095,
+          "focus": {
+            "x": 0.523,
+            "y": 0.265
+          },
+          "face": 0.44
         },
         {
           "kind": "photo",
           "q": "Norma Jeane magazine cover 1946",
-          "at": 3
+          "at": 3,
+          "src": "assets/b27-1.jpg",
+          "credit": "Sworders",
+          "source": "https://www.sworder.co.uk/auction/lot/lot-69---the-first-marilyn-monroe-magazine-cover/?lot=211812&sd=1",
+          "w": 1547,
+          "h": 2000,
+          "focus": {
+            "x": 0.405,
+            "y": 0.372
+          },
+          "face": 0.49
         }
+      ],
+      "vo": "vo/b27.flac",
+      "vo_dur": 2.48,
+      "words": [
+        0.08,
+        0.56,
+        0.96,
+        1.12,
+        1.28
       ]
     },
     {
@@ -387,8 +1007,31 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Norma Jeane blonde 1946 portrait"
+          "q": "Norma Jeane blonde 1946 portrait",
+          "src": "assets/b28-0.jpg",
+          "credit": "San Francisco Art Exchange",
+          "source": "https://sfae.com/Artists/Bruno-Bernard/Norma-Jean-1946?srsltid=AY6E962mKKNYmoNFcG1edsXeHkhwcZo7roZyFELuxdAuqCKYcWr6EYlC",
+          "w": 800,
+          "h": 640,
+          "focus": {
+            "x": 0.382,
+            "y": 0.465
+          },
+          "face": 0.58
         }
+      ],
+      "vo": "vo/b28.flac",
+      "vo_dur": 3.04,
+      "words": [
+        0.08,
+        0.44,
+        0.64,
+        0.8,
+        1.04,
+        1.44,
+        1.6,
+        1.84,
+        2
       ]
     },
     {
@@ -399,15 +1042,53 @@
           "kind": "photo",
           "q": "Twentieth Century Fox studio gate 1946",
           "star": false,
-          "year": 1946
+          "year": 1946,
+          "src": "assets/b29-0.jpg",
+          "credit": "Pinterest",
+          "source": "https://www.pinterest.com/pin/a-manufactured-version-of-the-20th-centuryfox-studio-gate-century-city-los-angeles-as-seen-in-the-i-dont-care-girl-1953--34480753386137356/",
+          "w": 736,
+          "h": 552
         },
         {
           "kind": "photo",
           "q": "Marilyn Monroe 1946 Fox screen test",
-          "at": 7
+          "at": 7,
+          "src": "assets/b29-1.jpg",
+          "credit": "Reddit",
+          "source": "https://www.reddit.com/r/80YearsAgo/comments/1v0h4w5/july_19th_1946_marilyn_monroe_does_her_first/",
+          "w": 1321,
+          "h": 2000,
+          "focus": {
+            "x": 0.488,
+            "y": 0.126
+          },
+          "face": 0.57
         }
       ],
-      "year": 1946
+      "year": 1946,
+      "vo": "vo/b29.flac",
+      "vo_dur": 6.96,
+      "words": [
+        0.08,
+        0.76,
+        1.2,
+        1.36,
+        1.76,
+        2.64,
+        2.8,
+        3.28,
+        3.6,
+        3.92,
+        4.24,
+        4.4,
+        4.56,
+        4.8,
+        4.96,
+        5.12,
+        5.6,
+        5.84,
+        6.08
+      ]
     },
     {
       "seg": "line",
@@ -415,8 +1096,26 @@
       "shots": [
         {
           "kind": "clip",
-          "q": "Marilyn Monroe 1947 early screen test"
+          "q": "Marilyn Monroe 1947 early screen test",
+          "src": "assets/b30-0.mp4",
+          "credit": "MySA / Facebook",
+          "source": "https://www.facebook.com/MySA/videos/marilyn-monroes-rarely-seen-early-screen-test-1948/10154194314880762/",
+          "src_t": 6.3,
+          "w": 1440,
+          "h": 1080,
+          "dur": 4.97,
+          "face": 0.5
         }
+      ],
+      "vo": "vo/b30.flac",
+      "vo_dur": 2.245,
+      "words": [
+        0.08,
+        0.32,
+        0.72,
+        1.04,
+        1.28,
+        1.44
       ]
     },
     {
@@ -425,8 +1124,27 @@
       "shots": [
         {
           "kind": "clip",
-          "q": "Marilyn Monroe 1948 newsreel starlet"
+          "q": "Marilyn Monroe 1948 newsreel starlet",
+          "src": "assets/b31-0.mp4",
+          "credit": "Marilyn Monroe World / Dailymotion",
+          "source": "https://www.dailymotion.com/video/x7032ll",
+          "src_t": 27.5,
+          "w": 1920,
+          "h": 1080,
+          "dur": 5,
+          "face": 0.46
         }
+      ],
+      "vo": "vo/b31.flac",
+      "vo_dur": 3.12,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        0.8,
+        1.2,
+        1.6,
+        2
       ]
     },
     {
@@ -435,8 +1153,25 @@
       "shots": [
         {
           "kind": "clip",
-          "q": "Marilyn Monroe 1949 Love Happy scene"
+          "q": "Marilyn Monroe 1949 Love Happy scene",
+          "src": "assets/b32-0.mp4",
+          "credit": "Gibet de Montfaucon / Dailymotion",
+          "source": "https://www.dailymotion.com/video/xyks9b",
+          "src_t": 16.8,
+          "w": 1440,
+          "h": 1080,
+          "dur": 4.97,
+          "face": 0.59
         }
+      ],
+      "vo": "vo/b32.flac",
+      "vo_dur": 2.43,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        0.8,
+        1.28
       ]
     },
     {
@@ -451,14 +1186,46 @@
         {
           "kind": "photo",
           "film": "Ladies of the Chorus",
-          "year": 1948
+          "year": 1948,
+          "src": "assets/b34-0.jpg",
+          "credit": "Ladies of the Chorus (1948) / TMDB",
+          "source": "https://www.themoviedb.org/movie/39949",
+          "w": 1500,
+          "h": 844,
+          "focus": {
+            "x": 0.688,
+            "y": 0.68
+          },
+          "face": 0.57
         },
         {
           "kind": "photo",
           "film": "A Ticket to Tomahawk",
           "year": 1950,
-          "at": 4
+          "at": 4,
+          "src": "assets/b34-1.jpg",
+          "credit": "A Ticket to Tomahawk (1950) / TMDB",
+          "source": "https://www.themoviedb.org/movie/136772",
+          "w": 1509,
+          "h": 849,
+          "focus": {
+            "x": 0.722,
+            "y": 0.356
+          },
+          "face": 0.64
         }
+      ],
+      "vo": "vo/b34.flac",
+      "vo_dur": 3.38,
+      "words": [
+        0.08,
+        0.32,
+        0.64,
+        0.8,
+        1.2,
+        1.36,
+        1.52,
+        1.84
       ]
     },
     {
@@ -468,14 +1235,44 @@
         {
           "kind": "photo",
           "film": "Love Happy",
-          "year": 1949
+          "year": 1949,
+          "src": "assets/b35-0.jpg",
+          "credit": "Love Happy (1949) / TMDB",
+          "source": "https://www.themoviedb.org/movie/26814",
+          "w": 1742,
+          "h": 980,
+          "focus": {
+            "x": 0.563,
+            "y": 0.38
+          },
+          "face": 0.54
         },
         {
           "kind": "photo",
           "film": "As Young as You Feel",
           "year": 1951,
-          "at": 3
+          "at": 3,
+          "src": "assets/b35-1.jpg",
+          "credit": "As Young as You Feel (1951) / TMDB",
+          "source": "https://www.themoviedb.org/movie/45581",
+          "w": 1788,
+          "h": 1006,
+          "focus": {
+            "x": 0.315,
+            "y": 0.236
+          },
+          "face": 0.68
         }
+      ],
+      "vo": "vo/b35.flac",
+      "vo_dur": 2.835,
+      "words": [
+        0.08,
+        0.38,
+        0.94,
+        1.42,
+        1.42,
+        1.98
       ]
     },
     {
@@ -485,21 +1282,82 @@
         {
           "kind": "photo",
           "film": "The Asphalt Jungle",
-          "year": 1950
+          "year": 1950,
+          "src": "assets/b36-0.jpg",
+          "credit": "The Asphalt Jungle (1950) / TMDB",
+          "source": "https://www.themoviedb.org/movie/16958",
+          "w": 2800,
+          "h": 1575,
+          "focus": {
+            "x": 0.37,
+            "y": 0.253
+          },
+          "face": 0.67
         },
         {
           "kind": "photo",
           "film": "All About Eve",
           "year": 1950,
-          "at": 11
+          "at": 11,
+          "src": "assets/b36-1.jpg",
+          "credit": "All About Eve (1950) / TMDB",
+          "source": "https://www.themoviedb.org/movie/705",
+          "w": 2800,
+          "h": 1575,
+          "focus": {
+            "x": 0.627,
+            "y": 0.35
+          },
+          "face": 0.59
         },
         {
           "kind": "photo",
           "q": "Marilyn Monroe 1950 publicity photo",
-          "at": 19
+          "at": 19,
+          "src": "assets/b36-2.jpg",
+          "credit": "San Francisco Art Exchange",
+          "source": "https://sfae.com/Artists/Bruno-Bernard/Marilyn-Monroe-Publicity-Shot-1950?srsltid=AY6E9631wAyuLSAyz_P_l94BubYx5K7xkxygYt6KPWVFVMMBQ5lM-6Xl",
+          "w": 640,
+          "h": 800,
+          "focus": {
+            "x": 0.399,
+            "y": 0.343
+          },
+          "face": 0.71
         }
       ],
-      "year": 1950
+      "year": 1950,
+      "vo": "vo/b36.flac",
+      "vo_dur": 8.32,
+      "words": [
+        0.08,
+        0.76,
+        1.12,
+        1.2,
+        1.36,
+        1.6,
+        1.84,
+        2.16,
+        2.24,
+        2.48,
+        2.64,
+        3.04,
+        3.2,
+        3.6,
+        4.48,
+        4.8,
+        5.04,
+        5.28,
+        5.68,
+        5.84,
+        6.16,
+        6.48,
+        6.56,
+        6.8,
+        7.04,
+        7.12,
+        7.44
+      ]
     },
     {
       "seg": "line",
@@ -517,7 +1375,29 @@
           "at": 12
         }
       ],
-      "year": 1952
+      "year": 1952,
+      "vo": "vo/b37.flac",
+      "vo_dur": 6.085,
+      "words": [
+        0.08,
+        0.32,
+        0.96,
+        1.36,
+        1.52,
+        1.76,
+        2.08,
+        2.24,
+        2.4,
+        2.48,
+        2.8,
+        3.04,
+        3.28,
+        3.44,
+        3.84,
+        4.24,
+        4.4,
+        4.88
+      ]
     },
     {
       "seg": "line",
@@ -526,13 +1406,51 @@
         {
           "kind": "photo",
           "q": "Tom Kelley photographer portrait",
-          "star": false
+          "star": false,
+          "src": "assets/b38-0.jpg",
+          "credit": "Wikipedia",
+          "source": "https://en.wikipedia.org/wiki/Tom_Kelley_(photographer)",
+          "w": 1888,
+          "h": 2800
         },
         {
           "kind": "photo",
           "q": "Marilyn Monroe 1949 portrait",
-          "at": 10
+          "at": 10,
+          "src": "assets/b38-1.jpg",
+          "credit": "TIME",
+          "source": "https://time.com/3673612/marilyn-monroe-1949/",
+          "w": 2400,
+          "h": 2489,
+          "focus": {
+            "x": 0.47,
+            "y": 0.347
+          },
+          "face": 0.58
         }
+      ],
+      "vo": "vo/b38.flac",
+      "vo_dur": 5.76,
+      "words": [
+        0.08,
+        0.32,
+        0.96,
+        1.36,
+        1.68,
+        1.68,
+        2,
+        2.16,
+        2.32,
+        2.48,
+        3.04,
+        3.04,
+        3.2,
+        3.44,
+        3.6,
+        3.76,
+        4.24,
+        4.48,
+        5.1
       ]
     },
     {
@@ -541,8 +1459,27 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Marilyn Monroe 1949 Tom Kelley photo session"
+          "q": "Marilyn Monroe 1949 Tom Kelley photo session",
+          "src": "assets/b39-0.jpg",
+          "credit": "Pinterest",
+          "source": "https://au.pinterest.com/pin/marilyn-by-tom-kelley-1949--146859637828472505/",
+          "w": 720,
+          "h": 506,
+          "focus": {
+            "x": 0.702,
+            "y": 0.585
+          },
+          "face": 0.7
         }
+      ],
+      "vo": "vo/b39.flac",
+      "vo_dur": 2.24,
+      "words": [
+        0.08,
+        0.32,
+        0.64,
+        0.8,
+        1.2
       ]
     },
     {
@@ -552,14 +1489,45 @@
         {
           "kind": "photo",
           "q": "Twentieth Century Fox executives 1952",
-          "star": false
+          "star": false,
+          "src": "assets/b40-0.jpg",
+          "credit": "YouTube",
+          "source": "https://www.youtube.com/watch?v=-NKrziVQuXE",
+          "w": 1280,
+          "h": 720
         },
         {
           "kind": "print",
           "q": "Marilyn Monroe admits calendar pose 1952 newspaper",
           "find": "Marilyn",
-          "at": 2
+          "at": 2,
+          "src": "assets/b40-1.jpg",
+          "credit": "eBay",
+          "source": "https://www.ebay.com/itm/312886717254",
+          "w": 851,
+          "h": 1200,
+          "highlight": [
+            {
+              "x": 0.2239,
+              "y": 0.9467,
+              "w": 0.0987,
+              "h": 0.0092
+            }
+          ]
         }
+      ],
+      "vo": "vo/b40.flac",
+      "vo_dur": 3.28,
+      "words": [
+        0.08,
+        0.48,
+        0.96,
+        1.12,
+        1.44,
+        1.76,
+        2,
+        2.16,
+        2.48
       ]
     },
     {
@@ -568,8 +1536,34 @@
       "shots": [
         {
           "kind": "clip",
-          "q": "Marilyn Monroe 1952 interview reporters"
+          "q": "Marilyn Monroe 1952 interview reporters",
+          "src": "assets/b41-0.mp4",
+          "credit": "Marilyn Monroe World / Dailymotion",
+          "source": "https://www.dailymotion.com/video/x7s1a3w",
+          "src_t": 119.8,
+          "w": 1920,
+          "h": 1080,
+          "dur": 4.97,
+          "face": 0.54
         }
+      ],
+      "vo": "vo/b41.flac",
+      "vo_dur": 4.695,
+      "words": [
+        0.08,
+        0.4,
+        1.6,
+        1.84,
+        2.08,
+        2.24,
+        2.4,
+        2.64,
+        2.8,
+        3.04,
+        3.2,
+        3.36,
+        3.6,
+        3.76
       ]
     },
     {
@@ -578,15 +1572,52 @@
       "shots": [
         {
           "kind": "clip",
-          "q": "Marilyn Monroe 1952 press photographers flashbulbs"
+          "q": "Marilyn Monroe 1952 press photographers flashbulbs",
+          "src": "assets/b42-0.mp4",
+          "credit": "Teaser Trailer / Dailymotion",
+          "source": "https://www.dailymotion.com/video/x73h9t4",
+          "src_t": 84.9,
+          "w": 1440,
+          "h": 1080,
+          "dur": 5,
+          "face": 0.44
         }
+      ],
+      "vo": "vo/b42.flac",
+      "vo_dur": 4.48,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        0.72,
+        1.04,
+        1.36,
+        1.52,
+        1.68,
+        1.92,
+        2.16,
+        2.48,
+        2.8,
+        2.88,
+        3.04,
+        3.2,
+        3.52
       ]
     },
     {
       "seg": "quote",
       "text": "I had the radio on.",
       "quote": "I had the radio on.",
-      "by": "Marilyn Monroe, 1952"
+      "by": "Marilyn Monroe, 1952",
+      "vo": "vo/b43.flac",
+      "vo_dur": 1.84,
+      "words": [
+        0.08,
+        0.24,
+        0.48,
+        0.56,
+        0.96
+      ]
     },
     {
       "seg": "line",
@@ -595,8 +1626,31 @@
         {
           "kind": "print",
           "q": "Marilyn Monroe LIFE magazine cover April 1952",
-          "find": "Marilyn Monroe"
+          "find": "Marilyn Monroe",
+          "src": "assets/b44-0.jpg",
+          "credit": "TIME",
+          "source": "https://time.com/3880752/marilyn-monroe-life-magazine-covers-photos/",
+          "w": 2800,
+          "h": 1867,
+          "highlight": [
+            {
+              "x": 0.2646,
+              "y": 0.3059,
+              "w": 0.0909,
+              "h": 0.0203
+            }
+          ]
         }
+      ],
+      "vo": "vo/b44.flac",
+      "vo_dur": 2.24,
+      "words": [
+        0.08,
+        0.32,
+        0.64,
+        0.96,
+        1.12,
+        1.28
       ]
     },
     {
@@ -606,10 +1660,29 @@
         {
           "kind": "clip",
           "q": "Marilyn Monroe 1953 premiere arrival",
-          "year": 1953
+          "year": 1953,
+          "src": "assets/b45-0.mp4",
+          "credit": "Marilyn Monroe World / Dailymotion",
+          "source": "https://www.dailymotion.com/video/x6um6co",
+          "src_t": 109.7,
+          "w": 1440,
+          "h": 1080,
+          "dur": 2.57,
+          "face": 0.4
         }
       ],
-      "year": 1953
+      "year": 1953,
+      "vo": "vo/b45.flac",
+      "vo_dur": 3.12,
+      "words": [
+        0.08,
+        0.32,
+        0.96,
+        1.44,
+        1.76,
+        2,
+        2.24
+      ]
     },
     {
       "seg": "line",
@@ -618,14 +1691,32 @@
         {
           "kind": "poster",
           "film": "Niagara",
-          "year": 1953
+          "year": 1953,
+          "src": "assets/b46-0.jpg",
+          "credit": "Niagara (1953) / TMDB",
+          "source": "https://www.themoviedb.org/movie/19997",
+          "w": 800,
+          "h": 1200
         },
         {
           "kind": "poster",
           "film": "Gentlemen Prefer Blondes",
           "year": 1953,
-          "at": 1
+          "at": 1,
+          "src": "assets/b46-1.jpg",
+          "credit": "Gentlemen Prefer Blondes (1953) / TMDB",
+          "source": "https://www.themoviedb.org/movie/759",
+          "w": 983,
+          "h": 1475
         }
+      ],
+      "vo": "vo/b46.flac",
+      "vo_dur": 2.995,
+      "words": [
+        0.08,
+        1.04,
+        1.52,
+        2.22
       ]
     },
     {
@@ -635,8 +1726,22 @@
         {
           "kind": "poster",
           "film": "How to Marry a Millionaire",
-          "year": 1953
+          "year": 1953,
+          "src": "assets/b47-0.jpg",
+          "credit": "How to Marry a Millionaire (1953) / TMDB",
+          "source": "https://www.themoviedb.org/movie/10297",
+          "w": 1867,
+          "h": 2800
         }
+      ],
+      "vo": "vo/b47.flac",
+      "vo_dur": 2.18,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        0.8,
+        0.96
       ]
     },
     {
@@ -645,8 +1750,25 @@
       "shots": [
         {
           "kind": "clip",
-          "q": "Marilyn Monroe Diamonds Are a Girl's Best Friend 1953"
+          "q": "Marilyn Monroe Diamonds Are a Girl's Best Friend 1953",
+          "src": "assets/b48-0.mp4",
+          "credit": "mimivar83 / Dailymotion",
+          "source": "https://www.dailymotion.com/video/xetbxk",
+          "src_t": 188.8,
+          "w": 1440,
+          "h": 1080,
+          "dur": 4.97,
+          "face": 0.6
         }
+      ],
+      "vo": "vo/b48.flac",
+      "vo_dur": 1.9,
+      "words": [
+        0.08,
+        0.38,
+        0.7,
+        0.86,
+        1.1
       ]
     },
     {
@@ -658,6 +1780,13 @@
           "q": "movie theater crowd line 1953 marquee",
           "star": false
         }
+      ],
+      "vo": "vo/b49.flac",
+      "vo_dur": 1.6,
+      "words": [
+        0.08,
+        0.56,
+        0.72
       ]
     },
     {
@@ -667,8 +1796,22 @@
         {
           "kind": "photo",
           "q": "Twentieth Century Fox lot 1953 aerial",
-          "star": false
+          "star": false,
+          "src": "assets/b50-0.jpg",
+          "credit": "Martin Turnbull",
+          "source": "https://martinturnbull.com/photo-blog/2022/07/29/aerial-photo-of-the-fox-film-studio-backlot-looking-south-from-santa-monica-blvd-century-city-los-angeles-1928/",
+          "w": 2029,
+          "h": 1402
         }
+      ],
+      "vo": "vo/b50.flac",
+      "vo_dur": 2.32,
+      "words": [
+        0.08,
+        0.48,
+        0.64,
+        0.96,
+        1.12
       ]
     },
     {
@@ -684,8 +1827,35 @@
           "kind": "photo",
           "q": "Jane Russell 1953 portrait",
           "star": false,
-          "at": 12
+          "at": 12,
+          "src": "assets/b51-1.jpg",
+          "credit": "Wikimedia Commons - Wikimedia.org",
+          "source": "https://commons.wikimedia.org/wiki/File:Jane_Russell_1953_crop.jpg",
+          "w": 683,
+          "h": 964
         }
+      ],
+      "vo": "vo/b51.flac",
+      "vo_dur": 5.715,
+      "words": [
+        0.08,
+        0.24,
+        0.64,
+        0.96,
+        1.12,
+        1.36,
+        1.6,
+        2.08,
+        2.4,
+        2.72,
+        2.88,
+        3.12,
+        3.36,
+        3.68,
+        3.84,
+        4,
+        4.16,
+        4.64
       ]
     },
     {
@@ -697,6 +1867,19 @@
           "film": "How to Marry a Millionaire",
           "year": 1953
         }
+      ],
+      "vo": "vo/b52.flac",
+      "vo_dur": 2.96,
+      "words": [
+        0.08,
+        0.32,
+        0.72,
+        0.96,
+        1.36,
+        1.6,
+        1.76,
+        1.84,
+        2.08
       ]
     },
     {
@@ -705,8 +1888,26 @@
       "shots": [
         {
           "kind": "clip",
-          "q": "Marilyn Monroe How to Marry a Millionaire scene 1953"
+          "q": "Marilyn Monroe How to Marry a Millionaire scene 1953",
+          "src": "assets/b53-0.mp4",
+          "credit": "911Artists / Dailymotion",
+          "source": "https://www.dailymotion.com/video/x9f3ssw",
+          "src_t": 325.3,
+          "w": 1440,
+          "h": 1080,
+          "dur": 5,
+          "face": 0.47
         }
+      ],
+      "vo": "vo/b53.flac",
+      "vo_dur": 3.84,
+      "words": [
+        0.08,
+        1.28,
+        2.32,
+        2.48,
+        2.64,
+        2.8
       ]
     },
     {
@@ -722,14 +1923,36 @@
           "kind": "photo",
           "q": "Joe DiMaggio Yankees 1950 portrait",
           "star": false,
-          "at": 7
+          "at": 7,
+          "src": "assets/b54-1.jpg",
+          "credit": "eBay",
+          "source": "https://www.ebay.com/itm/352807529466",
+          "w": 983,
+          "h": 1200
         }
       ],
       "lower": {
         "name": "Joe DiMaggio",
         "role": "Second husband"
       },
-      "year": 1954
+      "year": 1954,
+      "vo": "vo/b54.flac",
+      "vo_dur": 4.895,
+      "words": [
+        0.08,
+        0.32,
+        1.16,
+        1.68,
+        1.76,
+        2,
+        2.16,
+        2.4,
+        2.72,
+        2.88,
+        3.12,
+        3.6,
+        3.76
+      ]
     },
     {
       "seg": "line",
@@ -744,6 +1967,26 @@
           "q": "Marilyn Monroe Korea 1954 helicopter troops",
           "at": 8
         }
+      ],
+      "vo": "vo/b55.flac",
+      "vo_dur": 6.32,
+      "words": [
+        0.08,
+        0.4,
+        0.48,
+        0.96,
+        1.2,
+        2.24,
+        2.4,
+        2.8,
+        3.6,
+        3.84,
+        4.08,
+        4.24,
+        4.56,
+        4.72,
+        5.04,
+        5.28
       ]
     },
     {
@@ -755,6 +1998,13 @@
           "q": "Joe DiMaggio Tokyo 1954 baseball clinic",
           "star": false
         }
+      ],
+      "vo": "vo/b56.flac",
+      "vo_dur": 1.76,
+      "words": [
+        0.08,
+        0.4,
+        0.72
       ]
     },
     {
@@ -770,6 +2020,33 @@
           "q": "Marilyn Monroe Korea 1954 stage soldiers crowd",
           "at": 9
         }
+      ],
+      "vo": "vo/b57.flac",
+      "vo_dur": 6.235,
+      "words": [
+        0.08,
+        0.32,
+        0.56,
+        0.88,
+        0.88,
+        1.12,
+        1.36,
+        1.6,
+        1.84,
+        1.92,
+        2.24,
+        2.48,
+        2.64,
+        2.88,
+        3.12,
+        3.36,
+        3.52,
+        3.68,
+        3.92,
+        4.16,
+        4.48,
+        4.88,
+        5.12
       ]
     },
     {
@@ -780,13 +2057,50 @@
           "kind": "clip",
           "q": "Marilyn Monroe singing Korea 1954"
         }
+      ],
+      "vo": "vo/b58.flac",
+      "vo_dur": 3.12,
+      "words": [
+        0.08,
+        0.32,
+        0.56,
+        0.8,
+        1.04,
+        1.2,
+        1.36,
+        1.6,
+        2
       ]
     },
     {
       "seg": "quote",
       "text": "It was the best thing that ever happened to me. I never felt like a star before in my heart.",
       "quote": "It was the best thing that ever happened to me. I never felt like a star before in my heart.",
-      "by": "Marilyn Monroe, 1954"
+      "by": "Marilyn Monroe, 1954",
+      "vo": "vo/b59.flac",
+      "vo_dur": 4.24,
+      "words": [
+        0.08,
+        0.32,
+        0.4,
+        0.56,
+        0.72,
+        0.88,
+        0.96,
+        1.2,
+        1.36,
+        1.52,
+        1.68,
+        1.84,
+        2,
+        2.24,
+        2.4,
+        2.48,
+        2.72,
+        2.96,
+        3.12,
+        3.28
+      ]
     },
     {
       "seg": "line",
@@ -796,6 +2110,16 @@
           "kind": "photo",
           "q": "Marilyn Monroe Joe DiMaggio 1954 together"
         }
+      ],
+      "vo": "vo/b60.flac",
+      "vo_dur": 2.35,
+      "words": [
+        0.08,
+        0.32,
+        0.56,
+        0.8,
+        1.04,
+        1.44
       ]
     },
     {
@@ -818,7 +2142,32 @@
           "at": 12
         }
       ],
-      "year": 1954
+      "year": 1954,
+      "vo": "vo/b62.flac",
+      "vo_dur": 7.045,
+      "words": [
+        0.08,
+        0.32,
+        0.6,
+        0.64,
+        0.72,
+        0.96,
+        1.12,
+        2.021,
+        2.523,
+        3.024,
+        3.525,
+        3.685,
+        3.845,
+        4.005,
+        4.325,
+        4.645,
+        4.805,
+        5.285,
+        5.685,
+        5.845,
+        6.085
+      ]
     },
     {
       "seg": "line",
@@ -828,6 +2177,20 @@
           "kind": "photo",
           "q": "Seven Year Itch subway grate wind machine 1954 crew"
         }
+      ],
+      "vo": "vo/b63.flac",
+      "vo_dur": 3.04,
+      "words": [
+        0.08,
+        0.32,
+        0.56,
+        0.8,
+        1.04,
+        1.2,
+        1.36,
+        1.68,
+        1.84,
+        2.08
       ]
     },
     {
@@ -843,6 +2206,34 @@
           "q": "photographers Marilyn Monroe Lexington 1954",
           "at": 10
         }
+      ],
+      "vo": "vo/b64.flac",
+      "vo_dur": 8.365,
+      "words": [
+        0.08,
+        0.32,
+        0.64,
+        0.96,
+        1.2,
+        1.92,
+        2.24,
+        2.48,
+        2.88,
+        3.04,
+        3.36,
+        4.08,
+        4.24,
+        4.4,
+        4.64,
+        4.8,
+        5.04,
+        5.44,
+        5.6,
+        6.32,
+        6.72,
+        6.88,
+        7.04,
+        7.36
       ]
     },
     {
@@ -854,6 +2245,19 @@
           "q": "Joe DiMaggio watching Seven Year Itch filming 1954",
           "star": false
         }
+      ],
+      "vo": "vo/b65.flac",
+      "vo_dur": 3.14,
+      "words": [
+        0.08,
+        0.4,
+        1.04,
+        1.36,
+        1.6,
+        1.68,
+        1.92,
+        2.08,
+        2.16
       ]
     },
     {
@@ -865,6 +2269,16 @@
           "q": "Joe DiMaggio 1954 serious face",
           "star": false
         }
+      ],
+      "vo": "vo/b66.flac",
+      "vo_dur": 2.46,
+      "words": [
+        0.08,
+        0.38,
+        0.62,
+        1.1,
+        1.26,
+        1.42
       ]
     },
     {
@@ -876,6 +2290,21 @@
           "q": "St. Regis Hotel New York 1954",
           "star": false
         }
+      ],
+      "vo": "vo/b67.flac",
+      "vo_dur": 3.52,
+      "words": [
+        0.08,
+        0.4,
+        0.64,
+        0.8,
+        0.96,
+        1.44,
+        1.6,
+        1.84,
+        2.08,
+        2.24,
+        2.64
       ]
     },
     {
@@ -892,6 +2321,17 @@
           "find": "divorce",
           "at": 3
         }
+      ],
+      "vo": "vo/b68.flac",
+      "vo_dur": 2.895,
+      "words": [
+        0.08,
+        0.32,
+        0.56,
+        0.88,
+        1.2,
+        1.52,
+        1.76
       ]
     },
     {
@@ -902,6 +2342,21 @@
           "kind": "photo",
           "q": "Marilyn Monroe Seven Year Itch white dress 1954"
         }
+      ],
+      "vo": "vo/b69.flac",
+      "vo_dur": 4.08,
+      "words": [
+        0.08,
+        0.4,
+        0.72,
+        1.12,
+        1.28,
+        1.52,
+        1.92,
+        2.24,
+        2.48,
+        2.64,
+        2.88
       ]
     },
     {
@@ -912,6 +2367,16 @@
           "kind": "clip",
           "q": "Marilyn Monroe DiMaggio divorce reporters 1954"
         }
+      ],
+      "vo": "vo/b70.flac",
+      "vo_dur": 2.03,
+      "words": [
+        0.08,
+        0.24,
+        0.48,
+        0.72,
+        0.88,
+        1.04
       ]
     },
     {
@@ -927,6 +2392,22 @@
           "kind": "clip",
           "q": "Marilyn Monroe New York 1955 street footage"
         }
+      ],
+      "vo": "vo/b72.flac",
+      "vo_dur": 3.9,
+      "words": [
+        0.08,
+        0.38,
+        0.54,
+        0.78,
+        1.02,
+        1.34,
+        1.74,
+        2.06,
+        2.22,
+        2.38,
+        2.62,
+        2.86
       ]
     },
     {
@@ -939,7 +2420,24 @@
           "year": 1955
         }
       ],
-      "year": 1955
+      "year": 1955,
+      "vo": "vo/b73.flac",
+      "vo_dur": 5.495,
+      "words": [
+        0.08,
+        0.32,
+        1.24,
+        1.76,
+        1.84,
+        2.16,
+        2.4,
+        2.56,
+        3.68,
+        3.92,
+        4.24,
+        4.4,
+        4.64
+      ]
     },
     {
       "seg": "line",
@@ -949,6 +2447,17 @@
           "kind": "clip",
           "q": "Marilyn Monroe press conference January 1955 Milton Greene"
         }
+      ],
+      "vo": "vo/b74.flac",
+      "vo_dur": 2.8,
+      "words": [
+        0.08,
+        0.4,
+        0.96,
+        1.04,
+        1.28,
+        1.44,
+        1.68
       ]
     },
     {
@@ -969,7 +2478,23 @@
       "lower": {
         "name": "Milton Greene",
         "role": "Photographer and business partner"
-      }
+      },
+      "vo": "vo/b75.flac",
+      "vo_dur": 4.96,
+      "words": [
+        0.08,
+        0.32,
+        0.72,
+        1.4,
+        1.68,
+        2.24,
+        2.4,
+        2.64,
+        2.96,
+        3.2,
+        3.6,
+        3.84
+      ]
     },
     {
       "seg": "line",
@@ -980,6 +2505,13 @@
           "q": "Hedda Hopper columnist 1955",
           "star": false
         }
+      ],
+      "vo": "vo/b76.flac",
+      "vo_dur": 1.84,
+      "words": [
+        0.08,
+        0.24,
+        0.88
       ]
     },
     {
@@ -991,6 +2523,23 @@
           "q": "Fox Marilyn Monroe contract statement Variety 1955",
           "find": "contract"
         }
+      ],
+      "vo": "vo/b77.flac",
+      "vo_dur": 4.055,
+      "words": [
+        0.08,
+        0.4,
+        0.72,
+        0.88,
+        1.2,
+        1.52,
+        1.68,
+        1.84,
+        2.08,
+        2.56,
+        2.88,
+        3.12,
+        3.28
       ]
     },
     {
@@ -1011,7 +2560,32 @@
       "lower": {
         "name": "Lee Strasberg",
         "role": "The Actors Studio"
-      }
+      },
+      "vo": "vo/b78.flac",
+      "vo_dur": 6.32,
+      "words": [
+        0.08,
+        0.4,
+        0.72,
+        0.96,
+        1.04,
+        1.44,
+        1.76,
+        2,
+        2.24,
+        2.8,
+        3.04,
+        3.28,
+        3.36,
+        3.44,
+        3.68,
+        3.76,
+        3.92,
+        4.08,
+        4.32,
+        4.72,
+        5.12
+      ]
     },
     {
       "seg": "line",
@@ -1021,6 +2595,18 @@
           "kind": "clip",
           "q": "Marilyn Monroe 1955 interview New York"
         }
+      ],
+      "vo": "vo/b79.flac",
+      "vo_dur": 2.8,
+      "words": [
+        0.08,
+        0.32,
+        0.56,
+        0.72,
+        0.88,
+        1.12,
+        1.36,
+        1.76
       ]
     },
     {
@@ -1031,6 +2617,17 @@
           "kind": "clip",
           "q": "Marilyn Monroe 1955 newsreel New York"
         }
+      ],
+      "vo": "vo/b80.flac",
+      "vo_dur": 2.4,
+      "words": [
+        0.08,
+        0.32,
+        0.72,
+        1.04,
+        1.28,
+        1.44,
+        1.52
       ]
     },
     {
@@ -1047,6 +2644,18 @@
           "find": "Marilyn",
           "at": 5
         }
+      ],
+      "vo": "vo/b81.flac",
+      "vo_dur": 3.245,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.72,
+        1.36,
+        1.84,
+        2.08,
+        2.4
       ]
     },
     {
@@ -1057,6 +2666,16 @@
           "kind": "clip",
           "q": "Marilyn Monroe 1956 Bus Stop scene"
         }
+      ],
+      "vo": "vo/b82.flac",
+      "vo_dur": 2.4,
+      "words": [
+        0.08,
+        0.32,
+        0.56,
+        0.96,
+        1.2,
+        1.44
       ]
     },
     {
@@ -1068,6 +2687,16 @@
           "q": "Marilyn Monroe wins studio battle 1956 headline",
           "find": "Marilyn"
         }
+      ],
+      "vo": "vo/b83.flac",
+      "vo_dur": 2.64,
+      "words": [
+        0.08,
+        0.48,
+        0.8,
+        1.04,
+        1.28,
+        1.6
       ]
     },
     {
@@ -1078,6 +2707,18 @@
           "kind": "clip",
           "q": "Marilyn Monroe Bus Stop 1956 film scene"
         }
+      ],
+      "vo": "vo/b84.flac",
+      "vo_dur": 2.64,
+      "words": [
+        0.08,
+        0.24,
+        0.32,
+        0.56,
+        0.72,
+        0.96,
+        1.2,
+        1.44
       ]
     },
     {
@@ -1089,6 +2730,15 @@
           "q": "Battle with studio won by Marilyn newspaper 1956",
           "find": "won by Marilyn"
         }
+      ],
+      "vo": "vo/b85.flac",
+      "vo_dur": 2.24,
+      "words": [
+        0.08,
+        0.48,
+        0.72,
+        0.96,
+        1.12
       ]
     },
     {
@@ -1099,6 +2749,16 @@
           "kind": "clip",
           "q": "Marilyn Monroe 1956 Hollywood return airport crowd"
         }
+      ],
+      "vo": "vo/b86.flac",
+      "vo_dur": 2.365,
+      "words": [
+        0.08,
+        0.24,
+        0.64,
+        0.88,
+        1.12,
+        1.36
       ]
     },
     {
@@ -1115,7 +2775,28 @@
         "name": "Sir Laurence Olivier",
         "role": "Co-star, The Prince and the Showgirl"
       },
-      "year": 1956
+      "year": 1956,
+      "vo": "vo/b87.flac",
+      "vo_dur": 6,
+      "words": [
+        0.08,
+        0.48,
+        0.88,
+        0.96,
+        1.28,
+        1.6,
+        2.08,
+        2.24,
+        2.72,
+        2.88,
+        3.04,
+        3.36,
+        3.76,
+        4,
+        4.32,
+        4.56,
+        4.88
+      ]
     },
     {
       "seg": "line",
@@ -1125,6 +2806,23 @@
           "kind": "clip",
           "q": "Marilyn Monroe Olivier press conference 1956 reporters"
         }
+      ],
+      "vo": "vo/b88.flac",
+      "vo_dur": 3.71,
+      "words": [
+        0.08,
+        0.32,
+        0.693,
+        0.827,
+        0.96,
+        1.12,
+        1.28,
+        1.6,
+        1.68,
+        1.76,
+        1.92,
+        2,
+        2.24
       ]
     },
     {
@@ -1146,6 +2844,20 @@
           "kind": "clip",
           "q": "Marilyn Monroe Arthur Miller 1956 newsreel"
         }
+      ],
+      "vo": "vo/b90.flac",
+      "vo_dur": 3.175,
+      "words": [
+        0.08,
+        0.32,
+        0.64,
+        1.04,
+        1.2,
+        1.36,
+        1.52,
+        1.84,
+        2,
+        2.24
       ]
     },
     {
@@ -1161,7 +2873,26 @@
       "lower": {
         "name": "Arthur Miller",
         "role": "Playwright, third husband"
-      }
+      },
+      "vo": "vo/b91.flac",
+      "vo_dur": 6.08,
+      "words": [
+        0.08,
+        0.32,
+        0.8,
+        1.12,
+        1.44,
+        1.68,
+        1.76,
+        2,
+        2.32,
+        2.48,
+        3.2,
+        3.6,
+        4.08,
+        4.56,
+        4.8
+      ]
     },
     {
       "seg": "line",
@@ -1172,6 +2903,23 @@
           "q": "Arthur Miller testifies House Un-American Activities Committee 1956",
           "star": false
         }
+      ],
+      "vo": "vo/b92.flac",
+      "vo_dur": 4.32,
+      "words": [
+        0.08,
+        0.32,
+        0.72,
+        0.88,
+        1.12,
+        1.36,
+        1.6,
+        1.76,
+        1.92,
+        2.08,
+        2.56,
+        2.88,
+        3.28
       ]
     },
     {
@@ -1183,6 +2931,22 @@
           "q": "Arthur Miller contempt Congress newspaper 1956",
           "find": "Miller"
         }
+      ],
+      "vo": "vo/b93.flac",
+      "vo_dur": 3.805,
+      "words": [
+        0.08,
+        0.48,
+        0.72,
+        0.88,
+        1.04,
+        1.44,
+        1.68,
+        1.84,
+        2,
+        2.32,
+        2.56,
+        2.8
       ]
     },
     {
@@ -1193,6 +2957,16 @@
           "kind": "clip",
           "q": "Marilyn Monroe Arthur Miller reporters 1956 lawn"
         }
+      ],
+      "vo": "vo/b94.flac",
+      "vo_dur": 2.64,
+      "words": [
+        0.08,
+        0.4,
+        0.64,
+        0.88,
+        0.96,
+        1.12
       ]
     },
     {
@@ -1208,6 +2982,16 @@
           "q": "Marilyn Monroe Arthur Miller wedding photo June 1956",
           "at": 3
         }
+      ],
+      "vo": "vo/b95.flac",
+      "vo_dur": 2.94,
+      "words": [
+        0.08,
+        0.32,
+        1.16,
+        1.68,
+        1.84,
+        2.3
       ]
     },
     {
@@ -1230,7 +3014,23 @@
         "name": "Billy Wilder",
         "role": "Director"
       },
-      "year": 1959
+      "year": 1959,
+      "vo": "vo/b96.flac",
+      "vo_dur": 3.94,
+      "words": [
+        0.08,
+        0.38,
+        0.68,
+        0.98,
+        1.06,
+        1.3,
+        1.54,
+        1.78,
+        1.94,
+        2.1,
+        2.34,
+        2.66
+      ]
     },
     {
       "seg": "line",
@@ -1240,6 +3040,14 @@
           "kind": "clip",
           "q": "Some Like It Hot 1959 behind the scenes Marilyn Monroe"
         }
+      ],
+      "vo": "vo/b97.flac",
+      "vo_dur": 2,
+      "words": [
+        0.08,
+        0.4,
+        0.72,
+        0.96
       ]
     },
     {
@@ -1256,6 +3064,24 @@
           "year": 1959,
           "at": 9
         }
+      ],
+      "vo": "vo/b98.flac",
+      "vo_dur": 4.615,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.8,
+        0.96,
+        1.28,
+        1.76,
+        1.84,
+        2.08,
+        2.4,
+        2.64,
+        2.96,
+        3.36,
+        3.52
       ]
     },
     {
@@ -1267,6 +3093,13 @@
           "q": "Billy Wilder directing 1959",
           "star": false
         }
+      ],
+      "vo": "vo/b99.flac",
+      "vo_dur": 2.16,
+      "words": [
+        0.08,
+        0.48,
+        0.72
       ]
     },
     {
@@ -1277,6 +3110,16 @@
           "kind": "clip",
           "q": "Some Like It Hot 1959 premiere"
         }
+      ],
+      "vo": "vo/b100.flac",
+      "vo_dur": 1.84,
+      "words": [
+        0.08,
+        0.293,
+        0.347,
+        0.4,
+        0.72,
+        0.96
       ]
     },
     {
@@ -1293,6 +3136,27 @@
           "q": "Marilyn Monroe Golden Globe 1960 award",
           "at": 10
         }
+      ],
+      "vo": "vo/b101.flac",
+      "vo_dur": 5.79,
+      "words": [
+        0.08,
+        0.32,
+        0.64,
+        0.8,
+        0.88,
+        0.96,
+        1.28,
+        1.68,
+        1.92,
+        2.88,
+        3.04,
+        3.52,
+        3.76,
+        4.2,
+        4.4,
+        4.72,
+        4.96
       ]
     },
     {
@@ -1309,7 +3173,18 @@
           "q": "Marilyn Monroe Let's Make Love 1960 scene"
         }
       ],
-      "year": 1960
+      "year": 1960,
+      "vo": "vo/b103.flac",
+      "vo_dur": 2.4,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.8,
+        1.04,
+        1.28,
+        1.44
+      ]
     },
     {
       "seg": "line",
@@ -1319,6 +3194,14 @@
           "kind": "clip",
           "q": "Marilyn Monroe 1960 home movie"
         }
+      ],
+      "vo": "vo/b104.flac",
+      "vo_dur": 1.635,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        0.8
       ]
     },
     {
@@ -1330,6 +3213,22 @@
           "q": "prescription pill bottles 1960s",
           "star": false
         }
+      ],
+      "vo": "vo/b105.flac",
+      "vo_dur": 3.68,
+      "words": [
+        0.08,
+        0.56,
+        0.8,
+        0.96,
+        1.28,
+        1.44,
+        1.68,
+        1.92,
+        2.08,
+        2.4,
+        2.56,
+        2.8
       ]
     },
     {
@@ -1340,6 +3239,19 @@
           "kind": "clip",
           "q": "Marilyn Monroe The Misfits 1960 set arrival"
         }
+      ],
+      "vo": "vo/b106.flac",
+      "vo_dur": 3.68,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.64,
+        0.8,
+        1.04,
+        1.28,
+        2.24,
+        2.56
       ]
     },
     {
@@ -1356,6 +3268,28 @@
           "q": "Marilyn Monroe Arthur Miller Misfits set 1960",
           "at": 8
         }
+      ],
+      "vo": "vo/b107.flac",
+      "vo_dur": 4.815,
+      "words": [
+        0.08,
+        0.4,
+        0.72,
+        0.96,
+        1.12,
+        1.6,
+        1.76,
+        2,
+        2.08,
+        2.24,
+        2.4,
+        2.56,
+        2.72,
+        2.88,
+        3.28,
+        3.44,
+        3.68,
+        3.92
       ]
     },
     {
@@ -1376,7 +3310,27 @@
       "lower": {
         "name": "Clark Gable",
         "role": "Co-star, The Misfits"
-      }
+      },
+      "vo": "vo/b108.flac",
+      "vo_dur": 5.6,
+      "words": [
+        0.08,
+        0.68,
+        0.96,
+        1.2,
+        2,
+        2.32,
+        2.48,
+        2.56,
+        2.8,
+        3.04,
+        3.28,
+        3.44,
+        3.68,
+        3.92,
+        4.16,
+        4.56
+      ]
     },
     {
       "seg": "line",
@@ -1387,6 +3341,19 @@
           "film": "The Misfits",
           "year": 1961
         }
+      ],
+      "vo": "vo/b109.flac",
+      "vo_dur": 2.96,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.96,
+        1.2,
+        1.44,
+        1.6,
+        1.76,
+        1.92
       ]
     },
     {
@@ -1405,7 +3372,18 @@
           "at": 4
         }
       ],
-      "year": 1961
+      "year": 1961,
+      "vo": "vo/b110.flac",
+      "vo_dur": 3.675,
+      "words": [
+        0.08,
+        0.32,
+        1.32,
+        1.84,
+        1.92,
+        2.32,
+        2.64
+      ]
     },
     {
       "seg": "line",
@@ -1416,6 +3394,26 @@
           "q": "Payne Whitney clinic New York Hospital building",
           "star": false
         }
+      ],
+      "vo": "vo/b111.flac",
+      "vo_dur": 4.8,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        0.72,
+        1.04,
+        1.2,
+        1.76,
+        2.08,
+        2.24,
+        2.48,
+        2.64,
+        2.88,
+        3.2,
+        3.52,
+        3.68,
+        3.92
       ]
     },
     {
@@ -1427,6 +3425,25 @@
           "q": "hospital corridor 1960s locked ward",
           "star": false
         }
+      ],
+      "vo": "vo/b112.flac",
+      "vo_dur": 4.32,
+      "words": [
+        0.08,
+        0.32,
+        0.64,
+        0.96,
+        1.12,
+        1.28,
+        1.6,
+        2,
+        2.24,
+        2.4,
+        2.64,
+        2.88,
+        3.28,
+        3.44,
+        3.52
       ]
     },
     {
@@ -1437,6 +3454,17 @@
           "kind": "clip",
           "q": "Marilyn Monroe 1961 leaving hospital reporters"
         }
+      ],
+      "vo": "vo/b113.flac",
+      "vo_dur": 2.48,
+      "words": [
+        0.08,
+        0.24,
+        0.48,
+        0.64,
+        0.88,
+        1.12,
+        1.28
       ]
     },
     {
@@ -1452,6 +3480,18 @@
           "q": "Marilyn Monroe Joe DiMaggio 1961",
           "at": 4
         }
+      ],
+      "vo": "vo/b114.flac",
+      "vo_dur": 2.43,
+      "words": [
+        0.08,
+        0.32,
+        0.96,
+        1.28,
+        1.44,
+        1.52,
+        1.76,
+        1.92
       ]
     },
     {
@@ -1475,7 +3515,27 @@
           "at": 11
         }
       ],
-      "year": 1962
+      "year": 1962,
+      "vo": "vo/b116.flac",
+      "vo_dur": 7.52,
+      "words": [
+        0.08,
+        0.4,
+        1.16,
+        1.68,
+        1.76,
+        1.92,
+        2.08,
+        2.32,
+        3.04,
+        3.28,
+        3.44,
+        3.92,
+        4.84,
+        5.52,
+        6.16,
+        6.4
+      ]
     },
     {
       "seg": "line",
@@ -1485,6 +3545,22 @@
           "kind": "photo",
           "q": "Marilyn Monroe home Brentwood 1962 George Barris"
         }
+      ],
+      "vo": "vo/b117.flac",
+      "vo_dur": 3.22,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.64,
+        0.88,
+        1.04,
+        1.28,
+        1.44,
+        1.6,
+        1.84,
+        2,
+        2.16
       ]
     },
     {
@@ -1496,6 +3572,20 @@
           "q": "Cursum Perficio tile Marilyn Monroe house",
           "star": false
         }
+      ],
+      "vo": "vo/b118.flac",
+      "vo_dur": 2.835,
+      "words": [
+        0.08,
+        0.38,
+        0.46,
+        0.7,
+        0.86,
+        0.94,
+        1.18,
+        1.34,
+        1.5,
+        1.74
       ]
     },
     {
@@ -1506,6 +3596,18 @@
           "kind": "clip",
           "q": "Marilyn Monroe 1962 Golden Globe award"
         }
+      ],
+      "vo": "vo/b119.flac",
+      "vo_dur": 2.88,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.88,
+        1.04,
+        1.2,
+        1.6,
+        1.84
       ]
     },
     {
@@ -1526,7 +3628,31 @@
       "lower": {
         "name": "George Cukor",
         "role": "Director"
-      }
+      },
+      "vo": "vo/b120.flac",
+      "vo_dur": 7.76,
+      "words": [
+        0.08,
+        0.32,
+        0.8,
+        0.96,
+        1.28,
+        1.44,
+        1.6,
+        2,
+        2.16,
+        2.64,
+        3.36,
+        3.6,
+        3.76,
+        4.48,
+        4.8,
+        5.2,
+        5.6,
+        5.84,
+        6.16,
+        7.02
+      ]
     },
     {
       "seg": "line",
@@ -1536,6 +3662,20 @@
           "kind": "clip",
           "q": "Something's Got to Give 1962 wardrobe test Marilyn Monroe"
         }
+      ],
+      "vo": "vo/b121.flac",
+      "vo_dur": 3.485,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        0.8,
+        0.96,
+        1.787,
+        1.893,
+        2,
+        2.32,
+        2.64
       ]
     },
     {
@@ -1546,6 +3686,22 @@
           "kind": "clip",
           "q": "Marilyn Monroe airport May 1962 New York"
         }
+      ],
+      "vo": "vo/b122.flac",
+      "vo_dur": 2.96,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        0.64,
+        0.8,
+        0.88,
+        1.04,
+        1.36,
+        1.44,
+        1.68,
+        1.84,
+        2
       ]
     },
     {
@@ -1567,6 +3723,45 @@
           "q": "Marilyn Monroe Jean Louis dress 1962",
           "at": 22
         }
+      ],
+      "vo": "vo/b123.flac",
+      "vo_dur": 11.79,
+      "words": [
+        0.08,
+        0.32,
+        1.12,
+        1.68,
+        2.24,
+        2.56,
+        3.04,
+        3.44,
+        4.32,
+        4.8,
+        5.2,
+        5.52,
+        5.84,
+        6.08,
+        6.32,
+        6.56,
+        6.72,
+        6.96,
+        7.76,
+        7.92,
+        8.24,
+        8.4,
+        8.48,
+        8.96,
+        9.2,
+        9.36,
+        9.52,
+        9.84,
+        10.08,
+        10.32,
+        10.48,
+        10.56,
+        10.64,
+        10.96,
+        11.28
       ]
     },
     {
@@ -1584,7 +3779,31 @@
       "seg": "quote",
       "text": "I can now retire from politics after having had Happy Birthday sung to me in such a sweet, wholesome way.",
       "quote": "I can now retire from politics after having had Happy Birthday sung to me in such a sweet, wholesome way.",
-      "by": "John F. Kennedy, 1962"
+      "by": "John F. Kennedy, 1962",
+      "vo": "vo/b125.flac",
+      "vo_dur": 6.16,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        0.72,
+        1.12,
+        1.36,
+        1.84,
+        2.16,
+        2.48,
+        2.64,
+        3.04,
+        3.36,
+        3.68,
+        3.84,
+        4,
+        4.16,
+        4.4,
+        4.48,
+        4.88,
+        5.2
+      ]
     },
     {
       "seg": "line",
@@ -1595,6 +3814,14 @@
           "q": "Madison Square Garden crowd applause 1962",
           "star": false
         }
+      ],
+      "vo": "vo/b126.flac",
+      "vo_dur": 1.68,
+      "words": [
+        0.08,
+        0.32,
+        0.56,
+        0.88
       ]
     },
     {
@@ -1606,6 +3833,14 @@
           "q": "Twentieth Century Fox Spyros Skouras 1962",
           "star": false
         }
+      ],
+      "vo": "vo/b127.flac",
+      "vo_dur": 2.08,
+      "words": [
+        0.08,
+        0.32,
+        0.88,
+        1.12
       ]
     },
     {
@@ -1616,6 +3851,21 @@
           "kind": "photo",
           "q": "Something's Got to Give 1962 pool scene Marilyn Monroe"
         }
+      ],
+      "vo": "vo/b128.flac",
+      "vo_dur": 3.445,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.64,
+        1.12,
+        1.2,
+        1.44,
+        1.76,
+        2.08,
+        2.32,
+        2.48
       ]
     },
     {
@@ -1631,6 +3881,34 @@
           "q": "Marilyn Monroe pool robe 1962",
           "at": 13
         }
+      ],
+      "vo": "vo/b129.flac",
+      "vo_dur": 7.6,
+      "words": [
+        0.08,
+        0.4,
+        0.48,
+        0.56,
+        0.64,
+        0.88,
+        1.12,
+        1.36,
+        1.76,
+        1.92,
+        2.08,
+        2.24,
+        2.48,
+        2.96,
+        3.2,
+        3.6,
+        3.76,
+        3.84,
+        4.08,
+        4.72,
+        5.2,
+        5.52,
+        5.84,
+        6.48
       ]
     },
     {
@@ -1642,6 +3920,16 @@
           "q": "Marilyn Monroe pool photos magazine 1962",
           "find": "Marilyn"
         }
+      ],
+      "vo": "vo/b130.flac",
+      "vo_dur": 1.84,
+      "words": [
+        0.08,
+        0.24,
+        0.56,
+        0.8,
+        1.04,
+        1.2
       ]
     },
     {
@@ -1652,6 +3940,31 @@
           "kind": "clip",
           "q": "Something's Got to Give 1962 Marilyn Monroe scene"
         }
+      ],
+      "vo": "vo/b131.flac",
+      "vo_dur": 4.635,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.64,
+        0.8,
+        0.96,
+        1.2,
+        1.28,
+        1.36,
+        1.52,
+        1.68,
+        1.76,
+        2,
+        2.32,
+        2.64,
+        2.88,
+        2.96,
+        3.28,
+        3.52,
+        3.68,
+        3.84
       ]
     },
     {
@@ -1662,6 +3975,18 @@
           "kind": "clip",
           "q": "Marilyn Monroe birthday cake Something's Got to Give June 1 1962"
         }
+      ],
+      "vo": "vo/b132.flac",
+      "vo_dur": 3.44,
+      "words": [
+        0.08,
+        0.4,
+        0.96,
+        1.2,
+        1.28,
+        1.6,
+        2.16,
+        2.4
       ]
     },
     {
@@ -1672,6 +3997,25 @@
           "kind": "clip",
           "q": "Marilyn Monroe Dean Martin Something's Got to Give footage"
         }
+      ],
+      "vo": "vo/b133.flac",
+      "vo_dur": 3.44,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.56,
+        0.72,
+        0.88,
+        1.12,
+        1.28,
+        1.44,
+        1.6,
+        1.76,
+        1.92,
+        2,
+        2.16,
+        2.4
       ]
     },
     {
@@ -1689,6 +4033,29 @@
           "find": "750,000",
           "at": 10
         }
+      ],
+      "vo": "vo/b134.flac",
+      "vo_dur": 5.825,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        0.88,
+        1.04,
+        1.44,
+        1.6,
+        1.84,
+        2.16,
+        2.32,
+        2.48,
+        2.72,
+        2.88,
+        3.04,
+        3.36,
+        3.52,
+        3.68,
+        4,
+        4.32
       ]
     },
     {
@@ -1704,7 +4071,23 @@
       "lower": {
         "name": "Dean Martin",
         "role": "Co-star"
-      }
+      },
+      "vo": "vo/b135.flac",
+      "vo_dur": 4.48,
+      "words": [
+        0.08,
+        0.48,
+        0.72,
+        1.04,
+        1.2,
+        1.44,
+        2.16,
+        2.48,
+        2.64,
+        2.96,
+        3.12,
+        3.52
+      ]
     },
     {
       "seg": "line",
@@ -1725,7 +4108,27 @@
       "lower": {
         "name": "Bert Stern",
         "role": "Photographer, Vogue"
-      }
+      },
+      "vo": "vo/b136.flac",
+      "vo_dur": 5.76,
+      "words": [
+        0.08,
+        0.32,
+        0.64,
+        1.04,
+        1.2,
+        1.68,
+        2.08,
+        2.4,
+        2.72,
+        2.88,
+        3.12,
+        3.36,
+        3.52,
+        4.24,
+        4.56,
+        4.72
+      ]
     },
     {
       "seg": "line",
@@ -1735,6 +4138,24 @@
           "kind": "photo",
           "q": "Marilyn Monroe Bert Stern Last Sitting 1962"
         }
+      ],
+      "vo": "vo/b137.flac",
+      "vo_dur": 3.535,
+      "words": [
+        0.08,
+        0.48,
+        0.64,
+        0.88,
+        1.04,
+        1.12,
+        1.36,
+        1.52,
+        1.68,
+        1.76,
+        1.84,
+        2.24,
+        2.56,
+        2.72
       ]
     },
     {
@@ -1745,6 +4166,14 @@
           "kind": "photo",
           "q": "Marilyn Monroe Last Sitting laughing 1962"
         }
+      ],
+      "vo": "vo/b138.flac",
+      "vo_dur": 1.84,
+      "words": [
+        0.08,
+        0.32,
+        0.64,
+        0.8
       ]
     },
     {
@@ -1755,6 +4184,25 @@
           "kind": "photo",
           "q": "Marilyn Monroe Last Sitting 1962 black and white"
         }
+      ],
+      "vo": "vo/b139.flac",
+      "vo_dur": 4.82,
+      "words": [
+        0.08,
+        0.32,
+        0.56,
+        0.8,
+        1.12,
+        1.36,
+        1.6,
+        1.76,
+        2,
+        2.16,
+        2.32,
+        2.64,
+        2.88,
+        3.04,
+        3.36
       ]
     },
     {
@@ -1766,6 +4214,19 @@
           "q": "Vogue September 1962 Marilyn Monroe",
           "find": "Marilyn"
         }
+      ],
+      "vo": "vo/b140.flac",
+      "vo_dur": 2.8,
+      "words": [
+        0.08,
+        0.38,
+        0.54,
+        0.78,
+        0.86,
+        1.18,
+        1.5,
+        1.66,
+        1.82
       ]
     },
     {
@@ -1776,6 +4237,20 @@
           "kind": "clip",
           "q": "Marilyn Monroe 1962 home movie footage"
         }
+      ],
+      "vo": "vo/b141.flac",
+      "vo_dur": 2.73,
+      "words": [
+        0.08,
+        0.38,
+        1.02,
+        1.1,
+        1.18,
+        1.26,
+        1.5,
+        1.66,
+        1.98,
+        2.14
       ]
     },
     {
@@ -1801,7 +4276,24 @@
       "lower": {
         "name": "Richard Meryman",
         "role": "LIFE magazine"
-      }
+      },
+      "vo": "vo/b143.flac",
+      "vo_dur": 4.72,
+      "words": [
+        0.08,
+        0.4,
+        0.88,
+        0.96,
+        1.2,
+        1.36,
+        1.52,
+        1.76,
+        1.92,
+        2.52,
+        2.8,
+        3.12,
+        3.44
+      ]
     },
     {
       "seg": "line",
@@ -1816,19 +4308,75 @@
           "q": "Marilyn Monroe 1962 Allan Grant laughing",
           "at": 9
         }
+      ],
+      "vo": "vo/b144.flac",
+      "vo_dur": 5.6,
+      "words": [
+        0.08,
+        0.4,
+        0.72,
+        1.04,
+        1.12,
+        1.28,
+        1.52,
+        2,
+        2.08,
+        2.24,
+        3.28,
+        3.36,
+        3.68,
+        3.92,
+        4,
+        4.08,
+        4.32,
+        4.64
       ]
     },
     {
       "seg": "quote",
       "text": "That's the trouble, a sex symbol becomes a thing. I just hate to be a thing.",
       "quote": "That's the trouble, a sex symbol becomes a thing. I just hate to be a thing.",
-      "by": "Marilyn Monroe, Life, 1962"
+      "by": "Marilyn Monroe, Life, 1962",
+      "vo": "vo/b145.flac",
+      "vo_dur": 3.685,
+      "words": [
+        0.08,
+        0.4,
+        0.48,
+        0.8,
+        0.96,
+        1.2,
+        1.52,
+        1.84,
+        2,
+        2.32,
+        2.4,
+        2.56,
+        2.8,
+        2.88,
+        3.04,
+        3.74
+      ]
     },
     {
       "seg": "quote",
       "text": "Fame will go by and, so long, I've had you.",
       "quote": "Fame will go by and, so long, I've had you.",
-      "by": "Marilyn Monroe, Life, 1962"
+      "by": "Marilyn Monroe, Life, 1962",
+      "vo": "vo/b146.flac",
+      "vo_dur": 2.4,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        0.72,
+        0.96,
+        1.04,
+        1.2,
+        1.36,
+        1.6,
+        1.76
+      ]
     },
     {
       "seg": "line",
@@ -1839,6 +4387,20 @@
           "q": "Life magazine August 3 1962 Marilyn Monroe",
           "find": "Marilyn"
         }
+      ],
+      "vo": "vo/b147.flac",
+      "vo_dur": 4,
+      "words": [
+        0.08,
+        0.32,
+        0.56,
+        0.88,
+        0.96,
+        1.04,
+        1.28,
+        1.6,
+        2.3,
+        2.6
       ]
     },
     {
@@ -1849,6 +4411,15 @@
           "kind": "clip",
           "q": "Marilyn Monroe 1962 final footage"
         }
+      ],
+      "vo": "vo/b148.flac",
+      "vo_dur": 1.87,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.64,
+        0.88
       ]
     },
     {
@@ -1867,7 +4438,14 @@
           "year": 1962
         }
       ],
-      "year": 1962
+      "year": 1962,
+      "vo": "vo/b150.flac",
+      "vo_dur": 2.1,
+      "words": [
+        0.08,
+        0.8,
+        1.42
+      ]
     },
     {
       "seg": "line",
@@ -1882,7 +4460,17 @@
       "lower": {
         "name": "Eunice Murray",
         "role": "Housekeeper"
-      }
+      },
+      "vo": "vo/b151.flac",
+      "vo_dur": 2.875,
+      "words": [
+        0.08,
+        0.38,
+        1.02,
+        1.42,
+        1.82,
+        1.98
+      ]
     },
     {
       "seg": "line",
@@ -1897,7 +4485,23 @@
       "lower": {
         "name": "Dr. Ralph Greenson",
         "role": "Her psychiatrist"
-      }
+      },
+      "vo": "vo/b152.flac",
+      "vo_dur": 4.4,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        0.8,
+        1.68,
+        1.76,
+        2.08,
+        2.72,
+        2.8,
+        3.04,
+        3.12,
+        3.28
+      ]
     },
     {
       "seg": "line",
@@ -1908,6 +4512,18 @@
           "q": "Eunice Murray 1962 press",
           "star": false
         }
+      ],
+      "vo": "vo/b153.flac",
+      "vo_dur": 3.68,
+      "words": [
+        0.08,
+        0.4,
+        0.64,
+        1.56,
+        1.84,
+        2.24,
+        2.56,
+        2.8
       ]
     },
     {
@@ -1919,6 +4535,29 @@
           "q": "Marilyn Monroe bedroom door 1962 police photo",
           "star": false
         }
+      ],
+      "vo": "vo/b154.flac",
+      "vo_dur": 5.055,
+      "words": [
+        0.08,
+        0.32,
+        0.4,
+        0.64,
+        0.88,
+        1.12,
+        1.36,
+        1.84,
+        2,
+        2.16,
+        2.32,
+        2.56,
+        2.8,
+        2.96,
+        3.36,
+        3.52,
+        3.76,
+        4,
+        4.16
       ]
     },
     {
@@ -1930,6 +4569,14 @@
           "q": "telephone 1960s bedside",
           "star": false
         }
+      ],
+      "vo": "vo/b155.flac",
+      "vo_dur": 2.16,
+      "words": [
+        0.08,
+        0.4,
+        0.8,
+        0.96
       ]
     },
     {
@@ -1941,6 +4588,22 @@
           "q": "Marilyn Monroe bedroom broken window 1962",
           "star": false
         }
+      ],
+      "vo": "vo/b156.flac",
+      "vo_dur": 4,
+      "words": [
+        0.08,
+        0.32,
+        0.96,
+        1.2,
+        1.44,
+        1.52,
+        2,
+        2.24,
+        2.4,
+        2.72,
+        2.8,
+        3.12
       ]
     },
     {
@@ -1952,6 +4615,24 @@
           "q": "Marilyn Monroe bedroom 1962 police photo bed",
           "star": false
         }
+      ],
+      "vo": "vo/b157.flac",
+      "vo_dur": 4,
+      "words": [
+        0.08,
+        0.56,
+        0.72,
+        1.04,
+        1.28,
+        1.52,
+        1.68,
+        1.76,
+        1.92,
+        2.08,
+        2.24,
+        2.56,
+        2.88,
+        3.04
       ]
     },
     {
@@ -1962,6 +4643,13 @@
           "kind": "clip",
           "q": "Marilyn Monroe 1962 smiling footage"
         }
+      ],
+      "vo": "vo/b158.flac",
+      "vo_dur": 1.6,
+      "words": [
+        0.08,
+        0.4,
+        0.56
       ]
     },
     {
@@ -1973,6 +4661,19 @@
           "q": "police Marilyn Monroe house August 5 1962 newsreel",
           "star": false
         }
+      ],
+      "vo": "vo/b159.flac",
+      "vo_dur": 3.375,
+      "words": [
+        0.08,
+        0.32,
+        0.56,
+        0.8,
+        0.96,
+        1.28,
+        1.6,
+        2.16,
+        2.56
       ]
     },
     {
@@ -1994,7 +4695,27 @@
       "lower": {
         "name": "Dr. Thomas Noguchi",
         "role": "Deputy medical examiner"
-      }
+      },
+      "vo": "vo/b160.flac",
+      "vo_dur": 5.84,
+      "words": [
+        0.08,
+        0.4,
+        0.96,
+        1.12,
+        1.36,
+        1.6,
+        1.84,
+        2.24,
+        2.4,
+        2.56,
+        2.8,
+        3.12,
+        3.6,
+        4.08,
+        4.32,
+        4.72
+      ]
     },
     {
       "seg": "line",
@@ -2005,6 +4726,18 @@
           "q": "Marilyn Monroe overdose barbiturates newspaper 1962",
           "find": "overdose"
         }
+      ],
+      "vo": "vo/b161.flac",
+      "vo_dur": 3.44,
+      "words": [
+        0.08,
+        0.4,
+        0.72,
+        0.88,
+        1.12,
+        1.52,
+        1.76,
+        2.16
       ]
     },
     {
@@ -2026,7 +4759,30 @@
       "lower": {
         "name": "Dr. Theodore Curphey",
         "role": "Los Angeles County coroner"
-      }
+      },
+      "vo": "vo/b162.flac",
+      "vo_dur": 5.625,
+      "words": [
+        0.08,
+        0.24,
+        0.64,
+        0.88,
+        1.04,
+        1.2,
+        1.36,
+        1.52,
+        1.68,
+        1.92,
+        2.24,
+        2.72,
+        3.2,
+        3.6,
+        3.76,
+        4,
+        4.24,
+        4.48,
+        4.64
+      ]
     },
     {
       "seg": "line",
@@ -2037,6 +4793,20 @@
           "q": "Marilyn Monroe psychological autopsy 1962 newspaper",
           "find": "psychological"
         }
+      ],
+      "vo": "vo/b163.flac",
+      "vo_dur": 3.52,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.64,
+        0.72,
+        0.88,
+        1.04,
+        1.76,
+        2.32,
+        2.64
       ]
     },
     {
@@ -2048,6 +4818,15 @@
           "q": "Marilyn Monroe probable suicide coroner rules 1962",
           "find": "probable suicide"
         }
+      ],
+      "vo": "vo/b164.flac",
+      "vo_dur": 2.72,
+      "words": [
+        0.08,
+        0.4,
+        0.72,
+        0.96,
+        1.44
       ]
     },
     {
@@ -2058,6 +4837,15 @@
           "kind": "clip",
           "q": "Marilyn Monroe 1961 Misfits scene close up"
         }
+      ],
+      "vo": "vo/b165.flac",
+      "vo_dur": 2.03,
+      "words": [
+        0.08,
+        0.32,
+        0.56,
+        0.8,
+        1.04
       ]
     },
     {
@@ -2074,6 +4862,17 @@
           "q": "Marilyn Monroe 1962 house police investigation",
           "star": false
         }
+      ],
+      "vo": "vo/b167.flac",
+      "vo_dur": 2.24,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.56,
+        0.8,
+        0.96,
+        1.2
       ]
     },
     {
@@ -2085,6 +4884,18 @@
           "q": "Marilyn Monroe death delay police called newspaper",
           "find": "police"
         }
+      ],
+      "vo": "vo/b168.flac",
+      "vo_dur": 2.725,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        0.8,
+        1.2,
+        1.36,
+        1.68,
+        1.84
       ]
     },
     {
@@ -2102,6 +4913,28 @@
           "star": false,
           "at": 8
         }
+      ],
+      "vo": "vo/b169.flac",
+      "vo_dur": 4.8,
+      "words": [
+        0.08,
+        0.48,
+        0.56,
+        0.72,
+        0.8,
+        0.96,
+        1.12,
+        1.52,
+        1.76,
+        2,
+        2.16,
+        2.56,
+        2.8,
+        3.04,
+        3.36,
+        3.6,
+        3.76,
+        3.92
       ]
     },
     {
@@ -2118,6 +4951,25 @@
           "q": "Marilyn Monroe Robert Kennedy 1962 photo",
           "at": 8
         }
+      ],
+      "vo": "vo/b170.flac",
+      "vo_dur": 6.44,
+      "words": [
+        0.08,
+        0.32,
+        0.56,
+        0.72,
+        0.88,
+        1.2,
+        1.6,
+        2,
+        2.6,
+        3.04,
+        3.36,
+        4,
+        4.24,
+        4.4,
+        4.8
       ]
     },
     {
@@ -2141,7 +4993,23 @@
         "name": "Norman Mailer",
         "role": "Novelist"
       },
-      "year": 1973
+      "year": 1973,
+      "vo": "vo/b171.flac",
+      "vo_dur": 4.165,
+      "words": [
+        0.08,
+        0.38,
+        0.68,
+        0.84,
+        1.16,
+        1.56,
+        1.96,
+        2.28,
+        2.44,
+        3,
+        3.24,
+        3.48
+      ]
     },
     {
       "seg": "line",
@@ -2152,6 +5020,19 @@
           "q": "Norman Mailer Marilyn murder theory 1973 newspaper",
           "find": "Mailer"
         }
+      ],
+      "vo": "vo/b172.flac",
+      "vo_dur": 3.24,
+      "words": [
+        0.08,
+        0.38,
+        0.68,
+        1,
+        1.4,
+        1.72,
+        1.88,
+        2.04,
+        2.12
       ]
     },
     {
@@ -2167,7 +5048,23 @@
       "lower": {
         "name": "Mike Wallace",
         "role": "60 Minutes"
-      }
+      },
+      "vo": "vo/b173.flac",
+      "vo_dur": 3.76,
+      "words": [
+        0.08,
+        0.4,
+        0.64,
+        0.8,
+        1.2,
+        1.36,
+        1.76,
+        1.92,
+        2.24,
+        2.56,
+        2.72,
+        2.88
+      ]
     },
     {
       "seg": "line",
@@ -2178,6 +5075,27 @@
           "q": "Norman Mailer interview 1973",
           "star": false
         }
+      ],
+      "vo": "vo/b174.flac",
+      "vo_dur": 4.4,
+      "words": [
+        0.08,
+        0.48,
+        0.8,
+        0.88,
+        1.04,
+        1.28,
+        1.36,
+        1.52,
+        1.68,
+        1.92,
+        2.08,
+        2.24,
+        2.4,
+        2.64,
+        2.96,
+        3.2,
+        3.44
       ]
     },
     {
@@ -2189,6 +5107,15 @@
           "q": "Marilyn Monroe murder theory newspaper 1975",
           "find": "Marilyn"
         }
+      ],
+      "vo": "vo/b175.flac",
+      "vo_dur": 2.285,
+      "words": [
+        0.08,
+        0.32,
+        0.64,
+        0.88,
+        1.2
       ]
     },
     {
@@ -2208,7 +5135,27 @@
           "at": 10
         }
       ],
-      "year": 1982
+      "year": 1982,
+      "vo": "vo/b176.flac",
+      "vo_dur": 5.52,
+      "words": [
+        0.08,
+        0.76,
+        1.2,
+        1.36,
+        1.52,
+        1.84,
+        2,
+        2.32,
+        2.4,
+        2.64,
+        2.96,
+        3.36,
+        3.76,
+        4.08,
+        4.24,
+        4.4
+      ]
     },
     {
       "seg": "line",
@@ -2219,6 +5166,16 @@
           "q": "Marilyn Monroe review district attorney report 1982",
           "find": "Monroe"
         }
+      ],
+      "vo": "vo/b177.flac",
+      "vo_dur": 2.8,
+      "words": [
+        0.08,
+        0.88,
+        1.2,
+        1.44,
+        1.76,
+        1.92
       ]
     },
     {
@@ -2230,6 +5187,25 @@
           "q": "no credible evidence Marilyn Monroe murder 1982",
           "find": "no credible evidence"
         }
+      ],
+      "vo": "vo/b178.flac",
+      "vo_dur": 5.225,
+      "words": [
+        0.08,
+        0.32,
+        0.8,
+        1.12,
+        1.44,
+        1.68,
+        1.84,
+        2,
+        2.24,
+        2.48,
+        2.88,
+        3.36,
+        3.84,
+        4,
+        4.24
       ]
     },
     {
@@ -2241,6 +5217,26 @@
           "q": "Marilyn Monroe district attorney report conspiracy 1982",
           "find": "conspiracy"
         }
+      ],
+      "vo": "vo/b179.flac",
+      "vo_dur": 5.16,
+      "words": [
+        0.08,
+        0.38,
+        0.68,
+        0.84,
+        1.08,
+        1.16,
+        1.48,
+        1.64,
+        2.04,
+        2.68,
+        3.16,
+        3.48,
+        3.64,
+        3.8,
+        3.96,
+        4.28
       ]
     },
     {
@@ -2252,6 +5248,20 @@
           "q": "Marilyn Monroe suicide or accidental overdose 1982",
           "find": "accidental"
         }
+      ],
+      "vo": "vo/b180.flac",
+      "vo_dur": 4,
+      "words": [
+        0.08,
+        0.32,
+        0.68,
+        0.8,
+        1.24,
+        1.36,
+        1.76,
+        2,
+        2.16,
+        2.72
       ]
     },
     {
@@ -2275,7 +5285,25 @@
         "name": "Anthony Summers",
         "role": "Author, Goddess"
       },
-      "year": 1985
+      "year": 1985,
+      "vo": "vo/b181.flac",
+      "vo_dur": 5.445,
+      "words": [
+        0.08,
+        0.32,
+        0.56,
+        0.88,
+        0.96,
+        1.36,
+        1.68,
+        2.08,
+        2.4,
+        3.2,
+        3.6,
+        3.84,
+        4.08,
+        4.24
+      ]
     },
     {
       "seg": "line",
@@ -2291,6 +5319,33 @@
           "q": "Marilyn Monroe 1962 Peter Lawford",
           "at": 9
         }
+      ],
+      "vo": "vo/b182.flac",
+      "vo_dur": 5.84,
+      "words": [
+        0.08,
+        0.4,
+        0.72,
+        0.88,
+        1.04,
+        1.36,
+        1.68,
+        1.92,
+        2.24,
+        2.32,
+        2.48,
+        2.64,
+        2.8,
+        2.88,
+        3.2,
+        3.44,
+        3.6,
+        3.84,
+        4.16,
+        4.4,
+        4.56,
+        4.72,
+        4.88
       ]
     },
     {
@@ -2304,7 +5359,27 @@
           "year": 2012
         }
       ],
-      "year": 2012
+      "year": 2012,
+      "vo": "vo/b183.flac",
+      "vo_dur": 4.88,
+      "words": [
+        0.08,
+        0.68,
+        0.96,
+        1.12,
+        1.44,
+        1.84,
+        2,
+        2.24,
+        2.48,
+        2.64,
+        2.8,
+        3.04,
+        3.12,
+        3.28,
+        3.52,
+        3.76
+      ]
     },
     {
       "seg": "line",
@@ -2315,6 +5390,20 @@
           "q": "FBI file Marilyn Monroe document",
           "star": false
         }
+      ],
+      "vo": "vo/b184.flac",
+      "vo_dur": 2.755,
+      "words": [
+        0.08,
+        0.24,
+        0.4,
+        0.72,
+        0.88,
+        1.04,
+        1.2,
+        1.44,
+        1.6,
+        1.76
       ]
     },
     {
@@ -2333,7 +5422,30 @@
           "at": 11
         }
       ],
-      "year": 2022
+      "year": 2022,
+      "vo": "vo/b185.flac",
+      "vo_dur": 8.72,
+      "words": [
+        0.08,
+        0.76,
+        1.2,
+        1.68,
+        2.08,
+        2.56,
+        2.96,
+        3.28,
+        3.6,
+        3.76,
+        5.04,
+        5.12,
+        5.28,
+        5.52,
+        6.08,
+        6.56,
+        6.88,
+        7.2,
+        7.44
+      ]
     },
     {
       "seg": "line",
@@ -2343,6 +5455,16 @@
           "kind": "clip",
           "q": "Marilyn Monroe Gentlemen Prefer Blondes 1953 scene"
         }
+      ],
+      "vo": "vo/b186.flac",
+      "vo_dur": 2.72,
+      "words": [
+        0.08,
+        0.64,
+        0.8,
+        1.04,
+        1.28,
+        1.68
       ]
     },
     {
@@ -2354,6 +5476,15 @@
           "q": "Marilyn Monroe death certificate 1962",
           "star": false
         }
+      ],
+      "vo": "vo/b187.flac",
+      "vo_dur": 2.355,
+      "words": [
+        0.08,
+        0.32,
+        0.4,
+        0.64,
+        1.04
       ]
     },
     {
@@ -2364,6 +5495,17 @@
           "kind": "clip",
           "q": "Marilyn Monroe 1955 Person to Person Murrow"
         }
+      ],
+      "vo": "vo/b188.flac",
+      "vo_dur": 3.15,
+      "words": [
+        0.08,
+        0.4,
+        0.64,
+        1.2,
+        1.44,
+        1.68,
+        2
       ]
     },
     {
@@ -2381,7 +5523,21 @@
           "year": 1962
         }
       ],
-      "year": 1962
+      "year": 1962,
+      "vo": "vo/b190.flac",
+      "vo_dur": 3.68,
+      "words": [
+        0.08,
+        0.32,
+        0.88,
+        1.2,
+        1.36,
+        1.6,
+        1.76,
+        2,
+        2.16,
+        2.56
+      ]
     },
     {
       "seg": "line",
@@ -2392,13 +5548,38 @@
           "q": "Joe DiMaggio funeral Westwood August 1962",
           "star": false
         }
+      ],
+      "vo": "vo/b191.flac",
+      "vo_dur": 2.56,
+      "words": [
+        0.08,
+        0.32,
+        0.56,
+        0.72,
+        1.04,
+        1.44
       ]
     },
     {
       "seg": "quote",
       "text": "Tell them, if it wasn't for them, she'd still be here.",
       "quote": "Tell them, if it wasn't for them, she'd still be here.",
-      "by": "Joe DiMaggio, 1962"
+      "by": "Joe DiMaggio, 1962",
+      "vo": "vo/b192.flac",
+      "vo_dur": 3.065,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        0.72,
+        0.88,
+        1.12,
+        1.28,
+        1.52,
+        1.76,
+        2,
+        2.24
+      ]
     },
     {
       "seg": "line",
@@ -2415,6 +5596,31 @@
           "star": false,
           "at": 12
         }
+      ],
+      "vo": "vo/b193.flac",
+      "vo_dur": 7.2,
+      "words": [
+        0.08,
+        0.4,
+        1.04,
+        1.44,
+        1.84,
+        1.92,
+        2.16,
+        2.32,
+        2.48,
+        2.72,
+        2.88,
+        3.12,
+        3.36,
+        3.76,
+        3.92,
+        4.32,
+        4.64,
+        5.12,
+        5.44,
+        5.68,
+        5.92
       ]
     },
     {
@@ -2426,6 +5632,19 @@
           "q": "Joe DiMaggio 1962 portrait",
           "star": false
         }
+      ],
+      "vo": "vo/b194.flac",
+      "vo_dur": 3.44,
+      "words": [
+        0.08,
+        0.24,
+        0.88,
+        1.2,
+        1.36,
+        1.68,
+        2,
+        2.16,
+        2.62
       ]
     },
     {
@@ -2437,6 +5656,21 @@
           "q": "red roses Marilyn Monroe crypt",
           "star": false
         }
+      ],
+      "vo": "vo/b195.flac",
+      "vo_dur": 3.685,
+      "words": [
+        0.08,
+        0.4,
+        0.64,
+        1.04,
+        1.44,
+        1.6,
+        1.84,
+        2.08,
+        2.4,
+        2.64,
+        2.88
       ]
     },
     {
@@ -2448,6 +5682,17 @@
           "q": "Marilyn Monroe crypt Westwood roses",
           "star": false
         }
+      ],
+      "vo": "vo/b196.flac",
+      "vo_dur": 2.74,
+      "words": [
+        0.08,
+        0.32,
+        0.72,
+        1.04,
+        1.28,
+        1.52,
+        1.84
       ]
     },
     {
@@ -2459,6 +5704,14 @@
           "q": "Joe DiMaggio older 1970s portrait",
           "star": false
         }
+      ],
+      "vo": "vo/b197.flac",
+      "vo_dur": 1.98,
+      "words": [
+        0.08,
+        0.38,
+        0.74,
+        0.86
       ]
     },
     {
@@ -2469,6 +5722,19 @@
           "kind": "clip",
           "q": "Marilyn Monroe 1953 Niagara film scene"
         }
+      ],
+      "vo": "vo/b198.flac",
+      "vo_dur": 2.96,
+      "words": [
+        0.08,
+        0.32,
+        0.68,
+        0.8,
+        0.96,
+        1.04,
+        1.28,
+        1.36,
+        1.76
       ]
     },
     {
@@ -2480,6 +5746,19 @@
           "q": "Marilyn Monroe memorial service Westwood fans August 5",
           "star": false
         }
+      ],
+      "vo": "vo/b199.flac",
+      "vo_dur": 3.192,
+      "words": [
+        0.08,
+        0.4,
+        0.92,
+        1.12,
+        1.28,
+        1.52,
+        1.84,
+        2,
+        2.16
       ]
     },
     {
@@ -2491,6 +5770,13 @@
           "q": "flowers Marilyn Monroe crypt fans",
           "star": false
         }
+      ],
+      "vo": "vo/b200.flac",
+      "vo_dur": 1.84,
+      "words": [
+        0.08,
+        0.4,
+        0.64
       ]
     },
     {
@@ -2502,6 +5788,16 @@
           "q": "lipstick kisses Marilyn Monroe crypt",
           "star": false
         }
+      ],
+      "vo": "vo/b201.flac",
+      "vo_dur": 2.4,
+      "words": [
+        0.08,
+        0.24,
+        0.56,
+        1.04,
+        1.2,
+        1.36
       ]
     },
     {
@@ -2517,6 +5813,23 @@
           "q": "Norma Jeane Baker girl 1937",
           "at": 6
         }
+      ],
+      "vo": "vo/b202.flac",
+      "vo_dur": 3.68,
+      "words": [
+        0.08,
+        0.6,
+        0.72,
+        0.84,
+        0.96,
+        1.28,
+        1.68,
+        1.84,
+        2.08,
+        2.16,
+        2.32,
+        2.56,
+        2.72
       ]
     },
     {
@@ -2527,8 +5840,25 @@
           "kind": "clip",
           "q": "Marilyn Monroe 1962 waving goodbye footage"
         }
+      ],
+      "vo": "vo/b203.flac",
+      "vo_dur": 2.99,
+      "words": [
+        0.08,
+        0.24,
+        0.4,
+        0.64,
+        0.88,
+        1.04,
+        1.28,
+        1.52,
+        1.68,
+        1.84,
+        2.08,
+        2.4
       ]
     }
   ],
-  "voice": "aura-2-zeus-en"
+  "voice": "aura-2-zeus-en",
+  "rejected": []
 }
