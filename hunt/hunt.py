@@ -28,6 +28,7 @@ import difflib
 import hashlib
 import io
 import json
+import time
 import os
 import re
 import shutil
@@ -299,6 +300,14 @@ def shot_year(shot):
 
 
 ERA = [None, None]  # film.star.era, set in main()
+SHOT_DEADLINE = [None]  # time.time() after which the current shot stops trying candidates
+
+
+def out_of_time():
+    if SHOT_DEADLINE[0] and time.time() > SHOT_DEADLINE[0]:
+        log("    out of time for this shot, moving on")
+        return True
+    return False
 
 
 def image_candidates(shot, star, tm, pid):
@@ -554,7 +563,7 @@ def hunt_clip(shot, sid, line, film_dir, used, args, chk, star):
     for wide_only in (True, False):
         if _hunt_clip(shot, sid, line, film_dir, used, args, chk, star, wide_only):
             return True
-        if shot.get("url"):
+        if shot.get("url") or (SHOT_DEADLINE[0] and time.time() > SHOT_DEADLINE[0]):
             break
         log("    no wide footage found, now allowing vertical video")
     return False
@@ -572,6 +581,8 @@ def _hunt_clip(shot, sid, line, film_dir, used, args, chk, star, wide_only):
         if c["url"] in used:
             continue
         if tries >= MAX_TRIES:
+            break
+        if out_of_time():
             break
         tries += 1
         log(f"    try {c['url']}  {c.get('title', '')[:60]}")
@@ -741,6 +752,8 @@ def hunt_soundbite(shot, sid, line, film_dir, used, args, chk, star):
     tries = 0
     for c in cands:
         if tries >= MAX_TRIES:
+            break
+        if out_of_time():
             break
         tries += 1
         log(f"    try {c['url']}  {c.get('title', '')[:60]}")
@@ -952,6 +965,8 @@ def main():
     ap.add_argument("--browser", default="", help="read login cookies from this browser (firefox recommended)")
     ap.add_argument("--redo", default="", help="comma-separated shot ids to hunt again, e.g. b05-0,b07-1")
     ap.add_argument("--only", default="", help="only these kinds, e.g. clip,soundbite")
+    ap.add_argument("--minutes", type=float, default=0, help="stop hunting after this many minutes and save what was found (0 = no limit)")
+    ap.add_argument("--shot-minutes", type=float, default=4, help="give up on one shot after this many minutes")
     ap.add_argument("--no-faces", action="store_true", help="skip the face check")
     args = ap.parse_args()
 
@@ -1007,7 +1022,12 @@ def main():
 
     found = 0
     path = film_dir / "film.json"
+    stop_at = time.time() + args.minutes * 60 if args.minutes else None
     for sid, s, line in todo:
+        if stop_at and time.time() > stop_at:
+            log(f"\ntime budget of {args.minutes:g} min used up: saving what was found; run again to hunt the rest")
+            break
+        SHOT_DEADLINE[0] = time.time() + args.shot_minutes * 60 if args.shot_minutes else None
         log(f"{sid} [{s['kind']}] {s.get('q') or s.get('film') or s.get('find') or s.get('url')}")
         try:
             if s["kind"] == "clip":
