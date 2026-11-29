@@ -158,88 +158,88 @@
 | b122-0 | clip | TheRuthEllisFilesVeryBritishCrimeStoryTVS / Dailymotion | https://www.dailymotion.com/video/x81xxub | 54.1 |
 | b123-0 | clip | MotaProduction / Dailymotion | https://www.dailymotion.com/video/xwmaz | 38.5 |
 | b123-1 | photo | Guinness World Records | https://www.guinnessworldrecords.com/news/2024/5/happy-birthday-mr-president-a-closer-look-at-marilyn-monroes-record-breaking-dress-769798 |  |
-| b126-0 | clip | Big Bang News / Dailymotion | https://www.dailymotion.com/video/x7sun4h | 135.3 |
-| b127-0 | photo | Wikipedia | https://en.wikipedia.org/wiki/Spyros_Skouras |  |
-| b128-0 | photo | The Independent | https://www.independent.co.uk/arts-entertainment/films/features/somethings-got-to-give-marilyn-monroe-some-like-it-hot-final-film-footage-dead-movie-a8844316.html |  |
-| b129-0 | photo | Art Angels | https://artangels.net/artworks/lawrence-schiller-somethings-got-to-give-pool-3-1962/ |  |
-| b129-1 | photo | Studio CT | https://studioctdesign.com/products/lawrence-schiller-marilyn-monroe-emerging-from-pool-1962?srsltid=AY6E961-JIqdyWtRpiS7C2pa6Ns89gHRee5wkyK2Ii18GDdFMOqkg4tW |  |
-| b130-0 | print | LIFE | https://www.life.com/people/marilyn-monroe-life-magazine-covers-photos/ |  |
-| b131-0 | photo | Morrison Hotel Gallery | https://morrisonhotelgallery.com/products/marilyn-monroe-filming-something-s-got-to-give-los-angeles-may-1962?srsltid=AY6E96205B6y6hKkuh_866KEuw1OC-NzSv3EUY8oPKwGdAmoY1q2ZeS6 |  |
-| b132-0 | photo | Pinterest | https://www.pinterest.com/pin/marilyn-monroes-36th-birthday-party-on-the-set-of-somethings-got-to-give-1962--46724914861288206/ |  |
-| b133-0 | clip | OK.ru | https://ok.ru/video/1582350207712 | 1957.2 |
-| b134-0 | print | Alexander Historical Auctions | https://www.alexautographs.com/auction-lot/newspaper-reports-the-death-of-marilyn-monroe_7ab41a6892 |  |
-| b134-1 | print | eBay | https://www.ebay.com/itm/276558499159 |  |
-| b135-0 | photo | eBay | https://www.ebay.com/itm/403224062158 |  |
-| b136-0 | photo | The United Nations of Photography | https://unitednationsofphotography.com/2021/01/30/icons-of-photography-bert-stern/ |  |
-| b136-1 | photo | Dorchester Collection | https://www.dorchestercollection.com/los-angeles/hotel-bel-air/about |  |
-| b137-0 | photo | Artsper | https://www.artsper.com/us/contemporary-artworks/photography/1164075/marilyn-monroe-the-last-sitting-portfolio-7 |  |
-| b138-0 | photo | Artsy | https://www.artsy.net/artwork/bert-stern-marilyn-monroe-from-the-last-sitting-r-1962-diamonds-laugh |  |
-| b139-0 | photo | Artsy | https://www.artsy.net/artwork/bert-stern-marilyn-monroe-in-black-dress-from-the-last-sitting-1 |  |
-| b140-0 | photo | Artsy | https://www.artsy.net/artwork/bert-stern-marilyn-monroe-with-a-striped-scarf-from-the-last-sitting-for-vogue |  |
-| b141-0 | clip | vhskingdom0@gmail.com / ArchiveOrg | https://archive.org/details/marilyn-monroe-beyond-the-legend-tion | 2140.8 |
-| b143-0 | photo | Pinterest | https://au.pinterest.com/pin/marilyn-at-home-during-her-life-interview-with-richard-meryman-4-july-1962-photo-by-allan-grant--176766354098572545/ |  |
-| b144-0 | photo | Artsy | https://www.artsy.net/artwork/allan-grant-marilyn-monroe-the-lost-last-photos-number-v-by-allan-grant |  |
-| b144-1 | photo | The Times | https://www.thetimes.com/life-style/celebrity/article/marilyn-monroe-final-interview-photoshoot-dhvcvq3wz |  |
-| b147-0 | photo | Amazon.com | https://www.amazon.com/Life-Magazine-August-17-1962/dp/B000S6KUHO |  |
-| b148-0 | clip | Marilyn Monroe World / Dailymotion | https://www.dailymotion.com/video/x6rflcj | 390.4 |
-| b150-0 | photo | Business Insider | https://www.businessinsider.com/marilyn-monroe-brentwood-home-landmark-photos-2024-6 |  |
-| b151-0 | photo | YouTube | https://www.youtube.com/shorts/taYsQDC1wl8 |  |
-| b152-0 | photo | Wattpad | https://www.wattpad.com/1051003146-the-resurrection-of-marilyn-monroe-part-4-ralph |  |
-| b153-0 | photo | Wattpad | https://www.wattpad.com/1041045238-the-resurrection-of-marilyn-monroe-part-1-eunice |  |
-| b154-0 | photo | Photo Friends | http://photofriends.org/marilyn-monroe-the-public-persona-versus-the-private-person/ |  |
-| b155-0 | photo | eBay | https://www.ebay.com/itm/285344556092 |  |
-| b156-0 | photo | YouTube | https://www.youtube.com/shorts/SMYsqBmLoMk |  |
-| b157-0 | photo | eBay | https://www.ebay.com/itm/134249902692 |  |
-| b158-0 | photo | Artsy | https://www.artsy.net/artwork/allan-grant-marilyn-monroe-9 |  |
-| b159-0 | photo | The Marilyn Monroe Collection | https://themarilynmonroecollection.com/marilyn-monroe-1982-death-investigation-report/ |  |
-| b160-0 | photo | Alta Journal | https://www.altaonline.com/culture/movies-tv-shows/a71808841/coroner-to-the-stars-noguchi/ |  |
-| b160-1 | print | Inexpensive Progress | https://inexpensiveprogress.com/1571/the-day-marilyn-died/ |  |
-| b161-0 | print | Etsy | https://www.etsy.com/listing/4306852285/august-8-1962-philadelphia-daily-news |  |
-| b162-0 | photo | Calisphere | https://calisphere.org/item/48756678e2a9f8f27db4bae30773f660/ |  |
-| b162-1 | clip | 911Artists / Dailymotion | https://www.dailymotion.com/video/x9f3st2 | 128.3 |
-| b163-0 | print | etsy.com | https://www.etsy.com/listing/4306849013/august-6-1962-new-york-daily-news |  |
-| b164-0 | print | Arizona Daily Star | https://tucson.com/article_25b1821a-c9c3-11e9-b306-f74b8475b591.html |  |
-| b165-0 | clip | Telerama_BA / Dailymotion | https://www.dailymotion.com/video/x7ulwhw | 63.8 |
-| b167-0 | photo | Chicago Tribune | https://www.chicagotribune.com/2026/08/05/today-in-history-marilyn-monroe-found-dead-2/ |  |
-| b168-0 | print | Lynchburg News and Advance | https://newsadvance.com/news/local/collection_9d246ccd-52e5-40ca-92e9-19d801015f16.html |  |
-| b169-0 | photo | THAT I LOVE - WordPress.com | https://marciokenobi.wordpress.com/2012/08/05/50-years-without-marilyn/ |  |
-| b169-1 | photo | Hartford Courant | https://www.courant.com/2026/08/05/today-in-history-august-5-marilyn-monroe-found-dead-at-her-home/ |  |
-| b170-0 | photo | The Boston Globe | https://www.bostonglobe.com/news/nation/2012/08/04/index-details-contents-robert-kennedy-papers/5ALBdGqsDSR1LKTzjEfTgN/story.html |  |
-| b170-1 | photo | Bidsquare | https://www.bidsquare.com/online-auctions/artemis-gallery/framed-william-draper-john-f-kennedy-portrait-1962-1768496 |  |
-| b171-0 | photo | Norman Mailer | https://worksdays.normanmailer.us/days/1973 |  |
-| b171-1 | photo | eBay | https://www.ebay.com/itm/405080745014 |  |
-| b172-0 | print | The Marilyn Monroe Collection | https://themarilynmonroecollection.com/marilyn-monroe-murder-theory-mayhem/ |  |
-| b173-0 | photo | The New York Times | https://www.nytimes.com/2012/04/09/business/media/mike-wallace-cbs-pioneer-of-60-minutes-dead-at-93.html |  |
-| b174-0 | photo | Antique Arena | https://antiquearena.com/lot/50999?auction_item_id=126 |  |
-| b175-0 | print | American Ghost Walks | https://americanghostwalks.com/blog/marilyn-monroe-her-mysterious-death-ghostly-hauntings-and-a-ufo-conspiracy |  |
-| b176-0 | photo | LA Conservancy | https://www.laconservancy.org/learn/historic-places/hall-of-justice/ |  |
-| b176-1 | photo | Wikipedia | https://en.wikipedia.org/wiki/John_Van_de_Kamp |  |
-| b177-0 | print | San Francisco Chronicle | https://www.sfchronicle.com/chronicle_vault/article/Chronicle-Covers-John-F-Kennedy-Marilyn-Monroe-9139329.php |  |
-| b178-0 | print | TheOriginalVanGoghsEarAnthology | https://theoriginalvangoghsearanthology.com/2012/12/04/marilyn-monroe-to-salisbury/ |  |
-| b179-0 | photo | Studio CT | https://studioctdesign.com/products/lawrence-schiller-innocent-marilyn-monroe-1962-limited-edition?srsltid=AY6E961DudXKLEV36IeQ5OuR1d800txtFit1_U27KRkuJdMAH4vJ_RbX |  |
-| b180-0 | photo | gadcollection | https://www.gadcollection.com/en/p/photographers/douglas-kirkland-en/douglas-kirkland-marilyn-monroe-en/marilyn-monroe-1961-3/ |  |
-| b181-0 | photo | the Cook's Bookcase | https://www.cooksbookcase.com/products/goddess-the-secret-lives-of-marilyn-monroe-by-anthony-summers-1985 |  |
-| b181-1 | photo | Goodreads | https://www.goodreads.com/book/show/421869.Goddess |  |
-| b182-0 | photo | PBS | https://www.pbs.org/wgbh/americanexperience/features/kennedys-teacher-resource/ |  |
-| b182-1 | photo | Pinterest | https://www.pinterest.com/pin/marilyn-and-peter-lawford-on-stage-at-president-john-f-kennedys-birthday-gala-at-madison-square-garden-new-york--635077984931007981/ |  |
-| b183-0 | print | LAmag | https://lamag.com/crimeinla/inside-marilyn-monroes-fbi-file-soviet-contacts-jfk-and-the-area-51-mystery/ |  |
-| b184-0 | photo | Amazon.com | https://www.amazon.com/Marilyn-Monroe-Files-Moments-History/dp/1843810115 |  |
-| b185-0 | photo | Netflix | https://www.netflix.com/title/81216491 |  |
-| b186-0 | clip | The Short Ends / Dailymotion | https://www.dailymotion.com/video/xbz9s0e | 81.7 |
-| b187-0 | photo | eBay | https://www.ebay.com/itm/163628326595 |  |
-| b188-0 | clip | 911Artists / Dailymotion | https://www.dailymotion.com/video/x9f3ssu | 617.6 |
-| b190-0 | clip | Marilyn Monroe World / Dailymotion | https://www.dailymotion.com/video/x6fuhil | 43.7 |
-| b191-0 | photo | San Francisco Art Exchange | https://sfae.com/Artists/Lawrence-Schiller/Joe-Dimaggio-and-Joe-Jr-at-Marilyn-Monroe-s-Funera?srsltid=AY6E963t60qn07Pex5FYnQQ8PlIBg4QroiFo_d5ODrwG34wTygyCwksv |  |
-| b193-0 | clip | Marilyn Monroe World / Dailymotion | https://www.dailymotion.com/video/x6rfivg | 24 |
-| b193-1 | photo | Dignity Memorial | https://www.dignitymemorial.com/funeral-homes/california/los-angeles/pierce-brothers-westwood-village-memorial-park-and-mortuary/4798 |  |
-| b194-0 | photo | ArtPhotoLimited | https://www.artphotolimited.com/us-en/fine-art-photography/sport/team-sports/baseball/photo/life-archives/joe-dimaggio |  |
-| b195-0 | photo | Atlas Obscura | https://www.atlasobscura.com/places/marilyn-monroes-crypt |  |
-| b196-0 | photo | Reddit | https://www.reddit.com/r/CemeteryPorn/comments/1rzejju/oc_marilyn_monroe_crypt_at_westwood_cemetery/ |  |
-| b197-0 | photo | eBay | https://www.ebay.com/itm/374533488852 |  |
-| b198-0 | clip | Marilyn Monroe World / Dailymotion | https://www.dailymotion.com/video/x6m58it | 44 |
-| b199-0 | clip | ITdeployments / Dailymotion | https://www.dailymotion.com/video/x4g7byd | 78.3 |
-| b200-0 | photo | Reddit | https://www.reddit.com/r/LosAngeles/comments/1tu6gpr/on_marilyn_monroes_100th_birthday_fans_and/ |  |
-| b201-0 | photo | Flickr | https://www.flickr.com/photos/poetc7/11309011543 |  |
-| b202-0 | photo | San Francisco Art Exchange | https://sfae.com/Artists/Bruno-Bernard/Norma-Jean-Sailor-Girl-1946?srsltid=AY6E961-fmuP3IsfeWresVrq73Wb6woISk5dgV8AicTrekeedxUGSkEa |  |
-| b202-1 | photo | Wikipedia | https://en.wikipedia.org/wiki/Marilyn_Monroe |  |
-| b203-0 | photo | Leica Classic Store - Leica Camera | https://classic.leica-camera.com/en/GEORGE-BARRIS-1928-2016-Marilyn-Monroe-at-Santa-Monica-Beach-1962/AI41314 |  |
+| b125-0 | clip | Big Bang News / Dailymotion | https://www.dailymotion.com/video/x7sun4h | 135.3 |
+| b126-0 | photo | Wikipedia | https://en.wikipedia.org/wiki/Spyros_Skouras |  |
+| b127-0 | photo | The Independent | https://www.independent.co.uk/arts-entertainment/films/features/somethings-got-to-give-marilyn-monroe-some-like-it-hot-final-film-footage-dead-movie-a8844316.html |  |
+| b128-0 | photo | Art Angels | https://artangels.net/artworks/lawrence-schiller-somethings-got-to-give-pool-3-1962/ |  |
+| b128-1 | photo | Studio CT | https://studioctdesign.com/products/lawrence-schiller-marilyn-monroe-emerging-from-pool-1962?srsltid=AY6E961-JIqdyWtRpiS7C2pa6Ns89gHRee5wkyK2Ii18GDdFMOqkg4tW |  |
+| b129-0 | print | LIFE | https://www.life.com/people/marilyn-monroe-life-magazine-covers-photos/ |  |
+| b130-0 | photo | Morrison Hotel Gallery | https://morrisonhotelgallery.com/products/marilyn-monroe-filming-something-s-got-to-give-los-angeles-may-1962?srsltid=AY6E96205B6y6hKkuh_866KEuw1OC-NzSv3EUY8oPKwGdAmoY1q2ZeS6 |  |
+| b131-0 | photo | Pinterest | https://www.pinterest.com/pin/marilyn-monroes-36th-birthday-party-on-the-set-of-somethings-got-to-give-1962--46724914861288206/ |  |
+| b132-0 | clip | OK.ru | https://ok.ru/video/1582350207712 | 1957.2 |
+| b133-0 | print | Alexander Historical Auctions | https://www.alexautographs.com/auction-lot/newspaper-reports-the-death-of-marilyn-monroe_7ab41a6892 |  |
+| b133-1 | print | eBay | https://www.ebay.com/itm/276558499159 |  |
+| b134-0 | photo | eBay | https://www.ebay.com/itm/403224062158 |  |
+| b135-0 | photo | The United Nations of Photography | https://unitednationsofphotography.com/2021/01/30/icons-of-photography-bert-stern/ |  |
+| b135-1 | photo | Dorchester Collection | https://www.dorchestercollection.com/los-angeles/hotel-bel-air/about |  |
+| b136-0 | photo | Artsper | https://www.artsper.com/us/contemporary-artworks/photography/1164075/marilyn-monroe-the-last-sitting-portfolio-7 |  |
+| b137-0 | photo | Artsy | https://www.artsy.net/artwork/bert-stern-marilyn-monroe-from-the-last-sitting-r-1962-diamonds-laugh |  |
+| b138-0 | photo | Artsy | https://www.artsy.net/artwork/bert-stern-marilyn-monroe-in-black-dress-from-the-last-sitting-1 |  |
+| b139-0 | photo | Artsy | https://www.artsy.net/artwork/bert-stern-marilyn-monroe-with-a-striped-scarf-from-the-last-sitting-for-vogue |  |
+| b140-0 | clip | vhskingdom0@gmail.com / ArchiveOrg | https://archive.org/details/marilyn-monroe-beyond-the-legend-tion | 2140.8 |
+| b142-0 | photo | Pinterest | https://au.pinterest.com/pin/marilyn-at-home-during-her-life-interview-with-richard-meryman-4-july-1962-photo-by-allan-grant--176766354098572545/ |  |
+| b143-0 | photo | Artsy | https://www.artsy.net/artwork/allan-grant-marilyn-monroe-the-lost-last-photos-number-v-by-allan-grant |  |
+| b143-1 | photo | The Times | https://www.thetimes.com/life-style/celebrity/article/marilyn-monroe-final-interview-photoshoot-dhvcvq3wz |  |
+| b146-0 | photo | Amazon.com | https://www.amazon.com/Life-Magazine-August-17-1962/dp/B000S6KUHO |  |
+| b147-0 | clip | Marilyn Monroe World / Dailymotion | https://www.dailymotion.com/video/x6rflcj | 390.4 |
+| b149-0 | photo | Business Insider | https://www.businessinsider.com/marilyn-monroe-brentwood-home-landmark-photos-2024-6 |  |
+| b150-0 | photo | YouTube | https://www.youtube.com/shorts/taYsQDC1wl8 |  |
+| b151-0 | photo | Wattpad | https://www.wattpad.com/1051003146-the-resurrection-of-marilyn-monroe-part-4-ralph |  |
+| b152-0 | photo | Wattpad | https://www.wattpad.com/1041045238-the-resurrection-of-marilyn-monroe-part-1-eunice |  |
+| b153-0 | photo | Photo Friends | http://photofriends.org/marilyn-monroe-the-public-persona-versus-the-private-person/ |  |
+| b154-0 | photo | eBay | https://www.ebay.com/itm/285344556092 |  |
+| b155-0 | photo | YouTube | https://www.youtube.com/shorts/SMYsqBmLoMk |  |
+| b156-0 | photo | eBay | https://www.ebay.com/itm/134249902692 |  |
+| b157-0 | photo | Artsy | https://www.artsy.net/artwork/allan-grant-marilyn-monroe-9 |  |
+| b158-0 | photo | The Marilyn Monroe Collection | https://themarilynmonroecollection.com/marilyn-monroe-1982-death-investigation-report/ |  |
+| b159-0 | photo | Alta Journal | https://www.altaonline.com/culture/movies-tv-shows/a71808841/coroner-to-the-stars-noguchi/ |  |
+| b159-1 | print | Inexpensive Progress | https://inexpensiveprogress.com/1571/the-day-marilyn-died/ |  |
+| b160-0 | print | Etsy | https://www.etsy.com/listing/4306852285/august-8-1962-philadelphia-daily-news |  |
+| b161-0 | photo | Calisphere | https://calisphere.org/item/48756678e2a9f8f27db4bae30773f660/ |  |
+| b161-1 | clip | 911Artists / Dailymotion | https://www.dailymotion.com/video/x9f3st2 | 128.3 |
+| b162-0 | print | etsy.com | https://www.etsy.com/listing/4306849013/august-6-1962-new-york-daily-news |  |
+| b163-0 | print | Arizona Daily Star | https://tucson.com/article_25b1821a-c9c3-11e9-b306-f74b8475b591.html |  |
+| b164-0 | clip | Telerama_BA / Dailymotion | https://www.dailymotion.com/video/x7ulwhw | 63.8 |
+| b166-0 | photo | Chicago Tribune | https://www.chicagotribune.com/2026/08/05/today-in-history-marilyn-monroe-found-dead-2/ |  |
+| b167-0 | print | Lynchburg News and Advance | https://newsadvance.com/news/local/collection_9d246ccd-52e5-40ca-92e9-19d801015f16.html |  |
+| b168-0 | photo | THAT I LOVE - WordPress.com | https://marciokenobi.wordpress.com/2012/08/05/50-years-without-marilyn/ |  |
+| b168-1 | photo | Hartford Courant | https://www.courant.com/2026/08/05/today-in-history-august-5-marilyn-monroe-found-dead-at-her-home/ |  |
+| b169-0 | photo | The Boston Globe | https://www.bostonglobe.com/news/nation/2012/08/04/index-details-contents-robert-kennedy-papers/5ALBdGqsDSR1LKTzjEfTgN/story.html |  |
+| b169-1 | photo | Bidsquare | https://www.bidsquare.com/online-auctions/artemis-gallery/framed-william-draper-john-f-kennedy-portrait-1962-1768496 |  |
+| b170-0 | photo | Norman Mailer | https://worksdays.normanmailer.us/days/1973 |  |
+| b170-1 | photo | eBay | https://www.ebay.com/itm/405080745014 |  |
+| b171-0 | print | The Marilyn Monroe Collection | https://themarilynmonroecollection.com/marilyn-monroe-murder-theory-mayhem/ |  |
+| b172-0 | photo | The New York Times | https://www.nytimes.com/2012/04/09/business/media/mike-wallace-cbs-pioneer-of-60-minutes-dead-at-93.html |  |
+| b173-0 | photo | Antique Arena | https://antiquearena.com/lot/50999?auction_item_id=126 |  |
+| b174-0 | print | American Ghost Walks | https://americanghostwalks.com/blog/marilyn-monroe-her-mysterious-death-ghostly-hauntings-and-a-ufo-conspiracy |  |
+| b175-0 | photo | LA Conservancy | https://www.laconservancy.org/learn/historic-places/hall-of-justice/ |  |
+| b175-1 | photo | Wikipedia | https://en.wikipedia.org/wiki/John_Van_de_Kamp |  |
+| b176-0 | print | San Francisco Chronicle | https://www.sfchronicle.com/chronicle_vault/article/Chronicle-Covers-John-F-Kennedy-Marilyn-Monroe-9139329.php |  |
+| b177-0 | print | TheOriginalVanGoghsEarAnthology | https://theoriginalvangoghsearanthology.com/2012/12/04/marilyn-monroe-to-salisbury/ |  |
+| b178-0 | photo | Studio CT | https://studioctdesign.com/products/lawrence-schiller-innocent-marilyn-monroe-1962-limited-edition?srsltid=AY6E961DudXKLEV36IeQ5OuR1d800txtFit1_U27KRkuJdMAH4vJ_RbX |  |
+| b179-0 | photo | gadcollection | https://www.gadcollection.com/en/p/photographers/douglas-kirkland-en/douglas-kirkland-marilyn-monroe-en/marilyn-monroe-1961-3/ |  |
+| b180-0 | photo | the Cook's Bookcase | https://www.cooksbookcase.com/products/goddess-the-secret-lives-of-marilyn-monroe-by-anthony-summers-1985 |  |
+| b180-1 | photo | Goodreads | https://www.goodreads.com/book/show/421869.Goddess |  |
+| b181-0 | photo | PBS | https://www.pbs.org/wgbh/americanexperience/features/kennedys-teacher-resource/ |  |
+| b181-1 | photo | Pinterest | https://www.pinterest.com/pin/marilyn-and-peter-lawford-on-stage-at-president-john-f-kennedys-birthday-gala-at-madison-square-garden-new-york--635077984931007981/ |  |
+| b182-0 | print | LAmag | https://lamag.com/crimeinla/inside-marilyn-monroes-fbi-file-soviet-contacts-jfk-and-the-area-51-mystery/ |  |
+| b183-0 | photo | Amazon.com | https://www.amazon.com/Marilyn-Monroe-Files-Moments-History/dp/1843810115 |  |
+| b184-0 | photo | Netflix | https://www.netflix.com/title/81216491 |  |
+| b185-0 | clip | The Short Ends / Dailymotion | https://www.dailymotion.com/video/xbz9s0e | 81.7 |
+| b186-0 | photo | eBay | https://www.ebay.com/itm/163628326595 |  |
+| b187-0 | clip | 911Artists / Dailymotion | https://www.dailymotion.com/video/x9f3ssu | 617.6 |
+| b189-0 | clip | Marilyn Monroe World / Dailymotion | https://www.dailymotion.com/video/x6fuhil | 43.7 |
+| b190-0 | photo | San Francisco Art Exchange | https://sfae.com/Artists/Lawrence-Schiller/Joe-Dimaggio-and-Joe-Jr-at-Marilyn-Monroe-s-Funera?srsltid=AY6E963t60qn07Pex5FYnQQ8PlIBg4QroiFo_d5ODrwG34wTygyCwksv |  |
+| b192-0 | clip | Marilyn Monroe World / Dailymotion | https://www.dailymotion.com/video/x6rfivg | 24 |
+| b192-1 | photo | Dignity Memorial | https://www.dignitymemorial.com/funeral-homes/california/los-angeles/pierce-brothers-westwood-village-memorial-park-and-mortuary/4798 |  |
+| b193-0 | photo | ArtPhotoLimited | https://www.artphotolimited.com/us-en/fine-art-photography/sport/team-sports/baseball/photo/life-archives/joe-dimaggio |  |
+| b194-0 | photo | Atlas Obscura | https://www.atlasobscura.com/places/marilyn-monroes-crypt |  |
+| b195-0 | photo | Reddit | https://www.reddit.com/r/CemeteryPorn/comments/1rzejju/oc_marilyn_monroe_crypt_at_westwood_cemetery/ |  |
+| b196-0 | photo | eBay | https://www.ebay.com/itm/374533488852 |  |
+| b197-0 | clip | Marilyn Monroe World / Dailymotion | https://www.dailymotion.com/video/x6m58it | 44 |
+| b198-0 | clip | ITdeployments / Dailymotion | https://www.dailymotion.com/video/x4g7byd | 78.3 |
+| b199-0 | photo | Reddit | https://www.reddit.com/r/LosAngeles/comments/1tu6gpr/on_marilyn_monroes_100th_birthday_fans_and/ |  |
+| b200-0 | photo | Flickr | https://www.flickr.com/photos/poetc7/11309011543 |  |
+| b201-0 | photo | San Francisco Art Exchange | https://sfae.com/Artists/Bruno-Bernard/Norma-Jean-Sailor-Girl-1946?srsltid=AY6E961-fmuP3IsfeWresVrq73Wb6woISk5dgV8AicTrekeedxUGSkEa |  |
+| b201-1 | photo | Wikipedia | https://en.wikipedia.org/wiki/Marilyn_Monroe |  |
+| b202-0 | photo | Leica Classic Store - Leica Camera | https://classic.leica-camera.com/en/GEORGE-BARRIS-1928-2016-Marilyn-Monroe-at-Santa-Monica-Beach-1962/AI41314 |  |

@@ -1504,7 +1504,7 @@
         4.32,
         4.72,
         5.04,
-        5.36,
+        5.28,
         5.84
       ]
     },
@@ -2047,7 +2047,7 @@
       "vo_dur": 2.42,
       "words": [
         0.08,
-        0.8,
+        0.72,
         1.28,
         1.36,
         1.52,
@@ -2152,7 +2152,7 @@
         2.32,
         2.4,
         2.56,
-        2.88,
+        2.8,
         2.96,
         3.28,
         3.44
@@ -3405,10 +3405,10 @@
         1.04,
         1.12,
         1.36,
-        1.6,
+        1.52,
         1.84,
-        2.08,
-        2.24
+        2,
+        2.16
       ]
     },
     {
@@ -4617,7 +4617,7 @@
         }
       ],
       "vo": "vo/b123.flac",
-      "vo_dur": 11.61,
+      "vo_dur": 12.515,
       "words": [
         0.08,
         0.38,
@@ -4671,7 +4671,7 @@
       "text": "I can now retire from politics after having had Happy Birthday sung to me in such a sweet, wholesome way.",
       "quote": "I can now retire from politics after having had Happy Birthday sung to me in such a sweet, wholesome way.",
       "by": "John F. Kennedy, 1962",
-      "vo": "vo/b125.flac",
+      "vo": "vo/b124.flac",
       "vo_dur": 6.16,
       "words": [
         0.08,
@@ -4713,7 +4713,7 @@
           "dur": 5
         }
       ],
-      "vo": "vo/b126.flac",
+      "vo": "vo/b125.flac",
       "vo_dur": 1.76,
       "words": [
         0.08,
@@ -4738,7 +4738,7 @@
           "unchecked": true
         }
       ],
-      "vo": "vo/b127.flac",
+      "vo": "vo/b126.flac",
       "vo_dur": 1.92,
       "words": [
         0.08,
@@ -4767,7 +4767,7 @@
           "face": 0.53
         }
       ],
-      "vo": "vo/b128.flac",
+      "vo": "vo/b127.flac",
       "vo_dur": 3.325,
       "words": [
         0.08,
@@ -4818,7 +4818,7 @@
           "face": 0.53
         }
       ],
-      "vo": "vo/b129.flac",
+      "vo": "vo/b128.flac",
       "vo_dur": 7.44,
       "words": [
         0.08,
@@ -4870,7 +4870,7 @@
           ]
         }
       ],
-      "vo": "vo/b130.flac",
+      "vo": "vo/b129.flac",
       "vo_dur": 2.16,
       "words": [
         0.08,
@@ -4900,7 +4900,7 @@
           "face": 0.55
         }
       ],
-      "vo": "vo/b131.flac",
+      "vo": "vo/b130.flac",
       "vo_dur": 5.285,
       "words": [
         0.08,
@@ -4945,7 +4945,7 @@
           "face": 0.5
         }
       ],
-      "vo": "vo/b132.flac",
+      "vo": "vo/b131.flac",
       "vo_dur": 3.04,
       "words": [
         0.08,
@@ -4976,7 +4976,7 @@
           "unchecked": true
         }
       ],
-      "vo": "vo/b133.flac",
+      "vo": "vo/b132.flac",
       "vo_dur": 3.6,
       "words": [
         0.08,
@@ -5038,7 +5038,7 @@
           ]
         }
       ],
-      "vo": "vo/b134.flac",
+      "vo": "vo/b133.flac",
       "vo_dur": 5.52,
       "words": [
         0.08,
@@ -5088,7 +5088,7 @@
         "name": "Dean Martin",
         "role": "Co-star"
       },
-      "vo": "vo/b135.flac",
+      "vo": "vo/b134.flac",
       "vo_dur": 3.36,
       "words": [
         0.08,
@@ -5136,7 +5136,7 @@
         "name": "Bert Stern",
         "role": "Photographer, Vogue"
       },
-      "vo": "vo/b136.flac",
+      "vo": "vo/b135.flac",
       "vo_dur": 5.84,
       "words": [
         0.08,
@@ -5177,7 +5177,7 @@
           "face": 0.67
         }
       ],
-      "vo": "vo/b137.flac",
+      "vo": "vo/b136.flac",
       "vo_dur": 2.12,
       "words": [
         0.08,
@@ -5221,7 +5221,7 @@
           "face": 0.61
         }
       ],
-      "vo": "vo/b138.flac",
+      "vo": "vo/b137.flac",
       "vo_dur": 2.34,
       "words": [
         0.08,
@@ -5250,7 +5250,7 @@
           "face": 0.59
         }
       ],
-      "vo": "vo/b139.flac",
+      "vo": "vo/b138.flac",
       "vo_dur": 4.42,
       "words": [
         0.08,
@@ -5289,7 +5289,7 @@
           "face": 0.7
         }
       ],
-      "vo": "vo/b140.flac",
+      "vo": "vo/b139.flac",
       "vo_dur": 4.06,
       "words": [
         0.08,
@@ -5320,7 +5320,7 @@
           "face": 0.46
         }
       ],
-      "vo": "vo/b141.flac",
+      "vo": "vo/b140.flac",
       "vo_dur": 2.19,
       "words": [
         0.08,
@@ -5361,7 +5361,7 @@
           "face": 0.56
         }
       ],
-      "vo": "vo/b143.flac",
+      "vo": "vo/b142.flac",
       "vo_dur": 4.06,
       "words": [
         0.08,
@@ -5414,7 +5414,7 @@
           "face": 0.56
         }
       ],
-      "vo": "vo/b144.flac",
+      "vo": "vo/b143.flac",
       "vo_dur": 5.12,
       "words": [
         0.08,
@@ -5442,7 +5442,7 @@
       "text": "That's the trouble, a sex symbol becomes a thing. I just hate to be a thing.",
       "quote": "That's the trouble, a sex symbol becomes a thing. I just hate to be a thing.",
       "by": "Marilyn Monroe, Life, 1962",
-      "vo": "vo/b145.flac",
+      "vo": "vo/b144.flac",
       "vo_dur": 3.945,
       "words": [
         0.08,
@@ -5468,7 +5468,7 @@
       "text": "Fame will go by and, so long, I've had you.",
       "quote": "Fame will go by and, so long, I've had you.",
       "by": "Marilyn Monroe, Life, 1962",
-      "vo": "vo/b146.flac",
+      "vo": "vo/b145.flac",
       "vo_dur": 2.48,
       "words": [
         0.08,
@@ -5502,7 +5502,7 @@
           "face": 0.53
         }
       ],
-      "vo": "vo/b147.flac",
+      "vo": "vo/b146.flac",
       "vo_dur": 4.94,
       "words": [
         0.08,
@@ -5535,7 +5535,7 @@
           "unchecked": true
         }
       ],
-      "vo": "vo/b148.flac",
+      "vo": "vo/b147.flac",
       "vo_dur": 1.87,
       "words": [
         0.08,
@@ -5571,7 +5571,7 @@
         }
       ],
       "year": 1962,
-      "vo": "vo/b150.flac",
+      "vo": "vo/b149.flac",
       "vo_dur": 2.015,
       "words": [
         0.08,
@@ -5599,7 +5599,7 @@
         "name": "Eunice Murray",
         "role": "Housekeeper"
       },
-      "vo": "vo/b151.flac",
+      "vo": "vo/b150.flac",
       "vo_dur": 3.28,
       "words": [
         0.08,
@@ -5629,7 +5629,7 @@
         "name": "Dr. Ralph Greenson",
         "role": "Her psychiatrist"
       },
-      "vo": "vo/b152.flac",
+      "vo": "vo/b151.flac",
       "vo_dur": 4.24,
       "words": [
         0.08,
@@ -5661,7 +5661,7 @@
           "h": 940
         }
       ],
-      "vo": "vo/b153.flac",
+      "vo": "vo/b152.flac",
       "vo_dur": 3.12,
       "words": [
         0.08,
@@ -5689,7 +5689,7 @@
           "h": 641
         }
       ],
-      "vo": "vo/b154.flac",
+      "vo": "vo/b153.flac",
       "vo_dur": 5.085,
       "words": [
         0.08,
@@ -5729,7 +5729,7 @@
           "unchecked": true
         }
       ],
-      "vo": "vo/b155.flac",
+      "vo": "vo/b154.flac",
       "vo_dur": 2.32,
       "words": [
         0.08,
@@ -5754,7 +5754,7 @@
           "unchecked": true
         }
       ],
-      "vo": "vo/b156.flac",
+      "vo": "vo/b155.flac",
       "vo_dur": 3.62,
       "words": [
         0.08,
@@ -5787,7 +5787,7 @@
           "unchecked": true
         }
       ],
-      "vo": "vo/b157.flac",
+      "vo": "vo/b156.flac",
       "vo_dur": 3.42,
       "words": [
         0.08,
@@ -5825,7 +5825,7 @@
           "face": 0.63
         }
       ],
-      "vo": "vo/b158.flac",
+      "vo": "vo/b157.flac",
       "vo_dur": 1.44,
       "words": [
         0.08,
@@ -5848,7 +5848,7 @@
           "h": 768
         }
       ],
-      "vo": "vo/b159.flac",
+      "vo": "vo/b158.flac",
       "vo_dur": 3.375,
       "words": [
         0.08,
@@ -5901,7 +5901,7 @@
         "name": "Dr. Thomas Noguchi",
         "role": "Deputy medical examiner"
       },
-      "vo": "vo/b160.flac",
+      "vo": "vo/b159.flac",
       "vo_dur": 5.84,
       "words": [
         0.08,
@@ -5945,7 +5945,7 @@
           ]
         }
       ],
-      "vo": "vo/b161.flac",
+      "vo": "vo/b160.flac",
       "vo_dur": 3.44,
       "words": [
         0.08,
@@ -5992,7 +5992,7 @@
         "name": "Dr. Theodore Curphey",
         "role": "Los Angeles County coroner"
       },
-      "vo": "vo/b162.flac",
+      "vo": "vo/b161.flac",
       "vo_dur": 5.815,
       "words": [
         0.08,
@@ -6039,7 +6039,7 @@
           ]
         }
       ],
-      "vo": "vo/b163.flac",
+      "vo": "vo/b162.flac",
       "vo_dur": 3.52,
       "words": [
         0.08,
@@ -6083,7 +6083,7 @@
           ]
         }
       ],
-      "vo": "vo/b164.flac",
+      "vo": "vo/b163.flac",
       "vo_dur": 3.04,
       "words": [
         0.08,
@@ -6121,7 +6121,7 @@
           "unchecked": true
         }
       ],
-      "vo": "vo/b165.flac",
+      "vo": "vo/b164.flac",
       "vo_dur": 1.79,
       "words": [
         0.08,
@@ -6155,7 +6155,7 @@
           "unchecked": true
         }
       ],
-      "vo": "vo/b167.flac",
+      "vo": "vo/b166.flac",
       "vo_dur": 2.24,
       "words": [
         0.08,
@@ -6190,7 +6190,7 @@
           ]
         }
       ],
-      "vo": "vo/b168.flac",
+      "vo": "vo/b167.flac",
       "vo_dur": 2.845,
       "words": [
         0.08,
@@ -6199,7 +6199,7 @@
         0.8,
         1.2,
         1.36,
-        1.68,
+        1.6,
         1.84
       ]
     },
@@ -6229,7 +6229,7 @@
           "h": 1123
         }
       ],
-      "vo": "vo/b169.flac",
+      "vo": "vo/b168.flac",
       "vo_dur": 4.88,
       "words": [
         0.08,
@@ -6244,7 +6244,7 @@
         2,
         2.16,
         2.64,
-        2.88,
+        2.8,
         3.04,
         3.44,
         3.6,
@@ -6279,7 +6279,7 @@
           "h": 1000
         }
       ],
-      "vo": "vo/b170.flac",
+      "vo": "vo/b169.flac",
       "vo_dur": 5.8,
       "words": [
         0.08,
@@ -6333,7 +6333,7 @@
         "role": "Novelist"
       },
       "year": 1973,
-      "vo": "vo/b171.flac",
+      "vo": "vo/b170.flac",
       "vo_dur": 4.045,
       "words": [
         0.08,
@@ -6373,7 +6373,7 @@
           ]
         }
       ],
-      "vo": "vo/b172.flac",
+      "vo": "vo/b171.flac",
       "vo_dur": 3.34,
       "words": [
         0.08,
@@ -6406,7 +6406,7 @@
         "name": "Mike Wallace",
         "role": "60 Minutes"
       },
-      "vo": "vo/b173.flac",
+      "vo": "vo/b172.flac",
       "vo_dur": 3.84,
       "words": [
         0.08,
@@ -6438,7 +6438,7 @@
           "h": 1500
         }
       ],
-      "vo": "vo/b174.flac",
+      "vo": "vo/b173.flac",
       "vo_dur": 4.24,
       "words": [
         0.08,
@@ -6483,7 +6483,7 @@
           ]
         }
       ],
-      "vo": "vo/b175.flac",
+      "vo": "vo/b174.flac",
       "vo_dur": 2.275,
       "words": [
         0.08,
@@ -6522,7 +6522,7 @@
         }
       ],
       "year": 1982,
-      "vo": "vo/b176.flac",
+      "vo": "vo/b175.flac",
       "vo_dur": 5.76,
       "words": [
         0.08,
@@ -6566,7 +6566,7 @@
           ]
         }
       ],
-      "vo": "vo/b177.flac",
+      "vo": "vo/b176.flac",
       "vo_dur": 2.72,
       "words": [
         0.08,
@@ -6600,7 +6600,7 @@
           ]
         }
       ],
-      "vo": "vo/b178.flac",
+      "vo": "vo/b177.flac",
       "vo_dur": 5.68,
       "words": [
         0.08,
@@ -6649,7 +6649,7 @@
           "face": 0.56
         }
       ],
-      "vo": "vo/b179.flac",
+      "vo": "vo/b178.flac",
       "vo_dur": 1.68,
       "words": [
         0.08,
@@ -6689,7 +6689,7 @@
           "face": 0.53
         }
       ],
-      "vo": "vo/b180.flac",
+      "vo": "vo/b179.flac",
       "vo_dur": 4.72,
       "words": [
         0.08,
@@ -6738,7 +6738,7 @@
         "role": "Author, Goddess"
       },
       "year": 1985,
-      "vo": "vo/b181.flac",
+      "vo": "vo/b180.flac",
       "vo_dur": 5.735,
       "words": [
         0.08,
@@ -6789,7 +6789,7 @@
           "face": 0.45
         }
       ],
-      "vo": "vo/b182.flac",
+      "vo": "vo/b181.flac",
       "vo_dur": 6.72,
       "words": [
         0.08,
@@ -6842,7 +6842,7 @@
         }
       ],
       "year": 2012,
-      "vo": "vo/b183.flac",
+      "vo": "vo/b182.flac",
       "vo_dur": 5.375,
       "words": [
         0.08,
@@ -6879,7 +6879,7 @@
           "unchecked": true
         }
       ],
-      "vo": "vo/b184.flac",
+      "vo": "vo/b183.flac",
       "vo_dur": 2.88,
       "words": [
         0.08,
@@ -6912,7 +6912,7 @@
         }
       ],
       "year": 2022,
-      "vo": "vo/b185.flac",
+      "vo": "vo/b184.flac",
       "vo_dur": 8,
       "words": [
         0.08,
@@ -6954,7 +6954,7 @@
           "unchecked": true
         }
       ],
-      "vo": "vo/b186.flac",
+      "vo": "vo/b185.flac",
       "vo_dur": 2.585,
       "words": [
         0.08,
@@ -6980,7 +6980,7 @@
           "h": 532
         }
       ],
-      "vo": "vo/b187.flac",
+      "vo": "vo/b186.flac",
       "vo_dur": 2.72,
       "words": [
         0.08,
@@ -7008,7 +7008,7 @@
           "unchecked": true
         }
       ],
-      "vo": "vo/b188.flac",
+      "vo": "vo/b187.flac",
       "vo_dur": 3.23,
       "words": [
         0.08,
@@ -7044,7 +7044,7 @@
         }
       ],
       "year": 1962,
-      "vo": "vo/b190.flac",
+      "vo": "vo/b189.flac",
       "vo_dur": 3.84,
       "words": [
         0.08,
@@ -7075,7 +7075,7 @@
           "unchecked": true
         }
       ],
-      "vo": "vo/b191.flac",
+      "vo": "vo/b190.flac",
       "vo_dur": 2.235,
       "words": [
         0.08,
@@ -7091,7 +7091,7 @@
       "text": "Tell them, if it wasn't for them, she'd still be here.",
       "quote": "Tell them, if it wasn't for them, she'd still be here.",
       "by": "Joe DiMaggio, 1962",
-      "vo": "vo/b192.flac",
+      "vo": "vo/b191.flac",
       "vo_dur": 3.68,
       "words": [
         0.08,
@@ -7137,7 +7137,7 @@
           "unchecked": true
         }
       ],
-      "vo": "vo/b193.flac",
+      "vo": "vo/b192.flac",
       "vo_dur": 7.92,
       "words": [
         0.08,
@@ -7178,7 +7178,7 @@
           "h": 1000
         }
       ],
-      "vo": "vo/b194.flac",
+      "vo": "vo/b193.flac",
       "vo_dur": 3.595,
       "words": [
         0.08,
@@ -7208,7 +7208,7 @@
           "unchecked": true
         }
       ],
-      "vo": "vo/b195.flac",
+      "vo": "vo/b194.flac",
       "vo_dur": 4,
       "words": [
         0.08,
@@ -7239,7 +7239,7 @@
           "h": 2100
         }
       ],
-      "vo": "vo/b196.flac",
+      "vo": "vo/b195.flac",
       "vo_dur": 2.8,
       "words": [
         0.08,
@@ -7271,7 +7271,7 @@
           "h": 1024
         }
       ],
-      "vo": "vo/b197.flac",
+      "vo": "vo/b196.flac",
       "vo_dur": 1.92,
       "words": [
         0.08,
@@ -7298,7 +7298,7 @@
           "unchecked": true
         }
       ],
-      "vo": "vo/b198.flac",
+      "vo": "vo/b197.flac",
       "vo_dur": 3.04,
       "words": [
         0.08,
@@ -7329,7 +7329,7 @@
           "dur": 5
         }
       ],
-      "vo": "vo/b199.flac",
+      "vo": "vo/b198.flac",
       "vo_dur": 3.515,
       "words": [
         0.08,
@@ -7359,7 +7359,7 @@
           "unchecked": true
         }
       ],
-      "vo": "vo/b200.flac",
+      "vo": "vo/b199.flac",
       "vo_dur": 1.68,
       "words": [
         0.08,
@@ -7383,7 +7383,7 @@
           "unchecked": true
         }
       ],
-      "vo": "vo/b201.flac",
+      "vo": "vo/b200.flac",
       "vo_dur": 2.36,
       "words": [
         0.08,
@@ -7429,7 +7429,7 @@
           "face": 0.76
         }
       ],
-      "vo": "vo/b202.flac",
+      "vo": "vo/b201.flac",
       "vo_dur": 3.88,
       "words": [
         0.08,
@@ -7466,7 +7466,7 @@
           "face": 0.53
         }
       ],
-      "vo": "vo/b203.flac",
+      "vo": "vo/b202.flac",
       "vo_dur": 3.55,
       "words": [
         0.08,
