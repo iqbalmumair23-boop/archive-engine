@@ -105,7 +105,14 @@
         {
           "kind": "clip",
           "q": "house at night 1960s exterior",
-          "star": false
+          "star": false,
+          "src": "assets/b01-0.mp4",
+          "credit": "OK.ru",
+          "source": "https://ok.ru/video/1083955284482",
+          "src_t": 1138.5,
+          "w": 2560,
+          "h": 1080,
+          "dur": 5
         }
       ],
       "vo": "vo/b01.flac",
@@ -491,7 +498,7 @@
       "words": [
         0.08,
         0.4,
-        0.8,
+        0.88,
         1.28,
         1.52,
         1.76,
@@ -1497,7 +1504,7 @@
         4.32,
         4.72,
         5.04,
-        5.28,
+        5.36,
         5.84
       ]
     },
@@ -1698,7 +1705,7 @@
         0.32,
         0.48,
         0.64,
-        0.88,
+        0.96,
         1.2,
         1.36,
         1.52,
@@ -2040,7 +2047,7 @@
       "vo_dur": 2.42,
       "words": [
         0.08,
-        0.72,
+        0.8,
         1.28,
         1.36,
         1.52,
@@ -2145,7 +2152,7 @@
         2.32,
         2.4,
         2.56,
-        2.8,
+        2.88,
         2.96,
         3.28,
         3.44
@@ -2573,7 +2580,7 @@
         0.08,
         0.4,
         0.56,
-        0.72,
+        0.8,
         0.96,
         1.36,
         1.44,
@@ -3401,7 +3408,7 @@
         1.6,
         1.84,
         2.08,
-        2.16
+        2.24
       ]
     },
     {
@@ -4662,7 +4669,8 @@
           "kind": "soundbite",
           "find": "Mr. President",
           "q": "Marilyn Monroe Happy Birthday Mr President 1962",
-          "url": "https://www.dailymotion.com/video/x14apjd"
+          "url": "https://www.dailymotion.com/video/x14apjd",
+          "tries": 1
         }
       ]
     },
@@ -5812,7 +5820,17 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Marilyn Monroe 1962 smiling"
+          "q": "Marilyn Monroe 1962 smiling",
+          "src": "assets/b158-0.jpg",
+          "credit": "Artsy",
+          "source": "https://www.artsy.net/artwork/allan-grant-marilyn-monroe-9",
+          "w": 536,
+          "h": 800,
+          "focus": {
+            "x": 0.493,
+            "y": 0.441
+          },
+          "face": 0.63
         }
       ],
       "vo": "vo/b158.flac",
@@ -6189,7 +6207,7 @@
         0.8,
         1.2,
         1.36,
-        1.6,
+        1.68,
         1.84
       ]
     },
@@ -6286,7 +6304,7 @@
         3.28,
         3.52,
         3.6,
-        3.84
+        3.92
       ]
     },
     {

@@ -6,6 +6,7 @@
 | b00-1 | photo | Los Angeles Business Journal | https://labusinessjournal.com/real-estate/marilyn-monroes-former-brentwood-home-sells-725-mi/ |  |
 | b00-2 | photo | eBay | https://www.ebay.com/itm/134452200445 |  |
 | b00-3 | photo | San Francisco Art Exchange | https://sfae.com/Artists/Bert-Stern/Marilyn-Monroe-Close-Up-With-Pearls-From-The-Last?srsltid=AY6E9638jJmJnK_DQ07snYaof6y0yln6UjHCgb-B6elwLFB2jorqi_Y_ |  |
+| b01-0 | clip | OK.ru | https://ok.ru/video/1083955284482 | 1138.5 |
 | b02-0 | clip | G Pollen / Dailymotion | https://www.dailymotion.com/video/xf1lnx | 332.9 |
 | b02-1 | clip | Marilyn Monroe World / Dailymotion | https://www.dailymotion.com/video/x6rfi9h | 74.6 |
 | b03-0 | clip | Marilyn Monroe World / Dailymotion | https://www.dailymotion.com/video/x7gbowj | 1905 |
@@ -152,11 +153,11 @@
 | b117-0 | photo | The New York Times | https://www.nytimes.com/2016/10/05/arts/design/george-barris-photographer-who-captured-the-last-images-of-marilyn-monroe-dies-at-94.html |  |
 | b118-0 | photo | Etsy | https://www.etsy.com/listing/824080422/tiles-only-marilyn-monroe-cursum |  |
 | b119-0 | clip | OK.ru | https://ok.ru/video/2043020580 | 1053.9 |
-| b120-1 | photo | Wikipedia | https://en.wikipedia.org/wiki/George_Cukor |  |
+| b120-0 | photo | Wikipedia | https://en.wikipedia.org/wiki/George_Cukor |  |
 | b121-0 | clip | Big Bang News / Dailymotion | https://www.dailymotion.com/video/x7sun6o | 59.1 |
 | b122-0 | clip | TheRuthEllisFilesVeryBritishCrimeStoryTVS / Dailymotion | https://www.dailymotion.com/video/x81xxub | 54.1 |
 | b123-0 | clip | MotaProduction / Dailymotion | https://www.dailymotion.com/video/xwmaz | 38.5 |
-| b123-2 | photo | Guinness World Records | https://www.guinnessworldrecords.com/news/2024/5/happy-birthday-mr-president-a-closer-look-at-marilyn-monroes-record-breaking-dress-769798 |  |
+| b123-1 | photo | Guinness World Records | https://www.guinnessworldrecords.com/news/2024/5/happy-birthday-mr-president-a-closer-look-at-marilyn-monroes-record-breaking-dress-769798 |  |
 | b126-0 | clip | Big Bang News / Dailymotion | https://www.dailymotion.com/video/x7sun4h | 135.3 |
 | b127-0 | photo | Wikipedia | https://en.wikipedia.org/wiki/Spyros_Skouras |  |
 | b128-0 | photo | The Independent | https://www.independent.co.uk/arts-entertainment/films/features/somethings-got-to-give-marilyn-monroe-some-like-it-hot-final-film-footage-dead-movie-a8844316.html |  |
@@ -176,7 +177,7 @@
 | b139-0 | photo | Artsy | https://www.artsy.net/artwork/bert-stern-marilyn-monroe-in-black-dress-from-the-last-sitting-1 |  |
 | b140-0 | photo | Artsy | https://www.artsy.net/artwork/bert-stern-marilyn-monroe-with-a-striped-scarf-from-the-last-sitting-for-vogue |  |
 | b141-0 | clip | vhskingdom0@gmail.com / ArchiveOrg | https://archive.org/details/marilyn-monroe-beyond-the-legend-tion | 2140.8 |
-| b143-1 | photo | Pinterest | https://au.pinterest.com/pin/marilyn-at-home-during-her-life-interview-with-richard-meryman-4-july-1962-photo-by-allan-grant--176766354098572545/ |  |
+| b143-0 | photo | Pinterest | https://au.pinterest.com/pin/marilyn-at-home-during-her-life-interview-with-richard-meryman-4-july-1962-photo-by-allan-grant--176766354098572545/ |  |
 | b144-0 | photo | Artsy | https://www.artsy.net/artwork/allan-grant-marilyn-monroe-the-lost-last-photos-number-v-by-allan-grant |  |
 | b144-1 | photo | The Times | https://www.thetimes.com/life-style/celebrity/article/marilyn-monroe-final-interview-photoshoot-dhvcvq3wz |  |
 | b147-0 | photo | Amazon.com | https://www.amazon.com/Life-Magazine-August-17-1962/dp/B000S6KUHO |  |
@@ -189,6 +190,7 @@
 | b155-0 | photo | eBay | https://www.ebay.com/itm/285344556092 |  |
 | b156-0 | photo | YouTube | https://www.youtube.com/shorts/SMYsqBmLoMk |  |
 | b157-0 | photo | eBay | https://www.ebay.com/itm/134249902692 |  |
+| b158-0 | photo | Artsy | https://www.artsy.net/artwork/allan-grant-marilyn-monroe-9 |  |
 | b159-0 | photo | The Marilyn Monroe Collection | https://themarilynmonroecollection.com/marilyn-monroe-1982-death-investigation-report/ |  |
 | b160-0 | photo | Alta Journal | https://www.altaonline.com/culture/movies-tv-shows/a71808841/coroner-to-the-stars-noguchi/ |  |
 | b160-1 | print | Inexpensive Progress | https://inexpensiveprogress.com/1571/the-day-marilyn-died/ |  |
