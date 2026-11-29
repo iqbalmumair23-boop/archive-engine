@@ -44,7 +44,8 @@
         {
           "kind": "clip",
           "q": "Marilyn Monroe 1962 newsreel",
-          "at": 11
+          "at": 11,
+          "tries": 1
         },
         {
           "kind": "photo",
@@ -96,7 +97,8 @@
         {
           "kind": "photo",
           "q": "dark hallway closed door night",
-          "star": false
+          "star": false,
+          "tries": 1
         }
       ],
       "vo": "vo/b01.flac",
@@ -432,7 +434,8 @@
         {
           "kind": "photo",
           "q": "Norma Jeane baby 1926",
-          "at": 10
+          "at": 10,
+          "tries": 1
         }
       ],
       "year": 1926,
@@ -496,7 +499,17 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Norma Jeane Baker childhood"
+          "q": "Norma Jeane Baker childhood",
+          "src": "assets/b12-0.jpg",
+          "credit": "Reddit",
+          "source": "https://www.reddit.com/r/OldSchoolCool/comments/keyazh/norma_jeane_in_1945_before_she_became_the_famous/",
+          "w": 612,
+          "h": 815,
+          "focus": {
+            "x": 0.544,
+            "y": 0.303
+          },
+          "face": 0.58
         }
       ],
       "vo": "vo/b12.flac",
@@ -565,7 +578,17 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Norma Jeane Mortenson child"
+          "q": "Norma Jeane Mortenson child",
+          "src": "assets/b14-0.jpg",
+          "credit": "Biography",
+          "source": "https://www.biography.com/actors/marilyn-monroe-family-genealogy",
+          "w": 1936,
+          "h": 2800,
+          "focus": {
+            "x": 0.435,
+            "y": 0.501
+          },
+          "face": 0.36
         }
       ],
       "vo": "vo/b14.flac",
@@ -824,7 +847,14 @@
         {
           "kind": "clip",
           "q": "women war workers factory 1944",
-          "star": false
+          "star": false,
+          "src": "assets/b22-0.mp4",
+          "credit": "akb@indymedia.org / ArchiveOrg",
+          "source": "https://archive.org/details/nazi_concentration_camps",
+          "src_t": 1442.2,
+          "w": 1440,
+          "h": 1080,
+          "dur": 5
         }
       ],
       "year": 1944,
@@ -873,7 +903,14 @@
         {
           "kind": "clip",
           "q": "aircraft factory women workers 1944 California",
-          "star": false
+          "star": false,
+          "src": "assets/b24-0.mp4",
+          "credit": "jilly@poetryhut.com / ArchiveOrg",
+          "source": "https://archive.org/details/NewsOfTheDay1943",
+          "src_t": 339.1,
+          "w": 1920,
+          "h": 1080,
+          "dur": 5
         },
         {
           "kind": "photo",
@@ -1405,7 +1442,8 @@
         {
           "kind": "print",
           "q": "Marilyn Monroe calendar 1952 newspaper",
-          "find": "calendar"
+          "find": "calendar",
+          "tries": 1
         },
         {
           "kind": "print",
@@ -1882,7 +1920,8 @@
         {
           "kind": "poster",
           "film": "Gentlemen Prefer Blondes",
-          "year": 1953
+          "year": 1953,
+          "tries": 1
         },
         {
           "kind": "photo",
@@ -1925,7 +1964,15 @@
       "shots": [
         {
           "kind": "clip",
-          "q": "How to Marry a Millionaire 1953 trailer"
+          "q": "How to Marry a Millionaire 1953 trailer",
+          "src": "assets/b52-0.mp4",
+          "credit": "MatthewPaulArgall@proton.me / ArchiveOrg",
+          "source": "https://archive.org/details/trailer-for-how-to-marry-a-millionaire",
+          "src_t": 90.9,
+          "w": 1440,
+          "h": 1080,
+          "dur": 4.97,
+          "face": 0.57
         }
       ],
       "vo": "vo/b52.flac",
@@ -2105,12 +2152,23 @@
       "shots": [
         {
           "kind": "clip",
-          "q": "Marilyn Monroe Korea 1954"
+          "q": "Marilyn Monroe Korea 1954",
+          "tries": 1
         },
         {
           "kind": "photo",
           "q": "Marilyn Monroe Korea 1954 troops",
-          "at": 9
+          "at": 9,
+          "src": "assets/b57-1.jpg",
+          "credit": "Stars and Stripes",
+          "source": "https://www.stripes.com/history/archive_photo_of_the_day/2020-06-01/marilyn-monroe-in-korea,-1954-1470787.html",
+          "w": 910,
+          "h": 568,
+          "focus": {
+            "x": 0.372,
+            "y": 0.086
+          },
+          "face": 0.53
         }
       ],
       "vo": "vo/b57.flac",
@@ -2228,7 +2286,7 @@
       "words": [
         0.08,
         0.32,
-        0.64,
+        0.56,
         0.8,
         1.04,
         1.44
@@ -2259,7 +2317,17 @@
         {
           "kind": "photo",
           "q": "Marilyn Monroe Seven Year Itch 1954 New York filming",
-          "at": 12
+          "at": 12,
+          "src": "assets/b62-1.jpg",
+          "credit": "Vanity Fair",
+          "source": "https://www.vanityfair.com/hollywood/story/inside-the-photo-shoot-that-made-marilyn-monroe-an-american-icon?srsltid=AY6E9633CAtKK3WWGifDMy_sqIoNUfyTTQaC24b_hiBQB5_C66PaUJ5F",
+          "w": 2000,
+          "h": 1333,
+          "focus": {
+            "x": 0.272,
+            "y": 0.459
+          },
+          "face": 0.52
         }
       ],
       "year": 1954,
@@ -2594,7 +2662,15 @@
       "shots": [
         {
           "kind": "clip",
-          "q": "Marilyn Monroe 1955 newsreel"
+          "q": "Marilyn Monroe 1955 newsreel",
+          "src": "assets/b72-0.mp4",
+          "credit": "lolita756 / Dailymotion",
+          "source": "https://www.dailymotion.com/video/xwn7d",
+          "src_t": 133.3,
+          "w": 1440,
+          "h": 1080,
+          "dur": 5,
+          "face": 0.63
         }
       ],
       "vo": "vo/b72.flac",
@@ -2620,7 +2696,15 @@
       "shots": [
         {
           "kind": "clip",
-          "q": "Marilyn Monroe airport 1955"
+          "q": "Marilyn Monroe airport 1955",
+          "src": "assets/b73-0.mp4",
+          "credit": "Marilyn Monroe World / Dailymotion",
+          "source": "https://www.dailymotion.com/video/x6sbt1s",
+          "src_t": 68.8,
+          "w": 1920,
+          "h": 1080,
+          "dur": 5,
+          "face": 0.78
         }
       ],
       "year": 1955,
@@ -2648,7 +2732,17 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Marilyn Monroe press conference 1955"
+          "q": "Marilyn Monroe press conference 1955",
+          "src": "assets/b74-0.jpg",
+          "credit": "Pinterest",
+          "source": "https://www.pinterest.com/pin/278730664415435898/",
+          "w": 736,
+          "h": 759,
+          "focus": {
+            "x": 0.56,
+            "y": 0.277
+          },
+          "face": 0.6
         }
       ],
       "vo": "vo/b74.flac",
@@ -2685,7 +2779,8 @@
           "kind": "print",
           "q": "Marilyn Monroe Productions 1955",
           "find": "Monroe",
-          "at": 4
+          "at": 4,
+          "tries": 1
         }
       ],
       "lower": {
@@ -3049,7 +3144,20 @@
         {
           "kind": "print",
           "q": "Marilyn Monroe Fox contract 1956 newspaper",
-          "find": "Monroe"
+          "find": "Monroe",
+          "src": "assets/b85-0.jpg",
+          "credit": "Wikimedia Commons - Wikimedia.org",
+          "source": "https://commons.wikimedia.org/wiki/File:Confidential_Magazine_cover_November_1956_-_Marilyn_Monroe.jpg",
+          "w": 1092,
+          "h": 1455,
+          "highlight": [
+            {
+              "x": 0.804,
+              "y": 0.9127,
+              "w": 0.1712,
+              "h": 0.0533
+            }
+          ]
         }
       ],
       "vo": "vo/b85.flac",
@@ -3180,7 +3288,8 @@
         {
           "kind": "soundbite",
           "find": "I don't want to play the brothers. I want to play Grushenka. She's a girl.",
-          "q": "Marilyn Monroe Grushenka Brothers Karamazov press conference"
+          "q": "Marilyn Monroe Grushenka Brothers Karamazov press conference",
+          "tries": 1
         }
       ]
     },
@@ -3508,7 +3617,8 @@
         {
           "kind": "clip",
           "q": "Some Like It Hot 1959 trailer",
-          "at": 9
+          "at": 9,
+          "tries": 1
         }
       ],
       "vo": "vo/b98.flac",
@@ -3561,7 +3671,13 @@
         {
           "kind": "poster",
           "film": "Some Like It Hot",
-          "year": 1959
+          "year": 1959,
+          "src": "assets/b100-0.jpg",
+          "credit": "Original Film Art",
+          "source": "https://www.originalfilmart.com/products/some-like-it-hot-1959-wc?srsltid=AY6E9616oZsUud26pXRsVNqXoZvXMQKEf3Rd6cM67e9q0Kl08PYLCp71",
+          "w": 1781,
+          "h": 2800,
+          "unchecked": true
         }
       ],
       "vo": "vo/b100.flac",
@@ -3883,7 +3999,8 @@
         {
           "kind": "poster",
           "film": "The Misfits",
-          "year": 1961
+          "year": 1961,
+          "tries": 1
         }
       ],
       "vo": "vo/b109.flac",
@@ -4167,7 +4284,17 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Marilyn Monroe 1962 George Barris"
+          "q": "Marilyn Monroe 1962 George Barris",
+          "src": "assets/b117-0.jpg",
+          "credit": "The New York Times",
+          "source": "https://www.nytimes.com/2016/10/05/arts/design/george-barris-photographer-who-captured-the-last-images-of-marilyn-monroe-dies-at-94.html",
+          "w": 600,
+          "h": 738,
+          "focus": {
+            "x": 0.508,
+            "y": 0.324
+          },
+          "face": 0.57
         }
       ],
       "vo": "vo/b117.flac",
@@ -4396,7 +4523,8 @@
         {
           "kind": "clip",
           "q": "Marilyn Monroe Madison Square Garden 1962",
-          "at": 10
+          "at": 10,
+          "tries": 1
         },
         {
           "kind": "photo",
@@ -4462,7 +4590,8 @@
         {
           "kind": "soundbite",
           "find": "Happy birthday, Mr. President",
-          "q": "Marilyn Monroe sings Happy Birthday Mr President Kennedy 1962"
+          "q": "Marilyn Monroe sings Happy Birthday Mr President Kennedy 1962",
+          "tries": 1
         }
       ]
     },
@@ -4689,7 +4818,17 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Something's Got to Give 1962 Marilyn Monroe pool"
+          "q": "Something's Got to Give 1962 Marilyn Monroe pool",
+          "src": "assets/b131-0.jpg",
+          "credit": "Morrison Hotel Gallery",
+          "source": "https://morrisonhotelgallery.com/products/marilyn-monroe-filming-something-s-got-to-give-los-angeles-may-1962?srsltid=AY6E96205B6y6hKkuh_866KEuw1OC-NzSv3EUY8oPKwGdAmoY1q2ZeS6",
+          "w": 1024,
+          "h": 707,
+          "focus": {
+            "x": 0.742,
+            "y": 0.469
+          },
+          "face": 0.55
         }
       ],
       "vo": "vo/b131.flac",
@@ -4724,7 +4863,17 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Marilyn Monroe 36th birthday cake 1962 set"
+          "q": "Marilyn Monroe 36th birthday cake 1962 set",
+          "src": "assets/b132-0.jpg",
+          "credit": "Pinterest",
+          "source": "https://www.pinterest.com/pin/marilyn-monroes-36th-birthday-party-on-the-set-of-somethings-got-to-give-1962--46724914861288206/",
+          "w": 612,
+          "h": 720,
+          "focus": {
+            "x": 0.406,
+            "y": 0.246
+          },
+          "face": 0.5
         }
       ],
       "vo": "vo/b132.flac",
@@ -4804,7 +4953,20 @@
           "kind": "print",
           "q": "Marilyn Monroe fired Fox 1962 newspaper",
           "find": "Marilyn",
-          "at": 10
+          "at": 10,
+          "src": "assets/b134-1.jpg",
+          "credit": "eBay",
+          "source": "https://www.ebay.com/itm/276558499159",
+          "w": 950,
+          "h": 1200,
+          "highlight": [
+            {
+              "x": 0.0726,
+              "y": 0.1008,
+              "w": 0.4895,
+              "h": 0.1533
+            }
+          ]
         }
       ],
       "vo": "vo/b134.flac",
@@ -5035,7 +5197,17 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Marilyn Monroe Bert Stern Vogue 1962"
+          "q": "Marilyn Monroe Bert Stern Vogue 1962",
+          "src": "assets/b140-0.jpg",
+          "credit": "Artsy",
+          "source": "https://www.artsy.net/artwork/bert-stern-marilyn-monroe-with-a-striped-scarf-from-the-last-sitting-for-vogue",
+          "w": 756,
+          "h": 799,
+          "focus": {
+            "x": 0.5,
+            "y": 0.278
+          },
+          "face": 0.7
         }
       ],
       "vo": "vo/b140.flac",
@@ -5058,7 +5230,15 @@
       "shots": [
         {
           "kind": "clip",
-          "q": "Marilyn Monroe 1962 footage"
+          "q": "Marilyn Monroe 1962 footage",
+          "src": "assets/b141-0.mp4",
+          "credit": "vhskingdom0@gmail.com / ArchiveOrg",
+          "source": "https://archive.org/details/marilyn-monroe-beyond-the-legend-tion",
+          "src_t": 2140.8,
+          "w": 1440,
+          "h": 1080,
+          "dur": 5,
+          "face": 0.46
         }
       ],
       "vo": "vo/b141.flac",
@@ -5066,11 +5246,11 @@
       "words": [
         0.08,
         0.38,
-        1.02,
-        1.1,
-        1.18,
-        1.26,
-        1.5,
+        1.036,
+        1.132,
+        1.228,
+        1.324,
+        1.42,
         1.66,
         1.98,
         2.14
@@ -5141,7 +5321,17 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Marilyn Monroe 1962 Allan Grant"
+          "q": "Marilyn Monroe 1962 Allan Grant",
+          "src": "assets/b144-0.jpg",
+          "credit": "Artsy",
+          "source": "https://www.artsy.net/artwork/allan-grant-marilyn-monroe-the-lost-last-photos-number-v-by-allan-grant",
+          "w": 534,
+          "h": 800,
+          "focus": {
+            "x": 0.585,
+            "y": 0.434
+          },
+          "face": 0.64
         },
         {
           "kind": "photo",
@@ -5235,7 +5425,17 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "LIFE magazine August 1962 Marilyn Monroe cover interview"
+          "q": "LIFE magazine August 1962 Marilyn Monroe cover interview",
+          "src": "assets/b147-0.jpg",
+          "credit": "Amazon.com",
+          "source": "https://www.amazon.com/Life-Magazine-August-17-1962/dp/B000S6KUHO",
+          "w": 1000,
+          "h": 750,
+          "focus": {
+            "x": 0.552,
+            "y": 0.522
+          },
+          "face": 0.53
         }
       ],
       "vo": "vo/b147.flac",
@@ -5386,7 +5586,12 @@
         {
           "kind": "photo",
           "q": "Eunice Murray Marilyn Monroe housekeeper",
-          "star": false
+          "star": false,
+          "src": "assets/b153-0.jpg",
+          "credit": "Wattpad",
+          "source": "https://www.wattpad.com/1041045238-the-resurrection-of-marilyn-monroe-part-1-eunice",
+          "w": 703,
+          "h": 940
         }
       ],
       "vo": "vo/b153.flac",
@@ -5506,7 +5711,13 @@
         {
           "kind": "photo",
           "q": "old rotary telephone 1960s dark",
-          "star": false
+          "star": false,
+          "src": "assets/b157-0.jpg",
+          "credit": "eBay",
+          "source": "https://www.ebay.com/itm/134249902692",
+          "w": 900,
+          "h": 1200,
+          "unchecked": true
         }
       ],
       "vo": "vo/b157.flac",
@@ -5605,7 +5816,20 @@
           "kind": "print",
           "q": "Marilyn Monroe autopsy 1962 newspaper",
           "find": "Monroe",
-          "at": 8
+          "at": 8,
+          "src": "assets/b160-1.jpg",
+          "credit": "Inexpensive Progress",
+          "source": "https://inexpensiveprogress.com/1571/the-day-marilyn-died/",
+          "w": 795,
+          "h": 1024,
+          "highlight": [
+            {
+              "x": 0.539,
+              "y": 0.2563,
+              "w": 0.0836,
+              "h": 0.0122
+            }
+          ]
         }
       ],
       "lower": {
@@ -5640,7 +5864,20 @@
         {
           "kind": "print",
           "q": "Marilyn Monroe overdose 1962 newspaper",
-          "find": "Marilyn"
+          "find": "Marilyn",
+          "src": "assets/b161-0.jpg",
+          "credit": "Etsy",
+          "source": "https://www.etsy.com/listing/4306852285/august-8-1962-philadelphia-daily-news",
+          "w": 1080,
+          "h": 1440,
+          "highlight": [
+            {
+              "x": 0.1074,
+              "y": 0.1993,
+              "w": 0.3403,
+              "h": 0.0938
+            }
+          ]
         }
       ],
       "vo": "vo/b161.flac",
@@ -5706,7 +5943,7 @@
         2.24,
         2.72,
         3.2,
-        3.52,
+        3.6,
         3.76,
         4,
         4.24,
@@ -5721,7 +5958,20 @@
         {
           "kind": "print",
           "q": "Marilyn Monroe suicide team 1962 newspaper",
-          "find": "Monroe"
+          "find": "Monroe",
+          "src": "assets/b163-0.jpg",
+          "credit": "etsy.com",
+          "source": "https://www.etsy.com/listing/4306849013/august-6-1962-new-york-daily-news",
+          "w": 1080,
+          "h": 1440,
+          "highlight": [
+            {
+              "x": 0.362,
+              "y": 0.9007,
+              "w": 0.0481,
+              "h": 0.0076
+            }
+          ]
         }
       ],
       "vo": "vo/b163.flac",
@@ -5942,7 +6192,8 @@
         {
           "kind": "photo",
           "q": "Marilyn Monroe John F. Kennedy 1962 Madison Square Garden",
-          "at": 8
+          "at": 8,
+          "tries": 1
         }
       ],
       "vo": "vo/b170.flac",
@@ -6172,7 +6423,8 @@
         {
           "kind": "print",
           "q": "Marilyn Monroe death probe 1982 newspaper",
-          "find": "Monroe"
+          "find": "Monroe",
+          "tries": 1
         },
         {
           "kind": "photo",
@@ -6250,7 +6502,20 @@
         {
           "kind": "print",
           "q": "Marilyn Monroe 1982 district attorney newspaper",
-          "find": "Monroe"
+          "find": "Monroe",
+          "src": "assets/b178-0.jpg",
+          "credit": "TheOriginalVanGoghsEarAnthology",
+          "source": "https://theoriginalvangoghsearanthology.com/2012/12/04/marilyn-monroe-to-salisbury/",
+          "w": 1632,
+          "h": 1224,
+          "highlight": [
+            {
+              "x": 0.4228,
+              "y": 0.9273,
+              "w": 0.0444,
+              "h": 0.0147
+            }
+          ]
         }
       ],
       "vo": "vo/b178.flac",
@@ -6280,7 +6545,8 @@
         {
           "kind": "print",
           "q": "Marilyn Monroe murder theory 1982 newspaper",
-          "find": "Monroe"
+          "find": "Monroe",
+          "tries": 1
         }
       ],
       "vo": "vo/b179.flac",
@@ -6311,7 +6577,8 @@
         {
           "kind": "print",
           "q": "Marilyn Monroe 1982 inquiry newspaper",
-          "find": "Monroe"
+          "find": "Monroe",
+          "tries": 1
         }
       ],
       "vo": "vo/b180.flac",
@@ -7038,7 +7305,17 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Norma Jeane Baker girl"
+          "q": "Norma Jeane Baker girl",
+          "src": "assets/b202-0.jpg",
+          "credit": "San Francisco Art Exchange",
+          "source": "https://sfae.com/Artists/Bruno-Bernard/Norma-Jean-Sailor-Girl-1946?srsltid=AY6E961-fmuP3IsfeWresVrq73Wb6woISk5dgV8AicTrekeedxUGSkEa",
+          "w": 594,
+          "h": 800,
+          "focus": {
+            "x": 0.598,
+            "y": 0.38
+          },
+          "face": 0.54
         },
         {
           "kind": "photo",

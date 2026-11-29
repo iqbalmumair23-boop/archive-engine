@@ -19,8 +19,10 @@
 | b08-0 | clip | JustWatch / Dailymotion | https://www.dailymotion.com/video/x8i2ith | 28.3 |
 | b10-0 | photo | Calisphere | https://calisphere.org/item/c86b57b956ab1829eede8689c7e9e422/ |  |
 | b11-0 | photo | The Marilyn Remembered Fan Club | https://www.marilynrememberedfanclub.com/remembering-gladys-pearl-monroe/ |  |
+| b12-0 | photo | Reddit | https://www.reddit.com/r/OldSchoolCool/comments/keyazh/norma_jeane_in_1945_before_she_became_the_famous/ |  |
 | b13-0 | photo | The Vintage News | https://www.thevintagenews.com/2024/10/08/gladys-pearl-baker-marilyn-monroe/ |  |
 | b13-1 | photo | Biography | https://www.biography.com/actors/a73640747/marilyn-monroe-mothers-illness |  |
+| b14-0 | photo | Biography | https://www.biography.com/actors/marilyn-monroe-family-genealogy |  |
 | b15-0 | photo | Makeup Marilyn | https://makeupmarilyn.com/marilyn-monroe-orphan/ |  |
 | b16-0 | photo | Pinterest | https://www.pinterest.com/pin/482659285046234185/ |  |
 | b16-1 | photo | Reddit | https://www.reddit.com/r/HistoryPorn/comments/94r6sm/high_school_picture_of_15yearold_norma_jean_later/ |  |
@@ -29,7 +31,9 @@
 | b18-0 | photo | Wikipedia | https://en.wikipedia.org/wiki/James_Dougherty_(police_officer) |  |
 | b19-0 | photo | People.com | https://people.com/marilyn-monroes-first-husband-found-out-she-was-a-model-from-navy-buddies-pin-up-photo-exclusive-11954489 |  |
 | b20-0 | photo | YouTube | https://www.youtube.com/post/UgkxYAS7NFxiA9RWS2bwkOgEFDJJihMgIBCR |  |
+| b22-0 | clip | akb@indymedia.org / ArchiveOrg | https://archive.org/details/nazi_concentration_camps | 1442.2 |
 | b23-0 | clip | OK.ru | https://ok.ru/video/7984524364494 | 2914 |
+| b24-0 | clip | jilly@poetryhut.com / ArchiveOrg | https://archive.org/details/NewsOfTheDay1943 | 339.1 |
 | b24-1 | photo | The New York Times | https://www.nytimes.com/2014/06/04/upshot/marilyn-monroes-world-war-ii-drone-program.html |  |
 | b25-0 | photo | Etsy | https://www.etsy.com/listing/1718195508/david-conover-norma-jeane-baker-1946 |  |
 | b25-1 | photo | Pinterest | https://www.pinterest.com/pin/1944-norma-jeane-marilyn-monroe-assembles-a-drone-in-a-factory-_-prefame-norma-jeane-assembles-a-oq2-radioplan--531354456036045750/ |  |
@@ -66,15 +70,18 @@
 | b49-0 | clip | Teaser Trailer / Dailymotion | https://www.dailymotion.com/video/x74var5 | 29.6 |
 | b50-0 | photo | Martin Turnbull | https://martinturnbull.com/photo-blog/2022/07/29/aerial-photo-of-the-fox-film-studio-backlot-looking-south-from-santa-monica-blvd-century-city-los-angeles-1928/ |  |
 | b51-1 | photo | Wikimedia Commons - Wikimedia.org | https://commons.wikimedia.org/wiki/File:Jane_Russell_1953_crop.jpg |  |
+| b52-0 | clip | MatthewPaulArgall@proton.me / ArchiveOrg | https://archive.org/details/trailer-for-how-to-marry-a-millionaire | 90.9 |
 | b53-0 | clip | 911Artists / Dailymotion | https://www.dailymotion.com/video/x9f3ssw | 325.3 |
 | b54-0 | clip | euronews (in Italiano) / Dailymotion | https://www.dailymotion.com/video/x2bhe0b | 92 |
 | b54-1 | photo | eBay | https://www.ebay.com/itm/352807529466 |  |
 | b55-0 | clip | MsMojo / Dailymotion | https://www.dailymotion.com/video/x5w1po3 | 406.3 |
 | b55-1 | clip | Marilyn Monroe World / Dailymotion | https://www.dailymotion.com/video/x6fshvb | 7.3 |
 | b56-0 | photo | Wikipedia | https://en.wikipedia.org/wiki/Joe_DiMaggio |  |
+| b57-1 | photo | Stars and Stripes | https://www.stripes.com/history/archive_photo_of_the_day/2020-06-01/marilyn-monroe-in-korea,-1954-1470787.html |  |
 | b58-0 | clip | Mirandoline / Dailymotion | https://www.dailymotion.com/video/x2vu8i | 140 |
 | b60-0 | photo | ABC News | https://abcnews.com/Entertainment/marilyn-monroe-joe-dimaggios-1954-marriage-license-sells/story?id=47838781 |  |
 | b62-0 | clip | bhgbjazz / Dailymotion | https://www.dailymotion.com/video/xc7kaf | 65.5 |
+| b62-1 | photo | Vanity Fair | https://www.vanityfair.com/hollywood/story/inside-the-photo-shoot-that-made-marilyn-monroe-an-american-icon?srsltid=AY6E9633CAtKK3WWGifDMy_sqIoNUfyTTQaC24b_hiBQB5_C66PaUJ5F |  |
 | b63-0 | photo | Wikipedia | https://en.wikipedia.org/wiki/White_dress_of_Marilyn_Monroe |  |
 | b64-0 | clip | OK.ru | https://ok.ru/video/3663830780444 | 4737.4 |
 | b64-1 | photo | Biography | https://www.biography.com/movies-tv/marilyn-monroe-seven-year-itch-dress-photos |  |
@@ -85,6 +92,9 @@
 | b68-1 | print | New York Daily News | https://www.nydailynews.com/2014/11/25/daily-news-rewind-marilyn-monroe-divorces-joe-dimaggio-after-short-marriage-marilyn-is-free-love-caught-cold-from-joe/ |  |
 | b69-0 | photo | San Francisco Art Exchange | https://sfae.com/Artists/Bruno-Bernard/Marilyn-Monroe-In-White-I-The-Seven-Year-Itch-1954?srsltid=AY6E960X1A-7_t90vSw9mcyYJXeqG1cPnVhQ0ey6Q0-lSP-ci92SbWe0 |  |
 | b70-0 | clip | Marilyn Monroe History / Dailymotion | https://www.dailymotion.com/video/x3mbd33 | 1958 |
+| b72-0 | clip | lolita756 / Dailymotion | https://www.dailymotion.com/video/xwn7d | 133.3 |
+| b73-0 | clip | Marilyn Monroe World / Dailymotion | https://www.dailymotion.com/video/x6sbt1s | 68.8 |
+| b74-0 | photo | Pinterest | https://www.pinterest.com/pin/278730664415435898/ |  |
 | b75-0 | photo | Morrison Hotel Gallery | https://morrisonhotelgallery.com/products/marilyn-monroe-1955-8uqyp8?srsltid=AY6E9607wY4AeoVc_M0qBUq6B5WiDk1-_LhXDZ7JLSrIRoFyoelNm33a |  |
 | b76-0 | photo | Wikimedia Commons | https://commons.wikimedia.org/wiki/File:Hedda_Hopper_testifying,_1955.jpg |  |
 | b77-0 | print | The Marilyn Monroe Collection | https://themarilynmonroecollection.com/collection/marilyn-monroe-letter-pink-tights/ |  |
@@ -97,6 +107,7 @@
 | b82-0 | clip | The Short Ends / Dailymotion | https://www.dailymotion.com/video/xbz90j6 | 56.2 |
 | b83-0 | print | eBay | https://www.ebay.com/itm/204958383030 |  |
 | b84-0 | clip | Marilyn Monroe World / Dailymotion | https://www.dailymotion.com/video/x6m9mmu | 59.5 |
+| b85-0 | print | Wikimedia Commons - Wikimedia.org | https://commons.wikimedia.org/wiki/File:Confidential_Magazine_cover_November_1956_-_Marilyn_Monroe.jpg |  |
 | b86-0 | clip | Marilyn Monroe World / Dailymotion | https://www.dailymotion.com/video/x6m57s1 | 25.3 |
 | b87-0 | clip | Marilyn Monroe World / Dailymotion | https://www.dailymotion.com/video/x6m8e5q | 75 |
 | b88-0 | clip | Marilyn Monroe World / Dailymotion | https://www.dailymotion.com/video/x6niojs | 224.3 |
@@ -112,6 +123,7 @@
 | b97-0 | clip | Marilyn Monroe World / Dailymotion | https://www.dailymotion.com/video/x6s5z2c | 86.9 |
 | b98-0 | clip | Teaser Trailer / Dailymotion | https://www.dailymotion.com/video/x7ymnx1 | 109.4 |
 | b99-0 | photo | TCM | https://www.tcm.com/articles/featured-directors/62603/billy-wilder-profile |  |
+| b100-0 | poster | Original Film Art | https://www.originalfilmart.com/products/some-like-it-hot-1959-wc?srsltid=AY6E9616oZsUud26pXRsVNqXoZvXMQKEf3Rd6cM67e9q0Kl08PYLCp71 |  |
 | b101-0 | poster | Original Film Art | https://www.originalfilmart.com/products/missile-to-the-moon?srsltid=AY6E961f_1HQ1hRlF9tfQ0__LVxxynHf5ZphsePJZdac-0tAA37_SJCu |  |
 | b101-1 | clip | Antivol / Dailymotion | https://www.dailymotion.com/video/xbcwym | 71.1 |
 | b103-0 | clip | OK.ru | https://ok.ru/video/3794439637532 | 1412.1 |
@@ -131,6 +143,7 @@
 | b114-1 | photo | Biblio | https://www.biblio.com/book/original-photograph-marilyn-monroe-joe-dimaggio/d/1502043890?srsltid=AY6E963D0BSqSOgeQT_V8w5OuVY39AANhhXWDh-U37RN9V4EbaOAbgmK |  |
 | b116-0 | photo | Salon.com | https://www.salon.com/2024/06/27/marilyn-monroe-cultural-landmark/ |  |
 | b116-1 | photo | Wikipedia | https://en.wikipedia.org/wiki/12305_Fifth_Helena_Drive |  |
+| b117-0 | photo | The New York Times | https://www.nytimes.com/2016/10/05/arts/design/george-barris-photographer-who-captured-the-last-images-of-marilyn-monroe-dies-at-94.html |  |
 | b118-0 | photo | Etsy | https://www.etsy.com/listing/824080422/tiles-only-marilyn-monroe-cursum |  |
 | b119-0 | clip | OK.ru | https://ok.ru/video/2043020580 | 1053.9 |
 | b120-0 | clip | Irturner1995@hotmail.com / ArchiveOrg | https://archive.org/details/fox-news-channel-scandalous-the-death-of-marilyn-monroe-lawrence-schiller-interv | 112.9 |
@@ -145,29 +158,41 @@
 | b129-0 | photo | Art Angels | https://artangels.net/artworks/lawrence-schiller-somethings-got-to-give-pool-3-1962/ |  |
 | b129-1 | photo | Etsy | https://www.etsy.com/sg-en/listing/894176221/marilyn-monroe-putting-on-bathrobe-near |  |
 | b130-0 | print | LIFE | https://www.life.com/people/marilyn-monroe-life-magazine-covers-photos/ |  |
+| b131-0 | photo | Morrison Hotel Gallery | https://morrisonhotelgallery.com/products/marilyn-monroe-filming-something-s-got-to-give-los-angeles-may-1962?srsltid=AY6E96205B6y6hKkuh_866KEuw1OC-NzSv3EUY8oPKwGdAmoY1q2ZeS6 |  |
+| b132-0 | photo | Pinterest | https://www.pinterest.com/pin/marilyn-monroes-36th-birthday-party-on-the-set-of-somethings-got-to-give-1962--46724914861288206/ |  |
 | b133-0 | clip | OK.ru | https://ok.ru/video/1582350207712 | 1957.2 |
 | b134-0 | print | Alexander Historical Auctions | https://www.alexautographs.com/auction-lot/newspaper-reports-the-death-of-marilyn-monroe_7ab41a6892 |  |
+| b134-1 | print | eBay | https://www.ebay.com/itm/276558499159 |  |
 | b135-0 | photo | eBay | https://www.ebay.com/itm/403224062158 |  |
 | b136-0 | photo | Artsy | https://www.artsy.net/artwork/bert-stern-marilyn-monroe-from-the-last-sitting-r-1962 |  |
 | b136-1 | photo | Dorchester Collection | https://www.dorchestercollection.com/los-angeles/hotel-bel-air/about |  |
 | b137-0 | photo | Artsper | https://www.artsper.com/us/contemporary-artworks/photography/1164075/marilyn-monroe-the-last-sitting-portfolio-7 |  |
 | b138-0 | photo | Artsy | https://www.artsy.net/artwork/bert-stern-marilyn-monroe-from-the-last-sitting-r-1962-diamonds-laugh |  |
 | b139-0 | photo | Artsy | https://www.artsy.net/artwork/bert-stern-marilyn-monroe-in-black-dress-from-the-last-sitting-1 |  |
+| b140-0 | photo | Artsy | https://www.artsy.net/artwork/bert-stern-marilyn-monroe-with-a-striped-scarf-from-the-last-sitting-for-vogue |  |
+| b141-0 | clip | vhskingdom0@gmail.com / ArchiveOrg | https://archive.org/details/marilyn-monroe-beyond-the-legend-tion | 2140.8 |
 | b143-0 | photo | The Boston Globe | https://www.bostonglobe.com/metro/obituaries/2015/02/21/richard-meryman-journalist-and-biographer-dies/qOWk7UwfgbZ3esNpJSgG0L/story.html |  |
 | b143-1 | photo | Pinterest | https://au.pinterest.com/pin/marilyn-at-home-during-her-life-interview-with-richard-meryman-4-july-1962-photo-by-allan-grant--176766354098572545/ |  |
+| b144-0 | photo | Artsy | https://www.artsy.net/artwork/allan-grant-marilyn-monroe-the-lost-last-photos-number-v-by-allan-grant |  |
 | b144-1 | photo | The Times | https://www.thetimes.com/life-style/celebrity/article/marilyn-monroe-final-interview-photoshoot-dhvcvq3wz |  |
+| b147-0 | photo | Amazon.com | https://www.amazon.com/Life-Magazine-August-17-1962/dp/B000S6KUHO |  |
 | b148-0 | clip | Marilyn Monroe World / Dailymotion | https://www.dailymotion.com/video/x6rflcj | 390.4 |
 | b150-0 | photo | Business Insider | https://www.businessinsider.com/marilyn-monroe-brentwood-home-landmark-photos-2024-6 |  |
 | b151-0 | photo | YouTube | https://www.youtube.com/shorts/taYsQDC1wl8 |  |
 | b152-0 | photo | Wattpad | https://www.wattpad.com/1051003146-the-resurrection-of-marilyn-monroe-part-4-ralph |  |
+| b153-0 | photo | Wattpad | https://www.wattpad.com/1041045238-the-resurrection-of-marilyn-monroe-part-1-eunice |  |
 | b154-0 | photo | Photo Friends | http://photofriends.org/marilyn-monroe-the-public-persona-versus-the-private-person/ |  |
 | b155-0 | photo | eBay | https://www.ebay.com/itm/285344556092 |  |
 | b156-0 | photo | YouTube | https://www.youtube.com/shorts/SMYsqBmLoMk |  |
+| b157-0 | photo | eBay | https://www.ebay.com/itm/134249902692 |  |
 | b158-0 | clip | OK.ru | https://ok.ru/video/3383781821120 | 2357.5 |
 | b159-0 | clip | 911Artists / Dailymotion | https://www.dailymotion.com/video/x9f2y66 | 28.4 |
 | b160-0 | photo | Alta Journal | https://www.altaonline.com/culture/movies-tv-shows/a71808841/coroner-to-the-stars-noguchi/ |  |
+| b160-1 | print | Inexpensive Progress | https://inexpensiveprogress.com/1571/the-day-marilyn-died/ |  |
+| b161-0 | print | Etsy | https://www.etsy.com/listing/4306852285/august-8-1962-philadelphia-daily-news |  |
 | b162-0 | photo | Calisphere | https://calisphere.org/item/48756678e2a9f8f27db4bae30773f660/ |  |
 | b162-1 | clip | 911Artists / Dailymotion | https://www.dailymotion.com/video/x9f3st2 | 128.3 |
+| b163-0 | print | etsy.com | https://www.etsy.com/listing/4306849013/august-6-1962-new-york-daily-news |  |
 | b164-0 | print | Arizona Daily Star | https://tucson.com/article_25b1821a-c9c3-11e9-b306-f74b8475b591.html |  |
 | b165-0 | clip | Telerama_BA / Dailymotion | https://www.dailymotion.com/video/x7ulwhw | 63.8 |
 | b167-0 | photo | Chicago Tribune | https://www.chicagotribune.com/2026/08/05/today-in-history-marilyn-monroe-found-dead-2/ |  |
@@ -183,6 +208,7 @@
 | b175-0 | print | American Ghost Walks | https://americanghostwalks.com/blog/marilyn-monroe-her-mysterious-death-ghostly-hauntings-and-a-ufo-conspiracy |  |
 | b176-1 | photo | Wikipedia | https://en.wikipedia.org/wiki/John_Van_de_Kamp |  |
 | b177-0 | print | San Francisco Chronicle | https://www.sfchronicle.com/chronicle_vault/article/Chronicle-Covers-John-F-Kennedy-Marilyn-Monroe-9139329.php |  |
+| b178-0 | print | TheOriginalVanGoghsEarAnthology | https://theoriginalvangoghsearanthology.com/2012/12/04/marilyn-monroe-to-salisbury/ |  |
 | b181-0 | photo | the Cook's Bookcase | https://www.cooksbookcase.com/products/goddess-the-secret-lives-of-marilyn-monroe-by-anthony-summers-1985 |  |
 | b181-1 | photo | Goodreads | https://www.goodreads.com/book/show/421869.Goddess |  |
 | b182-0 | photo | PBS | https://www.pbs.org/wgbh/americanexperience/features/kennedys-teacher-resource/ |  |
@@ -206,5 +232,6 @@
 | b199-0 | clip | Reuters / Dailymotion | https://www.dailymotion.com/video/xslpc0 | 23.9 |
 | b200-0 | photo | Reddit | https://www.reddit.com/r/LosAngeles/comments/1tu6gpr/on_marilyn_monroes_100th_birthday_fans_and/ |  |
 | b201-0 | photo | Flickr | https://www.flickr.com/photos/poetc7/11309011543 |  |
+| b202-0 | photo | San Francisco Art Exchange | https://sfae.com/Artists/Bruno-Bernard/Norma-Jean-Sailor-Girl-1946?srsltid=AY6E961-fmuP3IsfeWresVrq73Wb6woISk5dgV8AicTrekeedxUGSkEa |  |
 | b202-1 | photo | Wikipedia | https://en.wikipedia.org/wiki/Marilyn_Monroe |  |
 | b203-0 | clip | Meneer Erwin Leeuwerink / Dailymotion | https://www.dailymotion.com/video/xgexl8 | 160.3 |
