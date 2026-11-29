@@ -104,14 +104,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "closed bedroom door night",
-          "star": false,
-          "src": "assets/b01-0.jpg",
-          "credit": "Reddit",
-          "source": "https://www.reddit.com/r/pics/comments/1p8xeh5/this_is_why_you_should_close_your_bedroom_door_at/",
-          "w": 1200,
-          "h": 900,
-          "unchecked": true
+          "q": "vintage wooden door closed hallway",
+          "star": false
         }
       ],
       "vo": "vo/b01.flac",
@@ -1169,7 +1163,13 @@
         4.8,
         5.2,
         5.36
-      ]
+      ],
+      "figure": {
+        "value": 125,
+        "prefix": "$",
+        "label": "a week · Fox, 1946",
+        "at": 12
+      }
     },
     {
       "seg": "line",
@@ -1573,7 +1573,13 @@
         0.68,
         0.92,
         1.24
-      ]
+      ],
+      "figure": {
+        "value": 50,
+        "prefix": "$",
+        "label": "for the calendar photos",
+        "at": 3
+      }
     },
     {
       "seg": "line",
@@ -1965,7 +1971,13 @@
         4.24,
         4.4,
         4.88
-      ]
+      ],
+      "figure": {
+        "value": 1500,
+        "prefix": "$",
+        "label": "a week · 1953",
+        "at": 6
+      }
     },
     {
       "seg": "line",
@@ -2082,9 +2094,8 @@
       "text": "On the honeymoon in Japan, the Army asked if she would visit the troops in Korea.",
       "shots": [
         {
-          "kind": "clip",
-          "q": "Marilyn Monroe DiMaggio Tokyo 1954 newsreel",
-          "tries": 1
+          "kind": "photo",
+          "q": "Marilyn Monroe Joe DiMaggio Tokyo 1954"
         },
         {
           "kind": "clip",
@@ -2204,7 +2215,13 @@
         4.32,
         4.64,
         4.88
-      ]
+      ],
+      "figure": {
+        "value": 100000,
+        "suffix": "+",
+        "label": "troops in four days",
+        "at": 15
+      }
     },
     {
       "seg": "line",
@@ -3085,7 +3102,13 @@
         0.88,
         1.2,
         1.36
-      ]
+      ],
+      "figure": {
+        "value": 100000,
+        "prefix": "$",
+        "label": "per picture",
+        "at": 0
+      }
     },
     {
       "seg": "line",
@@ -4059,10 +4082,8 @@
       "text": "In January 1961 she divorced Arthur Miller.",
       "shots": [
         {
-          "kind": "print",
-          "q": "Marilyn Monroe Arthur Miller divorce 1961 newspaper",
-          "find": "Miller",
-          "tries": 1
+          "kind": "photo",
+          "q": "Marilyn Monroe January 1961"
         },
         {
           "kind": "print",
@@ -4412,8 +4433,7 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Something's Got to Give 1962 Marilyn Monroe Dean Martin set",
-          "tries": 1
+          "q": "Something's Got to Give 1962 Marilyn Monroe Dean Martin set"
         },
         {
           "kind": "photo",
@@ -4545,8 +4565,7 @@
         {
           "kind": "photo",
           "q": "Marilyn Monroe Madison Square Garden 1962 stage",
-          "at": 10,
-          "tries": 1
+          "at": 10
         },
         {
           "kind": "photo",
@@ -4602,7 +4621,12 @@
         10.54,
         10.78,
         11.1
-      ]
+      ],
+      "figure": {
+        "value": 15000,
+        "label": "at Madison Square Garden",
+        "at": 8
+      }
     },
     {
       "seg": "soundbite",
@@ -4611,8 +4635,7 @@
         {
           "kind": "soundbite",
           "find": "Mr. President",
-          "q": "Marilyn Monroe Happy Birthday Mr President 1962",
-          "tries": 1
+          "q": "Marilyn Monroe Happy Birthday Mr President 1962"
         }
       ]
     },
@@ -5010,7 +5033,13 @@
         3.44,
         3.68,
         4
-      ]
+      ],
+      "figure": {
+        "value": 750000,
+        "prefix": "$",
+        "label": "Fox's lawsuit",
+        "at": 13
+      }
     },
     {
       "seg": "line",
@@ -5138,7 +5167,12 @@
         2.24,
         2.64,
         3.1
-      ]
+      ],
+      "figure": {
+        "value": 2500,
+        "label": "photographs in three days",
+        "at": 5
+      }
     },
     {
       "seg": "line",
@@ -5284,11 +5318,9 @@
       "text": "That July she sat down at home with Richard Meryman of Life magazine.",
       "shots": [
         {
-          "kind": "print",
-          "q": "LIFE magazine 1962 cover",
-          "find": "LIFE",
-          "star": false,
-          "tries": 1
+          "kind": "photo",
+          "q": "LIFE magazine August 1962 Marilyn Monroe interview",
+          "star": false
         },
         {
           "kind": "photo",
@@ -5755,8 +5787,7 @@
       "shots": [
         {
           "kind": "clip",
-          "q": "Marilyn Monroe 1962 newsreel smiling",
-          "tries": 1
+          "q": "Marilyn Monroe 1962 newsreel smiling"
         }
       ],
       "vo": "vo/b158.flac",
@@ -5772,10 +5803,9 @@
       "text": "The police were not called until twenty-five past four.",
       "shots": [
         {
-          "kind": "clip",
-          "q": "Marilyn Monroe death 1962 newsreel police",
-          "star": false,
-          "tries": 1
+          "kind": "photo",
+          "q": "police Marilyn Monroe house August 1962",
+          "star": false
         }
       ],
       "vo": "vo/b159.flac",
@@ -6820,8 +6850,7 @@
         {
           "kind": "photo",
           "q": "Marilyn Monroe 1962 color photo",
-          "at": 11,
-          "tries": 1
+          "at": 11
         }
       ],
       "year": 2022,
@@ -7082,9 +7111,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Joe DiMaggio 1960s",
-          "star": false,
-          "tries": 1
+          "q": "Joe DiMaggio portrait",
+          "star": false
         }
       ],
       "vo": "vo/b194.flac",
@@ -7158,7 +7186,12 @@
         1.28,
         1.44,
         1.84
-      ]
+      ],
+      "figure": {
+        "value": 20,
+        "label": "years of roses",
+        "at": 4
+      }
     },
     {
       "seg": "line",
@@ -7357,18 +7390,7 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Marilyn Monroe 1962 George Barris smiling",
-          "src": "assets/b203-0.jpg",
-          "credit": "Musichead Gallery",
-          "source": "https://musichead.com/products/marilyn-monroe-beach-smile-the-last-photos-1962-by-george-barris?srsltid=AY6E961jDi77EJarlZyrnNFHVv0nB3gb-BOPQGmzrfEcAjxuVZZsOMdw",
-          "w": 2000,
-          "h": 2527,
-          "unchecked": true,
-          "focus": {
-            "x": 0.528,
-            "y": 0.488
-          },
-          "face": 0.6
+          "q": "Marilyn Monroe George Barris 1962 beach"
         }
       ],
       "vo": "vo/b203.flac",
@@ -7419,6 +7441,12 @@
     "https://www.smithsonianmag.com/smart-news/iconic-andy-warhol-portrait-of-marilyn-monroe-could-sell-for-record-breaking-200-million-180979782/",
     "https://www.artsy.net/artwork/lawrence-schiller-joe-dimaggio-at-marilyns-funeral",
     "https://www.dailymotion.com/video/xslpc0",
-    "https://www.dailymotion.com/video/xgexl8"
+    "https://www.dailymotion.com/video/xgexl8",
+    "https://www.reddit.com/r/pics/comments/1p8xeh5/this_is_why_you_should_close_your_bedroom_door_at/",
+    "https://musichead.com/products/marilyn-monroe-beach-smile-the-last-photos-1962-by-george-barris?srsltid=AY6E961jDi77EJarlZyrnNFHVv0nB3gb-BOPQGmzrfEcAjxuVZZsOMdw"
+  ],
+  "life": [
+    1926,
+    1962
   ]
 }

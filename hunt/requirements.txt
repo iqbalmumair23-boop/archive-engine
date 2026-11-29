@@ -1,5 +1,5 @@
 yt-dlp[default,curl-cffi]>=2026.8.19
 requests>=2.31
-pillow>=10
+pillow>=11.3
 numpy>=1.26
 opencv-python-headless>=4.10

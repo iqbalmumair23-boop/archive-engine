@@ -837,6 +837,8 @@ def fetch_image(url, page):
     h = WIKI_UA if "wikimedia.org" in url else {**UA, "Referer": page}
     r = requests.get(url, headers=h, timeout=30)
     r.raise_for_status()
+    if "html" in r.headers.get("content-type", ""):
+        raise ValueError("got a web page, not an image (hotlink blocked)")
     img = Image.open(io.BytesIO(r.content))
     img.load()
     return img.convert("RGB")
@@ -881,13 +883,14 @@ def hunt_image(shot, sid, line, film_dir, used, args, chk, star, tm, pid):
         cands = [{"url": shot["url"], "page": shot["url"], "credit": urlparse(shot["url"]).netloc.replace("www.", "")}]
     else:
         cands = image_candidates(shot, star, tm, pid)
-    tries = 0
+    tries = 0    # images that reached the real checks (face, vision): the expensive ones
+    looked = 0   # every candidate, including ones that would not open or were too small
     for c in cands:
         if c["url"] in used or c["page"] in used:
             continue
-        if tries >= MAX_TRIES + 3:
+        if tries >= MAX_TRIES + 3 or looked >= 40 or out_of_time():
             break
-        tries += 1
+        looked += 1
         try:
             img = fetch_image(c["url"], c["page"])
         except Exception as e:
@@ -898,6 +901,7 @@ def hunt_image(shot, sid, line, film_dir, used, args, chk, star, tm, pid):
         if min(w, h) < min_side or not (0.3 <= w / h <= 3.2):
             log(f"    skip image {w}x{h}")
             continue
+        tries += 1
         if re.search(r"(alamy|shutterstock|gettyimages|getty|istock|dreamstime|depositphotos|123rf|superstock|photos\.com|granger|agefotostock|mediastorehouse|bridgeman|pond5|storyblocks|bigstock|canstock|vectorstock|wireimage)", c["url"] + c["page"], re.I):
             log("    skip image: stock site watermark")
             continue
