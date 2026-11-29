@@ -2136,7 +2136,16 @@
       "shots": [
         {
           "kind": "clip",
-          "q": "Marilyn Monroe singing Korea 1954"
+          "q": "Marilyn Monroe singing Korea 1954",
+          "src": "assets/b58-0.mp4",
+          "credit": "Mirandoline / Dailymotion",
+          "source": "https://www.dailymotion.com/video/x2vu8i",
+          "src_t": 140,
+          "w": 1440,
+          "h": 1080,
+          "dur": 3.53,
+          "face": 0.45,
+          "unchecked": true
         }
       ],
       "vo": "vo/b58.flac",
@@ -2189,7 +2198,18 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Marilyn Monroe Joe DiMaggio 1954 together"
+          "q": "Marilyn Monroe Joe DiMaggio 1954 together",
+          "src": "assets/b60-0.jpg",
+          "credit": "ABC News",
+          "source": "https://abcnews.com/Entertainment/marilyn-monroe-joe-dimaggios-1954-marriage-license-sells/story?id=47838781",
+          "w": 992,
+          "h": 558,
+          "unchecked": true,
+          "focus": {
+            "x": 0.312,
+            "y": 0.238
+          },
+          "face": 0.72
         }
       ],
       "vo": "vo/b60.flac",
@@ -2215,12 +2235,21 @@
         {
           "kind": "clip",
           "q": "Marilyn Monroe Seven Year Itch Lexington Avenue 1954 filming",
-          "year": 1954
+          "year": 1954,
+          "src": "assets/b62-0.mp4",
+          "credit": "bhgbjazz / Dailymotion",
+          "source": "https://www.dailymotion.com/video/xc7kaf",
+          "src_t": 65.5,
+          "w": 1920,
+          "h": 1080,
+          "dur": 4.97,
+          "face": 0.69
         },
         {
           "kind": "photo",
           "q": "Marilyn Monroe subway grate 1954 crowd night",
-          "at": 12
+          "at": 12,
+          "tries": 1
         }
       ],
       "year": 1954,
@@ -2256,7 +2285,18 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Seven Year Itch subway grate wind machine 1954 crew"
+          "q": "Seven Year Itch subway grate wind machine 1954 crew",
+          "src": "assets/b63-0.jpg",
+          "credit": "Wikipedia",
+          "source": "https://en.wikipedia.org/wiki/White_dress_of_Marilyn_Monroe",
+          "w": 2084,
+          "h": 2800,
+          "unchecked": true,
+          "focus": {
+            "x": 0.558,
+            "y": 0.134
+          },
+          "face": 0.68
         }
       ],
       "vo": "vo/b63.flac",
@@ -2280,12 +2320,30 @@
       "shots": [
         {
           "kind": "clip",
-          "q": "Marilyn Monroe Seven Year Itch skirt scene crowd 1954"
+          "q": "Marilyn Monroe Seven Year Itch skirt scene crowd 1954",
+          "src": "assets/b64-0.mp4",
+          "credit": "OK.ru",
+          "source": "https://ok.ru/video/3663830780444",
+          "src_t": 4737.4,
+          "w": 2754,
+          "h": 1080,
+          "dur": 4.97,
+          "face": 0.65
         },
         {
           "kind": "photo",
           "q": "photographers Marilyn Monroe Lexington 1954",
-          "at": 10
+          "at": 10,
+          "src": "assets/b64-1.jpg",
+          "credit": "Biography",
+          "source": "https://www.biography.com/movies-tv/marilyn-monroe-seven-year-itch-dress-photos",
+          "w": 640,
+          "h": 640,
+          "focus": {
+            "x": 0.558,
+            "y": 0.185
+          },
+          "face": 0.65
         }
       ],
       "vo": "vo/b64.flac",
@@ -2324,7 +2382,12 @@
         {
           "kind": "photo",
           "q": "Joe DiMaggio watching Seven Year Itch filming 1954",
-          "star": false
+          "star": false,
+          "src": "assets/b65-0.jpg",
+          "credit": "Reddit",
+          "source": "https://www.reddit.com/r/HistoryUncovered/comments/1sudxaw/during_filming_of_the_seven_year_itch_in_1954/",
+          "w": 1211,
+          "h": 913
         }
       ],
       "vo": "vo/b65.flac",
@@ -2348,7 +2411,12 @@
         {
           "kind": "photo",
           "q": "Joe DiMaggio 1954 serious face",
-          "star": false
+          "star": false,
+          "src": "assets/b66-0.jpg",
+          "credit": "eBay",
+          "source": "https://www.ebay.com/itm/284230692677",
+          "w": 900,
+          "h": 1200
         }
       ],
       "vo": "vo/b66.flac",
@@ -2369,7 +2437,13 @@
         {
           "kind": "photo",
           "q": "St. Regis Hotel New York 1954",
-          "star": false
+          "star": false,
+          "src": "assets/b67-0.jpg",
+          "credit": "PORTFOLIO Magazine",
+          "source": "https://www.portfoliomagsg.com/article/the-incredible-history-of-an-iconic-manhattan-landmark-the-st-regis-new-york.html",
+          "w": 1015,
+          "h": 1024,
+          "unchecked": true
         }
       ],
       "vo": "vo/b67.flac",
@@ -2394,13 +2468,34 @@
       "shots": [
         {
           "kind": "clip",
-          "q": "Marilyn Monroe divorce announcement 1954 crying"
+          "q": "Marilyn Monroe divorce announcement 1954 crying",
+          "src": "assets/b68-0.mp4",
+          "credit": "Marilyn Monroe World / Dailymotion",
+          "source": "https://www.dailymotion.com/video/x6wfqlm",
+          "src_t": 83.6,
+          "w": 1344,
+          "h": 1080,
+          "dur": 4.27,
+          "face": 0.45
         },
         {
           "kind": "print",
           "q": "Marilyn Monroe files divorce DiMaggio newspaper 1954",
           "find": "divorce",
-          "at": 3
+          "at": 3,
+          "src": "assets/b68-1.jpg",
+          "credit": "New York Daily News",
+          "source": "https://www.nydailynews.com/2014/11/25/daily-news-rewind-marilyn-monroe-divorces-joe-dimaggio-after-short-marriage-marilyn-is-free-love-caught-cold-from-joe/",
+          "w": 1200,
+          "h": 1628,
+          "highlight": [
+            {
+              "x": 0.7342,
+              "y": 0.4764,
+              "w": 0.0342,
+              "h": 0.0138
+            }
+          ]
         }
       ],
       "vo": "vo/b68.flac",
@@ -2421,7 +2516,17 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Marilyn Monroe Seven Year Itch white dress 1954"
+          "q": "Marilyn Monroe Seven Year Itch white dress 1954",
+          "src": "assets/b69-0.jpg",
+          "credit": "San Francisco Art Exchange",
+          "source": "https://sfae.com/Artists/Bruno-Bernard/Marilyn-Monroe-In-White-I-The-Seven-Year-Itch-1954?srsltid=AY6E960X1A-7_t90vSw9mcyYJXeqG1cPnVhQ0ey6Q0-lSP-ci92SbWe0",
+          "w": 636,
+          "h": 800,
+          "focus": {
+            "x": 0.494,
+            "y": 0.106
+          },
+          "face": 0.51
         }
       ],
       "vo": "vo/b69.flac",
@@ -2446,7 +2551,15 @@
       "shots": [
         {
           "kind": "clip",
-          "q": "Marilyn Monroe DiMaggio divorce reporters 1954"
+          "q": "Marilyn Monroe DiMaggio divorce reporters 1954",
+          "src": "assets/b70-0.mp4",
+          "credit": "Marilyn Monroe History / Dailymotion",
+          "source": "https://www.dailymotion.com/video/x3mbd33",
+          "src_t": 1958,
+          "w": 1440,
+          "h": 1080,
+          "dur": 5,
+          "face": 0.49
         }
       ],
       "vo": "vo/b70.flac",
@@ -2471,7 +2584,8 @@
       "shots": [
         {
           "kind": "clip",
-          "q": "Marilyn Monroe New York 1955 street footage"
+          "q": "Marilyn Monroe New York 1955 street footage",
+          "tries": 1
         }
       ],
       "vo": "vo/b72.flac",
@@ -2498,7 +2612,8 @@
         {
           "kind": "clip",
           "q": "Marilyn Monroe airport New York 1955 arrival",
-          "year": 1955
+          "year": 1955,
+          "tries": 1
         }
       ],
       "year": 1955,
@@ -2526,7 +2641,8 @@
       "shots": [
         {
           "kind": "clip",
-          "q": "Marilyn Monroe press conference January 1955 Milton Greene"
+          "q": "Marilyn Monroe press conference January 1955 Milton Greene",
+          "tries": 1
         }
       ],
       "vo": "vo/b74.flac",
@@ -2547,13 +2663,24 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Marilyn Monroe Milton Greene 1955"
+          "q": "Marilyn Monroe Milton Greene 1955",
+          "src": "assets/b75-0.jpg",
+          "credit": "Morrison Hotel Gallery",
+          "source": "https://morrisonhotelgallery.com/products/marilyn-monroe-1955-8uqyp8?srsltid=AY6E9607wY4AeoVc_M0qBUq6B5WiDk1-_LhXDZ7JLSrIRoFyoelNm33a",
+          "w": 2800,
+          "h": 2800,
+          "focus": {
+            "x": 0.541,
+            "y": 0.359
+          },
+          "face": 0.75
         },
         {
           "kind": "print",
           "q": "Marilyn Monroe Productions newspaper 1955",
           "find": "Marilyn Monroe Productions",
-          "at": 4
+          "at": 4,
+          "tries": 1
         }
       ],
       "lower": {
@@ -2584,7 +2711,12 @@
         {
           "kind": "photo",
           "q": "Hedda Hopper columnist 1955",
-          "star": false
+          "star": false,
+          "src": "assets/b76-0.jpg",
+          "credit": "Wikimedia Commons",
+          "source": "https://commons.wikimedia.org/wiki/File:Hedda_Hopper_testifying,_1955.jpg",
+          "w": 2216,
+          "h": 2800
         }
       ],
       "vo": "vo/b76.flac",
@@ -2602,7 +2734,20 @@
         {
           "kind": "print",
           "q": "Fox Marilyn Monroe contract statement Variety 1955",
-          "find": "contract"
+          "find": "contract",
+          "src": "assets/b77-0.jpg",
+          "credit": "The Marilyn Monroe Collection",
+          "source": "https://themarilynmonroecollection.com/collection/marilyn-monroe-letter-pink-tights/",
+          "w": 864,
+          "h": 864,
+          "highlight": [
+            {
+              "x": 0.3906,
+              "y": 0.6209,
+              "w": 0.0677,
+              "h": 0.0098
+            }
+          ]
         }
       ],
       "vo": "vo/b77.flac",
@@ -2629,13 +2774,30 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Marilyn Monroe Lee Strasberg Actors Studio 1955"
+          "q": "Marilyn Monroe Lee Strasberg Actors Studio 1955",
+          "src": "assets/b78-0.jpg",
+          "credit": "Reddit",
+          "source": "https://www.reddit.com/r/Fauxmoi/comments/1jp62pb/marilyn_monroe_at_the_actors_studio_in_nyc_1955/",
+          "w": 1080,
+          "h": 1346,
+          "unchecked": true,
+          "focus": {
+            "x": 0.524,
+            "y": 0.5
+          },
+          "face": 0.67
         },
         {
           "kind": "photo",
           "q": "Actors Studio New York 1955 class",
           "star": false,
-          "at": 11
+          "at": 11,
+          "src": "assets/b78-1.jpg",
+          "credit": "Peter Fetterman Gallery",
+          "source": "https://www.peterfetterman.com/artworks/31437-eve-arnold-paul-newman-in-white-t-shirt-taking-a-class-1955/",
+          "w": 1600,
+          "h": 1087,
+          "unchecked": true
         }
       ],
       "lower": {
@@ -2674,7 +2836,16 @@
       "shots": [
         {
           "kind": "clip",
-          "q": "Marilyn Monroe 1955 interview New York"
+          "q": "Marilyn Monroe 1955 interview New York",
+          "src": "assets/b79-0.mp4",
+          "credit": "Sveltou / Dailymotion",
+          "source": "https://www.dailymotion.com/video/x6qhy",
+          "src_t": 14.8,
+          "w": 1440,
+          "h": 1080,
+          "dur": 5,
+          "face": 0.52,
+          "unchecked": true
         }
       ],
       "vo": "vo/b79.flac",
@@ -2696,7 +2867,16 @@
       "shots": [
         {
           "kind": "clip",
-          "q": "Marilyn Monroe 1955 newsreel New York"
+          "q": "Marilyn Monroe 1955 newsreel New York",
+          "src": "assets/b80-0.mp4",
+          "credit": "UCLA Film & Television Archive / Facebook",
+          "source": "https://www.facebook.com/UCLAFTVArchive/videos/happy-100th-to-marilyn-monroe-one-of-the-most-captivating-stars-to-ever-light-up/27268804879398681/",
+          "src_t": 1.3,
+          "w": 1440,
+          "h": 1080,
+          "dur": 4.97,
+          "face": 0.67,
+          "unchecked": true
         }
       ],
       "vo": "vo/b80.flac",
@@ -2717,13 +2897,37 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Marilyn Monroe 1955 New Year portrait"
+          "q": "Marilyn Monroe 1955 New Year portrait",
+          "src": "assets/b81-0.jpg",
+          "credit": "Vanity Fair",
+          "source": "https://www.vanityfair.com/hollywood/2015/01/marilyn-monroe-resolutions?srsltid=AY6E961F1qpVXQQqmhuOEnwJ5Leah6HUuGf6l8eTpG7a_0ODP1sT9KJn",
+          "w": 2400,
+          "h": 1600,
+          "unchecked": true,
+          "focus": {
+            "x": 0.527,
+            "y": 0.505
+          },
+          "face": 0.74
         },
         {
           "kind": "print",
           "q": "Marilyn Monroe Fox new contract 1956 newspaper",
           "find": "Marilyn",
-          "at": 5
+          "at": 5,
+          "src": "assets/b81-1.jpg",
+          "credit": "Pinterest",
+          "source": "https://www.pinterest.com/pin/533606255853476800/",
+          "w": 736,
+          "h": 916,
+          "highlight": [
+            {
+              "x": 0.3077,
+              "y": 0.0371,
+              "w": 0.3363,
+              "h": 0.071
+            }
+          ]
         }
       ],
       "vo": "vo/b81.flac",
@@ -2745,7 +2949,16 @@
       "shots": [
         {
           "kind": "clip",
-          "q": "Marilyn Monroe 1956 Bus Stop scene"
+          "q": "Marilyn Monroe 1956 Bus Stop scene",
+          "src": "assets/b82-0.mp4",
+          "credit": "The Short Ends / Dailymotion",
+          "source": "https://www.dailymotion.com/video/xbz90j6",
+          "src_t": 56.2,
+          "w": 1920,
+          "h": 1080,
+          "dur": 3,
+          "face": 0.4,
+          "unchecked": true
         }
       ],
       "vo": "vo/b82.flac",
@@ -2766,7 +2979,20 @@
         {
           "kind": "print",
           "q": "Marilyn Monroe wins studio battle 1956 headline",
-          "find": "Marilyn"
+          "find": "Marilyn",
+          "src": "assets/b83-0.jpg",
+          "credit": "eBay",
+          "source": "https://www.ebay.com/itm/204958383030",
+          "w": 900,
+          "h": 1200,
+          "highlight": [
+            {
+              "x": 0.0733,
+              "y": 0.6279,
+              "w": 0.0456,
+              "h": 0.0104
+            }
+          ]
         }
       ],
       "vo": "vo/b83.flac",
@@ -2786,7 +3012,16 @@
       "shots": [
         {
           "kind": "clip",
-          "q": "Marilyn Monroe Bus Stop 1956 film scene"
+          "q": "Marilyn Monroe Bus Stop 1956 film scene",
+          "src": "assets/b84-0.mp4",
+          "credit": "Marilyn Monroe World / Dailymotion",
+          "source": "https://www.dailymotion.com/video/x6m9mmu",
+          "src_t": 59.5,
+          "w": 1440,
+          "h": 1080,
+          "dur": 4.97,
+          "face": 0.51,
+          "unchecked": true
         }
       ],
       "vo": "vo/b84.flac",
@@ -2809,7 +3044,8 @@
         {
           "kind": "print",
           "q": "Battle with studio won by Marilyn newspaper 1956",
-          "find": "won by Marilyn"
+          "find": "won by Marilyn",
+          "tries": 1
         }
       ],
       "vo": "vo/b85.flac",
@@ -2828,7 +3064,16 @@
       "shots": [
         {
           "kind": "clip",
-          "q": "Marilyn Monroe 1956 Hollywood return airport crowd"
+          "q": "Marilyn Monroe 1956 Hollywood return airport crowd",
+          "src": "assets/b86-0.mp4",
+          "credit": "Marilyn Monroe World / Dailymotion",
+          "source": "https://www.dailymotion.com/video/x6m57s1",
+          "src_t": 25.3,
+          "w": 1440,
+          "h": 1080,
+          "dur": 4.97,
+          "face": 0.43,
+          "unchecked": true
         }
       ],
       "vo": "vo/b86.flac",
@@ -2849,7 +3094,16 @@
         {
           "kind": "clip",
           "q": "Marilyn Monroe Laurence Olivier Plaza Hotel press conference 1956",
-          "year": 1956
+          "year": 1956,
+          "src": "assets/b87-0.mp4",
+          "credit": "Marilyn Monroe World / Dailymotion",
+          "source": "https://www.dailymotion.com/video/x6m8e5q",
+          "src_t": 75,
+          "w": 1440,
+          "h": 1080,
+          "dur": 5,
+          "face": 0.58,
+          "unchecked": true
         }
       ],
       "lower": {
@@ -2885,7 +3139,16 @@
       "shots": [
         {
           "kind": "clip",
-          "q": "Marilyn Monroe Olivier press conference 1956 reporters"
+          "q": "Marilyn Monroe Olivier press conference 1956 reporters",
+          "src": "assets/b88-0.mp4",
+          "credit": "Marilyn Monroe World / Dailymotion",
+          "source": "https://www.dailymotion.com/video/x6niojs",
+          "src_t": 224.3,
+          "w": 1920,
+          "h": 1080,
+          "dur": 4.97,
+          "face": 0.46,
+          "unchecked": true
         }
       ],
       "vo": "vo/b88.flac",
@@ -2913,7 +3176,8 @@
         {
           "kind": "soundbite",
           "find": "I don't want to play the brothers. I want to play Grushenka. She's a girl.",
-          "q": "Marilyn Monroe Laurence Olivier press conference 1956"
+          "q": "Marilyn Monroe Laurence Olivier press conference 1956",
+          "tries": 1
         }
       ]
     },
@@ -2923,7 +3187,16 @@
       "shots": [
         {
           "kind": "clip",
-          "q": "Marilyn Monroe Arthur Miller 1956 newsreel"
+          "q": "Marilyn Monroe Arthur Miller 1956 newsreel",
+          "src": "assets/b90-0.mp4",
+          "credit": "interviews / Dailymotion",
+          "source": "https://www.dailymotion.com/video/x49nwd",
+          "src_t": 4,
+          "w": 1440,
+          "h": 1080,
+          "dur": 5,
+          "face": 0.54,
+          "unchecked": true
         }
       ],
       "vo": "vo/b90.flac",
@@ -2948,7 +3221,15 @@
         {
           "kind": "clip",
           "q": "Arthur Miller HUAC hearing Washington 1956",
-          "star": false
+          "star": false,
+          "src": "assets/b91-0.mp4",
+          "credit": "Marilyn Monroe World / Dailymotion",
+          "source": "https://www.dailymotion.com/video/x6m8cf7",
+          "src_t": 150.9,
+          "w": 1440,
+          "h": 1080,
+          "dur": 5,
+          "unchecked": true
         }
       ],
       "lower": {
@@ -2982,7 +3263,13 @@
         {
           "kind": "photo",
           "q": "Arthur Miller testifies House Un-American Activities Committee 1956",
-          "star": false
+          "star": false,
+          "src": "assets/b92-0.jpg",
+          "credit": "Tablet Magazine",
+          "source": "https://www.tabletmag.com/sections/arts-letters/articles/party-line",
+          "w": 1300,
+          "h": 872,
+          "unchecked": true
         }
       ],
       "vo": "vo/b92.flac",
@@ -3010,7 +3297,20 @@
         {
           "kind": "print",
           "q": "Arthur Miller contempt Congress newspaper 1956",
-          "find": "Miller"
+          "find": "Miller",
+          "src": "assets/b93-0.jpg",
+          "credit": "eBay",
+          "source": "https://www.ebay.com/itm/136553807031",
+          "w": 816,
+          "h": 1200,
+          "highlight": [
+            {
+              "x": 0.1863,
+              "y": 0.5058,
+              "w": 0.0564,
+              "h": 0.0183
+            }
+          ]
         }
       ],
       "vo": "vo/b93.flac",
@@ -3036,7 +3336,16 @@
       "shots": [
         {
           "kind": "clip",
-          "q": "Marilyn Monroe Arthur Miller reporters 1956 lawn"
+          "q": "Marilyn Monroe Arthur Miller reporters 1956 lawn",
+          "src": "assets/b94-0.mp4",
+          "credit": "OhMyMag FR / Dailymotion",
+          "source": "https://www.dailymotion.com/video/x8cgytx",
+          "src_t": 25.3,
+          "w": 1920,
+          "h": 1080,
+          "dur": 4.97,
+          "face": 0.42,
+          "unchecked": true
         }
       ],
       "vo": "vo/b94.flac",
@@ -3056,12 +3365,32 @@
       "shots": [
         {
           "kind": "clip",
-          "q": "Marilyn Monroe Arthur Miller wedding 1956"
+          "q": "Marilyn Monroe Arthur Miller wedding 1956",
+          "src": "assets/b95-0.mp4",
+          "credit": "Lacrymosa45 / Dailymotion",
+          "source": "https://www.dailymotion.com/video/x39y7k",
+          "src_t": 100.2,
+          "w": 1368,
+          "h": 1080,
+          "dur": 2.83,
+          "face": 0.45,
+          "unchecked": true
         },
         {
           "kind": "photo",
           "q": "Marilyn Monroe Arthur Miller wedding photo June 1956",
-          "at": 3
+          "at": 3,
+          "src": "assets/b95-1.jpg",
+          "credit": "Reddit",
+          "source": "https://www.reddit.com/r/OldSchoolCool/comments/1ab6k85/marilyn_monroe_and_arthur_miller_on_their_wedding/",
+          "w": 640,
+          "h": 955,
+          "unchecked": true,
+          "focus": {
+            "x": 0.52,
+            "y": 0.297
+          },
+          "face": 0.65
         }
       ],
       "vo": "vo/b95.flac",
@@ -3082,13 +3411,29 @@
         {
           "kind": "photo",
           "film": "Some Like It Hot",
-          "year": 1959
+          "year": 1959,
+          "src": "assets/b96-0.jpg",
+          "credit": "Some Like It Hot (1959) / TMDB",
+          "source": "https://www.themoviedb.org/movie/239",
+          "w": 1920,
+          "h": 1080,
+          "unchecked": true,
+          "focus": {
+            "x": 0.669,
+            "y": 0.213
+          },
+          "face": 0.57
         },
         {
           "kind": "photo",
           "q": "Billy Wilder 1959 portrait",
           "star": false,
-          "at": 7
+          "at": 7,
+          "src": "assets/b96-1.jpg",
+          "credit": "Wikipedia",
+          "source": "https://en.wikipedia.org/wiki/Billy_Wilder",
+          "w": 1170,
+          "h": 1453
         }
       ],
       "lower": {
@@ -3119,7 +3464,16 @@
       "shots": [
         {
           "kind": "clip",
-          "q": "Some Like It Hot 1959 behind the scenes Marilyn Monroe"
+          "q": "Some Like It Hot 1959 behind the scenes Marilyn Monroe",
+          "src": "assets/b97-0.mp4",
+          "credit": "Marilyn Monroe World / Dailymotion",
+          "source": "https://www.dailymotion.com/video/x6s5z2c",
+          "src_t": 86.9,
+          "w": 1440,
+          "h": 1080,
+          "dur": 5,
+          "face": 0.48,
+          "unchecked": true
         }
       ],
       "vo": "vo/b97.flac",
@@ -3137,13 +3491,23 @@
       "shots": [
         {
           "kind": "clip",
-          "q": "Marilyn Monroe Some Like It Hot 1959 scene"
+          "q": "Marilyn Monroe Some Like It Hot 1959 scene",
+          "src": "assets/b98-0.mp4",
+          "credit": "Teaser Trailer / Dailymotion",
+          "source": "https://www.dailymotion.com/video/x7ymnx1",
+          "src_t": 109.4,
+          "w": 1920,
+          "h": 1080,
+          "dur": 4.97,
+          "face": 0.48,
+          "unchecked": true
         },
         {
           "kind": "photo",
           "film": "Some Like It Hot",
           "year": 1959,
-          "at": 9
+          "at": 9,
+          "tries": 1
         }
       ],
       "vo": "vo/b98.flac",
@@ -3172,7 +3536,13 @@
         {
           "kind": "photo",
           "q": "Billy Wilder directing 1959",
-          "star": false
+          "star": false,
+          "src": "assets/b99-0.jpg",
+          "credit": "TCM",
+          "source": "https://www.tcm.com/articles/featured-directors/62603/billy-wilder-profile",
+          "w": 1200,
+          "h": 800,
+          "unchecked": true
         }
       ],
       "vo": "vo/b99.flac",
@@ -3189,7 +3559,8 @@
       "shots": [
         {
           "kind": "clip",
-          "q": "Some Like It Hot 1959 premiere"
+          "q": "Some Like It Hot 1959 premiere",
+          "tries": 1
         }
       ],
       "vo": "vo/b100.flac",
@@ -3210,12 +3581,27 @@
         {
           "kind": "poster",
           "film": "Some Like It Hot",
-          "year": 1959
+          "year": 1959,
+          "src": "assets/b101-0.jpg",
+          "credit": "Original Film Art",
+          "source": "https://www.originalfilmart.com/products/missile-to-the-moon?srsltid=AY6E961f_1HQ1hRlF9tfQ0__LVxxynHf5ZphsePJZdac-0tAA37_SJCu",
+          "w": 1005,
+          "h": 1500,
+          "unchecked": true
         },
         {
           "kind": "clip",
           "q": "Marilyn Monroe Golden Globe 1960 award",
-          "at": 10
+          "at": 10,
+          "src": "assets/b101-1.mp4",
+          "credit": "Antivol / Dailymotion",
+          "source": "https://www.dailymotion.com/video/xbcwym",
+          "src_t": 71.1,
+          "w": 1440,
+          "h": 1080,
+          "dur": 5,
+          "face": 0.38,
+          "unchecked": true
         }
       ],
       "vo": "vo/b101.flac",
@@ -3251,7 +3637,15 @@
       "shots": [
         {
           "kind": "clip",
-          "q": "Marilyn Monroe Let's Make Love 1960 scene"
+          "q": "Marilyn Monroe Let's Make Love 1960 scene",
+          "src": "assets/b103-0.mp4",
+          "credit": "OK.ru",
+          "source": "https://ok.ru/video/3794439637532",
+          "src_t": 1412.1,
+          "w": 1920,
+          "h": 1080,
+          "dur": 4.97,
+          "face": 0.6
         }
       ],
       "year": 1960,
@@ -3273,7 +3667,16 @@
       "shots": [
         {
           "kind": "clip",
-          "q": "Marilyn Monroe 1960 home movie"
+          "q": "Marilyn Monroe 1960 home movie",
+          "src": "assets/b104-0.mp4",
+          "credit": "Anti-Féminisme / Dailymotion",
+          "source": "https://www.dailymotion.com/video/xa0kb4",
+          "src_t": 339.1,
+          "w": 1440,
+          "h": 1080,
+          "dur": 5,
+          "face": 0.57,
+          "unchecked": true
         }
       ],
       "vo": "vo/b104.flac",
@@ -3292,7 +3695,13 @@
         {
           "kind": "photo",
           "q": "prescription pill bottles 1960s",
-          "star": false
+          "star": false,
+          "src": "assets/b105-0.jpg",
+          "credit": "eBay",
+          "source": "https://www.ebay.com/itm/204940596321",
+          "w": 900,
+          "h": 1200,
+          "unchecked": true
         }
       ],
       "vo": "vo/b105.flac",
@@ -3318,7 +3727,16 @@
       "shots": [
         {
           "kind": "clip",
-          "q": "Marilyn Monroe The Misfits 1960 set arrival"
+          "q": "Marilyn Monroe The Misfits 1960 set arrival",
+          "src": "assets/b106-0.mp4",
+          "credit": "Marilyn Monroe World / Dailymotion",
+          "source": "https://www.dailymotion.com/video/x6q1zbi",
+          "src_t": 54.1,
+          "w": 1440,
+          "h": 1080,
+          "dur": 4.4,
+          "face": 0.48,
+          "unchecked": true
         }
       ],
       "vo": "vo/b106.flac",
@@ -3342,12 +3760,34 @@
         {
           "kind": "photo",
           "film": "The Misfits",
-          "year": 1961
+          "year": 1961,
+          "src": "assets/b107-0.jpg",
+          "credit": "The Misfits (1961) / TMDB",
+          "source": "https://www.themoviedb.org/movie/11536",
+          "w": 2800,
+          "h": 1575,
+          "unchecked": true,
+          "focus": {
+            "x": 0.443,
+            "y": 0.519
+          },
+          "face": 0.55
         },
         {
           "kind": "photo",
           "q": "Marilyn Monroe Arthur Miller Misfits set 1960",
-          "at": 8
+          "at": 8,
+          "src": "assets/b107-1.jpg",
+          "credit": "Reddit",
+          "source": "https://www.reddit.com/r/OldSchoolCool/comments/1b6ebey/marilyn_monroe_with_her_husband_arthur_miller_on/",
+          "w": 640,
+          "h": 815,
+          "unchecked": true,
+          "focus": {
+            "x": 0.661,
+            "y": 0.368
+          },
+          "face": 0.53
         }
       ],
       "vo": "vo/b107.flac",
@@ -3379,13 +3819,35 @@
       "shots": [
         {
           "kind": "clip",
-          "q": "Clark Gable Marilyn Monroe The Misfits 1960"
+          "q": "Clark Gable Marilyn Monroe The Misfits 1960",
+          "src": "assets/b108-0.mp4",
+          "credit": "OK.ru",
+          "source": "https://ok.ru/video/277019953827",
+          "src_t": 4987.2,
+          "w": 1800,
+          "h": 1080,
+          "dur": 4.97,
+          "face": 0.58,
+          "unchecked": true
         },
         {
           "kind": "print",
           "q": "Clark Gable dies heart attack 1960 newspaper",
           "find": "Gable",
-          "at": 10
+          "at": 10,
+          "src": "assets/b108-1.jpg",
+          "credit": "Patch",
+          "source": "https://patch.com/california/encino/on-this-day-in-encino-history-clark-gable-has-heart-attack",
+          "w": 829,
+          "h": 768,
+          "highlight": [
+            {
+              "x": 0.234,
+              "y": 0.013,
+              "w": 0.1496,
+              "h": 0.0527
+            }
+          ]
         }
       ],
       "lower": {
@@ -3420,7 +3882,8 @@
         {
           "kind": "photo",
           "film": "The Misfits",
-          "year": 1961
+          "year": 1961,
+          "tries": 1
         }
       ],
       "vo": "vo/b109.flac",
@@ -3444,13 +3907,35 @@
         {
           "kind": "clip",
           "q": "Marilyn Monroe divorce Arthur Miller Mexico 1961",
-          "year": 1961
+          "year": 1961,
+          "src": "assets/b110-0.mp4",
+          "credit": "OhMyMag FR / Dailymotion",
+          "source": "https://www.dailymotion.com/video/x8cgytr",
+          "src_t": 18.5,
+          "w": 1920,
+          "h": 1080,
+          "dur": 3.83,
+          "face": 0.62,
+          "unchecked": true
         },
         {
           "kind": "print",
           "q": "Marilyn Monroe Arthur Miller divorce newspaper 1961",
           "find": "divorce",
-          "at": 4
+          "at": 4,
+          "src": "assets/b110-1.jpg",
+          "credit": "New York Daily News",
+          "source": "https://www.nydailynews.com/2016/01/31/misfits-is-arthur-millers-dramatic-tribute-to-marilyn-monroe-1961-review/",
+          "w": 978,
+          "h": 1440,
+          "highlight": [
+            {
+              "x": 0.1881,
+              "y": 0.7344,
+              "w": 0.0368,
+              "h": 0.0052
+            }
+          ]
         }
       ],
       "year": 1961,
@@ -3473,7 +3958,13 @@
         {
           "kind": "photo",
           "q": "Payne Whitney clinic New York Hospital building",
-          "star": false
+          "star": false,
+          "src": "assets/b111-0.jpg",
+          "credit": "PICRYL",
+          "source": "https://picryl.com/media/new-york-hospital-payne-whitney-clinic-525-east-sixty-eighth-street-bounded-2",
+          "w": 1024,
+          "h": 825,
+          "unchecked": true
         }
       ],
       "vo": "vo/b111.flac",
@@ -3504,7 +3995,13 @@
         {
           "kind": "photo",
           "q": "hospital corridor 1960s locked ward",
-          "star": false
+          "star": false,
+          "src": "assets/b112-0.jpg",
+          "credit": "Chicago Tribune",
+          "source": "https://www.chicagotribune.com/2016/04/05/then-and-now-cook-county-hospital/",
+          "w": 2048,
+          "h": 1638,
+          "unchecked": true
         }
       ],
       "vo": "vo/b112.flac",
@@ -3533,7 +4030,16 @@
       "shots": [
         {
           "kind": "clip",
-          "q": "Marilyn Monroe 1961 leaving hospital reporters"
+          "q": "Marilyn Monroe 1961 leaving hospital reporters",
+          "src": "assets/b113-0.mp4",
+          "credit": "Página12 / Dailymotion",
+          "source": "https://www.dailymotion.com/video/xaurs3m",
+          "src_t": 202.4,
+          "w": 1920,
+          "h": 1080,
+          "dur": 4.97,
+          "face": 0.49,
+          "unchecked": true
         }
       ],
       "vo": "vo/b113.flac",
@@ -3554,12 +4060,32 @@
       "shots": [
         {
           "kind": "clip",
-          "q": "Marilyn Monroe Joe DiMaggio 1961 Florida"
+          "q": "Marilyn Monroe Joe DiMaggio 1961 Florida",
+          "src": "assets/b114-0.mp4",
+          "credit": "Marilyn Monroe World / Dailymotion",
+          "source": "https://www.dailymotion.com/video/x6vkrt4",
+          "src_t": 86.4,
+          "w": 1440,
+          "h": 1080,
+          "dur": 4.97,
+          "face": 0.55,
+          "unchecked": true
         },
         {
           "kind": "photo",
           "q": "Marilyn Monroe Joe DiMaggio 1961",
-          "at": 4
+          "at": 4,
+          "src": "assets/b114-1.jpg",
+          "credit": "Biblio",
+          "source": "https://www.biblio.com/book/original-photograph-marilyn-monroe-joe-dimaggio/d/1502043890?srsltid=AY6E963D0BSqSOgeQT_V8w5OuVY39AANhhXWDh-U37RN9V4EbaOAbgmK",
+          "w": 1500,
+          "h": 1219,
+          "unchecked": true,
+          "focus": {
+            "x": 0.233,
+            "y": 0.353
+          },
+          "face": 0.48
         }
       ],
       "vo": "vo/b114.flac",
@@ -3587,13 +4113,30 @@
         {
           "kind": "photo",
           "q": "Marilyn Monroe Brentwood house 1962",
-          "year": 1962
+          "year": 1962,
+          "src": "assets/b116-0.jpg",
+          "credit": "Salon.com",
+          "source": "https://www.salon.com/2024/06/27/marilyn-monroe-cultural-landmark/",
+          "w": 1692,
+          "h": 1128,
+          "unchecked": true,
+          "focus": {
+            "x": 0.51,
+            "y": 0.317
+          },
+          "face": 0.6
         },
         {
           "kind": "photo",
           "q": "12305 Fifth Helena Drive house",
           "star": false,
-          "at": 11
+          "at": 11,
+          "src": "assets/b116-1.jpg",
+          "credit": "Wikipedia",
+          "source": "https://en.wikipedia.org/wiki/12305_Fifth_Helena_Drive",
+          "w": 1171,
+          "h": 538,
+          "unchecked": true
         }
       ],
       "year": 1962,
@@ -3624,7 +4167,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Marilyn Monroe home Brentwood 1962 George Barris"
+          "q": "Marilyn Monroe home Brentwood 1962 George Barris",
+          "tries": 1
         }
       ],
       "vo": "vo/b117.flac",
@@ -3651,7 +4195,13 @@
         {
           "kind": "photo",
           "q": "Cursum Perficio tile Marilyn Monroe house",
-          "star": false
+          "star": false,
+          "src": "assets/b118-0.jpg",
+          "credit": "Etsy",
+          "source": "https://www.etsy.com/listing/824080422/tiles-only-marilyn-monroe-cursum",
+          "w": 1080,
+          "h": 1080,
+          "unchecked": true
         }
       ],
       "vo": "vo/b118.flac",
@@ -3675,7 +4225,16 @@
       "shots": [
         {
           "kind": "clip",
-          "q": "Marilyn Monroe 1962 Golden Globe award"
+          "q": "Marilyn Monroe 1962 Golden Globe award",
+          "src": "assets/b119-0.mp4",
+          "credit": "OK.ru",
+          "source": "https://ok.ru/video/2043020580",
+          "src_t": 1053.9,
+          "w": 1472,
+          "h": 1080,
+          "dur": 3.07,
+          "face": 0.37,
+          "unchecked": true
         }
       ],
       "vo": "vo/b119.flac",
@@ -3697,13 +4256,28 @@
       "shots": [
         {
           "kind": "clip",
-          "q": "Something's Got to Give 1962 Marilyn Monroe Dean Martin"
+          "q": "Something's Got to Give 1962 Marilyn Monroe Dean Martin",
+          "src": "assets/b120-0.mp4",
+          "credit": "Irturner1995@hotmail.com / ArchiveOrg",
+          "source": "https://archive.org/details/fox-news-channel-scandalous-the-death-of-marilyn-monroe-lawrence-schiller-interv",
+          "src_t": 112.9,
+          "w": 1920,
+          "h": 1080,
+          "dur": 3.8,
+          "face": 0.64,
+          "unchecked": true
         },
         {
           "kind": "photo",
           "q": "George Cukor directing 1962",
           "star": false,
-          "at": 13
+          "at": 13,
+          "src": "assets/b120-1.jpg",
+          "credit": "Wikipedia",
+          "source": "https://en.wikipedia.org/wiki/George_Cukor",
+          "w": 1188,
+          "h": 1565,
+          "unchecked": true
         }
       ],
       "lower": {
@@ -3741,7 +4315,16 @@
       "shots": [
         {
           "kind": "clip",
-          "q": "Something's Got to Give 1962 wardrobe test Marilyn Monroe"
+          "q": "Something's Got to Give 1962 wardrobe test Marilyn Monroe",
+          "src": "assets/b121-0.mp4",
+          "credit": "Big Bang News / Dailymotion",
+          "source": "https://www.dailymotion.com/video/x7sun6o",
+          "src_t": 59.1,
+          "w": 1440,
+          "h": 1080,
+          "dur": 4.97,
+          "face": 0.68,
+          "unchecked": true
         }
       ],
       "vo": "vo/b121.flac",
@@ -3765,7 +4348,16 @@
       "shots": [
         {
           "kind": "clip",
-          "q": "Marilyn Monroe airport May 1962 New York"
+          "q": "Marilyn Monroe airport May 1962 New York",
+          "src": "assets/b122-0.mp4",
+          "credit": "TheRuthEllisFilesVeryBritishCrimeStoryTVS / Dailymotion",
+          "source": "https://www.dailymotion.com/video/x81xxub",
+          "src_t": 54.1,
+          "w": 1440,
+          "h": 1080,
+          "dur": 5,
+          "face": 0.66,
+          "unchecked": true
         }
       ],
       "vo": "vo/b122.flac",
@@ -3792,17 +4384,37 @@
         {
           "kind": "clip",
           "q": "Madison Square Garden Kennedy birthday gala 1962 crowd",
-          "star": false
+          "star": false,
+          "src": "assets/b123-0.mp4",
+          "credit": "MotaProduction / Dailymotion",
+          "source": "https://www.dailymotion.com/video/xwmaz",
+          "src_t": 38.5,
+          "w": 1440,
+          "h": 1080,
+          "dur": 5,
+          "unchecked": true
         },
         {
           "kind": "clip",
           "q": "Marilyn Monroe Madison Square Garden 1962 stage",
-          "at": 10
+          "at": 10,
+          "tries": 1
         },
         {
           "kind": "photo",
           "q": "Marilyn Monroe Jean Louis dress 1962",
-          "at": 22
+          "at": 22,
+          "src": "assets/b123-2.jpg",
+          "credit": "Etsy",
+          "source": "https://www.etsy.com/sg-en/listing/955349325/marilyn-monroe-white-dress-by-jean-louis",
+          "w": 570,
+          "h": 716,
+          "unchecked": true,
+          "focus": {
+            "x": 0.519,
+            "y": 0.107
+          },
+          "face": 0.67
         }
       ],
       "vo": "vo/b123.flac",
@@ -3852,7 +4464,8 @@
         {
           "kind": "soundbite",
           "find": "Happy birthday, Mr. President",
-          "q": "Marilyn Monroe Happy Birthday Mr President 1962"
+          "q": "Marilyn Monroe Happy Birthday Mr President 1962",
+          "tries": 1
         }
       ]
     },
@@ -3893,7 +4506,15 @@
         {
           "kind": "clip",
           "q": "Madison Square Garden crowd applause 1962",
-          "star": false
+          "star": false,
+          "src": "assets/b126-0.mp4",
+          "credit": "JeuxVideo.com / Dailymotion",
+          "source": "https://www.dailymotion.com/video/x89m6aa",
+          "src_t": 46,
+          "w": 1920,
+          "h": 1080,
+          "dur": 4.97,
+          "unchecked": true
         }
       ],
       "vo": "vo/b126.flac",
@@ -3912,7 +4533,13 @@
         {
           "kind": "photo",
           "q": "Twentieth Century Fox Spyros Skouras 1962",
-          "star": false
+          "star": false,
+          "src": "assets/b127-0.jpg",
+          "credit": "Wikipedia",
+          "source": "https://en.wikipedia.org/wiki/Spyros_Skouras",
+          "w": 1752,
+          "h": 1442,
+          "unchecked": true
         }
       ],
       "vo": "vo/b127.flac",
@@ -3930,7 +4557,18 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Something's Got to Give 1962 pool scene Marilyn Monroe"
+          "q": "Something's Got to Give 1962 pool scene Marilyn Monroe",
+          "src": "assets/b128-0.jpg",
+          "credit": "The Independent",
+          "source": "https://www.independent.co.uk/arts-entertainment/films/features/somethings-got-to-give-marilyn-monroe-some-like-it-hot-final-film-footage-dead-movie-a8844316.html",
+          "w": 1200,
+          "h": 630,
+          "unchecked": true,
+          "focus": {
+            "x": 0.365,
+            "y": 0.293
+          },
+          "face": 0.53
         }
       ],
       "vo": "vo/b128.flac",
@@ -3955,12 +4593,34 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Marilyn Monroe pool 1962 Something's Got to Give Lawrence Schiller"
+          "q": "Marilyn Monroe pool 1962 Something's Got to Give Lawrence Schiller",
+          "src": "assets/b129-0.jpg",
+          "credit": "Art Angels",
+          "source": "https://artangels.net/artworks/lawrence-schiller-somethings-got-to-give-pool-3-1962/",
+          "w": 2560,
+          "h": 1696,
+          "unchecked": true,
+          "focus": {
+            "x": 0.42,
+            "y": 0.528
+          },
+          "face": 0.56
         },
         {
           "kind": "photo",
           "q": "Marilyn Monroe pool robe 1962",
-          "at": 13
+          "at": 13,
+          "src": "assets/b129-1.jpg",
+          "credit": "Etsy",
+          "source": "https://www.etsy.com/sg-en/listing/894176221/marilyn-monroe-putting-on-bathrobe-near",
+          "w": 570,
+          "h": 720,
+          "unchecked": true,
+          "focus": {
+            "x": 0.619,
+            "y": 0.111
+          },
+          "face": 0.37
         }
       ],
       "vo": "vo/b129.flac",
@@ -3999,7 +4659,20 @@
         {
           "kind": "print",
           "q": "Marilyn Monroe pool photos magazine 1962",
-          "find": "Marilyn"
+          "find": "Marilyn",
+          "src": "assets/b130-0.jpg",
+          "credit": "LIFE",
+          "source": "https://www.life.com/people/marilyn-monroe-life-magazine-covers-photos/",
+          "w": 1500,
+          "h": 1000,
+          "highlight": [
+            {
+              "x": 0.426,
+              "y": 0.9085,
+              "w": 0.026,
+              "h": 0.0115
+            }
+          ]
         }
       ],
       "vo": "vo/b130.flac",
@@ -4019,7 +4692,8 @@
       "shots": [
         {
           "kind": "clip",
-          "q": "Something's Got to Give 1962 Marilyn Monroe scene"
+          "q": "Something's Got to Give 1962 Marilyn Monroe scene",
+          "tries": 1
         }
       ],
       "vo": "vo/b131.flac",
@@ -4054,7 +4728,8 @@
       "shots": [
         {
           "kind": "clip",
-          "q": "Marilyn Monroe birthday cake Something's Got to Give June 1 1962"
+          "q": "Marilyn Monroe birthday cake Something's Got to Give June 1 1962",
+          "tries": 1
         }
       ],
       "vo": "vo/b132.flac",
@@ -4076,7 +4751,16 @@
       "shots": [
         {
           "kind": "clip",
-          "q": "Marilyn Monroe Dean Martin Something's Got to Give footage"
+          "q": "Marilyn Monroe Dean Martin Something's Got to Give footage",
+          "src": "assets/b133-0.mp4",
+          "credit": "OK.ru",
+          "source": "https://ok.ru/video/1582350207712",
+          "src_t": 1957.2,
+          "w": 1440,
+          "h": 1080,
+          "dur": 5,
+          "face": 0.58,
+          "unchecked": true
         }
       ],
       "vo": "vo/b133.flac",
@@ -4106,13 +4790,27 @@
         {
           "kind": "print",
           "q": "Marilyn Monroe fired Fox newspaper June 1962",
-          "find": "fired"
+          "find": "fired",
+          "src": "assets/b134-0.jpg",
+          "credit": "Alexander Historical Auctions",
+          "source": "https://www.alexautographs.com/auction-lot/newspaper-reports-the-death-of-marilyn-monroe_7ab41a6892",
+          "w": 1000,
+          "h": 1380,
+          "highlight": [
+            {
+              "x": 0.1515,
+              "y": 0.5565,
+              "w": 0.0465,
+              "h": 0.0181
+            }
+          ]
         },
         {
           "kind": "print",
           "q": "Fox sues Marilyn Monroe 750,000 newspaper 1962",
           "find": "750,000",
-          "at": 10
+          "at": 10,
+          "tries": 1
         }
       ],
       "vo": "vo/b134.flac",
@@ -4146,7 +4844,13 @@
         {
           "kind": "photo",
           "q": "Dean Martin 1962 portrait",
-          "star": false
+          "star": false,
+          "src": "assets/b135-0.jpg",
+          "credit": "eBay",
+          "source": "https://www.ebay.com/itm/403224062158",
+          "w": 923,
+          "h": 1200,
+          "unchecked": true
         }
       ],
       "lower": {
@@ -4177,13 +4881,25 @@
         {
           "kind": "photo",
           "q": "Bert Stern photographer 1962",
-          "star": false
+          "star": false,
+          "src": "assets/b136-0.jpg",
+          "credit": "Artsy",
+          "source": "https://www.artsy.net/artwork/bert-stern-marilyn-monroe-from-the-last-sitting-r-1962",
+          "w": 639,
+          "h": 799,
+          "unchecked": true
         },
         {
           "kind": "photo",
           "q": "Hotel Bel-Air Los Angeles 1960s",
           "star": false,
-          "at": 8
+          "at": 8,
+          "src": "assets/b136-1.jpg",
+          "credit": "Dorchester Collection",
+          "source": "https://www.dorchestercollection.com/los-angeles/hotel-bel-air/about",
+          "w": 1920,
+          "h": 1440,
+          "unchecked": true
         }
       ],
       "lower": {
@@ -4217,7 +4933,18 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Marilyn Monroe Bert Stern Last Sitting 1962"
+          "q": "Marilyn Monroe Bert Stern Last Sitting 1962",
+          "src": "assets/b137-0.jpg",
+          "credit": "Artsper",
+          "source": "https://www.artsper.com/us/contemporary-artworks/photography/1164075/marilyn-monroe-the-last-sitting-portfolio-7",
+          "w": 745,
+          "h": 735,
+          "unchecked": true,
+          "focus": {
+            "x": 0.485,
+            "y": 0.488
+          },
+          "face": 0.67
         }
       ],
       "vo": "vo/b137.flac",
@@ -4245,7 +4972,18 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Marilyn Monroe Last Sitting laughing 1962"
+          "q": "Marilyn Monroe Last Sitting laughing 1962",
+          "src": "assets/b138-0.jpg",
+          "credit": "Artsy",
+          "source": "https://www.artsy.net/artwork/bert-stern-marilyn-monroe-from-the-last-sitting-r-1962-diamonds-laugh",
+          "w": 799,
+          "h": 541,
+          "unchecked": true,
+          "focus": {
+            "x": 0.595,
+            "y": 0.479
+          },
+          "face": 0.61
         }
       ],
       "vo": "vo/b138.flac",
@@ -4263,7 +5001,18 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Marilyn Monroe Last Sitting 1962 black and white"
+          "q": "Marilyn Monroe Last Sitting 1962 black and white",
+          "src": "assets/b139-0.jpg",
+          "credit": "Artsy",
+          "source": "https://www.artsy.net/artwork/bert-stern-marilyn-monroe-in-black-dress-from-the-last-sitting-1",
+          "w": 705,
+          "h": 799,
+          "unchecked": true,
+          "focus": {
+            "x": 0.392,
+            "y": 0.225
+          },
+          "face": 0.59
         }
       ],
       "vo": "vo/b139.flac",
@@ -4293,7 +5042,8 @@
         {
           "kind": "print",
           "q": "Vogue September 1962 Marilyn Monroe",
-          "find": "Marilyn"
+          "find": "Marilyn",
+          "tries": 1
         }
       ],
       "vo": "vo/b140.flac",
@@ -4316,7 +5066,8 @@
       "shots": [
         {
           "kind": "clip",
-          "q": "Marilyn Monroe 1962 home movie footage"
+          "q": "Marilyn Monroe 1962 home movie footage",
+          "tries": 1
         }
       ],
       "vo": "vo/b141.flac",
@@ -4346,12 +5097,29 @@
         {
           "kind": "photo",
           "q": "Richard Meryman Life magazine editor",
-          "star": false
+          "star": false,
+          "src": "assets/b143-0.jpg",
+          "credit": "The Boston Globe",
+          "source": "https://www.bostonglobe.com/metro/obituaries/2015/02/21/richard-meryman-journalist-and-biographer-dies/qOWk7UwfgbZ3esNpJSgG0L/story.html",
+          "w": 1200,
+          "h": 672,
+          "unchecked": true
         },
         {
           "kind": "photo",
           "q": "Marilyn Monroe Allan Grant Life July 1962 home",
-          "at": 6
+          "at": 6,
+          "src": "assets/b143-1.jpg",
+          "credit": "Pinterest",
+          "source": "https://au.pinterest.com/pin/marilyn-at-home-during-her-life-interview-with-richard-meryman-4-july-1962-photo-by-allan-grant--176766354098572545/",
+          "w": 736,
+          "h": 746,
+          "unchecked": true,
+          "focus": {
+            "x": 0.444,
+            "y": 0.198
+          },
+          "face": 0.56
         }
       ],
       "lower": {
@@ -4382,12 +5150,24 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Marilyn Monroe 1962 Allan Grant interview home"
+          "q": "Marilyn Monroe 1962 Allan Grant interview home",
+          "tries": 1
         },
         {
           "kind": "photo",
           "q": "Marilyn Monroe 1962 Allan Grant laughing",
-          "at": 9
+          "at": 9,
+          "src": "assets/b144-1.jpg",
+          "credit": "The Times",
+          "source": "https://www.thetimes.com/life-style/celebrity/article/marilyn-monroe-final-interview-photoshoot-dhvcvq3wz",
+          "w": 2015,
+          "h": 2800,
+          "unchecked": true,
+          "focus": {
+            "x": 0.519,
+            "y": 0.315
+          },
+          "face": 0.56
         }
       ],
       "vo": "vo/b144.flac",
@@ -4466,7 +5246,8 @@
         {
           "kind": "print",
           "q": "Life magazine August 3 1962 Marilyn Monroe",
-          "find": "Marilyn"
+          "find": "Marilyn",
+          "tries": 1
         }
       ],
       "vo": "vo/b147.flac",
@@ -4490,7 +5271,16 @@
       "shots": [
         {
           "kind": "clip",
-          "q": "Marilyn Monroe 1962 final footage"
+          "q": "Marilyn Monroe 1962 final footage",
+          "src": "assets/b148-0.mp4",
+          "credit": "Marilyn Monroe World / Dailymotion",
+          "source": "https://www.dailymotion.com/video/x6rflcj",
+          "src_t": 390.4,
+          "w": 1440,
+          "h": 1080,
+          "dur": 4.97,
+          "face": 0.44,
+          "unchecked": true
         }
       ],
       "vo": "vo/b148.flac",
@@ -4516,7 +5306,13 @@
           "kind": "photo",
           "q": "Marilyn Monroe house Brentwood 1962 exterior",
           "star": false,
-          "year": 1962
+          "year": 1962,
+          "src": "assets/b150-0.jpg",
+          "credit": "Business Insider",
+          "source": "https://www.businessinsider.com/marilyn-monroe-brentwood-home-landmark-photos-2024-6",
+          "w": 800,
+          "h": 624,
+          "unchecked": true
         }
       ],
       "year": 1962,
@@ -4535,7 +5331,13 @@
         {
           "kind": "photo",
           "q": "Eunice Murray housekeeper 1962",
-          "star": false
+          "star": false,
+          "src": "assets/b151-0.jpg",
+          "credit": "YouTube",
+          "source": "https://www.youtube.com/shorts/taYsQDC1wl8",
+          "w": 709,
+          "h": 710,
+          "unchecked": true
         }
       ],
       "lower": {
@@ -4857,7 +5659,7 @@
         2.24,
         2.72,
         3.2,
-        3.6,
+        3.52,
         3.76,
         4,
         4.24,

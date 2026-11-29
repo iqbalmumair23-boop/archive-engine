@@ -69,3 +69,90 @@
 | b54-1 | photo | eBay | https://www.ebay.com/itm/352807529466 |  |
 | b55-1 | clip | Marilyn Monroe World / Dailymotion | https://www.dailymotion.com/video/x6fshvb | 7.3 |
 | b56-0 | photo | Wikipedia | https://en.wikipedia.org/wiki/Joe_DiMaggio |  |
+| b58-0 | clip | Mirandoline / Dailymotion | https://www.dailymotion.com/video/x2vu8i | 140 |
+| b60-0 | photo | ABC News | https://abcnews.com/Entertainment/marilyn-monroe-joe-dimaggios-1954-marriage-license-sells/story?id=47838781 |  |
+| b62-0 | clip | bhgbjazz / Dailymotion | https://www.dailymotion.com/video/xc7kaf | 65.5 |
+| b63-0 | photo | Wikipedia | https://en.wikipedia.org/wiki/White_dress_of_Marilyn_Monroe |  |
+| b64-0 | clip | OK.ru | https://ok.ru/video/3663830780444 | 4737.4 |
+| b64-1 | photo | Biography | https://www.biography.com/movies-tv/marilyn-monroe-seven-year-itch-dress-photos |  |
+| b65-0 | photo | Reddit | https://www.reddit.com/r/HistoryUncovered/comments/1sudxaw/during_filming_of_the_seven_year_itch_in_1954/ |  |
+| b66-0 | photo | eBay | https://www.ebay.com/itm/284230692677 |  |
+| b67-0 | photo | PORTFOLIO Magazine | https://www.portfoliomagsg.com/article/the-incredible-history-of-an-iconic-manhattan-landmark-the-st-regis-new-york.html |  |
+| b68-0 | clip | Marilyn Monroe World / Dailymotion | https://www.dailymotion.com/video/x6wfqlm | 83.6 |
+| b68-1 | print | New York Daily News | https://www.nydailynews.com/2014/11/25/daily-news-rewind-marilyn-monroe-divorces-joe-dimaggio-after-short-marriage-marilyn-is-free-love-caught-cold-from-joe/ |  |
+| b69-0 | photo | San Francisco Art Exchange | https://sfae.com/Artists/Bruno-Bernard/Marilyn-Monroe-In-White-I-The-Seven-Year-Itch-1954?srsltid=AY6E960X1A-7_t90vSw9mcyYJXeqG1cPnVhQ0ey6Q0-lSP-ci92SbWe0 |  |
+| b70-0 | clip | Marilyn Monroe History / Dailymotion | https://www.dailymotion.com/video/x3mbd33 | 1958 |
+| b75-0 | photo | Morrison Hotel Gallery | https://morrisonhotelgallery.com/products/marilyn-monroe-1955-8uqyp8?srsltid=AY6E9607wY4AeoVc_M0qBUq6B5WiDk1-_LhXDZ7JLSrIRoFyoelNm33a |  |
+| b76-0 | photo | Wikimedia Commons | https://commons.wikimedia.org/wiki/File:Hedda_Hopper_testifying,_1955.jpg |  |
+| b77-0 | print | The Marilyn Monroe Collection | https://themarilynmonroecollection.com/collection/marilyn-monroe-letter-pink-tights/ |  |
+| b78-0 | photo | Reddit | https://www.reddit.com/r/Fauxmoi/comments/1jp62pb/marilyn_monroe_at_the_actors_studio_in_nyc_1955/ |  |
+| b78-1 | photo | Peter Fetterman Gallery | https://www.peterfetterman.com/artworks/31437-eve-arnold-paul-newman-in-white-t-shirt-taking-a-class-1955/ |  |
+| b79-0 | clip | Sveltou / Dailymotion | https://www.dailymotion.com/video/x6qhy | 14.8 |
+| b80-0 | clip | UCLA Film & Television Archive / Facebook | https://www.facebook.com/UCLAFTVArchive/videos/happy-100th-to-marilyn-monroe-one-of-the-most-captivating-stars-to-ever-light-up/27268804879398681/ | 1.3 |
+| b81-0 | photo | Vanity Fair | https://www.vanityfair.com/hollywood/2015/01/marilyn-monroe-resolutions?srsltid=AY6E961F1qpVXQQqmhuOEnwJ5Leah6HUuGf6l8eTpG7a_0ODP1sT9KJn |  |
+| b81-1 | print | Pinterest | https://www.pinterest.com/pin/533606255853476800/ |  |
+| b82-0 | clip | The Short Ends / Dailymotion | https://www.dailymotion.com/video/xbz90j6 | 56.2 |
+| b83-0 | print | eBay | https://www.ebay.com/itm/204958383030 |  |
+| b84-0 | clip | Marilyn Monroe World / Dailymotion | https://www.dailymotion.com/video/x6m9mmu | 59.5 |
+| b86-0 | clip | Marilyn Monroe World / Dailymotion | https://www.dailymotion.com/video/x6m57s1 | 25.3 |
+| b87-0 | clip | Marilyn Monroe World / Dailymotion | https://www.dailymotion.com/video/x6m8e5q | 75 |
+| b88-0 | clip | Marilyn Monroe World / Dailymotion | https://www.dailymotion.com/video/x6niojs | 224.3 |
+| b90-0 | clip | interviews / Dailymotion | https://www.dailymotion.com/video/x49nwd | 4 |
+| b91-0 | clip | Marilyn Monroe World / Dailymotion | https://www.dailymotion.com/video/x6m8cf7 | 150.9 |
+| b92-0 | photo | Tablet Magazine | https://www.tabletmag.com/sections/arts-letters/articles/party-line |  |
+| b93-0 | print | eBay | https://www.ebay.com/itm/136553807031 |  |
+| b94-0 | clip | OhMyMag FR / Dailymotion | https://www.dailymotion.com/video/x8cgytx | 25.3 |
+| b95-0 | clip | Lacrymosa45 / Dailymotion | https://www.dailymotion.com/video/x39y7k | 100.2 |
+| b95-1 | photo | Reddit | https://www.reddit.com/r/OldSchoolCool/comments/1ab6k85/marilyn_monroe_and_arthur_miller_on_their_wedding/ |  |
+| b96-0 | photo | Some Like It Hot (1959) / TMDB | https://www.themoviedb.org/movie/239 |  |
+| b96-1 | photo | Wikipedia | https://en.wikipedia.org/wiki/Billy_Wilder |  |
+| b97-0 | clip | Marilyn Monroe World / Dailymotion | https://www.dailymotion.com/video/x6s5z2c | 86.9 |
+| b98-0 | clip | Teaser Trailer / Dailymotion | https://www.dailymotion.com/video/x7ymnx1 | 109.4 |
+| b99-0 | photo | TCM | https://www.tcm.com/articles/featured-directors/62603/billy-wilder-profile |  |
+| b101-0 | poster | Original Film Art | https://www.originalfilmart.com/products/missile-to-the-moon?srsltid=AY6E961f_1HQ1hRlF9tfQ0__LVxxynHf5ZphsePJZdac-0tAA37_SJCu |  |
+| b101-1 | clip | Antivol / Dailymotion | https://www.dailymotion.com/video/xbcwym | 71.1 |
+| b103-0 | clip | OK.ru | https://ok.ru/video/3794439637532 | 1412.1 |
+| b104-0 | clip | Anti-Féminisme / Dailymotion | https://www.dailymotion.com/video/xa0kb4 | 339.1 |
+| b105-0 | photo | eBay | https://www.ebay.com/itm/204940596321 |  |
+| b106-0 | clip | Marilyn Monroe World / Dailymotion | https://www.dailymotion.com/video/x6q1zbi | 54.1 |
+| b107-0 | photo | The Misfits (1961) / TMDB | https://www.themoviedb.org/movie/11536 |  |
+| b107-1 | photo | Reddit | https://www.reddit.com/r/OldSchoolCool/comments/1b6ebey/marilyn_monroe_with_her_husband_arthur_miller_on/ |  |
+| b108-0 | clip | OK.ru | https://ok.ru/video/277019953827 | 4987.2 |
+| b108-1 | print | Patch | https://patch.com/california/encino/on-this-day-in-encino-history-clark-gable-has-heart-attack |  |
+| b110-0 | clip | OhMyMag FR / Dailymotion | https://www.dailymotion.com/video/x8cgytr | 18.5 |
+| b110-1 | print | New York Daily News | https://www.nydailynews.com/2016/01/31/misfits-is-arthur-millers-dramatic-tribute-to-marilyn-monroe-1961-review/ |  |
+| b111-0 | photo | PICRYL | https://picryl.com/media/new-york-hospital-payne-whitney-clinic-525-east-sixty-eighth-street-bounded-2 |  |
+| b112-0 | photo | Chicago Tribune | https://www.chicagotribune.com/2016/04/05/then-and-now-cook-county-hospital/ |  |
+| b113-0 | clip | Página12 / Dailymotion | https://www.dailymotion.com/video/xaurs3m | 202.4 |
+| b114-0 | clip | Marilyn Monroe World / Dailymotion | https://www.dailymotion.com/video/x6vkrt4 | 86.4 |
+| b114-1 | photo | Biblio | https://www.biblio.com/book/original-photograph-marilyn-monroe-joe-dimaggio/d/1502043890?srsltid=AY6E963D0BSqSOgeQT_V8w5OuVY39AANhhXWDh-U37RN9V4EbaOAbgmK |  |
+| b116-0 | photo | Salon.com | https://www.salon.com/2024/06/27/marilyn-monroe-cultural-landmark/ |  |
+| b116-1 | photo | Wikipedia | https://en.wikipedia.org/wiki/12305_Fifth_Helena_Drive |  |
+| b118-0 | photo | Etsy | https://www.etsy.com/listing/824080422/tiles-only-marilyn-monroe-cursum |  |
+| b119-0 | clip | OK.ru | https://ok.ru/video/2043020580 | 1053.9 |
+| b120-0 | clip | Irturner1995@hotmail.com / ArchiveOrg | https://archive.org/details/fox-news-channel-scandalous-the-death-of-marilyn-monroe-lawrence-schiller-interv | 112.9 |
+| b120-1 | photo | Wikipedia | https://en.wikipedia.org/wiki/George_Cukor |  |
+| b121-0 | clip | Big Bang News / Dailymotion | https://www.dailymotion.com/video/x7sun6o | 59.1 |
+| b122-0 | clip | TheRuthEllisFilesVeryBritishCrimeStoryTVS / Dailymotion | https://www.dailymotion.com/video/x81xxub | 54.1 |
+| b123-0 | clip | MotaProduction / Dailymotion | https://www.dailymotion.com/video/xwmaz | 38.5 |
+| b123-2 | photo | Etsy | https://www.etsy.com/sg-en/listing/955349325/marilyn-monroe-white-dress-by-jean-louis |  |
+| b126-0 | clip | JeuxVideo.com / Dailymotion | https://www.dailymotion.com/video/x89m6aa | 46 |
+| b127-0 | photo | Wikipedia | https://en.wikipedia.org/wiki/Spyros_Skouras |  |
+| b128-0 | photo | The Independent | https://www.independent.co.uk/arts-entertainment/films/features/somethings-got-to-give-marilyn-monroe-some-like-it-hot-final-film-footage-dead-movie-a8844316.html |  |
+| b129-0 | photo | Art Angels | https://artangels.net/artworks/lawrence-schiller-somethings-got-to-give-pool-3-1962/ |  |
+| b129-1 | photo | Etsy | https://www.etsy.com/sg-en/listing/894176221/marilyn-monroe-putting-on-bathrobe-near |  |
+| b130-0 | print | LIFE | https://www.life.com/people/marilyn-monroe-life-magazine-covers-photos/ |  |
+| b133-0 | clip | OK.ru | https://ok.ru/video/1582350207712 | 1957.2 |
+| b134-0 | print | Alexander Historical Auctions | https://www.alexautographs.com/auction-lot/newspaper-reports-the-death-of-marilyn-monroe_7ab41a6892 |  |
+| b135-0 | photo | eBay | https://www.ebay.com/itm/403224062158 |  |
+| b136-0 | photo | Artsy | https://www.artsy.net/artwork/bert-stern-marilyn-monroe-from-the-last-sitting-r-1962 |  |
+| b136-1 | photo | Dorchester Collection | https://www.dorchestercollection.com/los-angeles/hotel-bel-air/about |  |
+| b137-0 | photo | Artsper | https://www.artsper.com/us/contemporary-artworks/photography/1164075/marilyn-monroe-the-last-sitting-portfolio-7 |  |
+| b138-0 | photo | Artsy | https://www.artsy.net/artwork/bert-stern-marilyn-monroe-from-the-last-sitting-r-1962-diamonds-laugh |  |
+| b139-0 | photo | Artsy | https://www.artsy.net/artwork/bert-stern-marilyn-monroe-in-black-dress-from-the-last-sitting-1 |  |
+| b143-0 | photo | The Boston Globe | https://www.bostonglobe.com/metro/obituaries/2015/02/21/richard-meryman-journalist-and-biographer-dies/qOWk7UwfgbZ3esNpJSgG0L/story.html |  |
+| b143-1 | photo | Pinterest | https://au.pinterest.com/pin/marilyn-at-home-during-her-life-interview-with-richard-meryman-4-july-1962-photo-by-allan-grant--176766354098572545/ |  |
+| b144-1 | photo | The Times | https://www.thetimes.com/life-style/celebrity/article/marilyn-monroe-final-interview-photoshoot-dhvcvq3wz |  |
+| b148-0 | clip | Marilyn Monroe World / Dailymotion | https://www.dailymotion.com/video/x6rflcj | 390.4 |
+| b150-0 | photo | Business Insider | https://www.businessinsider.com/marilyn-monroe-brentwood-home-landmark-photos-2024-6 |  |
+| b151-0 | photo | YouTube | https://www.youtube.com/shorts/taYsQDC1wl8 |  |
