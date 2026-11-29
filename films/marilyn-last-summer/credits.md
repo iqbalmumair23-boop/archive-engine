@@ -2,15 +2,19 @@
 
 | Shot | Type | Credit | Source | At (s) |
 |---|---|---|---|---|
+| b00-0 | clip | RuPaul / Dailymotion | https://www.dailymotion.com/video/xbs1zyu | 446.2 |
 | b00-1 | photo | Los Angeles Business Journal | https://labusinessjournal.com/real-estate/marilyn-monroes-former-brentwood-home-sells-725-mi/ |  |
 | b00-3 | photo | San Francisco Art Exchange | https://sfae.com/Artists/Bert-Stern/Marilyn-Monroe-Close-Up-With-Pearls-From-The-Last?srsltid=AY6E9638jJmJnK_DQ07snYaof6y0yln6UjHCgb-B6elwLFB2jorqi_Y_ |  |
 | b02-0 | clip | G Pollen / Dailymotion | https://www.dailymotion.com/video/xf1lnx | 332.9 |
+| b02-1 | clip | Marilyn Monroe World / Dailymotion | https://www.dailymotion.com/video/x6rfi9h | 74.6 |
 | b03-0 | clip | Marilyn Monroe World / Dailymotion | https://www.dailymotion.com/video/x7gbowj | 1905 |
 | b03-1 | print | Wikimedia Commons - Wikimedia.org | https://commons.wikimedia.org/wiki/File:New_York_Mirror_Front_Page_of_August_6,_1962.jpeg |  |
+| b04-0 | clip | Marilyn Monroe World / Dailymotion | https://www.dailymotion.com/video/x7sek4n | 28.3 |
 | b04-1 | photo | Artsy | https://www.artsy.net/artwork/allan-grant-marilyn-monroe-the-lost-last-photos-number-xiv-by-allan-grant |  |
 | b05-0 | print | Etsy | https://www.etsy.com/listing/4306844789/august-6-1962-trenton-evening-times |  |
 | b06-1 | clip | Marilyn Monroe World / Dailymotion | https://www.dailymotion.com/video/x6sbu51 | 154.5 |
 | b07-0 | photo | TIME | https://time.com/3491250/marilyn-monroe-at-home-in-hollywood-color-portraits-1953/ |  |
+| b07-1 | clip | Dante Luna / Instagram | https://www.instagram.com/reel/DgTiOt9Ci1f/ | 22.8 |
 | b08-0 | clip | JustWatch / Dailymotion | https://www.dailymotion.com/video/x8i2ith | 28.3 |
 | b10-0 | photo | Calisphere | https://calisphere.org/item/c86b57b956ab1829eede8689c7e9e422/ |  |
 | b11-0 | photo | The Marilyn Remembered Fan Club | https://www.marilynrememberedfanclub.com/remembering-gladys-pearl-monroe/ |  |
@@ -44,6 +48,7 @@
 | b36-0 | photo | The Asphalt Jungle (1950) / TMDB | https://www.themoviedb.org/movie/16958 |  |
 | b36-1 | photo | All About Eve (1950) / TMDB | https://www.themoviedb.org/movie/705 |  |
 | b36-2 | photo | San Francisco Art Exchange | https://sfae.com/Artists/Bruno-Bernard/Marilyn-Monroe-Publicity-Shot-1950?srsltid=AY6E9631wAyuLSAyz_P_l94BubYx5K7xkxygYt6KPWVFVMMBQ5lM-6Xl |  |
+| b37-1 | print | eBay | https://www.ebay.com/itm/205599982606 |  |
 | b38-0 | photo | Wikipedia | https://en.wikipedia.org/wiki/Tom_Kelley_(photographer) |  |
 | b38-1 | photo | TIME | https://time.com/3673612/marilyn-monroe-1949/ |  |
 | b39-0 | photo | Pinterest | https://au.pinterest.com/pin/marilyn-by-tom-kelley-1949--146859637828472505/ |  |
@@ -60,4 +65,7 @@
 | b50-0 | photo | Martin Turnbull | https://martinturnbull.com/photo-blog/2022/07/29/aerial-photo-of-the-fox-film-studio-backlot-looking-south-from-santa-monica-blvd-century-city-los-angeles-1928/ |  |
 | b51-1 | photo | Wikimedia Commons - Wikimedia.org | https://commons.wikimedia.org/wiki/File:Jane_Russell_1953_crop.jpg |  |
 | b53-0 | clip | 911Artists / Dailymotion | https://www.dailymotion.com/video/x9f3ssw | 325.3 |
+| b54-0 | clip | euronews (in Italiano) / Dailymotion | https://www.dailymotion.com/video/x2bhe0b | 92 |
 | b54-1 | photo | eBay | https://www.ebay.com/itm/352807529466 |  |
+| b55-1 | clip | Marilyn Monroe World / Dailymotion | https://www.dailymotion.com/video/x6fshvb | 7.3 |
+| b56-0 | photo | Wikipedia | https://en.wikipedia.org/wiki/Joe_DiMaggio |  |

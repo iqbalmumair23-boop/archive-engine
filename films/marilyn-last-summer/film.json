@@ -20,7 +20,15 @@
         {
           "kind": "clip",
           "q": "Brentwood Los Angeles street night 1962",
-          "star": false
+          "star": false,
+          "src": "assets/b00-0.mp4",
+          "credit": "RuPaul / Dailymotion",
+          "source": "https://www.dailymotion.com/video/xbs1zyu",
+          "src_t": 446.2,
+          "w": 1920,
+          "h": 1080,
+          "dur": 4.97,
+          "unchecked": true
         },
         {
           "kind": "photo",
@@ -119,7 +127,15 @@
         {
           "kind": "clip",
           "q": "Marilyn Monroe 1962 premiere smiling crowd",
-          "at": 6
+          "at": 6,
+          "src": "assets/b02-1.mp4",
+          "credit": "Marilyn Monroe World / Dailymotion",
+          "source": "https://www.dailymotion.com/video/x6rfi9h",
+          "src_t": 74.6,
+          "w": 1440,
+          "h": 1080,
+          "dur": 4.97,
+          "face": 0.37
         }
       ],
       "vo": "vo/b02.flac",
@@ -195,7 +211,15 @@
       "shots": [
         {
           "kind": "clip",
-          "q": "Marilyn Monroe 1962 laughing close up"
+          "q": "Marilyn Monroe 1962 laughing close up",
+          "src": "assets/b04-0.mp4",
+          "credit": "Marilyn Monroe World / Dailymotion",
+          "source": "https://www.dailymotion.com/video/x7sek4n",
+          "src_t": 28.3,
+          "w": 1440,
+          "h": 1080,
+          "dur": 4.97,
+          "face": 0.49
         },
         {
           "kind": "photo",
@@ -321,7 +345,14 @@
           "kind": "clip",
           "q": "Marilyn Monroe crypt Westwood flowers fans",
           "star": false,
-          "at": 4
+          "at": 4,
+          "src": "assets/b07-1.mp4",
+          "credit": "Dante Luna / Instagram",
+          "source": "https://www.instagram.com/reel/DgTiOt9Ci1f/",
+          "src_t": 22.8,
+          "w": 608,
+          "h": 1080,
+          "dur": 4.97
         }
       ],
       "vo": "vo/b07.flac",
@@ -1372,7 +1403,20 @@
           "kind": "print",
           "q": "Marilyn Monroe calendar nude model newspaper 1952",
           "find": "calendar",
-          "at": 12
+          "at": 12,
+          "src": "assets/b37-1.jpg",
+          "credit": "eBay",
+          "source": "https://www.ebay.com/itm/205599982606",
+          "w": 797,
+          "h": 739,
+          "highlight": [
+            {
+              "x": 0.6775,
+              "y": 0.0419,
+              "w": 0.1681,
+              "h": 0.021
+            }
+          ]
         }
       ],
       "year": 1952,
@@ -1917,7 +1961,16 @@
         {
           "kind": "clip",
           "q": "Marilyn Monroe Joe DiMaggio wedding San Francisco 1954",
-          "year": 1954
+          "year": 1954,
+          "src": "assets/b54-0.mp4",
+          "credit": "euronews (in Italiano) / Dailymotion",
+          "source": "https://www.dailymotion.com/video/x2bhe0b",
+          "src_t": 92,
+          "w": 1906,
+          "h": 1080,
+          "dur": 2.37,
+          "face": 0.38,
+          "unchecked": true
         },
         {
           "kind": "photo",
@@ -1965,7 +2018,15 @@
         {
           "kind": "clip",
           "q": "Marilyn Monroe Korea 1954 helicopter troops",
-          "at": 8
+          "at": 8,
+          "src": "assets/b55-1.mp4",
+          "credit": "Marilyn Monroe World / Dailymotion",
+          "source": "https://www.dailymotion.com/video/x6fshvb",
+          "src_t": 7.3,
+          "w": 1920,
+          "h": 1080,
+          "dur": 4.97,
+          "face": 0.57
         }
       ],
       "vo": "vo/b55.flac",
@@ -1996,7 +2057,12 @@
         {
           "kind": "photo",
           "q": "Joe DiMaggio Tokyo 1954 baseball clinic",
-          "star": false
+          "star": false,
+          "src": "assets/b56-0.jpg",
+          "credit": "Wikipedia",
+          "source": "https://en.wikipedia.org/wiki/Joe_DiMaggio",
+          "w": 1868,
+          "h": 2600
         }
       ],
       "vo": "vo/b56.flac",
