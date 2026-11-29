@@ -31,9 +31,12 @@ on:
 permissions:
   contents: write
 
+# One run at a time per repo: a push and a manual run used to start side by side, hunt the same
+# shots, and the second one's footage list was lost in a merge conflict. A new run now waits in line
+# instead of cancelling one that may be an hour into a hunt.
 concurrency:
-  group: make-${{ inputs.film || github.sha }}
-  cancel-in-progress: true
+  group: make-${{ github.repository }}
+  cancel-in-progress: false
 
 env:
   GH_TOKEN: ${{ github.token }}
