@@ -105,7 +105,8 @@
         {
           "kind": "photo",
           "q": "vintage wooden door closed hallway",
-          "star": false
+          "star": false,
+          "tries": 1
         }
       ],
       "vo": "vo/b01.flac",
@@ -482,7 +483,7 @@
       "words": [
         0.08,
         0.4,
-        0.88,
+        0.8,
         1.28,
         1.52,
         1.76,
@@ -1488,7 +1489,7 @@
         4.32,
         4.72,
         5.04,
-        5.36,
+        5.28,
         5.84
       ]
     },
@@ -1689,7 +1690,7 @@
         0.32,
         0.48,
         0.64,
-        0.96,
+        0.88,
         1.2,
         1.36,
         1.52,
@@ -2031,7 +2032,7 @@
       "vo_dur": 2.42,
       "words": [
         0.08,
-        0.8,
+        0.72,
         1.28,
         1.36,
         1.52,
@@ -2095,7 +2096,17 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Marilyn Monroe Joe DiMaggio Tokyo 1954"
+          "q": "Marilyn Monroe Joe DiMaggio Tokyo 1954",
+          "src": "assets/b55-0.jpg",
+          "credit": "Album",
+          "source": "https://prints.album-online.com/featured/marilyn-monroe-in-japan-for-his-honeymoon-with-joe-dimaggio-1954-album.html",
+          "w": 900,
+          "h": 743,
+          "focus": {
+            "x": 0.242,
+            "y": 0.292
+          },
+          "face": 0.75
         },
         {
           "kind": "clip",
@@ -2126,7 +2137,7 @@
         2.32,
         2.4,
         2.56,
-        2.88,
+        2.8,
         2.96,
         3.28,
         3.44
@@ -2554,7 +2565,7 @@
         0.08,
         0.4,
         0.56,
-        0.8,
+        0.72,
         0.96,
         1.36,
         1.44,
@@ -3376,7 +3387,7 @@
         1.6,
         1.84,
         2.08,
-        2.24
+        2.16
       ]
     },
     {
@@ -4083,7 +4094,17 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Marilyn Monroe January 1961"
+          "q": "Marilyn Monroe January 1961",
+          "src": "assets/b110-0.jpg",
+          "credit": "Art-Sheep",
+          "source": "https://art-sheep.com/on-this-day-24-january-1961-end-of-the-road-for-monroe-and-miller-2/",
+          "w": 996,
+          "h": 730,
+          "focus": {
+            "x": 0.782,
+            "y": 0.587
+          },
+          "face": 0.69
         },
         {
           "kind": "print",
@@ -4433,7 +4454,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Something's Got to Give 1962 Marilyn Monroe Dean Martin set"
+          "q": "Something's Got to Give 1962 Marilyn Monroe Dean Martin set",
+          "tries": 1
         },
         {
           "kind": "photo",
@@ -4565,7 +4587,8 @@
         {
           "kind": "photo",
           "q": "Marilyn Monroe Madison Square Garden 1962 stage",
-          "at": 10
+          "at": 10,
+          "tries": 1
         },
         {
           "kind": "photo",
@@ -4635,7 +4658,8 @@
         {
           "kind": "soundbite",
           "find": "Mr. President",
-          "q": "Marilyn Monroe Happy Birthday Mr President 1962"
+          "q": "Marilyn Monroe Happy Birthday Mr President 1962",
+          "tries": 1
         }
       ]
     },
@@ -5320,7 +5344,8 @@
         {
           "kind": "photo",
           "q": "LIFE magazine August 1962 Marilyn Monroe interview",
-          "star": false
+          "star": false,
+          "tries": 1
         },
         {
           "kind": "photo",
@@ -5787,7 +5812,8 @@
       "shots": [
         {
           "kind": "clip",
-          "q": "Marilyn Monroe 1962 newsreel smiling"
+          "q": "Marilyn Monroe 1962 newsreel smiling",
+          "tries": 1
         }
       ],
       "vo": "vo/b158.flac",
@@ -5805,7 +5831,12 @@
         {
           "kind": "photo",
           "q": "police Marilyn Monroe house August 1962",
-          "star": false
+          "star": false,
+          "src": "assets/b159-0.jpg",
+          "credit": "The Marilyn Monroe Collection",
+          "source": "https://themarilynmonroecollection.com/marilyn-monroe-1982-death-investigation-report/",
+          "w": 1024,
+          "h": 768
         }
       ],
       "vo": "vo/b159.flac",
@@ -6146,7 +6177,7 @@
         0.8,
         1.2,
         1.36,
-        1.68,
+        1.6,
         1.84
       ]
     },
@@ -6243,7 +6274,7 @@
         3.28,
         3.52,
         3.6,
-        3.92
+        3.84
       ]
     },
     {
@@ -6850,7 +6881,8 @@
         {
           "kind": "photo",
           "q": "Marilyn Monroe 1962 color photo",
-          "at": 11
+          "at": 11,
+          "tries": 1
         }
       ],
       "year": 2022,
@@ -7112,7 +7144,12 @@
         {
           "kind": "photo",
           "q": "Joe DiMaggio portrait",
-          "star": false
+          "star": false,
+          "src": "assets/b194-0.jpg",
+          "credit": "ArtPhotoLimited",
+          "source": "https://www.artphotolimited.com/us-en/fine-art-photography/sport/team-sports/baseball/photo/life-archives/joe-dimaggio",
+          "w": 785,
+          "h": 1000
         }
       ],
       "vo": "vo/b194.flac",
@@ -7390,7 +7427,17 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Marilyn Monroe George Barris 1962 beach"
+          "q": "Marilyn Monroe George Barris 1962 beach",
+          "src": "assets/b203-0.jpg",
+          "credit": "Leica Classic Store - Leica Camera",
+          "source": "https://classic.leica-camera.com/en/GEORGE-BARRIS-1928-2016-Marilyn-Monroe-at-Santa-Monica-Beach-1962/AI41314",
+          "w": 1918,
+          "h": 1920,
+          "focus": {
+            "x": 0.493,
+            "y": 0.226
+          },
+          "face": 0.53
         }
       ],
       "vo": "vo/b203.flac",

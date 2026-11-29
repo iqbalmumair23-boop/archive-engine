@@ -6,7 +6,6 @@
 | b00-1 | photo | Los Angeles Business Journal | https://labusinessjournal.com/real-estate/marilyn-monroes-former-brentwood-home-sells-725-mi/ |  |
 | b00-2 | photo | eBay | https://www.ebay.com/itm/134452200445 |  |
 | b00-3 | photo | San Francisco Art Exchange | https://sfae.com/Artists/Bert-Stern/Marilyn-Monroe-Close-Up-With-Pearls-From-The-Last?srsltid=AY6E9638jJmJnK_DQ07snYaof6y0yln6UjHCgb-B6elwLFB2jorqi_Y_ |  |
-| b01-0 | photo | Reddit | https://www.reddit.com/r/pics/comments/1p8xeh5/this_is_why_you_should_close_your_bedroom_door_at/ |  |
 | b02-0 | clip | G Pollen / Dailymotion | https://www.dailymotion.com/video/xf1lnx | 332.9 |
 | b02-1 | clip | Marilyn Monroe World / Dailymotion | https://www.dailymotion.com/video/x6rfi9h | 74.6 |
 | b03-0 | clip | Marilyn Monroe World / Dailymotion | https://www.dailymotion.com/video/x7gbowj | 1905 |
@@ -78,6 +77,7 @@
 | b53-0 | clip | 911Artists / Dailymotion | https://www.dailymotion.com/video/x9f3ssw | 325.3 |
 | b54-0 | clip | 6MEDIAS / Dailymotion | https://www.dailymotion.com/video/x29znpg | 42 |
 | b54-1 | photo | eBay | https://www.ebay.com/itm/352807529466 |  |
+| b55-0 | photo | Album | https://prints.album-online.com/featured/marilyn-monroe-in-japan-for-his-honeymoon-with-joe-dimaggio-1954-album.html |  |
 | b55-1 | clip | Marilyn Monroe World / Dailymotion | https://www.dailymotion.com/video/x6fshvb | 7.3 |
 | b56-0 | photo | Wikipedia | https://en.wikipedia.org/wiki/Joe_DiMaggio |  |
 | b57-0 | photo | Wikimedia Commons - Wikimedia.org | https://commons.wikimedia.org/wiki/File:Marilyn_Monroe,_Entertaining_Troops_in_Korea,_1954_(cropped).jpg |  |
@@ -140,6 +140,7 @@
 | b108-0 | photo | Pinterest | https://www.pinterest.com/pin/183169909840564063/ |  |
 | b108-1 | print | Patch | https://patch.com/california/encino/on-this-day-in-encino-history-clark-gable-has-heart-attack |  |
 | b109-0 | photo | The Misfits (1961) | https://www.imdb.com/title/tt0055184/mediaviewer/rm3425286656/ |  |
+| b110-0 | photo | Art-Sheep | https://art-sheep.com/on-this-day-24-january-1961-end-of-the-road-for-monroe-and-miller-2/ |  |
 | b110-1 | print | New York Daily News | https://www.nydailynews.com/2016/01/31/misfits-is-arthur-millers-dramatic-tribute-to-marilyn-monroe-1961-review/ |  |
 | b111-0 | photo | PICRYL | https://picryl.com/media/new-york-hospital-payne-whitney-clinic-525-east-sixty-eighth-street-bounded-2 |  |
 | b112-0 | photo | Chicago Tribune | https://www.chicagotribune.com/2016/04/05/then-and-now-cook-county-hospital/ |  |
@@ -188,6 +189,7 @@
 | b155-0 | photo | eBay | https://www.ebay.com/itm/285344556092 |  |
 | b156-0 | photo | YouTube | https://www.youtube.com/shorts/SMYsqBmLoMk |  |
 | b157-0 | photo | eBay | https://www.ebay.com/itm/134249902692 |  |
+| b159-0 | photo | The Marilyn Monroe Collection | https://themarilynmonroecollection.com/marilyn-monroe-1982-death-investigation-report/ |  |
 | b160-0 | photo | Alta Journal | https://www.altaonline.com/culture/movies-tv-shows/a71808841/coroner-to-the-stars-noguchi/ |  |
 | b160-1 | print | Inexpensive Progress | https://inexpensiveprogress.com/1571/the-day-marilyn-died/ |  |
 | b161-0 | print | Etsy | https://www.etsy.com/listing/4306852285/august-8-1962-philadelphia-daily-news |  |
@@ -228,6 +230,7 @@
 | b191-0 | photo | San Francisco Art Exchange | https://sfae.com/Artists/Lawrence-Schiller/Joe-Dimaggio-and-Joe-Jr-at-Marilyn-Monroe-s-Funera?srsltid=AY6E963t60qn07Pex5FYnQQ8PlIBg4QroiFo_d5ODrwG34wTygyCwksv |  |
 | b193-0 | clip | Marilyn Monroe World / Dailymotion | https://www.dailymotion.com/video/x6rfivg | 24 |
 | b193-1 | photo | Dignity Memorial | https://www.dignitymemorial.com/funeral-homes/california/los-angeles/pierce-brothers-westwood-village-memorial-park-and-mortuary/4798 |  |
+| b194-0 | photo | ArtPhotoLimited | https://www.artphotolimited.com/us-en/fine-art-photography/sport/team-sports/baseball/photo/life-archives/joe-dimaggio |  |
 | b195-0 | photo | Atlas Obscura | https://www.atlasobscura.com/places/marilyn-monroes-crypt |  |
 | b196-0 | photo | Reddit | https://www.reddit.com/r/CemeteryPorn/comments/1rzejju/oc_marilyn_monroe_crypt_at_westwood_cemetery/ |  |
 | b197-0 | photo | eBay | https://www.ebay.com/itm/374533488852 |  |
@@ -237,4 +240,4 @@
 | b201-0 | photo | Flickr | https://www.flickr.com/photos/poetc7/11309011543 |  |
 | b202-0 | photo | San Francisco Art Exchange | https://sfae.com/Artists/Bruno-Bernard/Norma-Jean-Sailor-Girl-1946?srsltid=AY6E961-fmuP3IsfeWresVrq73Wb6woISk5dgV8AicTrekeedxUGSkEa |  |
 | b202-1 | photo | Wikipedia | https://en.wikipedia.org/wiki/Marilyn_Monroe |  |
-| b203-0 | photo | Musichead Gallery | https://musichead.com/products/marilyn-monroe-beach-smile-the-last-photos-1962-by-george-barris?srsltid=AY6E961jDi77EJarlZyrnNFHVv0nB3gb-BOPQGmzrfEcAjxuVZZsOMdw |  |
+| b203-0 | photo | Leica Classic Store - Leica Camera | https://classic.leica-camera.com/en/GEORGE-BARRIS-1928-2016-Marilyn-Monroe-at-Santa-Monica-Beach-1962/AI41314 |  |
