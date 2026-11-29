@@ -43,9 +43,8 @@
         },
         {
           "kind": "clip",
-          "q": "Marilyn Monroe 1962 candid home footage",
-          "at": 11,
-          "tries": 2
+          "q": "Marilyn Monroe 1962 newsreel",
+          "at": 11
         },
         {
           "kind": "photo",
@@ -96,9 +95,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Marilyn Monroe bedroom door Brentwood police 1962",
-          "star": false,
-          "tries": 2
+          "q": "dark hallway closed door night",
+          "star": false
         }
       ],
       "vo": "vo/b01.flac",
@@ -433,9 +431,8 @@
         },
         {
           "kind": "photo",
-          "q": "Norma Jeane Mortenson baby photo 1926",
-          "at": 10,
-          "tries": 2
+          "q": "Norma Jeane baby 1926",
+          "at": 10
         }
       ],
       "year": 1926,
@@ -499,8 +496,7 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Norma Jeane Baker child photo 1929",
-          "tries": 2
+          "q": "Norma Jeane Baker childhood"
         }
       ],
       "vo": "vo/b12.flac",
@@ -569,8 +565,7 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Norma Jeane Baker childhood photo 1930s",
-          "tries": 2
+          "q": "Norma Jeane Mortenson child"
         }
       ],
       "vo": "vo/b14.flac",
@@ -828,10 +823,8 @@
       "shots": [
         {
           "kind": "clip",
-          "q": "Rosie the Riveter women war factory 1944 newsreel",
-          "star": false,
-          "year": 1944,
-          "tries": 2
+          "q": "women war workers factory 1944",
+          "star": false
         }
       ],
       "year": 1944,
@@ -879,9 +872,8 @@
       "shots": [
         {
           "kind": "clip",
-          "q": "Radioplane factory Van Nuys 1944 women workers",
-          "star": false,
-          "tries": 2
+          "q": "aircraft factory women workers 1944 California",
+          "star": false
         },
         {
           "kind": "photo",
@@ -1411,10 +1403,9 @@
       "text": "Then, in 1952, a reporter found out that the nude model on a popular calendar was Marilyn Monroe.",
       "shots": [
         {
-          "kind": "photo",
-          "q": "Golden Dreams calendar 1952 Marilyn Monroe red velvet Tom Kelley",
-          "year": 1952,
-          "tries": 2
+          "kind": "print",
+          "q": "Marilyn Monroe calendar 1952 newspaper",
+          "find": "calendar"
         },
         {
           "kind": "print",
@@ -1889,10 +1880,9 @@
       "text": "And Marilyn was still being paid fifteen hundred dollars a week, a fraction of what her co-stars earned.",
       "shots": [
         {
-          "kind": "photo",
+          "kind": "poster",
           "film": "Gentlemen Prefer Blondes",
-          "year": 1953,
-          "tries": 2
+          "year": 1953
         },
         {
           "kind": "photo",
@@ -1934,10 +1924,8 @@
       "text": "The studio kept casting her as the same girl.",
       "shots": [
         {
-          "kind": "photo",
-          "film": "How to Marry a Millionaire",
-          "year": 1953,
-          "tries": 2
+          "kind": "clip",
+          "q": "How to Marry a Millionaire 1953 trailer"
         }
       ],
       "vo": "vo/b52.flac",
@@ -2117,14 +2105,12 @@
       "shots": [
         {
           "kind": "clip",
-          "q": "Marilyn Monroe Korea 1954 USO show troops",
-          "tries": 2
+          "q": "Marilyn Monroe Korea 1954"
         },
         {
           "kind": "photo",
-          "q": "Marilyn Monroe Korea 1954 stage soldiers crowd",
-          "at": 9,
-          "tries": 1
+          "q": "Marilyn Monroe Korea 1954 troops",
+          "at": 9
         }
       ],
       "vo": "vo/b57.flac",
@@ -2272,9 +2258,8 @@
         },
         {
           "kind": "photo",
-          "q": "Marilyn Monroe subway grate 1954 crowd night",
-          "at": 12,
-          "tries": 1
+          "q": "Marilyn Monroe Seven Year Itch 1954 New York filming",
+          "at": 12
         }
       ],
       "year": 1954,
@@ -2609,8 +2594,7 @@
       "shots": [
         {
           "kind": "clip",
-          "q": "Marilyn Monroe New York 1955 street footage",
-          "tries": 1
+          "q": "Marilyn Monroe 1955 newsreel"
         }
       ],
       "vo": "vo/b72.flac",
@@ -2636,9 +2620,7 @@
       "shots": [
         {
           "kind": "clip",
-          "q": "Marilyn Monroe airport New York 1955 arrival",
-          "year": 1955,
-          "tries": 1
+          "q": "Marilyn Monroe airport 1955"
         }
       ],
       "year": 1955,
@@ -2665,9 +2647,8 @@
       "text": "In January she called a press conference.",
       "shots": [
         {
-          "kind": "clip",
-          "q": "Marilyn Monroe press conference January 1955 Milton Greene",
-          "tries": 1
+          "kind": "photo",
+          "q": "Marilyn Monroe press conference 1955"
         }
       ],
       "vo": "vo/b74.flac",
@@ -2702,10 +2683,9 @@
         },
         {
           "kind": "print",
-          "q": "Marilyn Monroe Productions newspaper 1955",
-          "find": "Marilyn Monroe Productions",
-          "at": 4,
-          "tries": 1
+          "q": "Marilyn Monroe Productions 1955",
+          "find": "Monroe",
+          "at": 4
         }
       ],
       "lower": {
@@ -3068,9 +3048,8 @@
       "shots": [
         {
           "kind": "print",
-          "q": "Battle with studio won by Marilyn newspaper 1956",
-          "find": "won by Marilyn",
-          "tries": 1
+          "q": "Marilyn Monroe Fox contract 1956 newspaper",
+          "find": "Monroe"
         }
       ],
       "vo": "vo/b85.flac",
@@ -3201,8 +3180,7 @@
         {
           "kind": "soundbite",
           "find": "I don't want to play the brothers. I want to play Grushenka. She's a girl.",
-          "q": "Marilyn Monroe Laurence Olivier press conference 1956",
-          "tries": 1
+          "q": "Marilyn Monroe Grushenka Brothers Karamazov press conference"
         }
       ]
     },
@@ -3528,11 +3506,9 @@
           "unchecked": true
         },
         {
-          "kind": "photo",
-          "film": "Some Like It Hot",
-          "year": 1959,
-          "at": 9,
-          "tries": 1
+          "kind": "clip",
+          "q": "Some Like It Hot 1959 trailer",
+          "at": 9
         }
       ],
       "vo": "vo/b98.flac",
@@ -3583,9 +3559,9 @@
       "text": "And then he watched the film.",
       "shots": [
         {
-          "kind": "clip",
-          "q": "Some Like It Hot 1959 premiere",
-          "tries": 1
+          "kind": "poster",
+          "film": "Some Like It Hot",
+          "year": 1959
         }
       ],
       "vo": "vo/b100.flac",
@@ -3905,10 +3881,9 @@
       "text": "She had idolized him since she was a child.",
       "shots": [
         {
-          "kind": "photo",
+          "kind": "poster",
           "film": "The Misfits",
-          "year": 1961,
-          "tries": 1
+          "year": 1961
         }
       ],
       "vo": "vo/b109.flac",
@@ -4192,8 +4167,7 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Marilyn Monroe home Brentwood 1962 George Barris",
-          "tries": 1
+          "q": "Marilyn Monroe 1962 George Barris"
         }
       ],
       "vo": "vo/b117.flac",
@@ -4421,9 +4395,8 @@
         },
         {
           "kind": "clip",
-          "q": "Marilyn Monroe Madison Square Garden 1962 stage",
-          "at": 10,
-          "tries": 1
+          "q": "Marilyn Monroe Madison Square Garden 1962",
+          "at": 10
         },
         {
           "kind": "photo",
@@ -4489,8 +4462,7 @@
         {
           "kind": "soundbite",
           "find": "Happy birthday, Mr. President",
-          "q": "Marilyn Monroe Happy Birthday Mr President 1962",
-          "tries": 1
+          "q": "Marilyn Monroe sings Happy Birthday Mr President Kennedy 1962"
         }
       ]
     },
@@ -4716,9 +4688,8 @@
       "text": "If the film had come out, it would have been the first talking picture with a major star in the nude.",
       "shots": [
         {
-          "kind": "clip",
-          "q": "Something's Got to Give 1962 Marilyn Monroe scene",
-          "tries": 1
+          "kind": "photo",
+          "q": "Something's Got to Give 1962 Marilyn Monroe pool"
         }
       ],
       "vo": "vo/b131.flac",
@@ -4752,9 +4723,8 @@
       "text": "On June 1st, she turned thirty-six on set.",
       "shots": [
         {
-          "kind": "clip",
-          "q": "Marilyn Monroe birthday cake Something's Got to Give June 1 1962",
-          "tries": 1
+          "kind": "photo",
+          "q": "Marilyn Monroe 36th birthday cake 1962 set"
         }
       ],
       "vo": "vo/b132.flac",
@@ -4832,10 +4802,9 @@
         },
         {
           "kind": "print",
-          "q": "Fox sues Marilyn Monroe 750,000 newspaper 1962",
-          "find": "750,000",
-          "at": 10,
-          "tries": 1
+          "q": "Marilyn Monroe fired Fox 1962 newspaper",
+          "find": "Marilyn",
+          "at": 10
         }
       ],
       "vo": "vo/b134.flac",
@@ -5065,10 +5034,8 @@
       "text": "Vogue was getting the pages ready when she died.",
       "shots": [
         {
-          "kind": "print",
-          "q": "Vogue September 1962 Marilyn Monroe",
-          "find": "Marilyn",
-          "tries": 1
+          "kind": "photo",
+          "q": "Marilyn Monroe Bert Stern Vogue 1962"
         }
       ],
       "vo": "vo/b140.flac",
@@ -5091,8 +5058,7 @@
       "shots": [
         {
           "kind": "clip",
-          "q": "Marilyn Monroe 1962 home movie footage",
-          "tries": 1
+          "q": "Marilyn Monroe 1962 footage"
         }
       ],
       "vo": "vo/b141.flac",
@@ -5175,8 +5141,7 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Marilyn Monroe 1962 Allan Grant interview home",
-          "tries": 1
+          "q": "Marilyn Monroe 1962 Allan Grant"
         },
         {
           "kind": "photo",
@@ -5269,10 +5234,8 @@
       "text": "The interview ran in the issue dated August 3rd, 1962.",
       "shots": [
         {
-          "kind": "print",
-          "q": "Life magazine August 3 1962 Marilyn Monroe",
-          "find": "Marilyn",
-          "tries": 1
+          "kind": "photo",
+          "q": "LIFE magazine August 1962 Marilyn Monroe cover interview"
         }
       ],
       "vo": "vo/b147.flac",
@@ -5422,9 +5385,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Eunice Murray 1962 press",
-          "star": false,
-          "tries": 1
+          "q": "Eunice Murray Marilyn Monroe housekeeper",
+          "star": false
         }
       ],
       "vo": "vo/b153.flac",
@@ -5543,9 +5505,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Marilyn Monroe bedroom 1962 police photo bed",
-          "star": false,
-          "tries": 1
+          "q": "old rotary telephone 1960s dark",
+          "star": false
         }
       ],
       "vo": "vo/b157.flac",
@@ -5642,10 +5603,9 @@
         },
         {
           "kind": "print",
-          "q": "Marilyn Monroe autopsy report 1962",
-          "find": "barbiturate",
-          "at": 8,
-          "tries": 1
+          "q": "Marilyn Monroe autopsy 1962 newspaper",
+          "find": "Monroe",
+          "at": 8
         }
       ],
       "lower": {
@@ -5679,9 +5639,8 @@
       "shots": [
         {
           "kind": "print",
-          "q": "Marilyn Monroe overdose barbiturates newspaper 1962",
-          "find": "overdose",
-          "tries": 1
+          "q": "Marilyn Monroe overdose 1962 newspaper",
+          "find": "Marilyn"
         }
       ],
       "vo": "vo/b161.flac",
@@ -5761,9 +5720,8 @@
       "shots": [
         {
           "kind": "print",
-          "q": "Marilyn Monroe psychological autopsy 1962 newspaper",
-          "find": "psychological",
-          "tries": 1
+          "q": "Marilyn Monroe suicide team 1962 newspaper",
+          "find": "Monroe"
         }
       ],
       "vo": "vo/b163.flac",
@@ -5983,9 +5941,8 @@
         },
         {
           "kind": "photo",
-          "q": "Marilyn Monroe Robert Kennedy 1962 photo",
-          "at": 8,
-          "tries": 1
+          "q": "Marilyn Monroe John F. Kennedy 1962 Madison Square Garden",
+          "at": 8
         }
       ],
       "vo": "vo/b170.flac",
@@ -6214,10 +6171,8 @@
       "shots": [
         {
           "kind": "print",
-          "q": "Marilyn Monroe death investigation district attorney 1982",
-          "find": "Monroe",
-          "year": 1982,
-          "tries": 1
+          "q": "Marilyn Monroe death probe 1982 newspaper",
+          "find": "Monroe"
         },
         {
           "kind": "photo",
@@ -6294,9 +6249,8 @@
       "shots": [
         {
           "kind": "print",
-          "q": "no credible evidence Marilyn Monroe murder 1982",
-          "find": "no credible evidence",
-          "tries": 1
+          "q": "Marilyn Monroe 1982 district attorney newspaper",
+          "find": "Monroe"
         }
       ],
       "vo": "vo/b178.flac",
@@ -6325,9 +6279,8 @@
       "shots": [
         {
           "kind": "print",
-          "q": "Marilyn Monroe district attorney report conspiracy 1982",
-          "find": "conspiracy",
-          "tries": 1
+          "q": "Marilyn Monroe murder theory 1982 newspaper",
+          "find": "Monroe"
         }
       ],
       "vo": "vo/b179.flac",
@@ -6357,9 +6310,8 @@
       "shots": [
         {
           "kind": "print",
-          "q": "Marilyn Monroe suicide or accidental overdose 1982",
-          "find": "accidental",
-          "tries": 1
+          "q": "Marilyn Monroe 1982 inquiry newspaper",
+          "find": "Monroe"
         }
       ],
       "vo": "vo/b180.flac",
@@ -7086,8 +7038,7 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Norma Jeane child photo 1930s",
-          "tries": 1
+          "q": "Norma Jeane Baker girl"
         },
         {
           "kind": "photo",
