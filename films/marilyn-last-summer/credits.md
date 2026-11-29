@@ -12,6 +12,7 @@
 | b04-0 | clip | Marilyn Monroe World / Dailymotion | https://www.dailymotion.com/video/x7sek4n | 28.3 |
 | b04-1 | photo | Artsy | https://www.artsy.net/artwork/allan-grant-marilyn-monroe-the-lost-last-photos-number-xiv-by-allan-grant |  |
 | b05-0 | print | Etsy | https://www.etsy.com/listing/4306844789/august-6-1962-trenton-evening-times |  |
+| b06-0 | clip | Tindle News / Dailymotion | https://www.dailymotion.com/video/x9pwxdy | 20.2 |
 | b06-1 | clip | Marilyn Monroe World / Dailymotion | https://www.dailymotion.com/video/x6sbu51 | 154.5 |
 | b07-0 | photo | TIME | https://time.com/3491250/marilyn-monroe-at-home-in-hollywood-color-portraits-1953/ |  |
 | b07-1 | clip | Dante Luna / Instagram | https://www.instagram.com/reel/DgTiOt9Ci1f/ | 22.8 |
@@ -62,11 +63,13 @@
 | b46-1 | poster | Gentlemen Prefer Blondes (1953) / TMDB | https://www.themoviedb.org/movie/759 |  |
 | b47-0 | poster | How to Marry a Millionaire (1953) / TMDB | https://www.themoviedb.org/movie/10297 |  |
 | b48-0 | clip | mimivar83 / Dailymotion | https://www.dailymotion.com/video/xetbxk | 188.8 |
+| b49-0 | clip | Teaser Trailer / Dailymotion | https://www.dailymotion.com/video/x74var5 | 29.6 |
 | b50-0 | photo | Martin Turnbull | https://martinturnbull.com/photo-blog/2022/07/29/aerial-photo-of-the-fox-film-studio-backlot-looking-south-from-santa-monica-blvd-century-city-los-angeles-1928/ |  |
 | b51-1 | photo | Wikimedia Commons - Wikimedia.org | https://commons.wikimedia.org/wiki/File:Jane_Russell_1953_crop.jpg |  |
 | b53-0 | clip | 911Artists / Dailymotion | https://www.dailymotion.com/video/x9f3ssw | 325.3 |
 | b54-0 | clip | euronews (in Italiano) / Dailymotion | https://www.dailymotion.com/video/x2bhe0b | 92 |
 | b54-1 | photo | eBay | https://www.ebay.com/itm/352807529466 |  |
+| b55-0 | clip | MsMojo / Dailymotion | https://www.dailymotion.com/video/x5w1po3 | 406.3 |
 | b55-1 | clip | Marilyn Monroe World / Dailymotion | https://www.dailymotion.com/video/x6fshvb | 7.3 |
 | b56-0 | photo | Wikipedia | https://en.wikipedia.org/wiki/Joe_DiMaggio |  |
 | b58-0 | clip | Mirandoline / Dailymotion | https://www.dailymotion.com/video/x2vu8i | 140 |
@@ -156,3 +159,52 @@
 | b148-0 | clip | Marilyn Monroe World / Dailymotion | https://www.dailymotion.com/video/x6rflcj | 390.4 |
 | b150-0 | photo | Business Insider | https://www.businessinsider.com/marilyn-monroe-brentwood-home-landmark-photos-2024-6 |  |
 | b151-0 | photo | YouTube | https://www.youtube.com/shorts/taYsQDC1wl8 |  |
+| b152-0 | photo | Wattpad | https://www.wattpad.com/1051003146-the-resurrection-of-marilyn-monroe-part-4-ralph |  |
+| b154-0 | photo | Photo Friends | http://photofriends.org/marilyn-monroe-the-public-persona-versus-the-private-person/ |  |
+| b155-0 | photo | eBay | https://www.ebay.com/itm/285344556092 |  |
+| b156-0 | photo | YouTube | https://www.youtube.com/shorts/SMYsqBmLoMk |  |
+| b158-0 | clip | OK.ru | https://ok.ru/video/3383781821120 | 2357.5 |
+| b159-0 | clip | 911Artists / Dailymotion | https://www.dailymotion.com/video/x9f2y66 | 28.4 |
+| b160-0 | photo | Alta Journal | https://www.altaonline.com/culture/movies-tv-shows/a71808841/coroner-to-the-stars-noguchi/ |  |
+| b162-0 | photo | Calisphere | https://calisphere.org/item/48756678e2a9f8f27db4bae30773f660/ |  |
+| b162-1 | clip | 911Artists / Dailymotion | https://www.dailymotion.com/video/x9f3st2 | 128.3 |
+| b164-0 | print | Arizona Daily Star | https://tucson.com/article_25b1821a-c9c3-11e9-b306-f74b8475b591.html |  |
+| b165-0 | clip | Telerama_BA / Dailymotion | https://www.dailymotion.com/video/x7ulwhw | 63.8 |
+| b167-0 | photo | Chicago Tribune | https://www.chicagotribune.com/2026/08/05/today-in-history-marilyn-monroe-found-dead-2/ |  |
+| b168-0 | print | Lynchburg News and Advance | https://newsadvance.com/news/local/collection_9d246ccd-52e5-40ca-92e9-19d801015f16.html |  |
+| b169-0 | photo | THAT I LOVE - WordPress.com | https://marciokenobi.wordpress.com/2012/08/05/50-years-without-marilyn/ |  |
+| b169-1 | photo | Hartford Courant | https://www.courant.com/2026/08/05/today-in-history-august-5-marilyn-monroe-found-dead-at-her-home/ |  |
+| b170-0 | photo | The Boston Globe | https://www.bostonglobe.com/news/nation/2012/08/04/index-details-contents-robert-kennedy-papers/5ALBdGqsDSR1LKTzjEfTgN/story.html |  |
+| b171-0 | photo | Norman Mailer | https://worksdays.normanmailer.us/days/1973 |  |
+| b171-1 | photo | eBay | https://www.ebay.com/itm/405080745014 |  |
+| b172-0 | print | The Marilyn Monroe Collection | https://themarilynmonroecollection.com/marilyn-monroe-murder-theory-mayhem/ |  |
+| b173-0 | clip | Coronet Instructional Films / ArchiveOrg | https://archive.org/details/ShyGuy1947 | 319.3 |
+| b174-0 | clip | savannahcampbell34@gmail.com / ArchiveOrg | https://archive.org/details/theworldatwar6banzaijapanreel2 | 600.5 |
+| b175-0 | print | American Ghost Walks | https://americanghostwalks.com/blog/marilyn-monroe-her-mysterious-death-ghostly-hauntings-and-a-ufo-conspiracy |  |
+| b176-1 | photo | Wikipedia | https://en.wikipedia.org/wiki/John_Van_de_Kamp |  |
+| b177-0 | print | San Francisco Chronicle | https://www.sfchronicle.com/chronicle_vault/article/Chronicle-Covers-John-F-Kennedy-Marilyn-Monroe-9139329.php |  |
+| b181-0 | photo | the Cook's Bookcase | https://www.cooksbookcase.com/products/goddess-the-secret-lives-of-marilyn-monroe-by-anthony-summers-1985 |  |
+| b181-1 | photo | Goodreads | https://www.goodreads.com/book/show/421869.Goddess |  |
+| b182-0 | photo | PBS | https://www.pbs.org/wgbh/americanexperience/features/kennedys-teacher-resource/ |  |
+| b182-1 | photo | Pinterest | https://www.pinterest.com/pin/marilyn-and-peter-lawford-on-stage-at-president-john-f-kennedys-birthday-gala-at-madison-square-garden-new-york--635077984931007981/ |  |
+| b183-0 | print | LAmag | https://lamag.com/crimeinla/inside-marilyn-monroes-fbi-file-soviet-contacts-jfk-and-the-area-51-mystery/ |  |
+| b184-0 | photo | Amazon.com | https://www.amazon.com/Marilyn-Monroe-Files-Moments-History/dp/1843810115 |  |
+| b185-0 | photo | Netflix | https://www.netflix.com/title/81216491 |  |
+| b185-1 | photo | Smithsonian Magazine | https://www.smithsonianmag.com/smart-news/iconic-andy-warhol-portrait-of-marilyn-monroe-could-sell-for-record-breaking-200-million-180979782/ |  |
+| b186-0 | clip | The Short Ends / Dailymotion | https://www.dailymotion.com/video/xbz9s0e | 81.7 |
+| b187-0 | photo | eBay | https://www.ebay.com/itm/163628326595 |  |
+| b188-0 | clip | 911Artists / Dailymotion | https://www.dailymotion.com/video/x9f3ssu | 617.6 |
+| b190-0 | clip | Marilyn Monroe World / Dailymotion | https://www.dailymotion.com/video/x6fuhil | 43.7 |
+| b191-0 | photo | San Francisco Art Exchange | https://sfae.com/Artists/Lawrence-Schiller/Joe-Dimaggio-and-Joe-Jr-at-Marilyn-Monroe-s-Funera?srsltid=AY6E963t60qn07Pex5FYnQQ8PlIBg4QroiFo_d5ODrwG34wTygyCwksv |  |
+| b193-0 | clip | Marilyn Monroe World / Dailymotion | https://www.dailymotion.com/video/x6rfivg | 24 |
+| b193-1 | photo | Dignity Memorial | https://www.dignitymemorial.com/funeral-homes/california/los-angeles/pierce-brothers-westwood-village-memorial-park-and-mortuary/4798 |  |
+| b194-0 | photo | Artsy | https://www.artsy.net/artwork/lawrence-schiller-joe-dimaggio-at-marilyns-funeral |  |
+| b195-0 | photo | Atlas Obscura | https://www.atlasobscura.com/places/marilyn-monroes-crypt |  |
+| b196-0 | photo | Reddit | https://www.reddit.com/r/CemeteryPorn/comments/1rzejju/oc_marilyn_monroe_crypt_at_westwood_cemetery/ |  |
+| b197-0 | photo | eBay | https://www.ebay.com/itm/374533488852 |  |
+| b198-0 | clip | Marilyn Monroe World / Dailymotion | https://www.dailymotion.com/video/x6m58it | 44 |
+| b199-0 | clip | Reuters / Dailymotion | https://www.dailymotion.com/video/xslpc0 | 23.9 |
+| b200-0 | photo | Reddit | https://www.reddit.com/r/LosAngeles/comments/1tu6gpr/on_marilyn_monroes_100th_birthday_fans_and/ |  |
+| b201-0 | photo | Flickr | https://www.flickr.com/photos/poetc7/11309011543 |  |
+| b202-1 | photo | Wikipedia | https://en.wikipedia.org/wiki/Marilyn_Monroe |  |
+| b203-0 | clip | Meneer Erwin Leeuwerink / Dailymotion | https://www.dailymotion.com/video/xgexl8 | 160.3 |

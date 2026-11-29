@@ -45,7 +45,7 @@
           "kind": "clip",
           "q": "Marilyn Monroe 1962 candid home footage",
           "at": 11,
-          "tries": 1
+          "tries": 2
         },
         {
           "kind": "photo",
@@ -98,7 +98,7 @@
           "kind": "photo",
           "q": "Marilyn Monroe bedroom door Brentwood police 1962",
           "star": false,
-          "tries": 1
+          "tries": 2
         }
       ],
       "vo": "vo/b01.flac",
@@ -299,7 +299,15 @@
           "kind": "clip",
           "q": "crowd outside Westwood Village mortuary August 1962",
           "star": false,
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b06-0.mp4",
+          "credit": "Tindle News / Dailymotion",
+          "source": "https://www.dailymotion.com/video/x9pwxdy",
+          "src_t": 20.2,
+          "w": 1920,
+          "h": 1080,
+          "dur": 4.97,
+          "unchecked": true
         },
         {
           "kind": "clip",
@@ -427,7 +435,7 @@
           "kind": "photo",
           "q": "Norma Jeane Mortenson baby photo 1926",
           "at": 10,
-          "tries": 1
+          "tries": 2
         }
       ],
       "year": 1926,
@@ -492,7 +500,7 @@
         {
           "kind": "photo",
           "q": "Norma Jeane Baker child photo 1929",
-          "tries": 1
+          "tries": 2
         }
       ],
       "vo": "vo/b12.flac",
@@ -562,7 +570,7 @@
         {
           "kind": "photo",
           "q": "Norma Jeane Baker childhood photo 1930s",
-          "tries": 1
+          "tries": 2
         }
       ],
       "vo": "vo/b14.flac",
@@ -823,7 +831,7 @@
           "q": "Rosie the Riveter women war factory 1944 newsreel",
           "star": false,
           "year": 1944,
-          "tries": 1
+          "tries": 2
         }
       ],
       "year": 1944,
@@ -873,7 +881,7 @@
           "kind": "clip",
           "q": "Radioplane factory Van Nuys 1944 women workers",
           "star": false,
-          "tries": 1
+          "tries": 2
         },
         {
           "kind": "photo",
@@ -1406,7 +1414,7 @@
           "kind": "photo",
           "q": "Golden Dreams calendar 1952 Marilyn Monroe red velvet Tom Kelley",
           "year": 1952,
-          "tries": 1
+          "tries": 2
         },
         {
           "kind": "print",
@@ -1832,7 +1840,15 @@
           "kind": "clip",
           "q": "movie theater crowd line 1953 marquee",
           "star": false,
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b49-0.mp4",
+          "credit": "Teaser Trailer / Dailymotion",
+          "source": "https://www.dailymotion.com/video/x74var5",
+          "src_t": 29.6,
+          "w": 1920,
+          "h": 1080,
+          "dur": 4.97,
+          "unchecked": true
         }
       ],
       "vo": "vo/b49.flac",
@@ -1876,7 +1892,7 @@
           "kind": "photo",
           "film": "Gentlemen Prefer Blondes",
           "year": 1953,
-          "tries": 1
+          "tries": 2
         },
         {
           "kind": "photo",
@@ -1921,7 +1937,7 @@
           "kind": "photo",
           "film": "How to Marry a Millionaire",
           "year": 1953,
-          "tries": 1
+          "tries": 2
         }
       ],
       "vo": "vo/b52.flac",
@@ -2026,7 +2042,16 @@
         {
           "kind": "clip",
           "q": "Marilyn Monroe Joe DiMaggio arrive Tokyo 1954",
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b55-0.mp4",
+          "credit": "MsMojo / Dailymotion",
+          "source": "https://www.dailymotion.com/video/x5w1po3",
+          "src_t": 406.3,
+          "w": 1920,
+          "h": 1080,
+          "dur": 4.97,
+          "face": 0.63,
+          "unchecked": true
         },
         {
           "kind": "clip",
@@ -2093,7 +2118,7 @@
         {
           "kind": "clip",
           "q": "Marilyn Monroe Korea 1954 USO show troops",
-          "tries": 1
+          "tries": 2
         },
         {
           "kind": "photo",
@@ -2217,7 +2242,7 @@
       "words": [
         0.08,
         0.32,
-        0.56,
+        0.64,
         0.8,
         1.04,
         1.44
@@ -2810,7 +2835,7 @@
         0.08,
         0.4,
         0.72,
-        0.96,
+        0.88,
         1.04,
         1.44,
         1.76,
@@ -2936,7 +2961,7 @@
         0.08,
         0.32,
         0.48,
-        0.72,
+        0.64,
         1.36,
         1.84,
         2.08,
@@ -3082,7 +3107,7 @@
         0.08,
         0.24,
         0.64,
-        0.88,
+        0.8,
         1.12,
         1.36
       ]
@@ -5362,7 +5387,12 @@
         {
           "kind": "photo",
           "q": "Dr. Ralph Greenson psychiatrist",
-          "star": false
+          "star": false,
+          "src": "assets/b152-0.jpg",
+          "credit": "Wattpad",
+          "source": "https://www.wattpad.com/1051003146-the-resurrection-of-marilyn-monroe-part-4-ralph",
+          "w": 585,
+          "h": 938
         }
       ],
       "lower": {
@@ -5393,7 +5423,8 @@
         {
           "kind": "photo",
           "q": "Eunice Murray 1962 press",
-          "star": false
+          "star": false,
+          "tries": 1
         }
       ],
       "vo": "vo/b153.flac",
@@ -5416,7 +5447,12 @@
         {
           "kind": "photo",
           "q": "Marilyn Monroe bedroom door 1962 police photo",
-          "star": false
+          "star": false,
+          "src": "assets/b154-0.jpg",
+          "credit": "Photo Friends",
+          "source": "http://photofriends.org/marilyn-monroe-the-public-persona-versus-the-private-person/",
+          "w": 800,
+          "h": 641
         }
       ],
       "vo": "vo/b154.flac",
@@ -5450,7 +5486,13 @@
         {
           "kind": "photo",
           "q": "telephone 1960s bedside",
-          "star": false
+          "star": false,
+          "src": "assets/b155-0.jpg",
+          "credit": "eBay",
+          "source": "https://www.ebay.com/itm/285344556092",
+          "w": 1200,
+          "h": 1051,
+          "unchecked": true
         }
       ],
       "vo": "vo/b155.flac",
@@ -5469,7 +5511,13 @@
         {
           "kind": "photo",
           "q": "Marilyn Monroe bedroom broken window 1962",
-          "star": false
+          "star": false,
+          "src": "assets/b156-0.jpg",
+          "credit": "YouTube",
+          "source": "https://www.youtube.com/shorts/SMYsqBmLoMk",
+          "w": 709,
+          "h": 709,
+          "unchecked": true
         }
       ],
       "vo": "vo/b156.flac",
@@ -5496,7 +5544,8 @@
         {
           "kind": "photo",
           "q": "Marilyn Monroe bedroom 1962 police photo bed",
-          "star": false
+          "star": false,
+          "tries": 1
         }
       ],
       "vo": "vo/b157.flac",
@@ -5524,7 +5573,16 @@
       "shots": [
         {
           "kind": "clip",
-          "q": "Marilyn Monroe 1962 smiling footage"
+          "q": "Marilyn Monroe 1962 smiling footage",
+          "src": "assets/b158-0.mp4",
+          "credit": "OK.ru",
+          "source": "https://ok.ru/video/3383781821120",
+          "src_t": 2357.5,
+          "w": 1476,
+          "h": 1080,
+          "dur": 5,
+          "face": 0.37,
+          "unchecked": true
         }
       ],
       "vo": "vo/b158.flac",
@@ -5542,7 +5600,15 @@
         {
           "kind": "clip",
           "q": "police Marilyn Monroe house August 5 1962 newsreel",
-          "star": false
+          "star": false,
+          "src": "assets/b159-0.mp4",
+          "credit": "911Artists / Dailymotion",
+          "source": "https://www.dailymotion.com/video/x9f2y66",
+          "src_t": 28.4,
+          "w": 1440,
+          "h": 1080,
+          "dur": 4.97,
+          "unchecked": true
         }
       ],
       "vo": "vo/b159.flac",
@@ -5566,13 +5632,20 @@
         {
           "kind": "photo",
           "q": "Thomas Noguchi coroner 1962",
-          "star": false
+          "star": false,
+          "src": "assets/b160-0.jpg",
+          "credit": "Alta Journal",
+          "source": "https://www.altaonline.com/culture/movies-tv-shows/a71808841/coroner-to-the-stars-noguchi/",
+          "w": 934,
+          "h": 1154,
+          "unchecked": true
         },
         {
           "kind": "print",
           "q": "Marilyn Monroe autopsy report 1962",
           "find": "barbiturate",
-          "at": 8
+          "at": 8,
+          "tries": 1
         }
       ],
       "lower": {
@@ -5607,7 +5680,8 @@
         {
           "kind": "print",
           "q": "Marilyn Monroe overdose barbiturates newspaper 1962",
-          "find": "overdose"
+          "find": "overdose",
+          "tries": 1
         }
       ],
       "vo": "vo/b161.flac",
@@ -5630,13 +5704,27 @@
         {
           "kind": "photo",
           "q": "Theodore Curphey coroner press conference 1962",
-          "star": false
+          "star": false,
+          "src": "assets/b162-0.jpg",
+          "credit": "Calisphere",
+          "source": "https://calisphere.org/item/48756678e2a9f8f27db4bae30773f660/",
+          "w": 999,
+          "h": 999,
+          "unchecked": true
         },
         {
           "kind": "clip",
           "q": "coroner press conference Marilyn Monroe August 1962",
           "star": false,
-          "at": 11
+          "at": 11,
+          "src": "assets/b162-1.mp4",
+          "credit": "911Artists / Dailymotion",
+          "source": "https://www.dailymotion.com/video/x9f3st2",
+          "src_t": 128.3,
+          "w": 1920,
+          "h": 1080,
+          "dur": 5,
+          "unchecked": true
         }
       ],
       "lower": {
@@ -5674,7 +5762,8 @@
         {
           "kind": "print",
           "q": "Marilyn Monroe psychological autopsy 1962 newspaper",
-          "find": "psychological"
+          "find": "psychological",
+          "tries": 1
         }
       ],
       "vo": "vo/b163.flac",
@@ -5699,7 +5788,26 @@
         {
           "kind": "print",
           "q": "Marilyn Monroe probable suicide coroner rules 1962",
-          "find": "probable suicide"
+          "find": "probable suicide",
+          "src": "assets/b164-0.jpg",
+          "credit": "Arizona Daily Star",
+          "source": "https://tucson.com/article_25b1821a-c9c3-11e9-b306-f74b8475b591.html",
+          "w": 1187,
+          "h": 1745,
+          "highlight": [
+            {
+              "x": 0.1061,
+              "y": 0.2842,
+              "w": 0.0278,
+              "h": 0.0043
+            },
+            {
+              "x": 0.0632,
+              "y": 0.29,
+              "w": 0.011,
+              "h": 0.0034
+            }
+          ]
         }
       ],
       "vo": "vo/b164.flac",
@@ -5718,7 +5826,16 @@
       "shots": [
         {
           "kind": "clip",
-          "q": "Marilyn Monroe 1961 Misfits scene close up"
+          "q": "Marilyn Monroe 1961 Misfits scene close up",
+          "src": "assets/b165-0.mp4",
+          "credit": "Telerama_BA / Dailymotion",
+          "source": "https://www.dailymotion.com/video/x7ulwhw",
+          "src_t": 63.8,
+          "w": 1440,
+          "h": 1080,
+          "dur": 3.8,
+          "face": 0.53,
+          "unchecked": true
         }
       ],
       "vo": "vo/b165.flac",
@@ -5743,7 +5860,13 @@
         {
           "kind": "photo",
           "q": "Marilyn Monroe 1962 house police investigation",
-          "star": false
+          "star": false,
+          "src": "assets/b167-0.jpg",
+          "credit": "Chicago Tribune",
+          "source": "https://www.chicagotribune.com/2026/08/05/today-in-history-marilyn-monroe-found-dead-2/",
+          "w": 2800,
+          "h": 2086,
+          "unchecked": true
         }
       ],
       "vo": "vo/b167.flac",
@@ -5765,7 +5888,20 @@
         {
           "kind": "print",
           "q": "Marilyn Monroe death delay police called newspaper",
-          "find": "police"
+          "find": "police",
+          "src": "assets/b168-0.jpg",
+          "credit": "Lynchburg News and Advance",
+          "source": "https://newsadvance.com/news/local/collection_9d246ccd-52e5-40ca-92e9-19d801015f16.html",
+          "w": 1145,
+          "h": 1808,
+          "highlight": [
+            {
+              "x": 0.4755,
+              "y": 0.2033,
+              "w": 0.0179,
+              "h": 0.0041
+            }
+          ]
         }
       ],
       "vo": "vo/b168.flac",
@@ -5788,13 +5924,23 @@
         {
           "kind": "photo",
           "q": "Sergeant Jack Clemons LAPD 1962",
-          "star": false
+          "star": false,
+          "src": "assets/b169-0.jpg",
+          "credit": "THAT I LOVE - WordPress.com",
+          "source": "https://marciokenobi.wordpress.com/2012/08/05/50-years-without-marilyn/",
+          "w": 630,
+          "h": 806
         },
         {
           "kind": "photo",
           "q": "Marilyn Monroe house police officers August 1962",
           "star": false,
-          "at": 8
+          "at": 8,
+          "src": "assets/b169-1.jpg",
+          "credit": "Hartford Courant",
+          "source": "https://www.courant.com/2026/08/05/today-in-history-august-5-marilyn-monroe-found-dead-at-her-home/",
+          "w": 2000,
+          "h": 1123
         }
       ],
       "vo": "vo/b169.flac",
@@ -5827,12 +5973,19 @@
         {
           "kind": "photo",
           "q": "John F. Kennedy Robert Kennedy 1962",
-          "star": false
+          "star": false,
+          "src": "assets/b170-0.jpg",
+          "credit": "The Boston Globe",
+          "source": "https://www.bostonglobe.com/news/nation/2012/08/04/index-details-contents-robert-kennedy-papers/5ALBdGqsDSR1LKTzjEfTgN/story.html",
+          "w": 1440,
+          "h": 2173,
+          "unchecked": true
         },
         {
           "kind": "photo",
           "q": "Marilyn Monroe Robert Kennedy 1962 photo",
-          "at": 8
+          "at": 8,
+          "tries": 1
         }
       ],
       "vo": "vo/b170.flac",
@@ -5863,13 +6016,25 @@
           "kind": "photo",
           "q": "Norman Mailer 1973",
           "star": false,
-          "year": 1973
+          "year": 1973,
+          "src": "assets/b171-0.jpg",
+          "credit": "Norman Mailer",
+          "source": "https://worksdays.normanmailer.us/days/1973",
+          "w": 1200,
+          "h": 1679,
+          "unchecked": true
         },
         {
           "kind": "photo",
           "q": "Marilyn biography Norman Mailer 1973 book cover",
           "star": false,
-          "at": 6
+          "at": 6,
+          "src": "assets/b171-1.jpg",
+          "credit": "eBay",
+          "source": "https://www.ebay.com/itm/405080745014",
+          "w": 900,
+          "h": 1200,
+          "unchecked": true
         }
       ],
       "lower": {
@@ -5901,7 +6066,20 @@
         {
           "kind": "print",
           "q": "Norman Mailer Marilyn murder theory 1973 newspaper",
-          "find": "Mailer"
+          "find": "Mailer",
+          "src": "assets/b172-0.jpg",
+          "credit": "The Marilyn Monroe Collection",
+          "source": "https://themarilynmonroecollection.com/marilyn-monroe-murder-theory-mayhem/",
+          "w": 1000,
+          "h": 1000,
+          "highlight": [
+            {
+              "x": 0.5075,
+              "y": 0.046,
+              "w": 0.078,
+              "h": 0.025
+            }
+          ]
         }
       ],
       "vo": "vo/b172.flac",
@@ -5925,7 +6103,15 @@
         {
           "kind": "clip",
           "q": "Mike Wallace 60 Minutes 1973",
-          "star": false
+          "star": false,
+          "src": "assets/b173-0.mp4",
+          "credit": "Coronet Instructional Films / ArchiveOrg",
+          "source": "https://archive.org/details/ShyGuy1947",
+          "src_t": 319.3,
+          "w": 1440,
+          "h": 1080,
+          "dur": 5,
+          "unchecked": true
         }
       ],
       "lower": {
@@ -5956,7 +6142,15 @@
         {
           "kind": "clip",
           "q": "Norman Mailer interview 1973",
-          "star": false
+          "star": false,
+          "src": "assets/b174-0.mp4",
+          "credit": "savannahcampbell34@gmail.com / ArchiveOrg",
+          "source": "https://archive.org/details/theworldatwar6banzaijapanreel2",
+          "src_t": 600.5,
+          "w": 1920,
+          "h": 1080,
+          "dur": 4.97,
+          "unchecked": true
         }
       ],
       "vo": "vo/b174.flac",
@@ -5988,7 +6182,20 @@
         {
           "kind": "print",
           "q": "Marilyn Monroe murder theory newspaper 1975",
-          "find": "Marilyn"
+          "find": "Marilyn",
+          "src": "assets/b175-0.jpg",
+          "credit": "American Ghost Walks",
+          "source": "https://americanghostwalks.com/blog/marilyn-monroe-her-mysterious-death-ghostly-hauntings-and-a-ufo-conspiracy",
+          "w": 822,
+          "h": 1200,
+          "highlight": [
+            {
+              "x": 0.0462,
+              "y": 0.1808,
+              "w": 0.3917,
+              "h": 0.0696
+            }
+          ]
         }
       ],
       "vo": "vo/b175.flac",
@@ -6009,13 +6216,20 @@
           "kind": "print",
           "q": "Marilyn Monroe death investigation district attorney 1982",
           "find": "Monroe",
-          "year": 1982
+          "year": 1982,
+          "tries": 1
         },
         {
           "kind": "photo",
           "q": "John Van de Kamp district attorney 1982",
           "star": false,
-          "at": 10
+          "at": 10,
+          "src": "assets/b176-1.jpg",
+          "credit": "Wikipedia",
+          "source": "https://en.wikipedia.org/wiki/John_Van_de_Kamp",
+          "w": 538,
+          "h": 667,
+          "unchecked": true
         }
       ],
       "year": 1982,
@@ -6047,7 +6261,20 @@
         {
           "kind": "print",
           "q": "Marilyn Monroe review district attorney report 1982",
-          "find": "Monroe"
+          "find": "Monroe",
+          "src": "assets/b177-0.jpg",
+          "credit": "San Francisco Chronicle",
+          "source": "https://www.sfchronicle.com/chronicle_vault/article/Chronicle-Covers-John-F-Kennedy-Marilyn-Monroe-9139329.php",
+          "w": 1454,
+          "h": 2048,
+          "highlight": [
+            {
+              "x": 0.3164,
+              "y": 0.3564,
+              "w": 0.0385,
+              "h": 0.0049
+            }
+          ]
         }
       ],
       "vo": "vo/b177.flac",
@@ -6068,7 +6295,8 @@
         {
           "kind": "print",
           "q": "no credible evidence Marilyn Monroe murder 1982",
-          "find": "no credible evidence"
+          "find": "no credible evidence",
+          "tries": 1
         }
       ],
       "vo": "vo/b178.flac",
@@ -6098,7 +6326,8 @@
         {
           "kind": "print",
           "q": "Marilyn Monroe district attorney report conspiracy 1982",
-          "find": "conspiracy"
+          "find": "conspiracy",
+          "tries": 1
         }
       ],
       "vo": "vo/b179.flac",
@@ -6129,7 +6358,8 @@
         {
           "kind": "print",
           "q": "Marilyn Monroe suicide or accidental overdose 1982",
-          "find": "accidental"
+          "find": "accidental",
+          "tries": 1
         }
       ],
       "vo": "vo/b180.flac",
@@ -6155,13 +6385,25 @@
           "kind": "photo",
           "q": "Anthony Summers author Goddess",
           "star": false,
-          "year": 1985
+          "year": 1985,
+          "src": "assets/b181-0.jpg",
+          "credit": "the Cook's Bookcase",
+          "source": "https://www.cooksbookcase.com/products/goddess-the-secret-lives-of-marilyn-monroe-by-anthony-summers-1985",
+          "w": 655,
+          "h": 1024,
+          "unchecked": true
         },
         {
           "kind": "photo",
           "q": "Goddess The Secret Lives of Marilyn Monroe book 1985",
           "star": false,
-          "at": 7
+          "at": 7,
+          "src": "assets/b181-1.jpg",
+          "credit": "Goodreads",
+          "source": "https://www.goodreads.com/book/show/421869.Goddess",
+          "w": 1400,
+          "h": 2150,
+          "unchecked": true
         }
       ],
       "lower": {
@@ -6195,12 +6437,29 @@
         {
           "kind": "photo",
           "q": "John F. Kennedy Robert F. Kennedy brothers 1961",
-          "star": false
+          "star": false,
+          "src": "assets/b182-0.jpg",
+          "credit": "PBS",
+          "source": "https://www.pbs.org/wgbh/americanexperience/features/kennedys-teacher-resource/",
+          "w": 1600,
+          "h": 794,
+          "unchecked": true
         },
         {
           "kind": "photo",
           "q": "Marilyn Monroe 1962 Peter Lawford",
-          "at": 9
+          "at": 9,
+          "src": "assets/b182-1.jpg",
+          "credit": "Pinterest",
+          "source": "https://www.pinterest.com/pin/marilyn-and-peter-lawford-on-stage-at-president-john-f-kennedys-birthday-gala-at-madison-square-garden-new-york--635077984931007981/",
+          "w": 736,
+          "h": 755,
+          "unchecked": true,
+          "focus": {
+            "x": 0.593,
+            "y": 0.347
+          },
+          "face": 0.45
         }
       ],
       "vo": "vo/b182.flac",
@@ -6239,7 +6498,20 @@
           "kind": "print",
           "q": "FBI Marilyn Monroe file 2012",
           "find": "Monroe",
-          "year": 2012
+          "year": 2012,
+          "src": "assets/b183-0.jpg",
+          "credit": "LAmag",
+          "source": "https://lamag.com/crimeinla/inside-marilyn-monroes-fbi-file-soviet-contacts-jfk-and-the-area-51-mystery/",
+          "w": 1536,
+          "h": 1024,
+          "highlight": [
+            {
+              "x": 0.0892,
+              "y": 0.271,
+              "w": 0.0573,
+              "h": 0.0205
+            }
+          ]
         }
       ],
       "year": 2012,
@@ -6271,7 +6543,13 @@
         {
           "kind": "photo",
           "q": "FBI file Marilyn Monroe document",
-          "star": false
+          "star": false,
+          "src": "assets/b184-0.jpg",
+          "credit": "Amazon.com",
+          "source": "https://www.amazon.com/Marilyn-Monroe-Files-Moments-History/dp/1843810115",
+          "w": 796,
+          "h": 1000,
+          "unchecked": true
         }
       ],
       "vo": "vo/b184.flac",
@@ -6297,12 +6575,29 @@
           "kind": "photo",
           "q": "Mystery of Marilyn Monroe Unheard Tapes Netflix 2022",
           "star": false,
-          "year": 2022
+          "year": 2022,
+          "src": "assets/b185-0.jpg",
+          "credit": "Netflix",
+          "source": "https://www.netflix.com/title/81216491",
+          "w": 1280,
+          "h": 720,
+          "unchecked": true
         },
         {
           "kind": "photo",
           "q": "Marilyn Monroe 1962 portrait color",
-          "at": 11
+          "at": 11,
+          "src": "assets/b185-1.jpg",
+          "credit": "Smithsonian Magazine",
+          "source": "https://www.smithsonianmag.com/smart-news/iconic-andy-warhol-portrait-of-marilyn-monroe-could-sell-for-record-breaking-200-million-180979782/",
+          "w": 687,
+          "h": 699,
+          "unchecked": true,
+          "focus": {
+            "x": 0.476,
+            "y": 0.61
+          },
+          "face": 0.71
         }
       ],
       "year": 2022,
@@ -6336,7 +6631,16 @@
       "shots": [
         {
           "kind": "clip",
-          "q": "Marilyn Monroe Gentlemen Prefer Blondes 1953 scene"
+          "q": "Marilyn Monroe Gentlemen Prefer Blondes 1953 scene",
+          "src": "assets/b186-0.mp4",
+          "credit": "The Short Ends / Dailymotion",
+          "source": "https://www.dailymotion.com/video/xbz9s0e",
+          "src_t": 81.7,
+          "w": 1920,
+          "h": 1080,
+          "dur": 5,
+          "face": 0.58,
+          "unchecked": true
         }
       ],
       "vo": "vo/b186.flac",
@@ -6357,7 +6661,12 @@
         {
           "kind": "photo",
           "q": "Marilyn Monroe death certificate 1962",
-          "star": false
+          "star": false,
+          "src": "assets/b187-0.jpg",
+          "credit": "eBay",
+          "source": "https://www.ebay.com/itm/163628326595",
+          "w": 648,
+          "h": 532
         }
       ],
       "vo": "vo/b187.flac",
@@ -6376,7 +6685,16 @@
       "shots": [
         {
           "kind": "clip",
-          "q": "Marilyn Monroe 1955 Person to Person Murrow"
+          "q": "Marilyn Monroe 1955 Person to Person Murrow",
+          "src": "assets/b188-0.mp4",
+          "credit": "911Artists / Dailymotion",
+          "source": "https://www.dailymotion.com/video/x9f3ssu",
+          "src_t": 617.6,
+          "w": 1440,
+          "h": 1080,
+          "dur": 4.97,
+          "face": 0.49,
+          "unchecked": true
         }
       ],
       "vo": "vo/b188.flac",
@@ -6403,7 +6721,15 @@
           "kind": "clip",
           "q": "Joe DiMaggio Marilyn Monroe funeral 1962",
           "star": false,
-          "year": 1962
+          "year": 1962,
+          "src": "assets/b190-0.mp4",
+          "credit": "Marilyn Monroe World / Dailymotion",
+          "source": "https://www.dailymotion.com/video/x6fuhil",
+          "src_t": 43.7,
+          "w": 1344,
+          "h": 1080,
+          "dur": 4.97,
+          "unchecked": true
         }
       ],
       "year": 1962,
@@ -6429,7 +6755,13 @@
         {
           "kind": "photo",
           "q": "Joe DiMaggio funeral Westwood August 1962",
-          "star": false
+          "star": false,
+          "src": "assets/b191-0.jpg",
+          "credit": "San Francisco Art Exchange",
+          "source": "https://sfae.com/Artists/Lawrence-Schiller/Joe-Dimaggio-and-Joe-Jr-at-Marilyn-Monroe-s-Funera?srsltid=AY6E963t60qn07Pex5FYnQQ8PlIBg4QroiFo_d5ODrwG34wTygyCwksv",
+          "w": 800,
+          "h": 577,
+          "unchecked": true
         }
       ],
       "vo": "vo/b191.flac",
@@ -6471,13 +6803,27 @@
         {
           "kind": "clip",
           "q": "Marilyn Monroe funeral Westwood Village August 8 1962",
-          "star": false
+          "star": false,
+          "src": "assets/b193-0.mp4",
+          "credit": "Marilyn Monroe World / Dailymotion",
+          "source": "https://www.dailymotion.com/video/x6rfivg",
+          "src_t": 24,
+          "w": 1440,
+          "h": 1080,
+          "dur": 4.97,
+          "unchecked": true
         },
         {
           "kind": "photo",
           "q": "Westwood Village Memorial Park chapel",
           "star": false,
-          "at": 12
+          "at": 12,
+          "src": "assets/b193-1.jpg",
+          "credit": "Dignity Memorial",
+          "source": "https://www.dignitymemorial.com/funeral-homes/california/los-angeles/pierce-brothers-westwood-village-memorial-park-and-mortuary/4798",
+          "w": 1440,
+          "h": 810,
+          "unchecked": true
         }
       ],
       "vo": "vo/b193.flac",
@@ -6513,7 +6859,13 @@
         {
           "kind": "photo",
           "q": "Joe DiMaggio 1962 portrait",
-          "star": false
+          "star": false,
+          "src": "assets/b194-0.jpg",
+          "credit": "Artsy",
+          "source": "https://www.artsy.net/artwork/lawrence-schiller-joe-dimaggio-at-marilyns-funeral",
+          "w": 799,
+          "h": 547,
+          "unchecked": true
         }
       ],
       "vo": "vo/b194.flac",
@@ -6537,7 +6889,13 @@
         {
           "kind": "photo",
           "q": "red roses Marilyn Monroe crypt",
-          "star": false
+          "star": false,
+          "src": "assets/b195-0.jpg",
+          "credit": "Atlas Obscura",
+          "source": "https://www.atlasobscura.com/places/marilyn-monroes-crypt",
+          "w": 1200,
+          "h": 1129,
+          "unchecked": true
         }
       ],
       "vo": "vo/b195.flac",
@@ -6563,7 +6921,12 @@
         {
           "kind": "photo",
           "q": "Marilyn Monroe crypt Westwood roses",
-          "star": false
+          "star": false,
+          "src": "assets/b196-0.jpg",
+          "credit": "Reddit",
+          "source": "https://www.reddit.com/r/CemeteryPorn/comments/1rzejju/oc_marilyn_monroe_crypt_at_westwood_cemetery/",
+          "w": 2800,
+          "h": 2100
         }
       ],
       "vo": "vo/b196.flac",
@@ -6585,7 +6948,12 @@
         {
           "kind": "photo",
           "q": "Joe DiMaggio older 1970s portrait",
-          "star": false
+          "star": false,
+          "src": "assets/b197-0.jpg",
+          "credit": "eBay",
+          "source": "https://www.ebay.com/itm/374533488852",
+          "w": 534,
+          "h": 1024
         }
       ],
       "vo": "vo/b197.flac",
@@ -6603,7 +6971,16 @@
       "shots": [
         {
           "kind": "clip",
-          "q": "Marilyn Monroe 1953 Niagara film scene"
+          "q": "Marilyn Monroe 1953 Niagara film scene",
+          "src": "assets/b198-0.mp4",
+          "credit": "Marilyn Monroe World / Dailymotion",
+          "source": "https://www.dailymotion.com/video/x6m58it",
+          "src_t": 44,
+          "w": 1920,
+          "h": 1080,
+          "dur": 3.37,
+          "face": 0.48,
+          "unchecked": true
         }
       ],
       "vo": "vo/b198.flac",
@@ -6627,7 +7004,15 @@
         {
           "kind": "clip",
           "q": "Marilyn Monroe memorial service Westwood fans August 5",
-          "star": false
+          "star": false,
+          "src": "assets/b199-0.mp4",
+          "credit": "Reuters / Dailymotion",
+          "source": "https://www.dailymotion.com/video/xslpc0",
+          "src_t": 23.9,
+          "w": 1920,
+          "h": 1080,
+          "dur": 4.97,
+          "unchecked": true
         }
       ],
       "vo": "vo/b199.flac",
@@ -6651,7 +7036,13 @@
         {
           "kind": "photo",
           "q": "flowers Marilyn Monroe crypt fans",
-          "star": false
+          "star": false,
+          "src": "assets/b200-0.jpg",
+          "credit": "Reddit",
+          "source": "https://www.reddit.com/r/LosAngeles/comments/1tu6gpr/on_marilyn_monroes_100th_birthday_fans_and/",
+          "w": 640,
+          "h": 629,
+          "unchecked": true
         }
       ],
       "vo": "vo/b200.flac",
@@ -6669,7 +7060,13 @@
         {
           "kind": "photo",
           "q": "lipstick kisses Marilyn Monroe crypt",
-          "star": false
+          "star": false,
+          "src": "assets/b201-0.jpg",
+          "credit": "Flickr",
+          "source": "https://www.flickr.com/photos/poetc7/11309011543",
+          "w": 1024,
+          "h": 686,
+          "unchecked": true
         }
       ],
       "vo": "vo/b201.flac",
@@ -6689,12 +7086,24 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Norma Jeane child photo 1930s"
+          "q": "Norma Jeane child photo 1930s",
+          "tries": 1
         },
         {
           "kind": "photo",
           "q": "Norma Jeane Baker girl 1937",
-          "at": 6
+          "at": 6,
+          "src": "assets/b202-1.jpg",
+          "credit": "Wikipedia",
+          "source": "https://en.wikipedia.org/wiki/Marilyn_Monroe",
+          "w": 960,
+          "h": 1411,
+          "unchecked": true,
+          "focus": {
+            "x": 0.479,
+            "y": 0.282
+          },
+          "face": 0.76
         }
       ],
       "vo": "vo/b202.flac",
@@ -6721,7 +7130,16 @@
       "shots": [
         {
           "kind": "clip",
-          "q": "Marilyn Monroe 1962 waving goodbye footage"
+          "q": "Marilyn Monroe 1962 waving goodbye footage",
+          "src": "assets/b203-0.mp4",
+          "credit": "Meneer Erwin Leeuwerink / Dailymotion",
+          "source": "https://www.dailymotion.com/video/xgexl8",
+          "src_t": 160.3,
+          "w": 1440,
+          "h": 1080,
+          "dur": 5,
+          "face": 0.52,
+          "unchecked": true
         }
       ],
       "vo": "vo/b203.flac",
