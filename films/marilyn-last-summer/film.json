@@ -19,16 +19,8 @@
       "shots": [
         {
           "kind": "clip",
-          "q": "Brentwood Los Angeles street night 1962",
-          "star": false,
-          "src": "assets/b00-0.mp4",
-          "credit": "RuPaul / Dailymotion",
-          "source": "https://www.dailymotion.com/video/xbs1zyu",
-          "src_t": 446.2,
-          "w": 1920,
-          "h": 1080,
-          "dur": 4.97,
-          "unchecked": true
+          "q": "Los Angeles 1962 night street newsreel",
+          "star": false
         },
         {
           "kind": "photo",
@@ -42,10 +34,9 @@
           "h": 682
         },
         {
-          "kind": "clip",
-          "q": "Marilyn Monroe 1962 newsreel",
-          "at": 11,
-          "tries": 1
+          "kind": "photo",
+          "q": "Marilyn Monroe 1962 portrait",
+          "at": 11
         },
         {
           "kind": "photo",
@@ -96,9 +87,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "dark hallway closed door night",
-          "star": false,
-          "tries": 1
+          "q": "closed bedroom door night",
+          "star": false
         }
       ],
       "vo": "vo/b01.flac",
@@ -297,17 +287,8 @@
       "shots": [
         {
           "kind": "clip",
-          "q": "crowd outside Westwood Village mortuary August 1962",
-          "star": false,
-          "tries": 1,
-          "src": "assets/b06-0.mp4",
-          "credit": "Tindle News / Dailymotion",
-          "source": "https://www.dailymotion.com/video/x9pwxdy",
-          "src_t": 20.2,
-          "w": 1920,
-          "h": 1080,
-          "dur": 4.97,
-          "unchecked": true
+          "q": "Marilyn Monroe death 1962 newsreel crowd",
+          "star": false
         },
         {
           "kind": "clip",
@@ -430,12 +411,6 @@
           "source": "https://calisphere.org/item/c86b57b956ab1829eede8689c7e9e422/",
           "w": 999,
           "h": 999
-        },
-        {
-          "kind": "photo",
-          "q": "Norma Jeane baby 1926",
-          "at": 10,
-          "tries": 1
         }
       ],
       "year": 1926,
@@ -1440,10 +1415,8 @@
       "text": "Then, in 1952, a reporter found out that the nude model on a popular calendar was Marilyn Monroe.",
       "shots": [
         {
-          "kind": "print",
-          "q": "Marilyn Monroe calendar 1952 newspaper",
-          "find": "calendar",
-          "tries": 1
+          "kind": "photo",
+          "q": "Marilyn Monroe 1952 reading newspaper"
         },
         {
           "kind": "print",
@@ -1867,17 +1840,8 @@
       "shots": [
         {
           "kind": "clip",
-          "q": "movie theater crowd line 1953 marquee",
-          "star": false,
-          "tries": 1,
-          "src": "assets/b49-0.mp4",
-          "credit": "Teaser Trailer / Dailymotion",
-          "source": "https://www.dailymotion.com/video/x74var5",
-          "src_t": 29.6,
-          "w": 1920,
-          "h": 1080,
-          "dur": 4.97,
-          "unchecked": true
+          "q": "1950s movie theater crowd newsreel",
+          "star": false
         }
       ],
       "vo": "vo/b49.flac",
@@ -1918,10 +1882,8 @@
       "text": "And Marilyn was still being paid fifteen hundred dollars a week, a fraction of what her co-stars earned.",
       "shots": [
         {
-          "kind": "poster",
-          "film": "Gentlemen Prefer Blondes",
-          "year": 1953,
-          "tries": 1
+          "kind": "photo",
+          "q": "Gentlemen Prefer Blondes 1953 Marilyn Monroe Jane Russell"
         },
         {
           "kind": "photo",
@@ -2023,17 +1985,7 @@
       "shots": [
         {
           "kind": "clip",
-          "q": "Marilyn Monroe Joe DiMaggio wedding San Francisco 1954",
-          "year": 1954,
-          "src": "assets/b54-0.mp4",
-          "credit": "euronews (in Italiano) / Dailymotion",
-          "source": "https://www.dailymotion.com/video/x2bhe0b",
-          "src_t": 92,
-          "w": 1906,
-          "h": 1080,
-          "dur": 2.37,
-          "face": 0.38,
-          "unchecked": true
+          "q": "Marilyn Monroe Joe DiMaggio wedding 1954 newsreel"
         },
         {
           "kind": "photo",
@@ -2076,17 +2028,7 @@
       "shots": [
         {
           "kind": "clip",
-          "q": "Marilyn Monroe Joe DiMaggio arrive Tokyo 1954",
-          "tries": 1,
-          "src": "assets/b55-0.mp4",
-          "credit": "MsMojo / Dailymotion",
-          "source": "https://www.dailymotion.com/video/x5w1po3",
-          "src_t": 406.3,
-          "w": 1920,
-          "h": 1080,
-          "dur": 4.97,
-          "face": 0.63,
-          "unchecked": true
+          "q": "Marilyn Monroe DiMaggio Tokyo 1954 newsreel"
         },
         {
           "kind": "clip",
@@ -2151,9 +2093,8 @@
       "text": "In four days she did ten shows, in the snow, in a thin dress, for more than a hundred thousand soldiers and marines.",
       "shots": [
         {
-          "kind": "clip",
-          "q": "Marilyn Monroe Korea 1954",
-          "tries": 1
+          "kind": "photo",
+          "q": "Marilyn Monroe Korea 1954 stage"
         },
         {
           "kind": "photo",
@@ -2776,11 +2717,9 @@
           "face": 0.75
         },
         {
-          "kind": "print",
-          "q": "Marilyn Monroe Productions 1955",
-          "find": "Monroe",
-          "at": 4,
-          "tries": 1
+          "kind": "photo",
+          "q": "Marilyn Monroe Milton Greene 1955 press",
+          "at": 4
         }
       ],
       "lower": {
@@ -2936,16 +2875,7 @@
       "shots": [
         {
           "kind": "clip",
-          "q": "Marilyn Monroe 1955 interview New York",
-          "src": "assets/b79-0.mp4",
-          "credit": "Sveltou / Dailymotion",
-          "source": "https://www.dailymotion.com/video/x6qhy",
-          "src_t": 14.8,
-          "w": 1440,
-          "h": 1080,
-          "dur": 5,
-          "face": 0.52,
-          "unchecked": true
+          "q": "Marilyn Monroe 1955 New York newsreel"
         }
       ],
       "vo": "vo/b79.flac",
@@ -3048,17 +2978,8 @@
       "text": "A hundred thousand dollars a picture.",
       "shots": [
         {
-          "kind": "clip",
-          "q": "Marilyn Monroe 1956 Bus Stop scene",
-          "src": "assets/b82-0.mp4",
-          "credit": "The Short Ends / Dailymotion",
-          "source": "https://www.dailymotion.com/video/xbz90j6",
-          "src_t": 56.2,
-          "w": 1920,
-          "h": 1080,
-          "dur": 3,
-          "face": 0.4,
-          "unchecked": true
+          "kind": "photo",
+          "q": "Marilyn Monroe Bus Stop 1956 Cherie"
         }
       ],
       "vo": "vo/b82.flac",
@@ -3176,16 +3097,7 @@
       "shots": [
         {
           "kind": "clip",
-          "q": "Marilyn Monroe 1956 Hollywood return airport crowd",
-          "src": "assets/b86-0.mp4",
-          "credit": "Marilyn Monroe World / Dailymotion",
-          "source": "https://www.dailymotion.com/video/x6m57s1",
-          "src_t": 25.3,
-          "w": 1440,
-          "h": 1080,
-          "dur": 4.97,
-          "face": 0.43,
-          "unchecked": true
+          "q": "Marilyn Monroe 1956 Los Angeles airport newsreel"
         }
       ],
       "vo": "vo/b86.flac",
@@ -3204,18 +3116,8 @@
       "text": "Weeks later she stood beside Sir Laurence Olivier at the Plaza Hotel to announce their film together.",
       "shots": [
         {
-          "kind": "clip",
-          "q": "Marilyn Monroe Laurence Olivier Plaza Hotel press conference 1956",
-          "year": 1956,
-          "src": "assets/b87-0.mp4",
-          "credit": "Marilyn Monroe World / Dailymotion",
-          "source": "https://www.dailymotion.com/video/x6m8e5q",
-          "src_t": 75,
-          "w": 1440,
-          "h": 1080,
-          "dur": 5,
-          "face": 0.58,
-          "unchecked": true
+          "kind": "photo",
+          "q": "Marilyn Monroe Laurence Olivier 1956 press conference"
         }
       ],
       "lower": {
@@ -3282,33 +3184,18 @@
       ]
     },
     {
-      "seg": "soundbite",
-      "who": "Marilyn Monroe",
-      "shots": [
-        {
-          "kind": "soundbite",
-          "find": "I don't want to play the brothers. I want to play Grushenka. She's a girl.",
-          "q": "Marilyn Monroe Grushenka Brothers Karamazov press conference",
-          "tries": 1
-        }
-      ]
+      "seg": "quote",
+      "text": "I don't want to play the brothers Karamazov. I want to play Grushenka. She's a girl.",
+      "quote": "I don't want to play the brothers Karamazov. I want to play Grushenka. She's a girl.",
+      "by": "Marilyn Monroe, 1956"
     },
     {
       "seg": "line",
       "text": "That same summer, the man she loved was in trouble.",
       "shots": [
         {
-          "kind": "clip",
-          "q": "Marilyn Monroe Arthur Miller 1956 newsreel",
-          "src": "assets/b90-0.mp4",
-          "credit": "interviews / Dailymotion",
-          "source": "https://www.dailymotion.com/video/x49nwd",
-          "src_t": 4,
-          "w": 1440,
-          "h": 1080,
-          "dur": 5,
-          "face": 0.54,
-          "unchecked": true
+          "kind": "photo",
+          "q": "Marilyn Monroe Arthur Miller 1956"
         }
       ],
       "vo": "vo/b90.flac",
@@ -3447,17 +3334,8 @@
       "text": "She stood next to him anyway.",
       "shots": [
         {
-          "kind": "clip",
-          "q": "Marilyn Monroe Arthur Miller reporters 1956 lawn",
-          "src": "assets/b94-0.mp4",
-          "credit": "OhMyMag FR / Dailymotion",
-          "source": "https://www.dailymotion.com/video/x8cgytx",
-          "src_t": 25.3,
-          "w": 1920,
-          "h": 1080,
-          "dur": 4.97,
-          "face": 0.42,
-          "unchecked": true
+          "kind": "photo",
+          "q": "Marilyn Monroe Arthur Miller 1956 press Roxbury"
         }
       ],
       "vo": "vo/b94.flac",
@@ -3613,12 +3491,6 @@
           "dur": 4.97,
           "face": 0.48,
           "unchecked": true
-        },
-        {
-          "kind": "clip",
-          "q": "Some Like It Hot 1959 trailer",
-          "at": 9,
-          "tries": 1
         }
       ],
       "vo": "vo/b98.flac",
@@ -3696,15 +3568,8 @@
       "text": "It became one of the biggest comedies ever made, and Marilyn won a Golden Globe for it.",
       "shots": [
         {
-          "kind": "poster",
-          "film": "Some Like It Hot",
-          "year": 1959,
-          "src": "assets/b101-0.jpg",
-          "credit": "Original Film Art",
-          "source": "https://www.originalfilmart.com/products/missile-to-the-moon?srsltid=AY6E961f_1HQ1hRlF9tfQ0__LVxxynHf5ZphsePJZdac-0tAA37_SJCu",
-          "w": 1005,
-          "h": 1500,
-          "unchecked": true
+          "kind": "photo",
+          "q": "Marilyn Monroe Golden Globe 1960"
         },
         {
           "kind": "clip",
@@ -3935,17 +3800,8 @@
       "text": "Her co-star, Clark Gable, died of a heart attack less than two weeks after filming ended.",
       "shots": [
         {
-          "kind": "clip",
-          "q": "Clark Gable Marilyn Monroe The Misfits 1960",
-          "src": "assets/b108-0.mp4",
-          "credit": "OK.ru",
-          "source": "https://ok.ru/video/277019953827",
-          "src_t": 4987.2,
-          "w": 1800,
-          "h": 1080,
-          "dur": 4.97,
-          "face": 0.58,
-          "unchecked": true
+          "kind": "photo",
+          "q": "Clark Gable Marilyn Monroe The Misfits 1960"
         },
         {
           "kind": "print",
@@ -3997,10 +3853,8 @@
       "text": "She had idolized him since she was a child.",
       "shots": [
         {
-          "kind": "poster",
-          "film": "The Misfits",
-          "year": 1961,
-          "tries": 1
+          "kind": "photo",
+          "q": "The Misfits 1961 Marilyn Monroe Clark Gable Montgomery Clift"
         }
       ],
       "vo": "vo/b109.flac",
@@ -4022,18 +3876,9 @@
       "text": "In January 1961 she divorced Arthur Miller.",
       "shots": [
         {
-          "kind": "clip",
-          "q": "Marilyn Monroe divorce Arthur Miller Mexico 1961",
-          "year": 1961,
-          "src": "assets/b110-0.mp4",
-          "credit": "OhMyMag FR / Dailymotion",
-          "source": "https://www.dailymotion.com/video/x8cgytr",
-          "src_t": 18.5,
-          "w": 1920,
-          "h": 1080,
-          "dur": 3.83,
-          "face": 0.62,
-          "unchecked": true
+          "kind": "print",
+          "q": "Marilyn Monroe Arthur Miller divorce 1961 newspaper",
+          "find": "Miller"
         },
         {
           "kind": "print",
@@ -4176,17 +4021,8 @@
       "text": "Joe DiMaggio flew in and got her out.",
       "shots": [
         {
-          "kind": "clip",
-          "q": "Marilyn Monroe Joe DiMaggio 1961 Florida",
-          "src": "assets/b114-0.mp4",
-          "credit": "Marilyn Monroe World / Dailymotion",
-          "source": "https://www.dailymotion.com/video/x6vkrt4",
-          "src_t": 86.4,
-          "w": 1440,
-          "h": 1080,
-          "dur": 4.97,
-          "face": 0.55,
-          "unchecked": true
+          "kind": "photo",
+          "q": "Joe DiMaggio Marilyn Monroe 1961 Florida"
         },
         {
           "kind": "photo",
@@ -4381,17 +4217,8 @@
       "text": "In April she started a new comedy at Fox, Something's Got to Give, with Dean Martin and director George Cukor.",
       "shots": [
         {
-          "kind": "clip",
-          "q": "Something's Got to Give 1962 Marilyn Monroe Dean Martin",
-          "src": "assets/b120-0.mp4",
-          "credit": "Irturner1995@hotmail.com / ArchiveOrg",
-          "source": "https://archive.org/details/fox-news-channel-scandalous-the-death-of-marilyn-monroe-lawrence-schiller-interv",
-          "src_t": 112.9,
-          "w": 1920,
-          "h": 1080,
-          "dur": 3.8,
-          "face": 0.64,
-          "unchecked": true
+          "kind": "photo",
+          "q": "Something's Got to Give 1962 Marilyn Monroe Dean Martin set"
         },
         {
           "kind": "photo",
@@ -4521,26 +4348,14 @@
           "unchecked": true
         },
         {
-          "kind": "clip",
-          "q": "Marilyn Monroe Madison Square Garden 1962",
-          "at": 10,
-          "tries": 1
+          "kind": "photo",
+          "q": "Marilyn Monroe Madison Square Garden 1962 stage",
+          "at": 10
         },
         {
           "kind": "photo",
-          "q": "Marilyn Monroe Jean Louis dress 1962",
-          "at": 22,
-          "src": "assets/b123-2.jpg",
-          "credit": "Etsy",
-          "source": "https://www.etsy.com/sg-en/listing/955349325/marilyn-monroe-white-dress-by-jean-louis",
-          "w": 570,
-          "h": 716,
-          "unchecked": true,
-          "focus": {
-            "x": 0.519,
-            "y": 0.107
-          },
-          "face": 0.67
+          "q": "Marilyn Monroe Madison Square Garden May 1962 dress",
+          "at": 22
         }
       ],
       "vo": "vo/b123.flac",
@@ -4589,9 +4404,8 @@
       "shots": [
         {
           "kind": "soundbite",
-          "find": "Happy birthday, Mr. President",
-          "q": "Marilyn Monroe sings Happy Birthday Mr President Kennedy 1962",
-          "tries": 1
+          "find": "Mr. President",
+          "q": "Marilyn Monroe Happy Birthday Mr President 1962"
         }
       ]
     },
@@ -4631,16 +4445,8 @@
       "shots": [
         {
           "kind": "clip",
-          "q": "Madison Square Garden crowd applause 1962",
-          "star": false,
-          "src": "assets/b126-0.mp4",
-          "credit": "JeuxVideo.com / Dailymotion",
-          "source": "https://www.dailymotion.com/video/x89m6aa",
-          "src_t": 46,
-          "w": 1920,
-          "h": 1080,
-          "dur": 4.97,
-          "unchecked": true
+          "q": "Kennedy birthday Madison Square Garden 1962 newsreel",
+          "star": false
         }
       ],
       "vo": "vo/b126.flac",
@@ -4734,19 +4540,8 @@
         },
         {
           "kind": "photo",
-          "q": "Marilyn Monroe pool robe 1962",
-          "at": 13,
-          "src": "assets/b129-1.jpg",
-          "credit": "Etsy",
-          "source": "https://www.etsy.com/sg-en/listing/894176221/marilyn-monroe-putting-on-bathrobe-near",
-          "w": 570,
-          "h": 720,
-          "unchecked": true,
-          "focus": {
-            "x": 0.619,
-            "y": 0.111
-          },
-          "face": 0.37
+          "q": "Marilyn Monroe pool 1962 Lawrence Schiller",
+          "at": 13
         }
       ],
       "vo": "vo/b129.flac",
@@ -5036,14 +4831,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Bert Stern photographer 1962",
-          "star": false,
-          "src": "assets/b136-0.jpg",
-          "credit": "Artsy",
-          "source": "https://www.artsy.net/artwork/bert-stern-marilyn-monroe-from-the-last-sitting-r-1962",
-          "w": 639,
-          "h": 799,
-          "unchecked": true
+          "q": "Bert Stern photographer portrait",
+          "star": false
         },
         {
           "kind": "photo",
@@ -5266,15 +5055,10 @@
       "text": "That July she sat down at home with Richard Meryman of Life magazine.",
       "shots": [
         {
-          "kind": "photo",
-          "q": "Richard Meryman Life magazine editor",
-          "star": false,
-          "src": "assets/b143-0.jpg",
-          "credit": "The Boston Globe",
-          "source": "https://www.bostonglobe.com/metro/obituaries/2015/02/21/richard-meryman-journalist-and-biographer-dies/qOWk7UwfgbZ3esNpJSgG0L/story.html",
-          "w": 1200,
-          "h": 672,
-          "unchecked": true
+          "kind": "print",
+          "q": "LIFE magazine 1962 cover",
+          "find": "LIFE",
+          "star": false
         },
         {
           "kind": "photo",
@@ -5293,10 +5077,6 @@
           "face": 0.56
         }
       ],
-      "lower": {
-        "name": "Richard Meryman",
-        "role": "LIFE magazine"
-      },
       "vo": "vo/b143.flac",
       "vo_dur": 4.72,
       "words": [
@@ -5745,16 +5525,7 @@
       "shots": [
         {
           "kind": "clip",
-          "q": "Marilyn Monroe 1962 smiling footage",
-          "src": "assets/b158-0.mp4",
-          "credit": "OK.ru",
-          "source": "https://ok.ru/video/3383781821120",
-          "src_t": 2357.5,
-          "w": 1476,
-          "h": 1080,
-          "dur": 5,
-          "face": 0.37,
-          "unchecked": true
+          "q": "Marilyn Monroe 1962 newsreel smiling"
         }
       ],
       "vo": "vo/b158.flac",
@@ -5771,16 +5542,8 @@
       "shots": [
         {
           "kind": "clip",
-          "q": "police Marilyn Monroe house August 5 1962 newsreel",
-          "star": false,
-          "src": "assets/b159-0.mp4",
-          "credit": "911Artists / Dailymotion",
-          "source": "https://www.dailymotion.com/video/x9f2y66",
-          "src_t": 28.4,
-          "w": 1440,
-          "h": 1080,
-          "dur": 4.97,
-          "unchecked": true
+          "q": "Marilyn Monroe death 1962 newsreel police",
+          "star": false
         }
       ],
       "vo": "vo/b159.flac",
@@ -6191,9 +5954,9 @@
         },
         {
           "kind": "photo",
-          "q": "Marilyn Monroe John F. Kennedy 1962 Madison Square Garden",
-          "at": 8,
-          "tries": 1
+          "q": "John F. Kennedy 1962 portrait",
+          "star": false,
+          "at": 8
         }
       ],
       "vo": "vo/b170.flac",
@@ -6309,17 +6072,9 @@
       "text": "Later that year, on 60 Minutes, Mike Wallace pressed him on it.",
       "shots": [
         {
-          "kind": "clip",
-          "q": "Mike Wallace 60 Minutes 1973",
-          "star": false,
-          "src": "assets/b173-0.mp4",
-          "credit": "Coronet Instructional Films / ArchiveOrg",
-          "source": "https://archive.org/details/ShyGuy1947",
-          "src_t": 319.3,
-          "w": 1440,
-          "h": 1080,
-          "dur": 5,
-          "unchecked": true
+          "kind": "photo",
+          "q": "Mike Wallace 60 Minutes 1970s",
+          "star": false
         }
       ],
       "lower": {
@@ -6348,17 +6103,9 @@
       "text": "Mailer admitted he had written the book for money, and that the murder angle helped it sell.",
       "shots": [
         {
-          "kind": "clip",
-          "q": "Norman Mailer interview 1973",
-          "star": false,
-          "src": "assets/b174-0.mp4",
-          "credit": "savannahcampbell34@gmail.com / ArchiveOrg",
-          "source": "https://archive.org/details/theworldatwar6banzaijapanreel2",
-          "src_t": 600.5,
-          "w": 1920,
-          "h": 1080,
-          "dur": 4.97,
-          "unchecked": true
+          "kind": "photo",
+          "q": "Norman Mailer 1973 portrait",
+          "star": false
         }
       ],
       "vo": "vo/b174.flac",
@@ -6421,10 +6168,10 @@
       "text": "In 1982, twenty years after her death, the Los Angeles District Attorney ordered a fresh review.",
       "shots": [
         {
-          "kind": "print",
-          "q": "Marilyn Monroe death probe 1982 newspaper",
-          "find": "Monroe",
-          "tries": 1
+          "kind": "photo",
+          "q": "Los Angeles Hall of Justice building",
+          "star": false,
+          "year": 1982
         },
         {
           "kind": "photo",
@@ -6543,10 +6290,8 @@
       "text": "Murder, it said, would have needed a massive conspiracy covering everyone at the house that night.",
       "shots": [
         {
-          "kind": "print",
-          "q": "Marilyn Monroe murder theory 1982 newspaper",
-          "find": "Monroe",
-          "tries": 1
+          "kind": "photo",
+          "q": "Marilyn Monroe 1962 black and white portrait"
         }
       ],
       "vo": "vo/b179.flac",
@@ -6575,10 +6320,8 @@
       "text": "Her death, they concluded, was suicide or an accidental overdose.",
       "shots": [
         {
-          "kind": "print",
-          "q": "Marilyn Monroe 1982 inquiry newspaper",
-          "find": "Monroe",
-          "tries": 1
+          "kind": "photo",
+          "q": "Marilyn Monroe 1961 portrait"
         }
       ],
       "vo": "vo/b180.flac",
@@ -6804,19 +6547,8 @@
         },
         {
           "kind": "photo",
-          "q": "Marilyn Monroe 1962 portrait color",
-          "at": 11,
-          "src": "assets/b185-1.jpg",
-          "credit": "Smithsonian Magazine",
-          "source": "https://www.smithsonianmag.com/smart-news/iconic-andy-warhol-portrait-of-marilyn-monroe-could-sell-for-record-breaking-200-million-180979782/",
-          "w": 687,
-          "h": 699,
-          "unchecked": true,
-          "focus": {
-            "x": 0.476,
-            "y": 0.61
-          },
-          "face": 0.71
+          "q": "Marilyn Monroe 1962 color photo",
+          "at": 11
         }
       ],
       "year": 2022,
@@ -7077,14 +6809,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Joe DiMaggio 1962 portrait",
-          "star": false,
-          "src": "assets/b194-0.jpg",
-          "credit": "Artsy",
-          "source": "https://www.artsy.net/artwork/lawrence-schiller-joe-dimaggio-at-marilyns-funeral",
-          "w": 799,
-          "h": 547,
-          "unchecked": true
+          "q": "Joe DiMaggio 1960s",
+          "star": false
         }
       ],
       "vo": "vo/b194.flac",
@@ -7222,16 +6948,8 @@
       "shots": [
         {
           "kind": "clip",
-          "q": "Marilyn Monroe memorial service Westwood fans August 5",
-          "star": false,
-          "src": "assets/b199-0.mp4",
-          "credit": "Reuters / Dailymotion",
-          "source": "https://www.dailymotion.com/video/xslpc0",
-          "src_t": 23.9,
-          "w": 1920,
-          "h": 1080,
-          "dur": 4.97,
-          "unchecked": true
+          "q": "Westwood Memorial Park Marilyn Monroe crypt visitors",
+          "star": false
         }
       ],
       "vo": "vo/b199.flac",
@@ -7357,17 +7075,8 @@
       "text": "In the end, someone did, three times a week, for twenty years.",
       "shots": [
         {
-          "kind": "clip",
-          "q": "Marilyn Monroe 1962 waving goodbye footage",
-          "src": "assets/b203-0.mp4",
-          "credit": "Meneer Erwin Leeuwerink / Dailymotion",
-          "source": "https://www.dailymotion.com/video/xgexl8",
-          "src_t": 160.3,
-          "w": 1440,
-          "h": 1080,
-          "dur": 5,
-          "face": 0.52,
-          "unchecked": true
+          "kind": "photo",
+          "q": "Marilyn Monroe 1962 George Barris smiling"
         }
       ],
       "vo": "vo/b203.flac",
@@ -7389,5 +7098,35 @@
     }
   ],
   "voice": "aura-2-zeus-en",
-  "rejected": []
+  "rejected": [
+    "https://www.dailymotion.com/video/xbs1zyu",
+    "https://www.dailymotion.com/video/x9pwxdy",
+    "https://www.dailymotion.com/video/x74var5",
+    "https://www.dailymotion.com/video/x2bhe0b",
+    "https://www.dailymotion.com/video/x5w1po3",
+    "https://www.dailymotion.com/video/x6qhy",
+    "https://www.dailymotion.com/video/xbz90j6",
+    "https://www.dailymotion.com/video/x6m57s1",
+    "https://www.dailymotion.com/video/x6m8e5q",
+    "https://www.dailymotion.com/video/x49nwd",
+    "https://www.dailymotion.com/video/x8cgytx",
+    "https://www.originalfilmart.com/products/missile-to-the-moon?srsltid=AY6E961f_1HQ1hRlF9tfQ0__LVxxynHf5ZphsePJZdac-0tAA37_SJCu",
+    "https://ok.ru/video/277019953827",
+    "https://www.dailymotion.com/video/x8cgytr",
+    "https://www.dailymotion.com/video/x6vkrt4",
+    "https://archive.org/details/fox-news-channel-scandalous-the-death-of-marilyn-monroe-lawrence-schiller-interv",
+    "https://www.etsy.com/sg-en/listing/955349325/marilyn-monroe-white-dress-by-jean-louis",
+    "https://www.dailymotion.com/video/x89m6aa",
+    "https://www.etsy.com/sg-en/listing/894176221/marilyn-monroe-putting-on-bathrobe-near",
+    "https://www.artsy.net/artwork/bert-stern-marilyn-monroe-from-the-last-sitting-r-1962",
+    "https://www.bostonglobe.com/metro/obituaries/2015/02/21/richard-meryman-journalist-and-biographer-dies/qOWk7UwfgbZ3esNpJSgG0L/story.html",
+    "https://ok.ru/video/3383781821120",
+    "https://www.dailymotion.com/video/x9f2y66",
+    "https://archive.org/details/ShyGuy1947",
+    "https://archive.org/details/theworldatwar6banzaijapanreel2",
+    "https://www.smithsonianmag.com/smart-news/iconic-andy-warhol-portrait-of-marilyn-monroe-could-sell-for-record-breaking-200-million-180979782/",
+    "https://www.artsy.net/artwork/lawrence-schiller-joe-dimaggio-at-marilyns-funeral",
+    "https://www.dailymotion.com/video/xslpc0",
+    "https://www.dailymotion.com/video/xgexl8"
+  ]
 }
