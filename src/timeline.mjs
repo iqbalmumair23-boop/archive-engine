@@ -6,7 +6,9 @@
 //   chapter   dip to black -> chapter card (year + title) with a low boom
 //   soundbite the star's own voice: a clip of 5 s or less that plays WITH its audio, subtitled
 //   quote     a real quote on a card (your narration reads it, or it holds silent for a few seconds)
-// Overlays ride on top of lines: a year stamp, a lower third (name + role), an italic footnote.
+// Overlays ride on top of lines: a year stamp (with a rolling counter and the life timeline), a lower
+// third (name + role), an italic footnote, an animated figure ($125 a week...), a light leak on time jumps.
+// Overlays never change timing, so picture and sound stay in step.
 
 export const DIP = 0.6;          // dip to black before a chapter
 export const CHAPTER = 3.2;      // chapter card
@@ -17,6 +19,8 @@ export const QUOTE_HOLD = 4.5;   // silent quote card
 export const STAMP = 3;          // year stamp on screen
 export const LOWER = 4;          // lower third on screen
 export const FOOTNOTE = 3.5;
+export const FIGURE = 3.8;       // animated number graphic
+export const LEAK = 1.1;         // light-leak flash on a time jump
 export const SWELL = 1.6;        // music swell at chapter dips
 export const MAX_CLIP = 5;       // no piece of footage longer than 5 s, ever
 export const MAX_STRETCH = 1.25; // a clip may be slowed to at most 80 % speed to cover a line
@@ -64,6 +68,9 @@ export function buildTimeline(film) {
   const audio = {vo: [], bites: [], booms: [], whooshes: [], swells: [], duck: []};
   let t = 0;
   let chapter = 0;
+  let lastYear = null;     // for the rolling year counter
+  let afterChapter = false;
+  const yearOf = (y) => { const m = /\d{4}/.exec(String(y ?? '')); return m ? +m[0] : null; };
 
   film.beats.forEach((beat, bi) => {
     if (beat.seg === 'chapter') {
@@ -74,6 +81,8 @@ export function buildTimeline(film) {
       }
       chapter += 1;
       items.push({type: 'chapter', from: t, dur: CHAPTER, beat, bi, chapter});
+      if (yearOf(beat.year)) lastYear = yearOf(beat.year);
+      afterChapter = true;
       audio.booms.push(t);
       t += CHAPTER;
       return;
@@ -109,7 +118,16 @@ export function buildTimeline(film) {
       if (s.shot.kind === 'print' || s.shot.kind === 'page') audio.whooshes.push(t + s.start);
     }
     if (!beat.shots?.length) items.push({type: 'shot', from: t, dur, shot: {kind: 'photo', q: '(no shot)'}, beat, bi});
-    if (beat.year) overlays.push({type: 'stamp', from: t + 0.15, dur: Math.min(STAMP, dur), text: String(beat.year)});
+    if (beat.year) {
+      overlays.push({type: 'stamp', from: t + 0.15, dur: Math.min(STAMP, dur), text: String(beat.year), fromYear: lastYear, life: film.life});
+      overlays.push({type: 'leak', from: t, dur: LEAK, seed: bi});
+      if (yearOf(beat.year)) lastYear = yearOf(beat.year);
+    } else if (afterChapter) overlays.push({type: 'leak', from: t, dur: LEAK, seed: bi});
+    afterChapter = false;
+    for (const fg of [].concat(beat.figure ?? [])) {
+      const at = fg.at != null ? wordTime(beat, fg.at, dur) : 0.2;
+      overlays.push({type: 'figure', from: t + at, dur: Math.max(1.5, Math.min(FIGURE, dur - at)), ...fg});
+    }
     if (beat.lower) overlays.push({type: 'lower', from: t + 0.3, dur: Math.min(LOWER, dur), name: beat.lower.name, role: beat.lower.role});
     if (beat.note) {
       const at = beat.note_at != null ? wordTime(beat, beat.note_at, dur) : 0.3;

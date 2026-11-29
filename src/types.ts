@@ -44,11 +44,15 @@ export type Beat = {
   by?: string;             // quote card attribution
   note?: string;           // italic footnote
   note_at?: number;
+  // an animated number graphic over the line: {value: 125, prefix: '$', label: 'a week', at: 9}
+  figure?: Figure | Figure[];
   // filled by align.mjs
   vo?: string;
   vo_dur?: number;
   words?: number[];        // start time of each word, seconds from the beat start
 };
+
+export type Figure = {value: number; prefix?: string; suffix?: string; label?: string; at?: number};
 
 export type Film = {
   id?: string;
@@ -57,5 +61,6 @@ export type Film = {
   star: {name: string; tmdb?: number; born?: number; era?: [number, number]; aka?: string[]};
   voice?: string;          // a Deepgram voice (aura-2-zeus-en ...) when there is no recording of your own
   look?: {grain?: number; vignette?: number};
+  life?: [number, number];  // birth and death years: drives the life timeline under year stamps
   beats: Beat[];
 };

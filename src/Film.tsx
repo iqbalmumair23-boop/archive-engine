@@ -8,7 +8,7 @@ import '@fontsource/inter/600.css';
 import {buildTimeline} from './timeline.mjs';
 import type {Film as FilmT} from './types';
 import {Stack} from './components/Stack';
-import {ChapterCard, FilmLook, LowerThird, QuoteCard, Subtitle, YearStamp} from './components/Overlays';
+import {ChapterCard, Figure, FilmLook, LightLeak, LowerThird, QuoteCard, Subtitle, YearStamp} from './components/Overlays';
 import {Footnote} from './components/Footnote';
 import {Missing} from './components/Missing';
 
@@ -66,7 +66,9 @@ export const Film: React.FC<{film: FilmT}> = ({film}) => {
       {tl.overlays.map((o: any, i: number) => {
         const f = frames(o.from, o.dur);
         const el =
-          o.type === 'stamp' ? <YearStamp text={o.text} durationInFrames={f.durationInFrames} /> :
+          o.type === 'stamp' ? <YearStamp text={o.text} fromYear={o.fromYear} life={o.life} durationInFrames={f.durationInFrames} /> :
+          o.type === 'figure' ? <Figure value={o.value} prefix={o.prefix} suffix={o.suffix} label={o.label} durationInFrames={f.durationInFrames} /> :
+          o.type === 'leak' ? <LightLeak seed={o.seed} durationInFrames={f.durationInFrames} /> :
           o.type === 'lower' ? <LowerThird name={o.name} role={o.role} high={o.high} durationInFrames={f.durationInFrames} /> :
           <Footnote text={o.text} durationInFrames={f.durationInFrames} />;
         return (

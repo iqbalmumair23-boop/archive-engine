@@ -1,5 +1,5 @@
 import React from 'react';
-import {AbsoluteFill, Img, OffthreadVideo, interpolate, useCurrentFrame, useVideoConfig} from 'remotion';
+import {AbsoluteFill, Img, OffthreadVideo, interpolate, random, spring, useCurrentFrame, useVideoConfig} from 'remotion';
 import type {Box, Shot} from '../types';
 import {Attribution} from './Attribution';
 
@@ -7,7 +7,11 @@ import {Attribution} from './Attribution';
 //  - Landscape footage (16:9-ish) fills the frame, punched in 104 % to lose broadcast logos and tape edges.
 //  - 4:3 TV footage, portraits, scans and posters sit centred over a blurred, darkened copy of
 //    themselves (no black bars), with a soft shadow.
-//  - Photos never sit still: a slow push (100 -> 108 %) toward the face the hunter found, or a gentle drift.
+//  - Photos never sit still. Full-frame photos get one of five camera moves (push in to the face, pull
+//    out, pan left, pan right, tilt up), 12-16 % deep. Smaller photos land as a white-bordered print,
+//    tilted a few degrees, that drops into place and keeps drifting while the blurred background slides
+//    the other way (parallax). Posters drop in the same way without the border.
+//  - Clips open with a quick punch-in that settles, so cuts land with energy.
 //  - Print and pages: zoom in on the highlighted line while a yellow highlighter wipes across it.
 
 const SHADOW = '0 18px 50px rgba(0,0,0,0.65)';
@@ -20,6 +24,8 @@ export const Stack: React.FC<Props> = ({shot, url, variant, durationInFrames, mu
   const aspect = shot.w && shot.h ? shot.w / shot.h : 16 / 9;
   const p = interpolate(frame, [0, Math.max(1, durationInFrames - 1)], [0, 1], {extrapolateRight: 'clamp'});
   const ease = (x: number) => 1 - Math.pow(1 - x, 2);
+  const inOut = (x: number) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  const punch = interpolate(frame, [0, 0.35 * fps], [1.1, 1], {extrapolateRight: 'clamp', easing: (x) => 1 - Math.pow(1 - x, 3)});
 
   const clipDur = shot.dur ?? 5;
   const rate = isVideo && muted ? Math.max(0.8, Math.min(1, clipDur / (durationInFrames / fps))) : 1;
@@ -31,7 +37,7 @@ export const Stack: React.FC<Props> = ({shot, url, variant, durationInFrames, mu
   if (isVideo && aspect >= 1.55)
     return (
       <AbsoluteFill style={{backgroundColor: '#000', overflow: 'hidden'}}>
-        {media({width: '100%', height: '100%', objectFit: 'cover', transform: `scale(${1.04 + 0.02 * p})`})}
+        {media({width: '100%', height: '100%', objectFit: 'cover', transform: `scale(${(1.04 + 0.03 * p) * punch})`})}
         {shot.credit ? <Attribution text={shot.credit} /> : null}
       </AbsoluteFill>
     );
@@ -39,17 +45,25 @@ export const Stack: React.FC<Props> = ({shot, url, variant, durationInFrames, mu
   // ---------- full-frame landscape photo: Ken Burns toward the face
   const focus = shot.focus ?? {x: 0.5, y: 0.42};
   if (shot.kind === 'photo' && aspect >= 1.55) {
-    const s = interpolate(ease(p), [0, 1], [1.0, 1.08]);
+    const q = inOut(p);
+    const moves = [
+      `scale(${interpolate(q, [0, 1], [1.0, 1.15])})`,                                                // push in to the face
+      `scale(${interpolate(q, [0, 1], [1.17, 1.02])})`,                                               // pull out
+      `scale(1.14) translateX(${interpolate(q, [0, 1], [-4, 4])}%)`,                                  // pan right
+      `scale(1.14) translateX(${interpolate(q, [0, 1], [4, -4])}%)`,                                  // pan left
+      `scale(${interpolate(q, [0, 1], [1.12, 1.16])}) translateY(${interpolate(q, [0, 1], [3, -3])}%)`, // tilt up
+    ];
     return (
       <AbsoluteFill style={{backgroundColor: '#000', overflow: 'hidden'}}>
-        <Img src={url} style={{width: '100%', height: '100%', objectFit: 'cover', transformOrigin: `${focus.x * 100}% ${focus.y * 100}%`, transform: `scale(${s})`}} />
+        <Img src={url} style={{width: '100%', height: '100%', objectFit: 'cover', transformOrigin: `${focus.x * 100}% ${focus.y * 100}%`, transform: moves[variant % moves.length]}} />
         {shot.credit ? <Attribution text={shot.credit} /> : null}
       </AbsoluteFill>
     );
   }
 
   // ---------- everything else sits in the stack
-  const maxH = shot.kind === 'poster' ? 0.88 : 0.9;
+  const asPrint = shot.kind === 'photo' || shot.kind === 'poster';   // drops in as a tilted print
+  const maxH = shot.kind === 'poster' ? 0.84 : asPrint ? 0.8 : 0.9;
   let fitH = height * maxH;
   let fitW = fitH * aspect;
   if (fitW > width * 0.9) { fitW = width * 0.9; fitH = fitW / aspect; }
@@ -71,26 +85,39 @@ export const Stack: React.FC<Props> = ({shot, url, variant, durationInFrames, mu
     pageOrigin = `${ox}px ${oy}px`;
     pageTransform = `translate(${(width / 2 - ox) * k * 0.6}px, ${(height / 2 - oy) * k * 0.6}px) scale(${z})`;
   } else if (shot.kind === 'poster') {
-    transform = `scale(${interpolate(p, [0, 1], [0.97, 1.02])})`;
+    transform = `scale(${interpolate(p, [0, 1], [1, 1.04])})`;
   } else if (!isVideo) {
     origin = `${focus.x * 100}% ${focus.y * 100}%`;
-    transform = variant % 4 === 3 ? `translateX(${interpolate(p, [0, 1], [-18, 18])}px) scale(1.02)` : `scale(${interpolate(ease(p), [0, 1], [1, 1.07])})`;
+    transform = `scale(${interpolate(ease(p), [0, 1], [1.02, 1.12])})`;
   } else {
     transform = `scale(${1 + 0.02 * p})`;
   }
 
+  // a print lands: drops from below with extra tilt, springs into place, then keeps drifting
+  const tilt = asPrint ? (random(`tilt${variant}`) - 0.5) * 6 : 0;
+  const land = asPrint ? spring({frame, fps, config: {damping: 16, stiffness: 90, mass: 0.9}}) : 1;
+  const drift = interpolate(p, [0, 1], [-1, 1]);
+  const printTransform = asPrint
+    ? `translate(${drift * 14}px, ${(1 - land) * 140}px) rotate(${tilt + (1 - land) * (tilt >= 0 ? 6 : -6) + drift * 0.6}deg) scale(${0.94 + 0.06 * land})`
+    : '';
+  const border = shot.kind === 'photo' ? 14 : 0;
+  const bgMove = `scale(1.35) translateX(${interpolate(p, [0, 1], [24, -24])}px)`;
+
   return (
     <AbsoluteFill style={{backgroundColor: '#000', overflow: 'hidden'}}>
-      <AbsoluteFill style={{transform: 'scale(1.3)'}}>
+      <AbsoluteFill style={{transform: asPrint ? bgMove : 'scale(1.3)'}}>
         {media({width: '100%', height: '100%', objectFit: 'cover', filter: 'blur(60px) brightness(0.5) saturate(0.8)'})}
       </AbsoluteFill>
       <AbsoluteFill style={{alignItems: 'center', justifyContent: 'center', transformOrigin: pageOrigin, transform: pageTransform}}>
-        <div style={{position: 'relative', width: fitW, height: fitH, boxShadow: SHADOW, overflow: 'hidden', backgroundColor: '#111'}}>
+        <div style={{position: 'relative', width: fitW + 2 * border, height: fitH + 2 * border, padding: border, boxSizing: 'border-box', boxShadow: SHADOW,
+          overflow: 'hidden', backgroundColor: border ? '#f2eee4' : '#111', opacity: asPrint ? Math.min(1, land * 1.6) : 1, transform: printTransform}}>
+          <div style={{position: 'relative', width: '100%', height: '100%', overflow: 'hidden', backgroundColor: '#111'}}>
           <div style={{position: 'absolute', inset: 0, transformOrigin: origin, transform}}>
             {media({width: '100%', height: '100%', objectFit: 'cover', transform: isVideo ? 'scale(1.04)' : undefined})}
             {boxes.map((b, i) => (
               <Highlighter key={i} box={b} delay={0.9 + (0.5 / boxes.length) * i} span={0.5 / boxes.length} />
             ))}
+          </div>
           </div>
         </div>
       </AbsoluteFill>

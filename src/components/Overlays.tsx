@@ -4,39 +4,116 @@ import {AbsoluteFill, Img, interpolate, random, useCurrentFrame, useVideoConfig}
 const SERIF = '"Playfair Display", Georgia, serif';
 const SANS = 'Inter, "Helvetica Neue", Arial, sans-serif';
 
+const easeOut = (x: number) => 1 - Math.pow(1 - x, 3);
+
 const fade = (frame: number, dur: number, fps: number, inS = 0.35, outS = 0.35) =>
   interpolate(frame, [0, inS * fps, dur - outS * fps, dur], [0, 1, 1, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
 
-// Chapter card: black, the year small and spaced above a big serif title. Slow push, fades in and out.
+// Chapter card: a huge faint year drifts behind; the small year, a gold rule that draws itself, and the
+// title, whose words rise into place one after another. The background still drifts the other way.
 export const ChapterCard: React.FC<{title: string; year?: string | number; durationInFrames: number; bg?: string}> = ({title, year, durationInFrames, bg}) => {
   const frame = useCurrentFrame();
   const {fps} = useVideoConfig();
   const o = fade(frame, durationInFrames, fps, 0.5, 0.5);
-  const s = interpolate(frame, [0, durationInFrames], [1, 1.04]);
-  const line = interpolate(frame, [0.4 * fps, 1.2 * fps], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
+  const p = interpolate(frame, [0, durationInFrames], [0, 1]);
+  const line = interpolate(frame, [0.4 * fps, 1.2 * fps], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: easeOut});
+  const words = title.split(/\s+/);
   return (
-    <AbsoluteFill style={{backgroundColor: '#000', alignItems: 'center', justifyContent: 'center'}}>
-      {bg ? <Img src={bg} style={{position: 'absolute', width: '100%', height: '100%', objectFit: 'cover', opacity: 0.22 * o, filter: 'grayscale(1) blur(2px)', transform: `scale(${s * 1.05})`}} /> : null}
-      <div style={{opacity: o, transform: `scale(${s})`, textAlign: 'center', color: '#f3efe6'}}>
-        {year ? <div style={{fontFamily: SANS, fontSize: 34, letterSpacing: 18, fontWeight: 500, opacity: 0.75, marginBottom: 18}}>{year}</div> : null}
-        <div style={{width: 120 * line, height: 2, background: '#c9a86a', margin: '0 auto 26px'}} />
-        <div style={{fontFamily: SERIF, fontSize: 104, fontWeight: 700, lineHeight: 1.05, maxWidth: 1500}}>{title}</div>
+    <AbsoluteFill style={{backgroundColor: '#000', alignItems: 'center', justifyContent: 'center', overflow: 'hidden'}}>
+      {bg ? <Img src={bg} style={{position: 'absolute', width: '100%', height: '100%', objectFit: 'cover', opacity: 0.24 * o, filter: 'grayscale(1) blur(2px)', transform: `scale(1.12) translateX(${interpolate(p, [0, 1], [30, -30])}px)`}} /> : null}
+      {year ? <div style={{position: 'absolute', fontFamily: SERIF, fontWeight: 700, fontSize: 460, color: '#c9a86a', opacity: 0.07 * o, letterSpacing: -10, transform: `translateX(${interpolate(p, [0, 1], [-60, 60])}px)`}}>{year}</div> : null}
+      <div style={{opacity: o, transform: `scale(${1 + 0.04 * p})`, textAlign: 'center', color: '#f3efe6'}}>
+        {year ? <div style={{fontFamily: SANS, fontSize: 34, letterSpacing: interpolate(frame, [0, 1.2 * fps], [30, 18], {extrapolateRight: 'clamp'}), fontWeight: 500, opacity: 0.75, marginBottom: 18}}>{year}</div> : null}
+        <div style={{width: 160 * line, height: 2, background: '#c9a86a', margin: '0 auto 26px'}} />
+        <div style={{fontFamily: SERIF, fontSize: 104, fontWeight: 700, lineHeight: 1.05, maxWidth: 1500}}>
+          {words.map((w, i) => {
+            const a = interpolate(frame, [(0.35 + i * 0.09) * fps, (0.85 + i * 0.09) * fps], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: easeOut});
+            return <span key={i} style={{display: 'inline-block', opacity: a, transform: `translateY(${(1 - a) * 40}px)`, marginRight: '0.25em'}}>{w}</span>;
+          })}
+        </div>
       </div>
     </AbsoluteFill>
   );
 };
 
-// Year stamp: top-left, small caps sans, thin gold rule. Places the viewer in time.
-export const YearStamp: React.FC<{text: string; durationInFrames: number}> = ({text, durationInFrames}) => {
+// Year stamp: top-left, small caps sans, thin gold rule. When the story jumps in time the number rolls
+// from the last year to the new one, and (with film.life) a life timeline slides up at the bottom with a
+// marker travelling to the new year.
+export const YearStamp: React.FC<{text: string; durationInFrames: number; fromYear?: number | null; life?: [number, number]}> = ({text, durationInFrames, fromYear, life}) => {
   const frame = useCurrentFrame();
   const {fps} = useVideoConfig();
   const o = fade(frame, durationInFrames, fps);
   const x = interpolate(frame, [0, 0.4 * fps], [-14, 0], {extrapolateRight: 'clamp'});
+  const m = /^(\D*)(\d{4})(.*)$/.exec(text);
+  const to = m ? +m[2] : null;
+  const roll = interpolate(frame, [0.1 * fps, 0.9 * fps], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: easeOut});
+  const shown = m && fromYear && to && fromYear !== to && Math.abs(to - fromYear) < 80 ? `${m[1]}${Math.round(fromYear + (to - fromYear) * roll)}${m[3]}` : text;
   return (
-    <div style={{position: 'absolute', left: 72, top: 64, opacity: o, transform: `translateX(${x}px)`, display: 'flex', alignItems: 'center', gap: 16}}>
-      <div style={{width: 3, height: 44, background: '#c9a86a'}} />
-      <div style={{fontFamily: SANS, fontWeight: 600, fontSize: 40, letterSpacing: 6, color: '#fff', textShadow: '0 2px 14px rgba(0,0,0,0.8)'}}>{text}</div>
+    <>
+      <div style={{position: 'absolute', left: 72, top: 64, opacity: o, transform: `translateX(${x}px)`, display: 'flex', alignItems: 'center', gap: 16}}>
+        <div style={{width: 3, height: 44, background: '#c9a86a'}} />
+        <div style={{fontFamily: SANS, fontWeight: 600, fontSize: 40, letterSpacing: 6, color: '#fff', textShadow: '0 2px 14px rgba(0,0,0,0.8)', fontVariantNumeric: 'tabular-nums'}}>{shown}</div>
+      </div>
+      {life && to && to >= life[0] && to <= life[1] ? <LifeBar life={life} from={fromYear && fromYear >= life[0] && fromYear <= life[1] ? fromYear : to} to={to} o={o} roll={roll} /> : null}
+    </>
+  );
+};
+
+const LifeBar: React.FC<{life: [number, number]; from: number; to: number; o: number; roll: number}> = ({life, from, to, o, roll}) => {
+  const frame = useCurrentFrame();
+  const {fps} = useVideoConfig();
+  const W = 1100;
+  const pos = (y: number) => ((y - life[0]) / (life[1] - life[0])) * W;
+  const up = interpolate(frame, [0, 0.45 * fps], [24, 0], {extrapolateRight: 'clamp', easing: easeOut});
+  const draw = interpolate(frame, [0.05 * fps, 0.6 * fps], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: easeOut});
+  const x = pos(from) + (pos(to) - pos(from)) * roll;
+  const label: React.CSSProperties = {position: 'absolute', top: 18, fontFamily: SANS, fontWeight: 600, fontSize: 26, letterSpacing: 3, color: '#e9e4d8', opacity: 0.8, textShadow: '0 2px 8px rgba(0,0,0,0.9)'};
+  return (
+    <div style={{position: 'absolute', left: (1920 - W) / 2, bottom: 70, width: W, height: 50, opacity: o, transform: `translateY(${up}px)`}}>
+      <div style={{position: 'absolute', top: 0, left: 0, width: W * draw, height: 3, background: 'rgba(233,228,216,0.7)', boxShadow: '0 1px 6px rgba(0,0,0,0.8)'}} />
+      <div style={{position: 'absolute', top: 0, left: 0, width: x, height: 3, background: '#e6c98a'}} />
+      <div style={{position: 'absolute', top: -9, left: x - 10, width: 22, height: 22, borderRadius: 11, background: '#c9a86a', boxShadow: '0 0 14px rgba(201,168,106,0.9)'}} />
+      <div style={{...label, left: 0}}>{life[0]}</div>
+      <div style={{...label, right: 0}}>{life[1]}</div>
     </div>
+  );
+};
+
+// Figure: a number that counts up on the right of the frame ($125 / a week), gold, with a label, over a
+// soft dark band so it reads on any footage. Slides in, holds, fades.
+export const Figure: React.FC<{value: number; prefix?: string; suffix?: string; label?: string; durationInFrames: number}> = ({value, prefix = '', suffix = '', label, durationInFrames}) => {
+  const frame = useCurrentFrame();
+  const {fps} = useVideoConfig();
+  const o = fade(frame, durationInFrames, fps, 0.3, 0.45);
+  const c = interpolate(frame, [0.1 * fps, 1.3 * fps], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: easeOut});
+  const x = interpolate(frame, [0, 0.5 * fps], [60, 0], {extrapolateRight: 'clamp', easing: easeOut});
+  const rule = interpolate(frame, [0.5 * fps, 1.1 * fps], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: easeOut});
+  const n = Math.round(value * c).toLocaleString('en-US');
+  return (
+    <AbsoluteFill style={{opacity: o, pointerEvents: 'none'}}>
+      <AbsoluteFill style={{background: 'linear-gradient(90deg, rgba(0,0,0,0) 45%, rgba(0,0,0,0.62) 78%)'}} />
+      <div style={{position: 'absolute', right: 120, top: '50%', transform: `translate(${x}px, -50%)`, textAlign: 'right'}}>
+        <div style={{fontFamily: SERIF, fontWeight: 700, fontSize: 150, lineHeight: 1, color: '#e6c98a', textShadow: '0 4px 30px rgba(0,0,0,0.8)', fontVariantNumeric: 'tabular-nums'}}>{prefix}{n}{suffix}</div>
+        <div style={{width: 260 * rule, height: 2, background: '#c9a86a', margin: '18px 0 16px auto'}} />
+        {label ? <div style={{fontFamily: SANS, fontSize: 30, letterSpacing: 6, textTransform: 'uppercase', color: '#f3efe6', textShadow: '0 2px 12px rgba(0,0,0,0.9)'}}>{label}</div> : null}
+      </div>
+    </AbsoluteFill>
+  );
+};
+
+// Light leak: a warm flare that sweeps across on a time jump, like the end of a film reel.
+export const LightLeak: React.FC<{durationInFrames: number; seed?: number}> = ({durationInFrames, seed = 0}) => {
+  const frame = useCurrentFrame();
+  const p = frame / Math.max(1, durationInFrames);
+  const o = interpolate(p, [0, 0.22, 1], [0, 0.6, 0], {extrapolateRight: 'clamp'});
+  const dir = random(`leak${seed}`) > 0.5 ? 1 : -1;
+  const x = 50 + dir * interpolate(p, [0, 1], [-55, 55]);
+  const y = 30 + random(`leaky${seed}`) * 40;
+  return (
+    <AbsoluteFill style={{pointerEvents: 'none', mixBlendMode: 'screen', opacity: o}}>
+      <AbsoluteFill style={{background: `radial-gradient(ellipse 45% 70% at ${x}% ${y}%, rgba(255,170,90,0.95) 0%, rgba(255,90,60,0.55) 35%, rgba(0,0,0,0) 70%)`}} />
+      <AbsoluteFill style={{background: `radial-gradient(ellipse 25% 40% at ${x + dir * 12}% ${y + 10}%, rgba(255,230,180,0.8) 0%, rgba(0,0,0,0) 70%)`}} />
+    </AbsoluteFill>
   );
 };
 
@@ -79,9 +156,9 @@ export const QuoteCard: React.FC<{quote: string; by?: string; durationInFrames: 
   const o = fade(frame, durationInFrames, fps, 0.4, 0.4);
   return (
     <AbsoluteFill style={{backgroundColor: '#0c0b09', alignItems: 'center', justifyContent: 'center', opacity: o}}>
-      {bg ? <Img src={bg} style={{position: 'absolute', width: '100%', height: '100%', objectFit: 'cover', opacity: 0.18, filter: 'grayscale(1) blur(6px)'}} /> : null}
+      {bg ? <Img src={bg} style={{position: 'absolute', width: '100%', height: '100%', objectFit: 'cover', opacity: 0.2, filter: 'grayscale(1) blur(5px)', transform: `scale(${interpolate(frame, [0, durationInFrames], [1.08, 1.18])})`}} /> : null}
       <div style={{maxWidth: 1380, textAlign: 'center', padding: 40}}>
-        <div style={{fontFamily: SERIF, fontSize: 150, lineHeight: 0.6, color: '#c9a86a', opacity: 0.8}}>&ldquo;</div>
+        <div style={{fontFamily: SERIF, fontSize: 150, lineHeight: 0.6, color: '#c9a86a', opacity: 0.8, transform: `scale(${interpolate(frame, [0, 0.5 * fps], [1.6, 1], {extrapolateRight: 'clamp', easing: easeOut})})`}}>&ldquo;</div>
         <div style={{fontFamily: SERIF, fontStyle: 'italic', fontSize: words.length > 30 ? 52 : 64, lineHeight: 1.35, color: '#f3efe6'}}>
           {words.map((w, i) => (
             <span key={i} style={{opacity: interpolate(frame, [i * per, i * per + 0.3 * fps], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'})}}>{w} </span>
