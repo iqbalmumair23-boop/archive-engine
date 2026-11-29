@@ -124,6 +124,14 @@ export function buildTimeline(film) {
       if (yearOf(beat.year)) lastYear = yearOf(beat.year);
     } else if (afterChapter) overlays.push({type: 'leak', from: t, dur: LEAK, seed: bi});
     afterChapter = false;
+    for (const k of [].concat(beat.kinetic ?? [])) {
+      const at = k.at != null ? wordTime(beat, k.at, dur) : 0;
+      overlays.push({type: 'kinetic', from: t + at, dur: Math.max(1.4, Math.min(k.dur ?? 3, dur - at + 0.3)), text: k.text, kind: k.kind});
+    }
+    for (const c of [].concat(beat.file ?? [])) {
+      const at = c.at != null ? wordTime(beat, c.at, dur) : 0.2;
+      overlays.push({type: 'file', from: t + at, dur: Math.max(3, Math.min(c.dur ?? 7, dur - at + 0.4)), title: c.title, lines: c.lines, stamp: c.stamp});
+    }
     for (const fg of [].concat(beat.figure ?? [])) {
       const at = fg.at != null ? wordTime(beat, fg.at, dur) : 0.2;
       overlays.push({type: 'figure', from: t + at, dur: Math.max(1.5, Math.min(FIGURE, dur - at)), ...fg});

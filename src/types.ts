@@ -46,6 +46,8 @@ export type Beat = {
   note_at?: number;
   // an animated number graphic over the line: {value: 125, prefix: '$', label: 'a week', at: 9}
   figure?: Figure | Figure[];
+  kinetic?: {text: string; at?: number; dur?: number; kind?: 'title'} | {text: string; at?: number; dur?: number; kind?: 'title'}[];
+  file?: {title: string; lines: string[]; stamp?: string; at?: number; dur?: number};
   // filled by align.mjs
   vo?: string;
   vo_dur?: number;

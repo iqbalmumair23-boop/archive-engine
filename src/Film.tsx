@@ -8,7 +8,7 @@ import '@fontsource/inter/600.css';
 import {buildTimeline} from './timeline.mjs';
 import type {Film as FilmT} from './types';
 import {Stack} from './components/Stack';
-import {ChapterCard, Figure, FilmLook, LightLeak, LowerThird, QuoteCard, Subtitle, YearStamp} from './components/Overlays';
+import {CaseFile, ChapterCard, Figure, FilmBurn, FilmLook, Kinetic, LightLeak, LowerThird, QuoteCard, Subtitle, YearStamp} from './components/Overlays';
 import {Footnote} from './components/Footnote';
 import {Missing} from './components/Missing';
 
@@ -41,8 +41,11 @@ export const Film: React.FC<{film: FilmT}> = ({film}) => {
         const prev = tl.items[i - 1];
         const lead = it.type === 'shot' && prev && (prev.type === 'shot' || prev.type === 'soundbite') ? Math.min(Math.round(TRANSITION * fps), Math.round(prev.dur * fps * 0.4)) : 0;
         if (lead > 0) f = {from: f.from - lead, durationInFrames: f.durationInFrames + lead};
+        // the shot before a chapter keeps playing under the film burn
+        const next = tl.items[i + 1];
+        if (next && next.type === 'dip' && it.type !== 'dip') f = {...f, durationInFrames: f.durationInFrames + Math.round(next.dur * fps)};
         let body: React.ReactNode = null;
-        if (it.type === 'dip') body = <AbsoluteFill style={{backgroundColor: '#000'}} />;
+        if (it.type === 'dip') body = <FilmBurn seed={i} durationInFrames={f.durationInFrames} />;
         else if (it.type === 'chapter') body = <ChapterCard title={it.beat.title} year={it.beat.year} durationInFrames={f.durationInFrames} bg={nextStill(it.bi)} />;
         else if (it.type === 'quote') body = <QuoteCard quote={it.beat.quote ?? it.beat.text} by={it.beat.by ?? it.beat.who} durationInFrames={f.durationInFrames} bg={nextStill(it.bi)} />;
         else if (it.type === 'soundbite')
@@ -73,6 +76,8 @@ export const Film: React.FC<{film: FilmT}> = ({film}) => {
           o.type === 'stamp' ? <YearStamp text={o.text} fromYear={o.fromYear} life={o.life} durationInFrames={f.durationInFrames} /> :
           o.type === 'figure' ? <Figure value={o.value} prefix={o.prefix} suffix={o.suffix} label={o.label} durationInFrames={f.durationInFrames} /> :
           o.type === 'leak' ? <LightLeak seed={o.seed} durationInFrames={f.durationInFrames} /> :
+          o.type === 'kinetic' ? <Kinetic text={o.text} kind={o.kind} durationInFrames={f.durationInFrames} /> :
+          o.type === 'file' ? <CaseFile title={o.title} lines={o.lines} stamp={o.stamp} durationInFrames={f.durationInFrames} /> :
           o.type === 'lower' ? <LowerThird name={o.name} role={o.role} high={o.high} durationInFrames={f.durationInFrames} /> :
           <Footnote text={o.text} durationInFrames={f.durationInFrames} />;
         return (

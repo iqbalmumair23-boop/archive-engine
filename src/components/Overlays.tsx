@@ -185,3 +185,73 @@ export const FilmLook: React.FC<{grain?: number; vignette?: number}> = ({grain =
     </AbsoluteFill>
   );
 };
+
+// Kinetic text: a short punchline in big serif over a darkened frame. Words land one after another
+// (scale down from 130 %, blur clearing), a gold rule draws under them. style 'title' = the film title.
+export const Kinetic: React.FC<{text: string; kind?: string; durationInFrames: number}> = ({text, kind, durationInFrames}) => {
+  const frame = useCurrentFrame();
+  const {fps} = useVideoConfig();
+  const o = fade(frame, durationInFrames, fps, 0.2, 0.4);
+  const words = text.split(/\s+/);
+  const title = kind === 'title';
+  const rule = interpolate(frame, [(0.2 + words.length * 0.12) * fps, (0.7 + words.length * 0.12) * fps], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: easeOut});
+  return (
+    <AbsoluteFill style={{opacity: o, alignItems: 'center', justifyContent: 'center', pointerEvents: 'none'}}>
+      <AbsoluteFill style={{background: `radial-gradient(ellipse at center, rgba(0,0,0,${title ? 0.75 : 0.6}) 0%, rgba(0,0,0,${title ? 0.85 : 0.35}) 100%)`}} />
+      <div style={{position: 'relative', textAlign: 'center', maxWidth: 1600}}>
+        {title ? <div style={{fontFamily: SANS, fontSize: 30, letterSpacing: 14, color: '#c9a86a', marginBottom: 22, opacity: rule}}>A NOSTALWOOD DOCUMENTARY</div> : null}
+        <div style={{fontFamily: SERIF, fontWeight: 700, fontSize: title ? 118 : 112, lineHeight: 1.08, color: '#f6f1e6', textShadow: '0 6px 40px rgba(0,0,0,0.9)', textTransform: title ? 'uppercase' : undefined, letterSpacing: title ? 4 : 0}}>
+          {words.map((w, i) => {
+            const a = interpolate(frame, [(0.1 + i * 0.12) * fps, (0.45 + i * 0.12) * fps], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: easeOut});
+            return <span key={i} style={{display: 'inline-block', marginRight: '0.24em', opacity: a, transform: `scale(${1.3 - 0.3 * a})`, filter: `blur(${(1 - a) * 12}px)`}}>{w}</span>;
+          })}
+        </div>
+        <div style={{width: 360 * rule, height: 3, background: '#c9a86a', margin: '26px auto 0'}} />
+      </div>
+    </AbsoluteFill>
+  );
+};
+
+// Case file: a typed report card slides in on the right, lines type out, then a red stamp slams down.
+export const CaseFile: React.FC<{title: string; lines: string[]; stamp?: string; durationInFrames: number}> = ({title, lines, stamp, durationInFrames}) => {
+  const frame = useCurrentFrame();
+  const {fps} = useVideoConfig();
+  const o = fade(frame, durationInFrames, fps, 0.25, 0.45);
+  const slide = interpolate(frame, [0, 0.5 * fps], [700, 0], {extrapolateRight: 'clamp', easing: easeOut});
+  const all = lines.join('\n');
+  const typeEnd = Math.max(0.6 * fps, Math.min(durationInFrames * 0.6, all.length * 0.9));
+  const typed = Math.floor(interpolate(frame, [0.45 * fps, 0.45 * fps + typeEnd], [0, all.length], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'}));
+  const st = interpolate(frame, [0.5 * fps + typeEnd, 0.5 * fps + typeEnd + 0.18 * fps], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
+  const shown = all.slice(0, typed).split('\n');
+  const MONO = '"Courier New", Courier, monospace';
+  return (
+    <AbsoluteFill style={{opacity: o, pointerEvents: 'none'}}>
+      <AbsoluteFill style={{background: 'linear-gradient(90deg, rgba(0,0,0,0) 35%, rgba(0,0,0,0.55) 70%)'}} />
+      <div style={{position: 'absolute', right: 110, top: '50%', width: 720, transform: `translate(${slide}px, -50%) rotate(-1.5deg)`,
+        background: 'linear-gradient(180deg, #efe6cf, #e3d6b6)', padding: stamp ? '40px 46px 110px' : '40px 46px 46px', boxShadow: '0 24px 60px rgba(0,0,0,0.7)', color: '#2b2620'}}>
+        <div style={{fontFamily: SANS, fontWeight: 600, fontSize: 22, letterSpacing: 5, textTransform: 'uppercase', borderBottom: '2px solid #2b2620', paddingBottom: 12, marginBottom: 20}}>{title}</div>
+        {shown.map((l, i) => <div key={i} style={{fontFamily: MONO, fontSize: 30, lineHeight: 1.5, whiteSpace: 'pre-wrap', minHeight: 45}}>{l}</div>)}
+        {stamp && st > 0 ? (
+          <div style={{position: 'absolute', right: 40, bottom: 28, transform: `rotate(-8deg) scale(${2 - st})`, opacity: st * 0.85,
+            border: '5px solid #b3261e', color: '#b3261e', fontFamily: SANS, fontWeight: 600, fontSize: 40, letterSpacing: 6, padding: '6px 18px', mixBlendMode: 'multiply'}}>{stamp}</div>
+        ) : null}
+      </div>
+    </AbsoluteFill>
+  );
+};
+
+// Film burn: the dip before a chapter burns out like the end of a reel instead of cutting to black.
+export const FilmBurn: React.FC<{durationInFrames: number; seed?: number}> = ({durationInFrames, seed = 0}) => {
+  const frame = useCurrentFrame();
+  const p = frame / Math.max(1, durationInFrames);
+  const x = 20 + random(`burn${seed}`) * 60;
+  const y = 20 + random(`burny${seed}`) * 60;
+  const r = interpolate(p, [0, 0.55], [0, 160], {extrapolateRight: 'clamp'});
+  const black = interpolate(p, [0.45, 0.8], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
+  return (
+    <AbsoluteFill>
+      <AbsoluteFill style={{background: `radial-gradient(circle at ${x}% ${y}%, rgba(255,250,235,1) 0%, rgba(255,190,90,0.95) ${r * 0.25}%, rgba(200,70,20,0.85) ${r * 0.5}%, rgba(40,10,0,0.6) ${r * 0.75}%, rgba(0,0,0,0) ${r}%)`, mixBlendMode: 'screen'}} />
+      <AbsoluteFill style={{backgroundColor: '#000', opacity: black}} />
+    </AbsoluteFill>
+  );
+};
