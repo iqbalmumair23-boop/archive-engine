@@ -1,5 +1,5 @@
 import React, {useEffect, useState} from 'react';
-import {AbsoluteFill, Sequence, continueRender, delayRender, staticFile} from 'remotion';
+import {AbsoluteFill, Sequence, continueRender, delayRender, interpolate, random, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
 import '@fontsource/playfair-display/700.css';
 import '@fontsource/playfair-display/700-italic.css';
 import '@fontsource/playfair-display/400-italic.css';
@@ -36,7 +36,11 @@ export const Film: React.FC<{film: FilmT}> = ({film}) => {
   return (
     <AbsoluteFill style={{backgroundColor: '#000'}}>
       {tl.items.map((it: any, i: number) => {
-        const f = frames(it.from, it.dur);
+        let f = frames(it.from, it.dur);
+        // shot after shot: the new one starts a moment early and moves in over the old one
+        const prev = tl.items[i - 1];
+        const lead = it.type === 'shot' && prev && (prev.type === 'shot' || prev.type === 'soundbite') ? Math.min(Math.round(TRANSITION * fps), Math.round(prev.dur * fps * 0.4)) : 0;
+        if (lead > 0) f = {from: f.from - lead, durationInFrames: f.durationInFrames + lead};
         let body: React.ReactNode = null;
         if (it.type === 'dip') body = <AbsoluteFill style={{backgroundColor: '#000'}} />;
         else if (it.type === 'chapter') body = <ChapterCard title={it.beat.title} year={it.beat.year} durationInFrames={f.durationInFrames} bg={nextStill(it.bi)} />;
@@ -58,7 +62,7 @@ export const Film: React.FC<{film: FilmT}> = ({film}) => {
           );
         return (
           <Sequence key={i} {...f} name={`${it.type} ${it.bi ?? ''}`}>
-            {body}
+            {lead > 0 ? <Transition lead={lead} kind={Math.floor(random(`tr${i}`) * KINDS)}>{body}</Transition> : body}
           </Sequence>
         );
       })}
@@ -77,6 +81,30 @@ export const Film: React.FC<{film: FilmT}> = ({film}) => {
           </Sequence>
         );
       })}
+    </AbsoluteFill>
+  );
+};
+
+// How a shot arrives over the one before it, for the first `lead` frames:
+// 0 dissolve, 1 zoom through, 2 whip from the right, 3 whip from the left, 4 flash, 5 push up.
+const TRANSITION = 0.4; // seconds
+const KINDS = 6;
+const Transition: React.FC<{lead: number; kind: number; children: React.ReactNode}> = ({lead, kind, children}) => {
+  const frame = useCurrentFrame();
+  const {width} = useVideoConfig();
+  const t = interpolate(frame, [0, lead], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: (x) => 1 - Math.pow(1 - x, 3)});
+  if (t >= 1) return <>{children}</>;
+  let style: React.CSSProperties = {};
+  let flash = 0;
+  if (kind === 0) style = {opacity: t};
+  else if (kind === 1) style = {opacity: Math.min(1, t * 1.6), transform: `scale(${1.25 - 0.25 * t})`, filter: `blur(${(1 - t) * 10}px)`};
+  else if (kind === 2 || kind === 3) style = {transform: `translateX(${(kind === 2 ? 1 : -1) * (1 - t) * width * 0.6}px)`, filter: `blur(${(1 - t) * 24}px)`, opacity: Math.min(1, t * 2)};
+  else if (kind === 4) { style = {opacity: t}; flash = interpolate(t, [0, 0.35, 1], [0, 0.85, 0]); }
+  else style = {transform: `translateY(${(1 - t) * 40}%)`, opacity: Math.min(1, t * 1.5), filter: `blur(${(1 - t) * 12}px)`};
+  return (
+    <AbsoluteFill>
+      <AbsoluteFill style={style}>{children}</AbsoluteFill>
+      {flash > 0 ? <AbsoluteFill style={{backgroundColor: '#fff6e8', opacity: flash}} /> : null}
     </AbsoluteFill>
   );
 };
