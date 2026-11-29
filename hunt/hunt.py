@@ -990,6 +990,8 @@ def main():
 
     rejected = film.setdefault("rejected", [])
     for sid, s, _ in jobs:
+        if sid in redo:
+            s.pop("tries", None)  # a redo (often with a new query) gets a fresh start
         if sid in redo and s.get("src"):
             if s.get("source"):
                 rejected.append(s["source"])
@@ -998,6 +1000,8 @@ def main():
     used = {s.get("source") for _, s, _ in jobs if s.get("source") and s["kind"] != "soundbite"} | set(rejected)
 
     todo = [(sid, s, line) for sid, s, line in jobs if not s.get("src") and (not only or s["kind"] in only)]
+    # shots no earlier run has tried come first; shots that failed before wait at the back
+    todo.sort(key=lambda t: t[1].get("tries", 0))
     if not todo:
         log("nothing to hunt")
         write_credits(film_dir, film, jobs)
@@ -1043,6 +1047,8 @@ def main():
             found += 1
             path.write_text(json.dumps(film, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")  # save as we go
         else:
+            s["tries"] = s.get("tries", 0) + 1  # remembered so the next run tries new shots first
+            path.write_text(json.dumps(film, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
             log("    NOT FOUND - try a different query, a `url`, or more sources in `from`")
     path.write_text(json.dumps(film, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     write_credits(film_dir, film, jobs)

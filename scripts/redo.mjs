@@ -18,6 +18,7 @@ for (const id of ids) {
   if (shot.source && shot.kind !== 'soundbite') film.rejected.push(shot.source);
   for (const k of ['src', 'audio', 'credit', 'source', 'w', 'h', 'dur', 'focus', 'face', 'highlight', 'src_t', 'unchecked']) delete shot[k];
   if (q) shot.q = q;
+  delete shot.tries;
   n++;
 }
 saveFilm(dir, film);

@@ -44,7 +44,8 @@
         {
           "kind": "clip",
           "q": "Marilyn Monroe 1962 candid home footage",
-          "at": 11
+          "at": 11,
+          "tries": 1
         },
         {
           "kind": "photo",
@@ -96,7 +97,8 @@
         {
           "kind": "photo",
           "q": "Marilyn Monroe bedroom door Brentwood police 1962",
-          "star": false
+          "star": false,
+          "tries": 1
         }
       ],
       "vo": "vo/b01.flac",
@@ -296,7 +298,8 @@
         {
           "kind": "clip",
           "q": "crowd outside Westwood Village mortuary August 1962",
-          "star": false
+          "star": false,
+          "tries": 1
         },
         {
           "kind": "clip",
@@ -423,7 +426,8 @@
         {
           "kind": "photo",
           "q": "Norma Jeane Mortenson baby photo 1926",
-          "at": 10
+          "at": 10,
+          "tries": 1
         }
       ],
       "year": 1926,
@@ -487,7 +491,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Norma Jeane Baker child photo 1929"
+          "q": "Norma Jeane Baker child photo 1929",
+          "tries": 1
         }
       ],
       "vo": "vo/b12.flac",
@@ -556,7 +561,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Norma Jeane Baker childhood photo 1930s"
+          "q": "Norma Jeane Baker childhood photo 1930s",
+          "tries": 1
         }
       ],
       "vo": "vo/b14.flac",
@@ -816,7 +822,8 @@
           "kind": "clip",
           "q": "Rosie the Riveter women war factory 1944 newsreel",
           "star": false,
-          "year": 1944
+          "year": 1944,
+          "tries": 1
         }
       ],
       "year": 1944,
@@ -865,7 +872,8 @@
         {
           "kind": "clip",
           "q": "Radioplane factory Van Nuys 1944 women workers",
-          "star": false
+          "star": false,
+          "tries": 1
         },
         {
           "kind": "photo",
@@ -1397,7 +1405,8 @@
         {
           "kind": "photo",
           "q": "Golden Dreams calendar 1952 Marilyn Monroe red velvet Tom Kelley",
-          "year": 1952
+          "year": 1952,
+          "tries": 1
         },
         {
           "kind": "print",
@@ -1822,7 +1831,8 @@
         {
           "kind": "clip",
           "q": "movie theater crowd line 1953 marquee",
-          "star": false
+          "star": false,
+          "tries": 1
         }
       ],
       "vo": "vo/b49.flac",
@@ -1865,7 +1875,8 @@
         {
           "kind": "photo",
           "film": "Gentlemen Prefer Blondes",
-          "year": 1953
+          "year": 1953,
+          "tries": 1
         },
         {
           "kind": "photo",
@@ -1909,7 +1920,8 @@
         {
           "kind": "photo",
           "film": "How to Marry a Millionaire",
-          "year": 1953
+          "year": 1953,
+          "tries": 1
         }
       ],
       "vo": "vo/b52.flac",
@@ -2013,7 +2025,8 @@
       "shots": [
         {
           "kind": "clip",
-          "q": "Marilyn Monroe Joe DiMaggio arrive Tokyo 1954"
+          "q": "Marilyn Monroe Joe DiMaggio arrive Tokyo 1954",
+          "tries": 1
         },
         {
           "kind": "clip",
@@ -2079,12 +2092,14 @@
       "shots": [
         {
           "kind": "clip",
-          "q": "Marilyn Monroe Korea 1954 USO show troops"
+          "q": "Marilyn Monroe Korea 1954 USO show troops",
+          "tries": 1
         },
         {
           "kind": "photo",
           "q": "Marilyn Monroe Korea 1954 stage soldiers crowd",
-          "at": 9
+          "at": 9,
+          "tries": 1
         }
       ],
       "vo": "vo/b57.flac",
