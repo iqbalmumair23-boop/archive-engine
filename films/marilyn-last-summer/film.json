@@ -103,10 +103,9 @@
       "text": "The door was locked.",
       "shots": [
         {
-          "kind": "photo",
-          "q": "vintage wooden door closed hallway",
-          "star": false,
-          "tries": 1
+          "kind": "clip",
+          "q": "house at night 1960s exterior",
+          "star": false
         }
       ],
       "vo": "vo/b01.flac",
@@ -256,7 +255,11 @@
         1.04,
         1.2,
         1.44
-      ]
+      ],
+      "kinetic": {
+        "text": "Dead at thirty-six.",
+        "at": 3
+      }
     },
     {
       "seg": "hook",
@@ -415,7 +418,12 @@
         1.6,
         1.76,
         2
-      ]
+      ],
+      "kinetic": {
+        "text": "What Really Happened to Marilyn Monroe",
+        "kind": "title",
+        "dur": 4
+      }
     },
     {
       "seg": "chapter",
@@ -2684,7 +2692,10 @@
         0.88,
         1.04,
         1.04
-      ]
+      ],
+      "kinetic": {
+        "text": "It cost her a husband."
+      }
     },
     {
       "seg": "chapter",
@@ -3245,7 +3256,10 @@
         0.72,
         1.04,
         1.2
-      ]
+      ],
+      "kinetic": {
+        "text": "The blonde beat the studio."
+      }
     },
     {
       "seg": "line",
@@ -4454,11 +4468,6 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Something's Got to Give 1962 Marilyn Monroe Dean Martin set",
-          "tries": 1
-        },
-        {
-          "kind": "photo",
           "q": "George Cukor directing 1962",
           "star": false,
           "at": 13,
@@ -4586,12 +4595,6 @@
         },
         {
           "kind": "photo",
-          "q": "Marilyn Monroe Madison Square Garden 1962 stage",
-          "at": 10,
-          "tries": 1
-        },
-        {
-          "kind": "photo",
           "q": "Marilyn Monroe Madison Square Garden May 1962 dress",
           "at": 22,
           "src": "assets/b123-2.jpg",
@@ -4659,7 +4662,7 @@
           "kind": "soundbite",
           "find": "Mr. President",
           "q": "Marilyn Monroe Happy Birthday Mr President 1962",
-          "tries": 1
+          "url": "https://www.dailymotion.com/video/x14apjd"
         }
       ]
     },
@@ -5343,12 +5346,6 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "LIFE magazine August 1962 Marilyn Monroe interview",
-          "star": false,
-          "tries": 1
-        },
-        {
-          "kind": "photo",
           "q": "Marilyn Monroe Allan Grant Life July 1962 home",
           "at": 6,
           "src": "assets/b143-1.jpg",
@@ -5546,7 +5543,10 @@
         0.56,
         0.72,
         0.96
-      ]
+      ],
+      "kinetic": {
+        "text": "Two days left."
+      }
     },
     {
       "seg": "chapter",
@@ -5811,9 +5811,8 @@
       "text": "She was gone.",
       "shots": [
         {
-          "kind": "clip",
-          "q": "Marilyn Monroe 1962 newsreel smiling",
-          "tries": 1
+          "kind": "photo",
+          "q": "Marilyn Monroe 1962 smiling"
         }
       ],
       "vo": "vo/b158.flac",
@@ -6082,7 +6081,17 @@
         0.8,
         0.96,
         1.44
-      ]
+      ],
+      "file": {
+        "title": "Los Angeles County Coroner",
+        "lines": [
+          "NAME:  Marilyn Monroe",
+          "DATE:  August 5, 1962",
+          "CAUSE: Barbiturate overdose",
+          "MODE:  Probable suicide"
+        ],
+        "stamp": "CASE CLOSED"
+      }
     },
     {
       "seg": "line",
@@ -6110,7 +6119,10 @@
         0.32,
         0.56,
         0.8
-      ]
+      ],
+      "kinetic": {
+        "text": "No note was ever found."
+      }
     },
     {
       "seg": "chapter",
@@ -6596,7 +6608,17 @@
         3.68,
         3.92,
         4.16
-      ]
+      ],
+      "file": {
+        "title": "Los Angeles District Attorney",
+        "lines": [
+          "REVIEW:  1982, four months",
+          "REPORT:  29 pages",
+          "FINDING: No credible evidence",
+          "         of murder"
+        ],
+        "stamp": "REVIEW CLOSED"
+      }
     },
     {
       "seg": "line",
@@ -6877,12 +6899,6 @@
           "w": 1280,
           "h": 720,
           "unchecked": true
-        },
-        {
-          "kind": "photo",
-          "q": "Marilyn Monroe 1962 color photo",
-          "at": 11,
-          "tries": 1
         }
       ],
       "year": 2022,
