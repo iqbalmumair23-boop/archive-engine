@@ -4659,20 +4659,12 @@
         "value": 15000,
         "label": "at Madison Square Garden",
         "at": 8
+      },
+      "kinetic": {
+        "text": "“Happy birthday, Mr. President”",
+        "at": 20,
+        "dur": 3.2
       }
-    },
-    {
-      "seg": "soundbite",
-      "who": "Marilyn Monroe",
-      "shots": [
-        {
-          "kind": "soundbite",
-          "find": "Mr. President",
-          "q": "Marilyn Monroe Happy Birthday Mr President 1962",
-          "url": "https://www.dailymotion.com/video/x14apjd",
-          "tries": 1
-        }
-      ]
     },
     {
       "seg": "quote",
