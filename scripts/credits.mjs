@@ -30,6 +30,9 @@ for (const [who, links] of [...groups.entries()].sort((a, b) => a[0].localeCompa
   lines.push(who);
   for (const l of links) lines.push(`  ${l}`);
 }
+// music credits (film.music.credits: one block per track, written as the licence asks)
+const mc = film.music?.credits ?? [];
+if (mc.length) lines.push('', 'MUSIC', ...mc.flatMap((c) => [c, '']));
 fs.mkdirSync('out', {recursive: true});
 const out = path.join('out', `${film.id}.description.txt`);
 fs.writeFileSync(out, lines.join('\n') + '\n');

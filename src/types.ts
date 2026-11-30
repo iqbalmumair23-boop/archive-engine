@@ -64,6 +64,6 @@ export type Film = {
   voice?: string;          // a Deepgram voice (aura-2-zeus-en ...) when there is no recording of your own
   look?: {grain?: number; vignette?: number};
   life?: [number, number];
-  music?: {level?: number; lowpass?: number};  // bed loudness (LUFS) and top-end cut (Hz) for scripts/mix.mjs  // birth and death years: drives the life timeline under year stamps
+  music?: {level?: number; lowpass?: number; credits?: string[]};  // bed loudness (LUFS) and top-end cut (Hz) for scripts/mix.mjs  // birth and death years: drives the life timeline under year stamps
   beats: Beat[];
 };
