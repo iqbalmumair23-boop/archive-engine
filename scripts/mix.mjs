@@ -80,10 +80,15 @@ if (musicDir) {
   bedSrc = path.join(work, 'music_joined.wav');
   console.log(`music: ${tracks.length} track(s) from ${musicDir}`);
 } else console.log('music: generated synth bed (add tracks to music/ to use your own)');
+// film.music = {level, lowpass}: how loud the bed sits (LUFS; voice is about -16) and where its top end is
+// cut. The defaults suit the generated synth bed; real music with piano or strings wants more top end.
+const MUSIC_LEVEL = Number(film.music?.level ?? -29);
+const MUSIC_LOWPASS = Number(film.music?.lowpass ?? 3500);
+console.log(`music: level ${MUSIC_LEVEL} LUFS, low-pass ${MUSIC_LOWPASS} Hz`);
 const swell = tl.audio.swells.map(([a, b]) => `clip((t-${a.toFixed(2)})/0.3,0,1)*clip((${b.toFixed(2)}-t)/0.4,0,1)`).join('+') || '0';
 const duck = tl.audio.duck.map(([a, b]) => `clip((t-${(a - 0.3).toFixed(2)})/0.3,0,1)*clip((${(b + 0.3).toFixed(2)}-t)/0.3,0,1)`).join('+') || '0';
 ff(['-i', bedSrc, '-t', String(total), '-af',
-  `lowpass=f=3500,loudnorm=I=-29:TP=-9:LRA=7,volume='(1+0.585*(${swell}))*(1-0.6*min(1,${duck}))':eval=frame,afade=t=in:d=1,afade=t=out:st=${Math.max(0, total - 2.5).toFixed(2)}:d=2.5`,
+  `lowpass=f=${MUSIC_LOWPASS},loudnorm=I=${MUSIC_LEVEL}:TP=-9:LRA=7,volume='(1+0.585*(${swell}))*(1-0.6*min(1,${duck}))':eval=frame,afade=t=in:d=1,afade=t=out:st=${Math.max(0, total - 2.5).toFixed(2)}:d=2.5`,
   '-ar', String(RATE), '-ac', '2', path.join(work, 'music.wav')]);
 
 // ---- master and mux
