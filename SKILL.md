@@ -127,15 +127,18 @@ Turn it on with `"style": "broadcast"` in film.json. The edit itself tells the s
   tracking tear as each shot lands, and a VHS display: PLAY, the year, a running counter. Cuts between
   lines on air are a burst of static (a channel change).
 - **Off air** (`"mode": "offair"` on a line): the record. The TV powers off (picture squeezes to a line,
-  then a dot), and the picture runs clean, darker and desaturated, with OFF AIR at the top right. Put the
+  then a dot), and the picture runs clean, darker and desaturated. Put the
   fact in `"truth"`: it appears in modern dark-mode type, left-aligned with a teal bar ("/" breaks lines;
   `"truth_label"` changes the small heading, default THE RECORD). The TV powers back on when the story
   returns on air.
 - **Split** (`"split": {...}` on a line with at least two shots): myth vs reality for the whole line.
   shots[0] plays on air on the left (sepia, scanlines), shots[1] off air on the right (clean, dark).
-  `left` / `right` are the labels (default ON AIR / OFF AIR), `left_text` the public claim in italic serif,
+  `left` / `right` are the labels (default ON AIR / THE RECORD), `left_text` the public claim in italic serif,
   `right_text` the record in bold sans, `"diagonal": true` leans the divide.
 
 Use it with purpose: off air only where the script reveals what was really going on, a split only where a
 public story and the record contradict each other (3-6 per film), and keep `truth` / split text short (one
 or two lines). Never put an invented date, figure or quote on screen: the tape display shows only the year.
+
+`"show_credits": false` in film.json hides the source line on each shot; the credits then live only in
+the YouTube description (keep them there: the licences ask for it).

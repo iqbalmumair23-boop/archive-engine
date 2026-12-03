@@ -139,17 +139,12 @@ export const Static: React.FC<{lead: number; children: React.ReactNode}> = ({lea
   );
 };
 
-// Off air: the clean picture, a little darker, with OFF AIR in modern type at the top right
+// Off air: the clean picture, a little darker and greyer
 export const OffAir: React.FC<{children: React.ReactNode; text?: boolean}> = ({children, text}) => {
-  const frame = useCurrentFrame();
-  const o = interpolate(frame, [0, 10], [0, 1], {extrapolateRight: 'clamp'});
   return (
     <AbsoluteFill style={{backgroundColor: '#0b0c0e'}}>
       <AbsoluteFill style={{filter: 'saturate(0.35) brightness(0.72) contrast(1.05)', transform: text ? 'translateX(24%) scale(0.82)' : undefined}}>{children}</AbsoluteFill>
       <AbsoluteFill style={{background: 'linear-gradient(90deg, rgba(11,12,14,0.85) 0%, rgba(11,12,14,0.35) 55%, rgba(11,12,14,0.1) 100%)'}} />
-      <div style={{position: 'absolute', right: 72, top: 64, display: 'flex', alignItems: 'center', gap: 12, opacity: o, fontFamily: SANS, fontWeight: 600, fontSize: 22, letterSpacing: 6, color: '#e8eaed'}}>
-        <div style={{width: 12, height: 12, borderRadius: 6, border: '2px solid #e8eaed'}} />OFF AIR
-      </div>
     </AbsoluteFill>
   );
 };

@@ -48,6 +48,8 @@ export const Film: React.FC<{film: FilmT}> = ({film}) => {
       yearOf[bi] = yr;
     });
   }
+  // film.show_credits = false: no source line on screen (the credits go in the description instead)
+  const sh = (shot: any) => (film.show_credits === false && shot ? {...shot, credit: undefined} : shot);
   const onAir = (it: any) => broadcast && it.beat?.mode !== 'offair' && (it.type === 'shot' || it.type === 'soundbite');
   const dress = (it: any, i: number, durationInFrames: number, body: React.ReactNode) => {
     if (!broadcast || !(it.type === 'shot' || it.type === 'soundbite')) return body;
@@ -73,7 +75,7 @@ export const Film: React.FC<{film: FilmT}> = ({film}) => {
         else if (it.type === 'soundbite')
           body = it.shot.src ? (
             <AbsoluteFill>
-              {dress(it, i, f.durationInFrames, <Stack shot={it.shot} url={url(it.shot.src)} variant={i} durationInFrames={f.durationInFrames} />)}
+              {dress(it, i, f.durationInFrames, <Stack shot={sh(it.shot)} url={url(it.shot.src)} variant={i} durationInFrames={f.durationInFrames} />)}
               <Subtitle text={it.shot.say ?? it.shot.find ?? ''} durationInFrames={f.durationInFrames} />
             </AbsoluteFill>
           ) : (
@@ -81,14 +83,14 @@ export const Film: React.FC<{film: FilmT}> = ({film}) => {
           );
         else if (it.type === 'shot')
           body = it.shot.src ? (
-            dress(it, i, f.durationInFrames, <Stack shot={it.shot} url={url(it.shot.src)} variant={i} durationInFrames={f.durationInFrames} />)
+            dress(it, i, f.durationInFrames, <Stack shot={sh(it.shot)} url={url(it.shot.src)} variant={i} durationInFrames={f.durationInFrames} />)
           ) : (
             <Missing label={`${it.shot.kind}: ${it.shot.q ?? it.shot.film ?? it.shot.url ?? ''}`} />
           );
         else if (it.type === 'split') {
           const sp = it.beat.split ?? {};
-          const half = (s: any, k: number) => (s?.src ? <Stack shot={s} url={url(s.src)} variant={i + k} durationInFrames={f.durationInFrames} /> : <Missing label={`${s?.kind}: ${s?.q ?? ''}`} />);
-          body = <Split left={half(it.shots[0], 0)} right={half(it.shots[1], 1)} leftLabel={sp.left ?? 'ON AIR'} rightLabel={sp.right ?? 'OFF AIR'}
+          const half = (s: any, k: number) => (s?.src ? <Stack shot={sh(s)} url={url(s.src)} variant={i + k} durationInFrames={f.durationInFrames} /> : <Missing label={`${s?.kind}: ${s?.q ?? ''}`} />);
+          body = <Split left={half(it.shots[0], 0)} right={half(it.shots[1], 1)} leftLabel={sp.left ?? 'ON AIR'} rightLabel={sp.right ?? 'THE RECORD'}
             leftText={sp.left_text} rightText={sp.right_text} diagonal={sp.diagonal} seed={i} year={yearOf[it.bi]} clockFrom={it.from} durationInFrames={f.durationInFrames} />;
         }
         return (

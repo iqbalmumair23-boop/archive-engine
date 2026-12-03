@@ -303,6 +303,21 @@ ERA = [None, None]  # film.star.era, set in main()
 SHOT_DEADLINE = [None]  # time.time() after which the current shot stops trying candidates
 
 
+
+# Footage about atrocities, war crimes, executions or the dead never stands in for something else: a "war
+# workers 1944" search once returned concentration-camp forced labour. Such a candidate is used only when
+# the shot's own query asks for that subject.
+SENSITIVE = re.compile(r"concentration[ _-]?camp|holocaust|nazi|auschwitz|dachau|buchenwald|belsen|genocide|massacre|atrocit|execution|"
+                       r"lynch|corpse|dead bod|morgue|autopsy[ _-]?photo|crime[ _-]?scene|war[ _-]?crime|liberation of the camps", re.I)
+
+
+def off_limits(c, q):
+    text = " ".join(str(c.get(k, "")) for k in ("title", "url", "page", "who"))
+    if SENSITIVE.search(text) and not SENSITIVE.search(q or ""):
+        log(f"    skip (sensitive subject not asked for): {str(c.get('title') or c.get('url'))[:70]}")
+        return True
+    return False
+
 def out_of_time():
     if SHOT_DEADLINE[0] and time.time() > SHOT_DEADLINE[0]:
         log("    out of time for this shot, moving on")
@@ -578,7 +593,7 @@ def _hunt_clip(shot, sid, line, film_dir, used, args, chk, star, wide_only):
         cands = video_candidates(q, shot.get("from") or CLIP_SOURCES, shot_year(shot))
     tries = 0
     for c in cands:
-        if c["url"] in used:
+        if c["url"] in used or off_limits(c, q):
             continue
         if tries >= MAX_TRIES:
             break
@@ -751,6 +766,8 @@ def hunt_soundbite(shot, sid, line, film_dir, used, args, chk, star):
         cands += video_candidates(shot.get("q") or f"{star} interview", shot.get("from") or BITE_SOURCES, shot.get("year"))
     tries = 0
     for c in cands:
+        if off_limits(c, shot.get("q") or shot.get("find")):
+            continue
         if tries >= MAX_TRIES:
             break
         if out_of_time():
@@ -886,7 +903,7 @@ def hunt_image(shot, sid, line, film_dir, used, args, chk, star, tm, pid):
     tries = 0    # images that reached the real checks (face, vision): the expensive ones
     looked = 0   # every candidate, including ones that would not open or were too small
     for c in cands:
-        if c["url"] in used or c["page"] in used:
+        if c["url"] in used or c["page"] in used or off_limits(c, shot.get("q") or shot.get("film")):
             continue
         if tries >= MAX_TRIES + 3 or looked >= 40 or out_of_time():
             break

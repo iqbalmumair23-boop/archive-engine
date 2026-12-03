@@ -70,6 +70,7 @@ export type Film = {
   voice?: string;          // a Deepgram voice (aura-2-zeus-en ...) when there is no recording of your own
   look?: {grain?: number; vignette?: number};
   life?: [number, number];
+  show_credits?: boolean;  // false = no source line on screen; credits only in the description
   style?: 'classic' | 'broadcast';  // broadcast = archive on period TVs (on air) vs the record in clean modern type (off air)
   music?: {level?: number; lowpass?: number; credits?: string[]};  // bed loudness (LUFS) and top-end cut (Hz) for scripts/mix.mjs  // birth and death years: drives the life timeline under year stamps
   beats: Beat[];

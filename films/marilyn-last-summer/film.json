@@ -861,15 +861,8 @@
       "shots": [
         {
           "kind": "clip",
-          "q": "women war workers factory 1944",
-          "star": false,
-          "src": "assets/b22-0.mp4",
-          "credit": "akb@indymedia.org / ArchiveOrg",
-          "source": "https://archive.org/details/nazi_concentration_camps",
-          "src_t": 1442.2,
-          "w": 1440,
-          "h": 1080,
-          "dur": 5
+          "q": "Rosie the Riveter women aircraft factory 1943 newsreel",
+          "star": false
         }
       ],
       "year": 1944,
@@ -7516,7 +7509,8 @@
     "https://www.dailymotion.com/video/xslpc0",
     "https://www.dailymotion.com/video/xgexl8",
     "https://www.reddit.com/r/pics/comments/1p8xeh5/this_is_why_you_should_close_your_bedroom_door_at/",
-    "https://musichead.com/products/marilyn-monroe-beach-smile-the-last-photos-1962-by-george-barris?srsltid=AY6E961jDi77EJarlZyrnNFHVv0nB3gb-BOPQGmzrfEcAjxuVZZsOMdw"
+    "https://musichead.com/products/marilyn-monroe-beach-smile-the-last-photos-1962-by-george-barris?srsltid=AY6E961jDi77EJarlZyrnNFHVv0nB3gb-BOPQGmzrfEcAjxuVZZsOMdw",
+    "https://archive.org/details/nazi_concentration_camps"
   ],
   "life": [
     1926,
@@ -7531,5 +7525,6 @@
       "Heartbreaking Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/",
       "Investigations Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/"
     ]
-  }
+  },
+  "show_credits": false
 }
