@@ -33,7 +33,7 @@
 | b18-0 | photo | Wikipedia | https://en.wikipedia.org/wiki/James_Dougherty_(police_officer) |  |
 | b19-0 | photo | People.com | https://people.com/marilyn-monroes-first-husband-found-out-she-was-a-model-from-navy-buddies-pin-up-photo-exclusive-11954489 |  |
 | b20-0 | photo | YouTube | https://www.youtube.com/post/UgkxYAS7NFxiA9RWS2bwkOgEFDJJihMgIBCR |  |
-| b22-0 | clip | akb@indymedia.org / ArchiveOrg | https://archive.org/details/nazi_concentration_camps | 1442.2 |
+| b22-0 | clip | TheFederalFile / Dailymotion | https://www.dailymotion.com/video/x6iuh8o | 261.4 |
 | b23-0 | clip | OK.ru | https://ok.ru/video/7984524364494 | 2914 |
 | b24-0 | clip | jilly@poetryhut.com / ArchiveOrg | https://archive.org/details/NewsOfTheDay1943 | 339.1 |
 | b24-1 | photo | The New York Times | https://www.nytimes.com/2014/06/04/upshot/marilyn-monroes-world-war-ii-drone-program.html |  |
