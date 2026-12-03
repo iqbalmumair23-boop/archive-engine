@@ -99,7 +99,7 @@
       "words": [
         0.08,
         0.32,
-        0.8,
+        0.72,
         1.04,
         1.36,
         1.6,
@@ -607,7 +607,7 @@
         6.16,
         6.32,
         6.64,
-        7.04,
+        6.96,
         7.2,
         7.84,
         8,
@@ -883,7 +883,7 @@
         0.72,
         1.2,
         1.52,
-        1.84,
+        1.76,
         2.08,
         2.4,
         2.56,
@@ -1481,7 +1481,15 @@
         {
           "kind": "clip",
           "q": "yacht back deck night",
-          "star": false
+          "star": false,
+          "src": "assets/b40-0.mp4",
+          "credit": "FashionTV / Dailymotion",
+          "source": "https://www.dailymotion.com/video/xmjoaq",
+          "src_t": 77.8,
+          "w": 1920,
+          "h": 1080,
+          "dur": 2.47,
+          "unchecked": true
         }
       ],
       "vo": "vo/b40.flac",
@@ -1516,7 +1524,8 @@
         {
           "kind": "clip",
           "q": "boat searchlight night sea",
-          "star": false
+          "star": false,
+          "tries": 1
         }
       ],
       "vo": "vo/b41.flac",
@@ -1552,7 +1561,8 @@
         {
           "kind": "clip",
           "q": "old clock ticking close up",
-          "star": false
+          "star": false,
+          "tries": 1
         }
       ],
       "vo": "vo/b42.flac",
@@ -1574,7 +1584,14 @@
         {
           "kind": "clip",
           "q": "Marilyn Wayne interview Natalie Wood screams",
-          "star": false
+          "star": false,
+          "src": "assets/b43-0.mp4",
+          "credit": "JOHN WAYNE / Facebook",
+          "source": "https://www.facebook.com/johnwayne/videos/natalie-wood-on-john-wayne/2179465462180678/",
+          "src_t": 26.9,
+          "w": 1440,
+          "h": 1080,
+          "dur": 4.97
         }
       ],
       "vo": "vo/b43.flac",
@@ -1598,7 +1615,20 @@
         {
           "kind": "print",
           "q": "Natalie Wood cries for help witness newspaper",
-          "find": "help"
+          "find": "help",
+          "src": "assets/b44-0.jpg",
+          "credit": "The Guardian",
+          "source": "https://www.theguardian.com/theguardian/from-the-archive-blog/2011/nov/18/1",
+          "w": 1539,
+          "h": 1825,
+          "highlight": [
+            {
+              "x": 0.1306,
+              "y": 0.8014,
+              "w": 0.0201,
+              "h": 0.0079
+            }
+          ]
         }
       ],
       "vo": "vo/b44.flac",
@@ -1632,7 +1662,14 @@
         {
           "kind": "clip",
           "q": "dark water night harbor",
-          "star": false
+          "star": false,
+          "src": "assets/b45-0.mp4",
+          "credit": "Moviepilot / Dailymotion",
+          "source": "https://www.dailymotion.com/video/x7xcq41",
+          "src_t": 80.5,
+          "w": 1440,
+          "h": 1080,
+          "dur": 1.77
         }
       ],
       "vo": "vo/b45.flac",
@@ -1664,7 +1701,15 @@
         {
           "kind": "clip",
           "q": "empty sea at night",
-          "star": false
+          "star": false,
+          "src": "assets/b46-0.mp4",
+          "credit": "Crawley Films / ArchiveOrg",
+          "source": "https://archive.org/details/HowMuchA1958",
+          "src_t": 251.4,
+          "w": 1440,
+          "h": 1080,
+          "dur": 4.97,
+          "unchecked": true
         }
       ],
       "kinetic": {
@@ -1684,7 +1729,12 @@
         {
           "kind": "photo",
           "q": "marine radio 1980s boat",
-          "star": false
+          "star": false,
+          "src": "assets/b47-0.jpg",
+          "credit": "YachtWorld",
+          "source": "https://www.yachtworld.com/yacht/1985-catalina-30-10323131/",
+          "w": 2800,
+          "h": 1867
         }
       ],
       "mode": "offair",
@@ -1716,13 +1766,34 @@
         {
           "kind": "clip",
           "q": "Blue Cavern Point Catalina Island",
-          "star": false
+          "star": false,
+          "src": "assets/b48-0.mp4",
+          "credit": "etnguyen03@hotmail.com / ArchiveOrg",
+          "source": "https://archive.org/details/youtube-_4_Mw6Eivow",
+          "src_t": 229.6,
+          "w": 1620,
+          "h": 1080,
+          "dur": 5,
+          "unchecked": true
         },
         {
           "kind": "print",
           "q": "Natalie Wood drowns newspaper 1981",
           "find": "Natalie Wood",
-          "at": 10
+          "at": 10,
+          "src": "assets/b48-1.jpg",
+          "credit": "Historic Explorations",
+          "source": "https://historicexplorations.com/entertainment-history/blog-post-sample-3/",
+          "w": 1080,
+          "h": 1080,
+          "highlight": [
+            {
+              "x": 0.2306,
+              "y": 0.4648,
+              "w": 0.3935,
+              "h": 0.0801
+            }
+          ]
         }
       ],
       "mode": "offair",
@@ -1758,7 +1829,12 @@
         {
           "kind": "photo",
           "q": "Natalie Wood dinghy found cove 1981",
-          "star": false
+          "star": false,
+          "src": "assets/b49-0.jpg",
+          "credit": "Good Morning America",
+          "source": "https://www.goodmorningamerica.com/culture/story/natalie-woods-unsolved-1981-drowning-death-52880042",
+          "w": 710,
+          "h": 992
         }
       ],
       "mode": "offair",
@@ -1783,7 +1859,14 @@
         {
           "kind": "clip",
           "q": "night sea waves slow",
-          "star": false
+          "star": false,
+          "src": "assets/b50-0.mp4",
+          "credit": "OK.ru",
+          "source": "https://ok.ru/video/10025628406182",
+          "src_t": 105.2,
+          "w": 1926,
+          "h": 1080,
+          "dur": 4.97
         }
       ],
       "mode": "offair",
@@ -1809,7 +1892,15 @@
         {
           "kind": "clip",
           "q": "clock hands time passing",
-          "star": false
+          "star": false,
+          "src": "assets/b51-0.mp4",
+          "credit": "Internet Archive / ArchiveOrg",
+          "source": "https://archive.org/details/Norm_Macdonald_Live",
+          "src_t": 946.3,
+          "w": 1920,
+          "h": 1080,
+          "dur": 2.03,
+          "unchecked": true
         }
       ],
       "mode": "offair",
@@ -1841,7 +1932,17 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Natalie Wood 1981 portrait"
+          "q": "Natalie Wood 1981 portrait",
+          "src": "assets/b52-0.jpg",
+          "credit": "The Seattle Times",
+          "source": "https://www.seattletimes.com/nation-world/new-witnesses-emerge-in-actress-natalie-woods-1981-drowning/",
+          "w": 2040,
+          "h": 1389,
+          "focus": {
+            "x": 0.524,
+            "y": 0.468
+          },
+          "face": 0.66
         }
       ],
       "mode": "offair",
@@ -1873,13 +1974,19 @@
         {
           "kind": "photo",
           "q": "Thomas Noguchi coroner 1981",
-          "star": false
+          "star": false,
+          "src": "assets/b54-0.jpg",
+          "credit": "The New York Times",
+          "source": "https://www.nytimes.com/2026/11/30/us/thomas-noguchi-dead.html",
+          "w": 600,
+          "h": 908
         },
         {
           "kind": "print",
           "q": "Noguchi Natalie Wood autopsy 1981 newspaper",
           "find": "Noguchi",
-          "at": 12
+          "at": 12,
+          "tries": 1
         }
       ],
       "file": {
@@ -1927,7 +2034,8 @@
         {
           "kind": "photo",
           "q": "Natalie Wood autopsy report",
-          "star": false
+          "star": false,
+          "tries": 1
         }
       ],
       "vo": "vo/b55.flac",
@@ -1949,7 +2057,12 @@
         {
           "kind": "photo",
           "q": "coroner press conference 1981 Natalie Wood",
-          "star": false
+          "star": false,
+          "src": "assets/b56-0.jpg",
+          "credit": "TIME",
+          "source": "https://time.com/5131096/natalie-wood-robert-wagner/",
+          "w": 2800,
+          "h": 1881
         }
       ],
       "vo": "vo/b56.flac",
@@ -1979,7 +2092,8 @@
         {
           "kind": "print",
           "q": "Natalie Wood accidental drowning ruled 1981",
-          "find": "accident"
+          "find": "accident",
+          "tries": 1
         }
       ],
       "vo": "vo/b57.flac",
@@ -2000,13 +2114,28 @@
         {
           "kind": "photo",
           "q": "Valiant dinghy Splendour stern swim step",
-          "star": false
+          "star": false,
+          "src": "assets/b58-0.jpg",
+          "credit": "Hardin Marine",
+          "source": "https://www.hardin-marine.com/p-81026-billet-aluminum-14-x-24-swim-step.aspx",
+          "w": 1680,
+          "h": 908
         },
         {
           "kind": "photo",
           "film": "Splendor in the Grass",
           "year": 1961,
-          "at": 10
+          "at": 10,
+          "src": "assets/b58-1.jpg",
+          "credit": "Splendor in the Grass (1961) / TMDB",
+          "source": "https://www.themoviedb.org/movie/28569",
+          "w": 2800,
+          "h": 1575,
+          "focus": {
+            "x": 0.246,
+            "y": 0.43
+          },
+          "face": 0.62
         }
       ],
       "split": {
@@ -2049,7 +2178,14 @@
         {
           "kind": "clip",
           "q": "ocean water surface underwater dark",
-          "star": false
+          "star": false,
+          "src": "assets/b59-0.mp4",
+          "credit": "Latest24news / Dailymotion",
+          "source": "https://www.dailymotion.com/video/xb0mxb2",
+          "src_t": 10.8,
+          "w": 608,
+          "h": 1080,
+          "dur": 5
         }
       ],
       "vo": "vo/b59.flac",
@@ -2073,7 +2209,8 @@
         {
           "kind": "clip",
           "q": "small boat rocking waves night",
-          "star": false
+          "star": false,
+          "tries": 1
         }
       ],
       "vo": "vo/b60.flac",
@@ -2096,7 +2233,17 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Natalie Wood 1981 Brainstorm still"
+          "q": "Natalie Wood 1981 Brainstorm still",
+          "src": "assets/b61-0.jpg",
+          "credit": "Pinterest",
+          "source": "https://www.pinterest.com/pin/natalie-wood-1981-while-filming-her-last-picture-brainstorm-released-in-1983--8373949285405042/",
+          "w": 510,
+          "h": 1448,
+          "focus": {
+            "x": 0.524,
+            "y": 0.237
+          },
+          "face": 0.61
         }
       ],
       "vo": "vo/b61.flac",
@@ -2114,7 +2261,8 @@
       "shots": [
         {
           "kind": "clip",
-          "q": "Natalie Wood 1970s interview"
+          "q": "Natalie Wood 1970s interview",
+          "tries": 1
         }
       ],
       "kinetic": {
@@ -2137,12 +2285,21 @@
         {
           "kind": "clip",
           "q": "yacht swim step rain night",
-          "star": false
+          "star": false,
+          "src": "assets/b63-0.mp4",
+          "credit": "Jukin Media / Dailymotion",
+          "source": "https://www.dailymotion.com/video/x8109at",
+          "src_t": 96.1,
+          "w": 1920,
+          "h": 1080,
+          "dur": 3.47,
+          "unchecked": true
         },
         {
           "kind": "photo",
           "q": "Natalie Wood portrait 1980",
-          "at": 14
+          "at": 14,
+          "tries": 1
         }
       ],
       "vo": "vo/b63.flac",
@@ -2202,13 +2359,19 @@
         {
           "kind": "photo",
           "film": "Splendor in the Grass",
-          "year": 1961
+          "year": 1961,
+          "tries": 1
         },
         {
           "kind": "photo",
           "q": "Elia Kazan 1961 portrait",
           "star": false,
-          "at": 11
+          "at": 11,
+          "src": "assets/b64-1.jpg",
+          "credit": "Britannica",
+          "source": "https://www.britannica.com/topic/Splendor-in-the-Grass-film-1961",
+          "w": 1548,
+          "h": 1564
         }
       ],
       "lower": {
@@ -2247,7 +2410,16 @@
       "shots": [
         {
           "kind": "clip",
-          "q": "Splendor in the Grass 1961 trailer"
+          "q": "Splendor in the Grass 1961 trailer",
+          "src": "assets/b65-0.mp4",
+          "credit": "FilmAffinity / Dailymotion",
+          "source": "https://www.dailymotion.com/video/x7wcpun",
+          "src_t": 44,
+          "w": 1920,
+          "h": 1080,
+          "dur": 4.97,
+          "face": 0.6,
+          "unchecked": true
         }
       ],
       "vo": "vo/b65.flac",
@@ -2271,7 +2443,17 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Natalie Wood 1961 portrait"
+          "q": "Natalie Wood 1961 portrait",
+          "src": "assets/b66-0.jpg",
+          "credit": "Walmart",
+          "source": "https://www.walmart.com/ip/Everett-Collection-EVCM8DWESIEC023H-West-Side-Story-Natalie-Wood-1961-Photo-Print-8-x-10/146056758",
+          "w": 1300,
+          "h": 1300,
+          "focus": {
+            "x": 0.495,
+            "y": 0.235
+          },
+          "face": 0.7
         }
       ],
       "vo": "vo/b66.flac",
@@ -2292,7 +2474,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Natalie Wood close up black and white"
+          "q": "Natalie Wood close up black and white",
+          "tries": 1
         }
       ],
       "vo": "vo/b67.flac",
@@ -2309,7 +2492,8 @@
           "kind": "print",
           "q": "Natalie Wood coroner report bruises 2013",
           "find": "bruises",
-          "year": 2012
+          "year": 2012,
+          "tries": 1
         }
       ],
       "year": 2012,
@@ -2335,7 +2519,13 @@
         {
           "kind": "photo",
           "q": "Lakshmanan Sathyavagiswaran medical examiner",
-          "star": false
+          "star": false,
+          "src": "assets/b69-0.jpg",
+          "credit": "International College of Surgeons, US Section",
+          "source": "https://www.ficsonline.org/i4a/pages/index.cfm?pageid=3940",
+          "w": 1152,
+          "h": 1434,
+          "unchecked": true
         }
       ],
       "lower": {
@@ -2376,7 +2566,8 @@
         {
           "kind": "print",
           "q": "Natalie Wood bruises before death report",
-          "find": "bruise"
+          "find": "bruise",
+          "tries": 1
         }
       ],
       "mode": "offair",
@@ -2414,7 +2605,12 @@
         {
           "kind": "photo",
           "q": "Los Angeles County coroner building",
-          "star": false
+          "star": false,
+          "src": "assets/b71-0.jpg",
+          "credit": "Medical Examiner - LA County",
+          "source": "https://me.lacounty.gov/los_angeles_county_coroner_building_bg/",
+          "w": 1632,
+          "h": 1082
         }
       ],
       "mode": "offair",
@@ -2442,7 +2638,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Natalie Wood 1979 portrait"
+          "q": "Natalie Wood 1979 portrait",
+          "tries": 1
         }
       ],
       "mode": "offair",
@@ -2477,7 +2674,8 @@
         {
           "kind": "photo",
           "film": "Brainstorm",
-          "year": 1983
+          "year": 1983,
+          "tries": 1
         }
       ],
       "vo": "vo/b74.flac",
@@ -2509,13 +2707,24 @@
         {
           "kind": "poster",
           "film": "Brainstorm",
-          "year": 1983
+          "year": 1983,
+          "src": "assets/b75-0.jpg",
+          "credit": "Film Art Gallery",
+          "source": "https://filmartgallery.com/products/a-christmas-story-8720?srsltid=AY6E963jLrNLHBncUzCJr7Iy2KbXDKQ6r2iHqifetiBpNVpMlII3C8wb",
+          "w": 1877,
+          "h": 2800,
+          "unchecked": true
         },
         {
           "kind": "photo",
           "q": "Douglas Trumbull director 1983",
           "star": false,
-          "at": 9
+          "at": 9,
+          "src": "assets/b75-1.jpg",
+          "credit": "The Hollywood Reporter",
+          "source": "https://www.hollywoodreporter.com/movies/movie-news/douglas-trumbull-dead-2001-space-odyssey-1235089009/attachment/brainstorm-director-douglas-trumbull-natalie-wood-on-set-1983-everett-collection-embed-2022/",
+          "w": 1000,
+          "h": 694
         }
       ],
       "figure": {
@@ -2554,7 +2763,16 @@
       "shots": [
         {
           "kind": "clip",
-          "q": "Brainstorm 1983 trailer"
+          "q": "Brainstorm 1983 trailer",
+          "src": "assets/b76-0.mp4",
+          "credit": "JustWatch / Dailymotion",
+          "source": "https://www.dailymotion.com/video/x8hqrqz",
+          "src_t": 115.4,
+          "w": 1964,
+          "h": 1080,
+          "dur": 5,
+          "face": 0.47,
+          "unchecked": true
         }
       ],
       "vo": "vo/b76.flac",
@@ -2589,7 +2807,8 @@
         {
           "kind": "photo",
           "film": "Brainstorm",
-          "year": 1983
+          "year": 1983,
+          "tries": 1
         }
       ],
       "vo": "vo/b77.flac",
@@ -2620,7 +2839,12 @@
         {
           "kind": "photo",
           "q": "Douglas Trumbull Brainstorm set",
-          "star": false
+          "star": false,
+          "src": "assets/b78-0.jpg",
+          "credit": "American Cinematographer",
+          "source": "https://theasc.com/article/richard-yuricich-asc-brainstorm/",
+          "w": 1728,
+          "h": 1352
         }
       ],
       "vo": "vo/b78.flac",
@@ -2654,7 +2878,12 @@
         {
           "kind": "photo",
           "q": "MGM studio Culver City 1981",
-          "star": false
+          "star": false,
+          "src": "assets/b79-0.jpg",
+          "credit": "Martin Turnbull",
+          "source": "https://martinturnbull.com/photo-blog/2023/01/12/the-mgm-front-gate-and-thalberg-building-culver-city-as-seen-in-the-metro-goldwyn-mayer-story-1951/",
+          "w": 1111,
+          "h": 744
         }
       ],
       "vo": "vo/b79.flac",
@@ -2676,7 +2905,8 @@
         {
           "kind": "print",
           "q": "MGM Brainstorm insurance Natalie Wood 1981 newspaper",
-          "find": "Brainstorm"
+          "find": "Brainstorm",
+          "tries": 1
         }
       ],
       "mode": "offair",
@@ -2712,7 +2942,12 @@
         {
           "kind": "photo",
           "q": "Lloyd's of London building",
-          "star": false
+          "star": false,
+          "src": "assets/b81-0.jpg",
+          "credit": "Dezeen",
+          "source": "https://www.dezeen.com/2019/11/19/lloyds-building-richard-rogers-high-tech-london/",
+          "w": 1704,
+          "h": 958
         }
       ],
       "mode": "offair",
@@ -2735,7 +2970,8 @@
         {
           "kind": "print",
           "q": "Lloyd's of London Brainstorm finish film 1982",
-          "find": "Lloyd"
+          "find": "Lloyd",
+          "tries": 1
         }
       ],
       "mode": "offair",
@@ -2783,7 +3019,8 @@
         {
           "kind": "print",
           "q": "Brainstorm filming resumes 1982 newspaper",
-          "find": "Brainstorm"
+          "find": "Brainstorm",
+          "tries": 1
         }
       ],
       "mode": "offair",
@@ -2811,13 +3048,25 @@
         {
           "kind": "photo",
           "q": "Lana Wood 1980s",
-          "star": false
+          "star": false,
+          "src": "assets/b84-0.jpg",
+          "credit": "IMDb",
+          "source": "https://www.imdb.com/name/nm0939836/",
+          "w": 2248,
+          "h": 2800
         },
         {
           "kind": "clip",
           "q": "Brainstorm 1983 Christopher Walken scene",
           "star": false,
-          "at": 12
+          "at": 12,
+          "src": "assets/b84-1.mp4",
+          "credit": "Teaser Trailer / Dailymotion",
+          "source": "https://www.dailymotion.com/video/x7p08n0",
+          "src_t": 46.9,
+          "w": 1920,
+          "h": 1080,
+          "dur": 4.97
         }
       ],
       "vo": "vo/b84.flac",
@@ -2865,12 +3114,21 @@
         {
           "kind": "poster",
           "film": "Brainstorm",
-          "year": 1983
+          "year": 1983,
+          "tries": 1
         },
         {
           "kind": "clip",
           "q": "Brainstorm 1983 film ending",
-          "at": 9
+          "at": 9,
+          "src": "assets/b85-1.mp4",
+          "credit": "MGG France / Dailymotion",
+          "source": "https://www.dailymotion.com/video/xwokz3",
+          "src_t": 78.5,
+          "w": 1906,
+          "h": 1080,
+          "dur": 4.47,
+          "face": 0.52
         }
       ],
       "vo": "vo/b85.flac",
@@ -2898,7 +3156,12 @@
         {
           "kind": "photo",
           "q": "Douglas Trumbull portrait",
-          "star": false
+          "star": false,
+          "src": "assets/b86-0.jpg",
+          "credit": "The New York Times",
+          "source": "https://www.nytimes.com/2022/02/11/movies/douglas-trumbull-dead.html",
+          "w": 600,
+          "h": 717
         }
       ],
       "vo": "vo/b86.flac",
@@ -2918,7 +3181,17 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Natalie Wood 1981 smiling portrait"
+          "q": "Natalie Wood 1981 smiling portrait",
+          "src": "assets/b87-0.jpg",
+          "credit": "Pinterest",
+          "source": "https://mx.pinterest.com/pin/488499890827199895/",
+          "w": 504,
+          "h": 1145,
+          "focus": {
+            "x": 0.606,
+            "y": 0.278
+          },
+          "face": 0.57
         }
       ],
       "vo": "vo/b87.flac",
@@ -2938,7 +3211,17 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Natalie Wood 1981 last photo"
+          "q": "Natalie Wood 1981 last photo",
+          "src": "assets/b88-0.jpg",
+          "credit": "The New York Times",
+          "source": "https://www.nytimes.com/2026/03/06/movies/natalie-wood-dead.html",
+          "w": 600,
+          "h": 750,
+          "focus": {
+            "x": 0.579,
+            "y": 0.483
+          },
+          "face": 0.6
         }
       ],
       "vo": "vo/b88.flac",
@@ -2979,12 +3262,32 @@
         {
           "kind": "photo",
           "film": "Miracle on 34th Street",
-          "year": 1947
+          "year": 1947,
+          "src": "assets/b89-0.jpg",
+          "credit": "Miracle on 34th Street (1947) / TMDB",
+          "source": "https://www.themoviedb.org/movie/11881",
+          "w": 1920,
+          "h": 1080,
+          "focus": {
+            "x": 0.407,
+            "y": 0.34
+          },
+          "face": 0.48
         },
         {
           "kind": "photo",
           "q": "Natalie Wood child 1946",
-          "at": 8
+          "at": 8,
+          "src": "assets/b89-1.jpg",
+          "credit": "Movies, Of Course! - WordPress.com",
+          "source": "https://moviesofcourse.wordpress.com/2014/10/06/natalie-wood/",
+          "w": 1000,
+          "h": 1000,
+          "focus": {
+            "x": 0.377,
+            "y": 0.393
+          },
+          "face": 0.48
         }
       ],
       "vo": "vo/b89.flac",
@@ -3019,7 +3322,8 @@
         {
           "kind": "clip",
           "q": "Catalina Island sea calm morning",
-          "star": false
+          "star": false,
+          "tries": 1
         }
       ],
       "vo": "vo/b91.flac",
@@ -3032,7 +3336,7 @@
         1.2,
         1.36,
         1.52,
-        1.76,
+        1.68,
         1.84
       ]
     },
@@ -3043,7 +3347,12 @@
         {
           "kind": "photo",
           "q": "Valiant dinghy Natalie Wood 1981",
-          "star": false
+          "star": false,
+          "src": "assets/b92-0.jpg",
+          "credit": "KATV",
+          "source": "https://katv.com/news/entertainment/new-twists-in-probe-of-natalie-woods-mysterious-1981-death",
+          "w": 1174,
+          "h": 660
         }
       ],
       "vo": "vo/b92.flac",
@@ -3081,7 +3390,17 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Robert Wagner Natalie Wood 1981"
+          "q": "Robert Wagner Natalie Wood 1981",
+          "src": "assets/b93-0.jpg",
+          "credit": "Variety",
+          "source": "https://variety.com/2018/tv/news/robert-wagner-natalie-wood-person-of-interest-1981-death-investigation-1202684047/",
+          "w": 1000,
+          "h": 563,
+          "focus": {
+            "x": 0.637,
+            "y": 0.516
+          },
+          "face": 0.64
         }
       ],
       "kinetic": {
@@ -3102,13 +3421,19 @@
         {
           "kind": "photo",
           "q": "Robert Wagner Christopher Walken 1981",
-          "star": false
+          "star": false,
+          "tries": 1
         },
         {
           "kind": "photo",
           "q": "Dennis Davern portrait",
           "star": false,
-          "at": 12
+          "at": 12,
+          "src": "assets/b94-1.jpg",
+          "credit": "All That's Interesting",
+          "source": "https://allthatsinteresting.com/natalie-wood-death",
+          "w": 615,
+          "h": 800
         }
       ],
       "vo": "vo/b94.flac",
@@ -3145,13 +3470,21 @@
           "kind": "clip",
           "q": "John Corina Natalie Wood press conference 2018",
           "star": false,
-          "year": 2018
+          "year": 2018,
+          "src": "assets/b95-0.mp4",
+          "credit": "ODN / Dailymotion",
+          "source": "https://www.dailymotion.com/video/xmfbmr",
+          "src_t": 64.7,
+          "w": 1440,
+          "h": 1080,
+          "dur": 5
         },
         {
           "kind": "print",
           "q": "Robert Wagner person of interest 2018",
           "find": "person of interest",
-          "at": 12
+          "at": 12,
+          "tries": 1
         }
       ],
       "lower": {
@@ -3168,7 +3501,7 @@
         1.36,
         1.84,
         2.24,
-        2.4,
+        2.32,
         2.48,
         2.88,
         3.4,
@@ -3195,7 +3528,13 @@
         {
           "kind": "photo",
           "q": "Robert Wagner 2018",
-          "star": false
+          "star": false,
+          "src": "assets/b96-0.jpg",
+          "credit": "Diversity Networth Zone",
+          "source": "https://pocketguides.animaldiversity.org/article/the-hidden-wealth-of-robert-wagner-decoding-his-2018-financial-standing",
+          "w": 576,
+          "h": 864,
+          "unchecked": true
         }
       ],
       "vo": "vo/b96.flac",
@@ -3212,7 +3551,7 @@
         1.76,
         2,
         2.4,
-        2.72,
+        2.64,
         3.04,
         3.28
       ]
@@ -3224,7 +3563,8 @@
         {
           "kind": "photo",
           "q": "Robert Wagner portrait older",
-          "star": false
+          "star": false,
+          "tries": 1
         }
       ],
       "vo": "vo/b97.flac",
@@ -3243,7 +3583,15 @@
         {
           "kind": "clip",
           "q": "Robert Wagner interview 2010s",
-          "star": false
+          "star": false,
+          "src": "assets/b98-0.mp4",
+          "credit": "KCET / ArchiveOrg",
+          "source": "https://archive.org/details/cosmos_1980",
+          "src_t": 2101.4,
+          "w": 1432,
+          "h": 1080,
+          "dur": 3.2,
+          "unchecked": true
         }
       ],
       "vo": "vo/b98.flac",
@@ -3264,13 +3612,15 @@
         {
           "kind": "print",
           "q": "Natalie Wood case leads exhausted 2018",
-          "find": "person of interest"
+          "find": "person of interest",
+          "tries": 1
         },
         {
           "kind": "print",
           "q": "Natalie Wood case open unsolved 2022",
           "find": "unsolved",
-          "at": 13
+          "at": 13,
+          "tries": 1
         }
       ],
       "split": {
@@ -3318,7 +3668,12 @@
         {
           "kind": "photo",
           "q": "Robert Wagner 96th birthday 2026",
-          "star": false
+          "star": false,
+          "src": "assets/b100-0.jpg",
+          "credit": "People.com",
+          "source": "https://people.com/hart-to-hart-costars-stefanie-powers-and-robert-wagner-reunite-as-actor-turns-96-11908965",
+          "w": 1500,
+          "h": 1000
         }
       ],
       "vo": "vo/b100.flac",

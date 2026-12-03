@@ -39,3 +39,48 @@
 | b36-0 | photo | The Salt Lake Tribune | https://www.sltrib.com/news/nation-world/2018/02/02/new-witnesses-emerge-in-actress-natalie-woods-1981-drowning/AP%202018/ |  |
 | b37-0 | clip | ijasa.zwa762 / Dailymotion | https://www.dailymotion.com/video/xb4u846 | 37.1 |
 | b38-0 | photo | eBay | https://www.ebay.com/itm/201557126201 |  |
+| b40-0 | clip | FashionTV / Dailymotion | https://www.dailymotion.com/video/xmjoaq | 77.8 |
+| b43-0 | clip | JOHN WAYNE / Facebook | https://www.facebook.com/johnwayne/videos/natalie-wood-on-john-wayne/2179465462180678/ | 26.9 |
+| b44-0 | print | The Guardian | https://www.theguardian.com/theguardian/from-the-archive-blog/2011/nov/18/1 |  |
+| b45-0 | clip | Moviepilot / Dailymotion | https://www.dailymotion.com/video/x7xcq41 | 80.5 |
+| b46-0 | clip | Crawley Films / ArchiveOrg | https://archive.org/details/HowMuchA1958 | 251.4 |
+| b47-0 | photo | YachtWorld | https://www.yachtworld.com/yacht/1985-catalina-30-10323131/ |  |
+| b48-0 | clip | etnguyen03@hotmail.com / ArchiveOrg | https://archive.org/details/youtube-_4_Mw6Eivow | 229.6 |
+| b48-1 | print | Historic Explorations | https://historicexplorations.com/entertainment-history/blog-post-sample-3/ |  |
+| b49-0 | photo | Good Morning America | https://www.goodmorningamerica.com/culture/story/natalie-woods-unsolved-1981-drowning-death-52880042 |  |
+| b50-0 | clip | OK.ru | https://ok.ru/video/10025628406182 | 105.2 |
+| b51-0 | clip | Internet Archive / ArchiveOrg | https://archive.org/details/Norm_Macdonald_Live | 946.3 |
+| b52-0 | photo | The Seattle Times | https://www.seattletimes.com/nation-world/new-witnesses-emerge-in-actress-natalie-woods-1981-drowning/ |  |
+| b54-0 | photo | The New York Times | https://www.nytimes.com/2026/11/30/us/thomas-noguchi-dead.html |  |
+| b56-0 | photo | TIME | https://time.com/5131096/natalie-wood-robert-wagner/ |  |
+| b58-0 | photo | Hardin Marine | https://www.hardin-marine.com/p-81026-billet-aluminum-14-x-24-swim-step.aspx |  |
+| b58-1 | photo | Splendor in the Grass (1961) / TMDB | https://www.themoviedb.org/movie/28569 |  |
+| b59-0 | clip | Latest24news / Dailymotion | https://www.dailymotion.com/video/xb0mxb2 | 10.8 |
+| b61-0 | photo | Pinterest | https://www.pinterest.com/pin/natalie-wood-1981-while-filming-her-last-picture-brainstorm-released-in-1983--8373949285405042/ |  |
+| b63-0 | clip | Jukin Media / Dailymotion | https://www.dailymotion.com/video/x8109at | 96.1 |
+| b64-1 | photo | Britannica | https://www.britannica.com/topic/Splendor-in-the-Grass-film-1961 |  |
+| b65-0 | clip | FilmAffinity / Dailymotion | https://www.dailymotion.com/video/x7wcpun | 44 |
+| b66-0 | photo | Walmart | https://www.walmart.com/ip/Everett-Collection-EVCM8DWESIEC023H-West-Side-Story-Natalie-Wood-1961-Photo-Print-8-x-10/146056758 |  |
+| b69-0 | photo | International College of Surgeons, US Section | https://www.ficsonline.org/i4a/pages/index.cfm?pageid=3940 |  |
+| b71-0 | photo | Medical Examiner - LA County | https://me.lacounty.gov/los_angeles_county_coroner_building_bg/ |  |
+| b75-0 | poster | Film Art Gallery | https://filmartgallery.com/products/a-christmas-story-8720?srsltid=AY6E963jLrNLHBncUzCJr7Iy2KbXDKQ6r2iHqifetiBpNVpMlII3C8wb |  |
+| b75-1 | photo | The Hollywood Reporter | https://www.hollywoodreporter.com/movies/movie-news/douglas-trumbull-dead-2001-space-odyssey-1235089009/attachment/brainstorm-director-douglas-trumbull-natalie-wood-on-set-1983-everett-collection-embed-2022/ |  |
+| b76-0 | clip | JustWatch / Dailymotion | https://www.dailymotion.com/video/x8hqrqz | 115.4 |
+| b78-0 | photo | American Cinematographer | https://theasc.com/article/richard-yuricich-asc-brainstorm/ |  |
+| b79-0 | photo | Martin Turnbull | https://martinturnbull.com/photo-blog/2023/01/12/the-mgm-front-gate-and-thalberg-building-culver-city-as-seen-in-the-metro-goldwyn-mayer-story-1951/ |  |
+| b81-0 | photo | Dezeen | https://www.dezeen.com/2019/11/19/lloyds-building-richard-rogers-high-tech-london/ |  |
+| b84-0 | photo | IMDb | https://www.imdb.com/name/nm0939836/ |  |
+| b84-1 | clip | Teaser Trailer / Dailymotion | https://www.dailymotion.com/video/x7p08n0 | 46.9 |
+| b85-1 | clip | MGG France / Dailymotion | https://www.dailymotion.com/video/xwokz3 | 78.5 |
+| b86-0 | photo | The New York Times | https://www.nytimes.com/2022/02/11/movies/douglas-trumbull-dead.html |  |
+| b87-0 | photo | Pinterest | https://mx.pinterest.com/pin/488499890827199895/ |  |
+| b88-0 | photo | The New York Times | https://www.nytimes.com/2026/03/06/movies/natalie-wood-dead.html |  |
+| b89-0 | photo | Miracle on 34th Street (1947) / TMDB | https://www.themoviedb.org/movie/11881 |  |
+| b89-1 | photo | Movies, Of Course! - WordPress.com | https://moviesofcourse.wordpress.com/2014/10/06/natalie-wood/ |  |
+| b92-0 | photo | KATV | https://katv.com/news/entertainment/new-twists-in-probe-of-natalie-woods-mysterious-1981-death |  |
+| b93-0 | photo | Variety | https://variety.com/2018/tv/news/robert-wagner-natalie-wood-person-of-interest-1981-death-investigation-1202684047/ |  |
+| b94-1 | photo | All That's Interesting | https://allthatsinteresting.com/natalie-wood-death |  |
+| b95-0 | clip | ODN / Dailymotion | https://www.dailymotion.com/video/xmfbmr | 64.7 |
+| b96-0 | photo | Diversity Networth Zone | https://pocketguides.animaldiversity.org/article/the-hidden-wealth-of-robert-wagner-decoding-his-2018-financial-standing |  |
+| b98-0 | clip | KCET / ArchiveOrg | https://archive.org/details/cosmos_1980 | 2101.4 |
+| b100-0 | photo | People.com | https://people.com/hart-to-hart-costars-stefanie-powers-and-robert-wagner-reunite-as-actor-turns-96-11908965 |  |
