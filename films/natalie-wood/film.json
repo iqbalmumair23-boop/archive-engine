@@ -82,16 +82,8 @@
       "shots": [
         {
           "kind": "clip",
-          "q": "dark ocean water night waves",
-          "star": false,
-          "src": "assets/b01-0.mp4",
-          "credit": "OK.ru",
-          "source": "https://ok.ru/video/1839918549581",
-          "src_t": 755.4,
-          "w": 1920,
-          "h": 1080,
-          "dur": 5,
-          "unchecked": true
+          "q": "dark ocean water at night slow waves",
+          "star": false
         }
       ],
       "vo": "vo/b01.flac",
@@ -167,16 +159,8 @@
       "shots": [
         {
           "kind": "clip",
-          "q": "calm black sea at night",
-          "star": false,
-          "src": "assets/b04-0.mp4",
-          "credit": "SuperRedGames / ArchiveOrg",
-          "source": "https://archive.org/details/superredgames-collection",
-          "src_t": 509.5,
-          "w": 1920,
-          "h": 1080,
-          "dur": 2.63,
-          "unchecked": true
+          "q": "black ocean night still water surface",
+          "star": false
         }
       ],
       "kinetic": {
@@ -657,16 +641,8 @@
         },
         {
           "kind": "clip",
-          "q": "Natalie Wood Robert Wagner boating home movie",
-          "at": 10,
-          "src": "assets/b17-1.mp4",
-          "credit": "Gripper / Facebook",
-          "source": "https://www.facebook.com/GripperRock/videos/did-you-know-the-natalie-wood-mystery-finally-solved-and-isnt-good/1261704839266198/",
-          "src_t": 788.6,
-          "w": 1920,
-          "h": 1080,
-          "dur": 4.97,
-          "face": 0.53
+          "q": "Natalie Wood Robert Wagner on boat 1970s",
+          "at": 10
         }
       ],
       "figure": {
@@ -1057,16 +1033,9 @@
         },
         {
           "kind": "clip",
-          "q": "Two Harbors Catalina Island",
+          "q": "Two Harbors Catalina Island village aerial",
           "star": false,
-          "at": 12,
-          "src": "assets/b27-1.mp4",
-          "credit": "etnguyen03@hotmail.com / ArchiveOrg",
-          "source": "https://archive.org/details/youtube-NtriqubQE7M",
-          "src_t": 158.1,
-          "w": 1620,
-          "h": 1080,
-          "dur": 5
+          "at": 12
         }
       ],
       "vo": "vo/b27.flac",
@@ -1155,16 +1124,8 @@
       "shots": [
         {
           "kind": "clip",
-          "q": "yacht at night harbor lights",
-          "star": false,
-          "src": "assets/b30-0.mp4",
-          "credit": "OK.ru",
-          "source": "https://ok.ru/video/2411499031222",
-          "src_t": 2574.1,
-          "w": 1930,
-          "h": 1080,
-          "dur": 3,
-          "unchecked": true
+          "q": "luxury yacht anchored at night lights",
+          "star": false
         }
       ],
       "vo": "vo/b30.flac",
@@ -1223,15 +1184,8 @@
       "shots": [
         {
           "kind": "clip",
-          "q": "Robert Wagner interview Natalie Wood",
-          "star": false,
-          "src": "assets/b33-0.mp4",
-          "credit": "OK.ru",
-          "source": "https://ok.ru/video/3694042745536",
-          "src_t": 1055.5,
-          "w": 2542,
-          "h": 1080,
-          "dur": 4.97
+          "q": "Robert Wagner 1981 interview",
+          "star": false
         },
         {
           "kind": "photo",
@@ -1366,16 +1320,8 @@
       "shots": [
         {
           "kind": "clip",
-          "q": "small dinghy boat night water",
-          "star": false,
-          "src": "assets/b37-0.mp4",
-          "credit": "ijasa.zwa762 / Dailymotion",
-          "source": "https://www.dailymotion.com/video/xb4u846",
-          "src_t": 37.1,
-          "w": 1920,
-          "h": 1080,
-          "dur": 4.6,
-          "unchecked": true
+          "q": "small rubber dinghy tied to boat at night",
+          "star": false
         }
       ],
       "vo": "vo/b37.flac",
@@ -1480,16 +1426,8 @@
       "shots": [
         {
           "kind": "clip",
-          "q": "yacht back deck night",
-          "star": false,
-          "src": "assets/b40-0.mp4",
-          "credit": "FashionTV / Dailymotion",
-          "source": "https://www.dailymotion.com/video/xmjoaq",
-          "src_t": 77.8,
-          "w": 1920,
-          "h": 1080,
-          "dur": 2.47,
-          "unchecked": true
+          "q": "boat stern deck at night dark",
+          "star": false
         }
       ],
       "vo": "vo/b40.flac",
@@ -1765,16 +1703,8 @@
       "shots": [
         {
           "kind": "clip",
-          "q": "Blue Cavern Point Catalina Island",
-          "star": false,
-          "src": "assets/b48-0.mp4",
-          "credit": "etnguyen03@hotmail.com / ArchiveOrg",
-          "source": "https://archive.org/details/youtube-_4_Mw6Eivow",
-          "src_t": 229.6,
-          "w": 1620,
-          "h": 1080,
-          "dur": 5,
-          "unchecked": true
+          "q": "Catalina Island rocky coastline aerial",
+          "star": false
         },
         {
           "kind": "print",
@@ -1891,16 +1821,8 @@
       "shots": [
         {
           "kind": "clip",
-          "q": "clock hands time passing",
-          "star": false,
-          "src": "assets/b51-0.mp4",
-          "credit": "Internet Archive / ArchiveOrg",
-          "source": "https://archive.org/details/Norm_Macdonald_Live",
-          "src_t": 946.3,
-          "w": 1920,
-          "h": 1080,
-          "dur": 2.03,
-          "unchecked": true
+          "q": "clock hands spinning time lapse close up",
+          "star": false
         }
       ],
       "mode": "offair",
@@ -2113,13 +2035,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Valiant dinghy Splendour stern swim step",
-          "star": false,
-          "src": "assets/b58-0.jpg",
-          "credit": "Hardin Marine",
-          "source": "https://www.hardin-marine.com/p-81026-billet-aluminum-14-x-24-swim-step.aspx",
-          "w": 1680,
-          "h": 908
+          "q": "small dinghy tied alongside yacht",
+          "star": false
         },
         {
           "kind": "photo",
@@ -2284,16 +2201,8 @@
       "shots": [
         {
           "kind": "clip",
-          "q": "yacht swim step rain night",
-          "star": false,
-          "src": "assets/b63-0.mp4",
-          "credit": "Jukin Media / Dailymotion",
-          "source": "https://www.dailymotion.com/video/x8109at",
-          "src_t": 96.1,
-          "w": 1920,
-          "h": 1080,
-          "dur": 3.47,
-          "unchecked": true
+          "q": "rain falling on boat deck at night",
+          "star": false
         },
         {
           "kind": "photo",
@@ -2364,14 +2273,9 @@
         },
         {
           "kind": "photo",
-          "q": "Elia Kazan 1961 portrait",
+          "q": "Elia Kazan director portrait black and white",
           "star": false,
-          "at": 11,
-          "src": "assets/b64-1.jpg",
-          "credit": "Britannica",
-          "source": "https://www.britannica.com/topic/Splendor-in-the-Grass-film-1961",
-          "w": 1548,
-          "h": 1564
+          "at": 11
         }
       ],
       "lower": {
@@ -2708,12 +2612,7 @@
           "kind": "poster",
           "film": "Brainstorm",
           "year": 1983,
-          "src": "assets/b75-0.jpg",
-          "credit": "Film Art Gallery",
-          "source": "https://filmartgallery.com/products/a-christmas-story-8720?srsltid=AY6E963jLrNLHBncUzCJr7Iy2KbXDKQ6r2iHqifetiBpNVpMlII3C8wb",
-          "w": 1877,
-          "h": 2800,
-          "unchecked": true
+          "q": "Brainstorm 1983 movie poster Natalie Wood Christopher Walken"
         },
         {
           "kind": "photo",
@@ -3582,16 +3481,8 @@
       "shots": [
         {
           "kind": "clip",
-          "q": "Robert Wagner interview 2010s",
-          "star": false,
-          "src": "assets/b98-0.mp4",
-          "credit": "KCET / ArchiveOrg",
-          "source": "https://archive.org/details/cosmos_1980",
-          "src_t": 2101.4,
-          "w": 1432,
-          "h": 1080,
-          "dur": 3.2,
-          "unchecked": true
+          "q": "Robert Wagner interview Natalie Wood",
+          "star": false
         }
       ],
       "vo": "vo/b98.flac",
@@ -4061,5 +3952,21 @@
       "Despair and Triumph Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/"
     ]
   },
-  "rejected": []
+  "rejected": [
+    "https://ok.ru/video/1839918549581",
+    "https://archive.org/details/superredgames-collection",
+    "https://www.facebook.com/GripperRock/videos/did-you-know-the-natalie-wood-mystery-finally-solved-and-isnt-good/1261704839266198/",
+    "https://archive.org/details/youtube-NtriqubQE7M",
+    "https://ok.ru/video/2411499031222",
+    "https://ok.ru/video/3694042745536",
+    "https://www.dailymotion.com/video/xb4u846",
+    "https://www.dailymotion.com/video/xmjoaq",
+    "https://archive.org/details/youtube-_4_Mw6Eivow",
+    "https://archive.org/details/Norm_Macdonald_Live",
+    "https://www.hardin-marine.com/p-81026-billet-aluminum-14-x-24-swim-step.aspx",
+    "https://www.dailymotion.com/video/x8109at",
+    "https://www.britannica.com/topic/Splendor-in-the-Grass-film-1961",
+    "https://filmartgallery.com/products/a-christmas-story-8720?srsltid=AY6E963jLrNLHBncUzCJr7Iy2KbXDKQ6r2iHqifetiBpNVpMlII3C8wb",
+    "https://archive.org/details/cosmos_1980"
+  ]
 }
