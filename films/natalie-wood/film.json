@@ -5,7 +5,8 @@
     "era": [
       1943,
       1981
-    ]
+    ],
+    "tmdb": 2769
   },
   "look": {
     "grain": 0.06,
@@ -19,14 +20,60 @@
         {
           "kind": "clip",
           "q": "Catalina Island Two Harbors night harbor boats",
-          "star": false
+          "star": false,
+          "src": "assets/b00-0.mp4",
+          "credit": "StoryfulViral / Dailymotion",
+          "source": "https://www.dailymotion.com/video/x16m4cd",
+          "src_t": 9.3,
+          "w": 1920,
+          "h": 1080,
+          "dur": 5
         },
         {
           "kind": "photo",
           "q": "Isthmus Cove Catalina Island moored boats 1980s",
           "star": false,
-          "at": 14
+          "at": 14,
+          "src": "assets/b00-1.jpg",
+          "credit": "TripBucket",
+          "source": "https://tripbucket.com/dreams/dream/visit-isthmus-cove-catalina-island-california/",
+          "w": 1365,
+          "h": 1024,
+          "unchecked": true
         }
+      ],
+      "vo": "vo/b00.flac",
+      "vo_dur": 11.2,
+      "words": [
+        0,
+        0.32,
+        0.72,
+        1.04,
+        1.36,
+        1.84,
+        2.16,
+        2.24,
+        2.48,
+        2.64,
+        3.707,
+        4.373,
+        5.04,
+        5.28,
+        5.92,
+        6.16,
+        6.64,
+        7.04,
+        7.44,
+        7.6,
+        7.76,
+        7.84,
+        8.08,
+        8.32,
+        8.48,
+        9.12,
+        9.6,
+        9.84,
+        10.4
       ]
     },
     {
@@ -36,8 +83,28 @@
         {
           "kind": "clip",
           "q": "dark ocean water night waves",
-          "star": false
+          "star": false,
+          "src": "assets/b01-0.mp4",
+          "credit": "OK.ru",
+          "source": "https://ok.ru/video/1839918549581",
+          "src_t": 755.4,
+          "w": 1920,
+          "h": 1080,
+          "dur": 5,
+          "unchecked": true
         }
+      ],
+      "vo": "vo/b01.flac",
+      "vo_dur": 2.945,
+      "words": [
+        0.08,
+        0.32,
+        0.8,
+        1.04,
+        1.36,
+        1.6,
+        1.92,
+        2.16
       ]
     },
     {
@@ -47,8 +114,21 @@
         {
           "kind": "clip",
           "q": "dark water night moonlight surface",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b02.flac",
+      "vo_dur": 3.6,
+      "words": [
+        0.08,
+        0.32,
+        0.88,
+        1.28,
+        1.68,
+        2,
+        2.4,
+        2.64
       ]
     },
     {
@@ -58,8 +138,27 @@
         {
           "kind": "photo",
           "q": "Marilyn Wayne witness Natalie Wood",
-          "star": false
+          "star": false,
+          "src": "assets/b03-0.jpg",
+          "credit": "The Christian Science Monitor",
+          "source": "https://www.csmonitor.com/The-Culture/Latest-News-Wires/2011/1123/Natalie-Wood-witness-says-she-heard-Help-me-I-m-drowning",
+          "w": 900,
+          "h": 600,
+          "unchecked": true
         }
+      ],
+      "vo": "vo/b03.flac",
+      "vo_dur": 2.96,
+      "words": [
+        0.08,
+        0.4,
+        0.64,
+        0.88,
+        1.04,
+        1.28,
+        1.44,
+        1.76,
+        2.08
       ]
     },
     {
@@ -69,12 +168,27 @@
         {
           "kind": "clip",
           "q": "calm black sea at night",
-          "star": false
+          "star": false,
+          "src": "assets/b04-0.mp4",
+          "credit": "SuperRedGames / ArchiveOrg",
+          "source": "https://archive.org/details/superredgames-collection",
+          "src_t": 509.5,
+          "w": 1920,
+          "h": 1080,
+          "dur": 2.63,
+          "unchecked": true
         }
       ],
       "kinetic": {
         "text": "Then it stopped."
-      }
+      },
+      "vo": "vo/b04.flac",
+      "vo_dur": 1.36,
+      "words": [
+        0.08,
+        0.24,
+        0.4
+      ]
     },
     {
       "seg": "hook",
@@ -82,13 +196,44 @@
       "shots": [
         {
           "kind": "clip",
-          "q": "Natalie Wood 1981 interview"
+          "q": "Natalie Wood 1981 interview",
+          "src": "assets/b05-0.mp4",
+          "credit": "archivist.goals2@gmail.com / ArchiveOrg",
+          "source": "https://archive.org/details/youtube-25kRDpYZrCA",
+          "src_t": 502,
+          "w": 1920,
+          "h": 1080,
+          "dur": 3.4,
+          "face": 0.62
         },
         {
           "kind": "photo",
           "q": "Natalie Wood 1980 portrait",
-          "at": 5
+          "at": 5,
+          "src": "assets/b05-1.jpg",
+          "credit": "Wikipedia",
+          "source": "https://en.wikipedia.org/wiki/Natalie_Wood",
+          "w": 960,
+          "h": 1452,
+          "focus": {
+            "x": 0.478,
+            "y": 0.268
+          },
+          "face": 0.63
         }
+      ],
+      "vo": "vo/b05.flac",
+      "vo_dur": 3.36,
+      "words": [
+        0.08,
+        0.48,
+        0.72,
+        0.88,
+        1.12,
+        1.44,
+        1.84,
+        2.16,
+        2.56
       ]
     },
     {
@@ -97,13 +242,21 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Natalie Wood 1979 portrait smiling"
+          "q": "Natalie Wood 1979 portrait smiling",
+          "tries": 1
         }
       ],
       "figure": {
         "value": 43,
         "label": "years old"
-      }
+      },
+      "vo": "vo/b06.flac",
+      "vo_dur": 1.44,
+      "words": [
+        0.08,
+        0.64,
+        0.88
+      ]
     },
     {
       "seg": "hook",
@@ -111,13 +264,21 @@
       "shots": [
         {
           "kind": "clip",
-          "q": "Natalie Wood Academy Awards arrival"
+          "q": "Natalie Wood Academy Awards arrival",
+          "tries": 1
         }
       ],
       "figure": {
         "value": 3,
         "label": "Oscar nominations"
-      }
+      },
+      "vo": "vo/b07.flac",
+      "vo_dur": 1.695,
+      "words": [
+        0.08,
+        0.4,
+        0.8
+      ]
     },
     {
       "seg": "hook",
@@ -125,8 +286,24 @@
       "shots": [
         {
           "kind": "clip",
-          "q": "Natalie Wood Splendor in the Grass 1961 scene"
+          "q": "Natalie Wood Splendor in the Grass 1961 scene",
+          "src": "assets/b08-0.mp4",
+          "credit": "OK.ru",
+          "source": "https://ok.ru/video/10339319417556",
+          "src_t": 1664.2,
+          "w": 1908,
+          "h": 1080,
+          "dur": 4.97,
+          "face": 0.76
         }
+      ],
+      "vo": "vo/b08.flac",
+      "vo_dur": 1.28,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.8
       ]
     },
     {
@@ -135,14 +312,41 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Natalie Wood child actress 1940s"
+          "q": "Natalie Wood child actress 1940s",
+          "src": "assets/b09-0.jpg",
+          "credit": "Hometowns to Hollywood",
+          "source": "https://hometownstohollywood.com/book-reviews/biographies/natalie-wood-a-life/",
+          "w": 800,
+          "h": 600,
+          "focus": {
+            "x": 0.682,
+            "y": 0.387
+          },
+          "face": 0.45
         },
         {
           "kind": "photo",
           "film": "The Green Promise",
           "year": 1949,
-          "at": 6
+          "at": 6,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b09.flac",
+      "vo_dur": 2.96,
+      "words": [
+        0.08,
+        0.56,
+        0.64,
+        0.88,
+        1.04,
+        1.36,
+        1.6,
+        1.84,
+        2,
+        2.16,
+        2.32,
+        2.4
       ]
     },
     {
@@ -151,14 +355,67 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Natalie Wood Robert Wagner yacht Splendour"
+          "q": "Natalie Wood Robert Wagner yacht Splendour",
+          "src": "assets/b10-0.jpg",
+          "credit": "Reddit",
+          "source": "https://www.reddit.com/r/OldSchoolCool/comments/11npjvw/natalie_wood_and_robert_wagner_on_their_yacht/",
+          "w": 1525,
+          "h": 2000,
+          "focus": {
+            "x": 0.299,
+            "y": 0.217
+          },
+          "face": 0.56
         },
         {
           "kind": "clip",
           "q": "Catalina Island coastline night",
           "star": false,
-          "at": 12
+          "at": 12,
+          "src": "assets/b10-1.mp4",
+          "credit": "Nicola Slone / Dailymotion",
+          "source": "https://www.dailymotion.com/video/x35barg",
+          "src_t": 619.9,
+          "w": 1890,
+          "h": 1080,
+          "dur": 5
         }
+      ],
+      "vo": "vo/b10.flac",
+      "vo_dur": 9.275,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        0.8,
+        0.88,
+        1.12,
+        1.36,
+        1.68,
+        1.84,
+        2.16,
+        2.32,
+        2.64,
+        2.8,
+        3.2,
+        3.52,
+        3.68,
+        3.92,
+        4.24,
+        4.88,
+        5.2,
+        5.52,
+        5.68,
+        5.92,
+        6.16,
+        6.56,
+        6.96,
+        7.04,
+        7.44,
+        7.92,
+        8.16,
+        8.32,
+        8.56
       ]
     },
     {
@@ -168,8 +425,23 @@
         {
           "kind": "photo",
           "q": "Natalie Wood death certificate",
-          "star": false
+          "star": false,
+          "src": "assets/b11-0.jpg",
+          "credit": "eBay",
+          "source": "https://www.ebay.com/itm/267174522274",
+          "w": 1200,
+          "h": 900
         }
+      ],
+      "vo": "vo/b11.flac",
+      "vo_dur": 2.16,
+      "words": [
+        0.08,
+        0.4,
+        0.64,
+        1.2,
+        1.52,
+        1.68
       ]
     },
     {
@@ -180,7 +452,8 @@
           "kind": "print",
           "q": "Natalie Wood death certificate amended 2012 newspaper",
           "find": "Wood",
-          "year": 2012
+          "year": 2012,
+          "tries": 1
         }
       ],
       "file": {
@@ -194,7 +467,30 @@
         ],
         "stamp": "AMENDED"
       },
-      "year": 2012
+      "year": 2012,
+      "vo": "vo/b12.flac",
+      "vo_dur": 6.08,
+      "words": [
+        0.08,
+        0.72,
+        1.12,
+        1.36,
+        1.52,
+        1.92,
+        2.16,
+        2.48,
+        2.64,
+        3.04,
+        3.2,
+        3.44,
+        3.76,
+        4.08,
+        4.56,
+        4.88,
+        5.12,
+        5.28,
+        5.6
+      ]
     },
     {
       "seg": "hook",
@@ -203,8 +499,21 @@
         {
           "kind": "print",
           "q": "Natalie Wood undetermined factors newspaper 2012",
-          "find": "undetermined"
+          "find": "undetermined",
+          "tries": 1
         }
+      ],
+      "vo": "vo/b13.flac",
+      "vo_dur": 4.24,
+      "words": [
+        0.08,
+        0.72,
+        1.2,
+        1.68,
+        2.32,
+        2.56,
+        2.8,
+        3.44
       ]
     },
     {
@@ -213,8 +522,31 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Natalie Wood 1970s portrait"
+          "q": "Natalie Wood 1970s portrait",
+          "src": "assets/b14-0.jpg",
+          "credit": "Reddit",
+          "source": "https://www.reddit.com/r/70s/comments/1csf63n/natalie_wood_1975_sad_we_lost_a_chance_to_see_her/",
+          "w": 500,
+          "h": 704,
+          "focus": {
+            "x": 0.457,
+            "y": 0.513
+          },
+          "face": 0.65
         }
+      ],
+      "vo": "vo/b14.flac",
+      "vo_dur": 3.415,
+      "words": [
+        0.08,
+        0.24,
+        0.64,
+        0.88,
+        1.2,
+        1.6,
+        2,
+        2.4,
+        2.72
       ]
     },
     {
@@ -224,19 +556,80 @@
         {
           "kind": "clip",
           "q": "Natalie Wood Robert Wagner Christopher Walken 1981",
-          "star": false
+          "star": false,
+          "src": "assets/b15-0.mp4",
+          "credit": "Paul Landó in English / Dailymotion",
+          "source": "https://www.dailymotion.com/video/xb8so42",
+          "src_t": 315,
+          "w": 1920,
+          "h": 1080,
+          "dur": 5
         },
         {
           "kind": "photo",
           "q": "Splendour yacht Natalie Wood Robert Wagner deck",
-          "at": 14
+          "at": 14,
+          "tries": 1
         }
       ],
       "kinetic": {
         "text": "Natalie Wood: The Two Missing Hours",
         "kind": "title",
         "dur": 4
-      }
+      },
+      "vo": "vo/b15.flac",
+      "vo_dur": 13.15,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        0.64,
+        0.88,
+        1.04,
+        1.28,
+        1.6,
+        1.92,
+        2.24,
+        2.56,
+        2.88,
+        3.04,
+        3.36,
+        3.52,
+        3.84,
+        4,
+        4.16,
+        4.48,
+        5.2,
+        5.36,
+        5.52,
+        5.76,
+        6,
+        6.16,
+        6.32,
+        6.64,
+        7.04,
+        7.2,
+        7.84,
+        8,
+        8.24,
+        8.48,
+        8.56,
+        8.8,
+        8.96,
+        9.36,
+        9.68,
+        9.76,
+        10,
+        10.16,
+        10.32,
+        10.88,
+        11.2,
+        11.6,
+        11.76,
+        12,
+        12.24,
+        12.56
+      ]
     },
     {
       "seg": "chapter",
@@ -250,12 +643,30 @@
         {
           "kind": "photo",
           "q": "Robert Wagner Natalie Wood Splendour yacht 1976",
-          "year": 1981
+          "year": 1981,
+          "src": "assets/b17-0.jpg",
+          "credit": "AARP",
+          "source": "https://www.aarp.org/entertainment/celebrities/natalie-wood-new-questions-about-death-2018/",
+          "w": 1140,
+          "h": 655,
+          "focus": {
+            "x": 0.554,
+            "y": 0.275
+          },
+          "face": 0.49
         },
         {
           "kind": "clip",
           "q": "Natalie Wood Robert Wagner boating home movie",
-          "at": 10
+          "at": 10,
+          "src": "assets/b17-1.mp4",
+          "credit": "Gripper / Facebook",
+          "source": "https://www.facebook.com/GripperRock/videos/did-you-know-the-natalie-wood-mystery-finally-solved-and-isnt-good/1261704839266198/",
+          "src_t": 788.6,
+          "w": 1920,
+          "h": 1080,
+          "dur": 4.97,
+          "face": 0.53
         }
       ],
       "figure": {
@@ -268,7 +679,28 @@
         "name": "Robert Wagner",
         "role": "Natalie's husband"
       },
-      "year": 1981
+      "year": 1981,
+      "vo": "vo/b17.flac",
+      "vo_dur": 6.48,
+      "words": [
+        0.08,
+        0.64,
+        1.52,
+        1.68,
+        2,
+        2.24,
+        2.68,
+        3.04,
+        3.44,
+        4,
+        4.16,
+        4.4,
+        4.8,
+        4.96,
+        5.12,
+        5.36,
+        5.84
+      ]
     },
     {
       "seg": "line",
@@ -277,15 +709,47 @@
         {
           "kind": "photo",
           "q": "Natalie Wood Robert Wagner wedding 1957",
-          "year": 1957
+          "year": 1957,
+          "tries": 1
         },
         {
           "kind": "photo",
           "q": "Natalie Wood Robert Wagner remarry 1972",
-          "at": 13
+          "at": 13,
+          "src": "assets/b18-1.jpg",
+          "credit": "E! News",
+          "source": "https://www.eonline.com/news/911264/inside-natalie-wood-and-robert-wagner-s-tumultuous-ultimately-tragic-romance",
+          "w": 634,
+          "h": 1024,
+          "focus": {
+            "x": 0.742,
+            "y": 0.326
+          },
+          "face": 0.6
         }
       ],
-      "year": 1957
+      "year": 1957,
+      "vo": "vo/b18.flac",
+      "vo_dur": 8.625,
+      "words": [
+        0.08,
+        0.32,
+        0.56,
+        1.36,
+        1.92,
+        2.32,
+        3.16,
+        3.76,
+        3.84,
+        4.4,
+        5.24,
+        5.84,
+        6,
+        6.56,
+        7.12,
+        7.36,
+        8
+      ]
     },
     {
       "seg": "line",
@@ -294,13 +758,29 @@
         {
           "kind": "photo",
           "q": "Christopher Walken 1981 portrait",
-          "star": false
+          "star": false,
+          "src": "assets/b19-0.jpg",
+          "credit": "eBay",
+          "source": "https://www.ebay.com/itm/193949269481",
+          "w": 965,
+          "h": 1200
         }
       ],
       "lower": {
         "name": "Christopher Walken",
         "role": "Co-star, Brainstorm"
-      }
+      },
+      "vo": "vo/b19.flac",
+      "vo_dur": 2.4,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.72,
+        1.12,
+        1.36,
+        1.76
+      ]
     },
     {
       "seg": "line",
@@ -309,13 +789,60 @@
         {
           "kind": "photo",
           "film": "Brainstorm",
-          "year": 1983
+          "year": 1983,
+          "src": "assets/b20-0.jpg",
+          "credit": "Brainstorm (1983) / TMDB",
+          "source": "https://www.themoviedb.org/movie/15050",
+          "w": 1280,
+          "h": 720,
+          "unchecked": true,
+          "focus": {
+            "x": 0.33,
+            "y": 0.347
+          },
+          "face": 0.53
         },
         {
           "kind": "photo",
           "q": "Natalie Wood Christopher Walken Brainstorm set",
-          "at": 9
+          "at": 9,
+          "src": "assets/b20-1.jpg",
+          "credit": "Fine Art America",
+          "source": "https://fineartamerica.com/featured/christopher-walken-and-natalie-wood-in-brainstorm-1983--album.html",
+          "w": 900,
+          "h": 612,
+          "focus": {
+            "x": 0.599,
+            "y": 0.396
+          },
+          "face": 0.44
         }
+      ],
+      "vo": "vo/b20.flac",
+      "vo_dur": 6.24,
+      "words": [
+        0.08,
+        0.48,
+        0.64,
+        0.88,
+        0.96,
+        1.28,
+        1.6,
+        1.76,
+        2.08,
+        2.4,
+        2.8,
+        2.96,
+        3.6,
+        3.84,
+        4.16,
+        4.24,
+        4.4,
+        4.8,
+        4.96,
+        5.12,
+        5.28,
+        5.68
       ]
     },
     {
@@ -325,15 +852,45 @@
         {
           "kind": "clip",
           "q": "Christopher Walken Oscar The Deer Hunter 1979",
-          "star": false
+          "star": false,
+          "src": "assets/b21-0.mp4",
+          "credit": "Rubble3@proton.me / ArchiveOrg",
+          "source": "https://archive.org/details/deer-hunter-the-michael-cimino-1978",
+          "src_t": 5266.2,
+          "w": 1926,
+          "h": 1080,
+          "dur": 5,
+          "unchecked": true
         },
         {
           "kind": "photo",
           "film": "The Deer Hunter",
           "year": 1978,
           "star": false,
-          "at": 6
+          "at": 6,
+          "src": "assets/b21-1.jpg",
+          "credit": "The Deer Hunter (1978) / TMDB",
+          "source": "https://www.themoviedb.org/movie/11778",
+          "w": 1920,
+          "h": 1080
         }
+      ],
+      "vo": "vo/b21.flac",
+      "vo_dur": 3.915,
+      "words": [
+        0.08,
+        0.48,
+        0.72,
+        1.2,
+        1.52,
+        1.84,
+        2.08,
+        2.4,
+        2.56,
+        2.88,
+        3.04,
+        3.2,
+        3.36
       ]
     },
     {
@@ -343,13 +900,39 @@
         {
           "kind": "photo",
           "q": "Lana Wood actress portrait",
-          "star": false
+          "star": false,
+          "src": "assets/b22-0.jpg",
+          "credit": "Wikipedia",
+          "source": "https://en.wikipedia.org/wiki/Lana_Wood",
+          "w": 617,
+          "h": 774
         }
       ],
       "lower": {
         "name": "Lana Wood",
         "role": "Natalie's sister"
-      }
+      },
+      "vo": "vo/b22.flac",
+      "vo_dur": 5.36,
+      "words": [
+        0.08,
+        0.72,
+        0.88,
+        1.28,
+        1.52,
+        1.68,
+        2,
+        2.32,
+        2.64,
+        2.88,
+        3.12,
+        3.28,
+        3.6,
+        3.92,
+        4.16,
+        4.48,
+        4.72
+      ]
     },
     {
       "seg": "line",
@@ -358,13 +941,31 @@
         {
           "kind": "photo",
           "q": "Dennis Davern captain Splendour",
-          "star": false
+          "star": false,
+          "src": "assets/b23-0.jpg",
+          "credit": "IMDb",
+          "source": "https://www.imdb.com/name/nm9673610/",
+          "w": 1271,
+          "h": 1442
         }
       ],
       "lower": {
         "name": "Dennis Davern",
         "role": "Captain of the Splendour"
-      }
+      },
+      "vo": "vo/b23.flac",
+      "vo_dur": 3.52,
+      "words": [
+        0.08,
+        0.32,
+        0.88,
+        1.2,
+        1.76,
+        1.92,
+        2.16,
+        2.48,
+        2.8
+      ]
     },
     {
       "seg": "line",
@@ -373,8 +974,16 @@
         {
           "kind": "photo",
           "q": "Dennis Davern interview",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b24.flac",
+      "vo_dur": 1.36,
+      "words": [
+        0.08,
+        0.56,
+        0.8
       ]
     },
     {
@@ -384,8 +993,22 @@
         {
           "kind": "print",
           "q": "Dennis Davern Natalie Wood case reopened newspaper 2011",
-          "find": "Davern"
+          "find": "Davern",
+          "tries": 1
         }
+      ],
+      "vo": "vo/b25.flac",
+      "vo_dur": 3.215,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        0.8,
+        1.12,
+        1.44,
+        2,
+        2.16,
+        2.48
       ]
     },
     {
@@ -395,8 +1018,27 @@
         {
           "kind": "clip",
           "q": "stormy sea rain boats harbor",
-          "star": false
+          "star": false,
+          "src": "assets/b26-0.mp4",
+          "credit": "Mister Buzz / Dailymotion",
+          "source": "https://www.dailymotion.com/video/x1dhcfs",
+          "src_t": 76.5,
+          "w": 1920,
+          "h": 1080,
+          "dur": 4.97
         }
+      ],
+      "vo": "vo/b26.flac",
+      "vo_dur": 2.88,
+      "words": [
+        0.08,
+        0.32,
+        0.72,
+        1.28,
+        1.6,
+        1.76,
+        2.08,
+        2.4
       ]
     },
     {
@@ -406,14 +1048,50 @@
         {
           "kind": "photo",
           "q": "Doug's Harbor Reef restaurant Two Harbors Catalina",
-          "star": false
+          "star": false,
+          "src": "assets/b27-0.jpg",
+          "credit": "Time Out",
+          "source": "https://www.timeout.com/los-angeles/restaurants/dougs-harbor-reef-restaurant-bar",
+          "w": 2048,
+          "h": 1365
         },
         {
           "kind": "clip",
           "q": "Two Harbors Catalina Island",
           "star": false,
-          "at": 12
+          "at": 12,
+          "src": "assets/b27-1.mp4",
+          "credit": "etnguyen03@hotmail.com / ArchiveOrg",
+          "source": "https://archive.org/details/youtube-NtriqubQE7M",
+          "src_t": 158.1,
+          "w": 1620,
+          "h": 1080,
+          "dur": 5
         }
+      ],
+      "vo": "vo/b27.flac",
+      "vo_dur": 6.24,
+      "words": [
+        0.08,
+        0.56,
+        0.8,
+        0.96,
+        1.28,
+        1.44,
+        1.68,
+        2.24,
+        2.4,
+        2.96,
+        3.44,
+        3.72,
+        3.92,
+        4.16,
+        4.48,
+        4.64,
+        4.96,
+        5.12,
+        5.52,
+        5.76
       ]
     },
     {
@@ -423,8 +1101,21 @@
         {
           "kind": "photo",
           "q": "cocktail glasses bar 1980s",
-          "star": false
+          "star": false,
+          "src": "assets/b28-0.jpg",
+          "credit": "Etsy",
+          "source": "https://www.etsy.com/market/80s_cocktail_glasses",
+          "w": 1024,
+          "h": 1024
         }
+      ],
+      "vo": "vo/b28.flac",
+      "vo_dur": 1.2,
+      "words": [
+        0.08,
+        0.32,
+        0.64,
+        0.88
       ]
     },
     {
@@ -434,8 +1125,28 @@
         {
           "kind": "photo",
           "q": "Pieces of My Heart Robert Wagner book cover",
-          "star": false
+          "star": false,
+          "src": "assets/b29-0.jpg",
+          "credit": "Biblio",
+          "source": "https://www.biblio.com/book/pieces-my-heart-life-wagner-robert/d/1296916980?srsltid=AY6E961zBda6jPQvsj4kT71dRM44wjl9FCyejG1APd95tBfUNkm21LFU",
+          "w": 2800,
+          "h": 2100
         }
+      ],
+      "vo": "vo/b29.flac",
+      "vo_dur": 3.385,
+      "words": [
+        0.08,
+        0.72,
+        0.88,
+        1.28,
+        1.52,
+        1.68,
+        1.92,
+        2.08,
+        2.16,
+        2.48,
+        2.8
       ]
     },
     {
@@ -445,8 +1156,26 @@
         {
           "kind": "clip",
           "q": "yacht at night harbor lights",
-          "star": false
+          "star": false,
+          "src": "assets/b30-0.mp4",
+          "credit": "OK.ru",
+          "source": "https://ok.ru/video/2411499031222",
+          "src_t": 2574.1,
+          "w": 1930,
+          "h": 1080,
+          "dur": 3,
+          "unchecked": true
         }
+      ],
+      "vo": "vo/b30.flac",
+      "vo_dur": 2.91,
+      "words": [
+        0.08,
+        0.56,
+        0.96,
+        1.12,
+        1.44,
+        1.84
       ]
     },
     {
@@ -461,8 +1190,31 @@
         {
           "kind": "photo",
           "q": "Robert Wagner 2008 book signing Pieces of My Heart",
-          "star": false
+          "star": false,
+          "src": "assets/b32-0.jpg",
+          "credit": "eBay",
+          "source": "https://www.ebay.com/itm/134934779508",
+          "w": 756,
+          "h": 1200,
+          "unchecked": true
         }
+      ],
+      "vo": "vo/b32.flac",
+      "vo_dur": 4,
+      "words": [
+        0.08,
+        0.48,
+        0.72,
+        0.88,
+        1.04,
+        1.28,
+        1.44,
+        2,
+        2.32,
+        2.96,
+        3.28,
+        3.44,
+        3.6
       ]
     },
     {
@@ -472,14 +1224,53 @@
         {
           "kind": "clip",
           "q": "Robert Wagner interview Natalie Wood",
-          "star": false
+          "star": false,
+          "src": "assets/b33-0.mp4",
+          "credit": "OK.ru",
+          "source": "https://ok.ru/video/3694042745536",
+          "src_t": 1055.5,
+          "w": 2542,
+          "h": 1080,
+          "dur": 4.97
         },
         {
           "kind": "photo",
           "q": "Robert Wagner Christopher Walken",
           "star": false,
-          "at": 10
+          "at": 10,
+          "src": "assets/b33-1.jpg",
+          "credit": "Yahoo",
+          "source": "https://www.yahoo.com/entertainment/celebrity/articles/christopher-walken-robert-wagner-still-181014005.html",
+          "w": 1200,
+          "h": 675
         }
+      ],
+      "vo": "vo/b33.flac",
+      "vo_dur": 6.96,
+      "words": [
+        0.08,
+        0.24,
+        0.6,
+        0.8,
+        1.04,
+        1.36,
+        1.52,
+        1.76,
+        2.08,
+        2.72,
+        3.44,
+        3.76,
+        4,
+        4.16,
+        4.32,
+        4.72,
+        5.04,
+        5.36,
+        5.6,
+        5.84,
+        6.08,
+        6.24,
+        6.4
       ]
     },
     {
@@ -489,8 +1280,16 @@
         {
           "kind": "clip",
           "q": "wine glasses table argument dramatic",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b34.flac",
+      "vo_dur": 1.135,
+      "words": [
+        0.08,
+        0.32,
+        0.48
       ]
     },
     {
@@ -500,8 +1299,26 @@
         {
           "kind": "photo",
           "q": "Splendour yacht stateroom interior",
-          "star": false
+          "star": false,
+          "src": "assets/b35-0.jpg",
+          "credit": "Barefoot Yachts Indonesia",
+          "source": "https://barefoot-yachts-indonesia.com/yachts/splendour/",
+          "w": 1040,
+          "h": 738
         }
+      ],
+      "vo": "vo/b35.flac",
+      "vo_dur": 2.56,
+      "words": [
+        0.08,
+        0.56,
+        0.88,
+        1.04,
+        1.36,
+        1.52,
+        1.68,
+        1.84,
+        1.92
       ]
     },
     {
@@ -511,8 +1328,36 @@
         {
           "kind": "photo",
           "q": "Valiant dinghy Natalie Wood",
-          "star": false
+          "star": false,
+          "src": "assets/b36-0.jpg",
+          "credit": "The Salt Lake Tribune",
+          "source": "https://www.sltrib.com/news/nation-world/2018/02/02/new-witnesses-emerge-in-actress-natalie-woods-1981-drowning/AP%202018/",
+          "w": 2005,
+          "h": 2800
         }
+      ],
+      "vo": "vo/b36.flac",
+      "vo_dur": 5.76,
+      "words": [
+        0.08,
+        0.4,
+        0.8,
+        0.96,
+        1.12,
+        1.36,
+        1.52,
+        2.16,
+        2.24,
+        2.48,
+        3.12,
+        3.28,
+        3.52,
+        3.68,
+        3.84,
+        4.24,
+        4.48,
+        5.04,
+        5.12
       ]
     },
     {
@@ -522,8 +1367,34 @@
         {
           "kind": "clip",
           "q": "small dinghy boat night water",
-          "star": false
+          "star": false,
+          "src": "assets/b37-0.mp4",
+          "credit": "ijasa.zwa762 / Dailymotion",
+          "source": "https://www.dailymotion.com/video/xb4u846",
+          "src_t": 37.1,
+          "w": 1920,
+          "h": 1080,
+          "dur": 4.6,
+          "unchecked": true
         }
+      ],
+      "vo": "vo/b37.flac",
+      "vo_dur": 3.44,
+      "words": [
+        0.08,
+        0.4,
+        0.72,
+        1.04,
+        1.28,
+        1.44,
+        1.76,
+        2,
+        2.16,
+        2.4,
+        2.56,
+        2.72,
+        2.88,
+        2.96
       ]
     },
     {
@@ -533,13 +1404,19 @@
         {
           "kind": "photo",
           "q": "Robert Wagner portrait 1980s",
-          "star": false
+          "star": false,
+          "src": "assets/b38-0.jpg",
+          "credit": "eBay",
+          "source": "https://www.ebay.com/itm/201557126201",
+          "w": 1000,
+          "h": 771
         },
         {
           "kind": "photo",
           "q": "Dennis Davern Goodbye Natalie Goodbye Splendour book",
           "star": false,
-          "at": 7
+          "at": 7,
+          "tries": 1
         }
       ],
       "split": {
@@ -548,7 +1425,25 @@
         "left_text": "An argument about her career.",
         "right_text": "A smashed bottle. A fight on the back deck.",
         "diagonal": true
-      }
+      },
+      "vo": "vo/b38.flac",
+      "vo_dur": 6.305,
+      "words": [
+        0.08,
+        0.72,
+        1.04,
+        1.36,
+        1.96,
+        2.32,
+        2.625,
+        3.105,
+        3.825,
+        4.505,
+        4.865,
+        5.105,
+        5.265,
+        5.585
+      ]
     },
     {
       "seg": "line",
@@ -557,8 +1452,26 @@
         {
           "kind": "clip",
           "q": "broken wine bottle glass",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b39.flac",
+      "vo_dur": 4,
+      "words": [
+        0.08,
+        0.24,
+        0.48,
+        0.96,
+        1.44,
+        1.6,
+        1.92,
+        2.24,
+        2.4,
+        2.56,
+        2.88,
+        3.12,
+        3.28
       ]
     },
     {
@@ -570,6 +1483,30 @@
           "q": "yacht back deck night",
           "star": false
         }
+      ],
+      "vo": "vo/b40.flac",
+      "vo_dur": 6.685,
+      "words": [
+        0.08,
+        0.24,
+        0.48,
+        0.64,
+        0.88,
+        1.28,
+        1.44,
+        1.84,
+        2.24,
+        2.32,
+        2.48,
+        3.36,
+        3.44,
+        3.76,
+        3.92,
+        4,
+        4.24,
+        4.925,
+        5.245,
+        5.805
       ]
     },
     {
@@ -581,6 +1518,31 @@
           "q": "boat searchlight night sea",
           "star": false
         }
+      ],
+      "vo": "vo/b41.flac",
+      "vo_dur": 5.76,
+      "words": [
+        0.08,
+        0.32,
+        0.64,
+        0.96,
+        1.12,
+        1.28,
+        1.44,
+        1.68,
+        1.84,
+        2.08,
+        2.24,
+        2.4,
+        2.88,
+        3.12,
+        3.44,
+        3.68,
+        4.16,
+        4.56,
+        4.88,
+        5.04,
+        5.28
       ]
     },
     {
@@ -592,6 +1554,17 @@
           "q": "old clock ticking close up",
           "star": false
         }
+      ],
+      "vo": "vo/b42.flac",
+      "vo_dur": 2.56,
+      "words": [
+        0.08,
+        0.4,
+        0.64,
+        0.8,
+        1.2,
+        1.44,
+        1.76
       ]
     },
     {
@@ -603,6 +1576,19 @@
           "q": "Marilyn Wayne interview Natalie Wood screams",
           "star": false
         }
+      ],
+      "vo": "vo/b43.flac",
+      "vo_dur": 4.255,
+      "words": [
+        0.08,
+        0.4,
+        0.64,
+        0.8,
+        1.12,
+        1.52,
+        2.32,
+        2.8,
+        3.34
       ]
     },
     {
@@ -614,6 +1600,29 @@
           "q": "Natalie Wood cries for help witness newspaper",
           "find": "help"
         }
+      ],
+      "vo": "vo/b44.flac",
+      "vo_dur": 6.64,
+      "words": [
+        0.08,
+        0.4,
+        1.04,
+        1.28,
+        1.92,
+        2.08,
+        2.4,
+        2.64,
+        2.8,
+        3.12,
+        3.28,
+        4.08,
+        4.24,
+        4.48,
+        4.8,
+        5.12,
+        5.44,
+        5.84,
+        6.08
       ]
     },
     {
@@ -625,6 +1634,27 @@
           "q": "dark water night harbor",
           "star": false
         }
+      ],
+      "vo": "vo/b45.flac",
+      "vo_dur": 5.495,
+      "words": [
+        0.08,
+        0.4,
+        0.64,
+        1.12,
+        1.52,
+        1.84,
+        2.16,
+        2.32,
+        2.96,
+        3.2,
+        3.6,
+        3.92,
+        4.32,
+        4.56,
+        4.72,
+        4.88,
+        5.04
       ]
     },
     {
@@ -639,7 +1669,13 @@
       ],
       "kinetic": {
         "text": "Nobody came."
-      }
+      },
+      "vo": "vo/b46.flac",
+      "vo_dur": 1.44,
+      "words": [
+        0.08,
+        0.64
+      ]
     },
     {
       "seg": "line",
@@ -652,7 +1688,26 @@
         }
       ],
       "mode": "offair",
-      "truth": "First call for help: / about 1:30 a.m."
+      "truth": "First call for help: / about 1:30 a.m.",
+      "vo": "vo/b47.flac",
+      "vo_dur": 4.64,
+      "words": [
+        0.08,
+        0.24,
+        0.56,
+        0.96,
+        1.28,
+        1.44,
+        1.84,
+        2.08,
+        2.4,
+        2.56,
+        2.8,
+        3.32,
+        3.6,
+        3.84,
+        3.92
+      ]
     },
     {
       "seg": "line",
@@ -670,7 +1725,31 @@
           "at": 10
         }
       ],
-      "mode": "offair"
+      "mode": "offair",
+      "vo": "vo/b48.flac",
+      "vo_dur": 6.8,
+      "words": [
+        0.08,
+        0.64,
+        0.88,
+        1.12,
+        1.44,
+        1.68,
+        2,
+        2.64,
+        3.04,
+        3.36,
+        3.68,
+        4,
+        4.24,
+        4.64,
+        5.28,
+        5.52,
+        5.68,
+        5.92,
+        6.08,
+        6.24
+      ]
     },
     {
       "seg": "line",
@@ -682,7 +1761,20 @@
           "star": false
         }
       ],
-      "mode": "offair"
+      "mode": "offair",
+      "vo": "vo/b49.flac",
+      "vo_dur": 2.615,
+      "words": [
+        0.08,
+        0.24,
+        0.56,
+        0.8,
+        1.12,
+        1.28,
+        1.44,
+        1.52,
+        1.84
+      ]
     },
     {
       "seg": "line",
@@ -694,7 +1786,21 @@
           "star": false
         }
       ],
-      "mode": "offair"
+      "mode": "offair",
+      "vo": "vo/b50.flac",
+      "vo_dur": 3.76,
+      "words": [
+        0.08,
+        0.56,
+        0.72,
+        1.28,
+        1.52,
+        1.68,
+        2.16,
+        2.72,
+        2.96,
+        3.12
+      ]
     },
     {
       "seg": "line",
@@ -707,7 +1813,27 @@
         }
       ],
       "mode": "offair",
-      "truth": "A gap of 90 minutes / to over two hours."
+      "truth": "A gap of 90 minutes / to over two hours.",
+      "vo": "vo/b51.flac",
+      "vo_dur": 5.36,
+      "words": [
+        0.08,
+        0.4,
+        0.64,
+        0.88,
+        1.2,
+        1.44,
+        1.92,
+        2.08,
+        2.32,
+        2.56,
+        2.96,
+        3.36,
+        3.6,
+        3.92,
+        4.24,
+        4.56
+      ]
     },
     {
       "seg": "line",
@@ -718,7 +1844,22 @@
           "q": "Natalie Wood 1981 portrait"
         }
       ],
-      "mode": "offair"
+      "mode": "offair",
+      "vo": "vo/b52.flac",
+      "vo_dur": 4.51,
+      "words": [
+        0.08,
+        0.56,
+        0.88,
+        1.04,
+        1.44,
+        1.76,
+        2,
+        2.72,
+        3.2,
+        3.6,
+        4
+      ]
     },
     {
       "seg": "chapter",
@@ -755,7 +1896,29 @@
       "lower": {
         "name": "Dr. Thomas Noguchi",
         "role": "Los Angeles County coroner"
-      }
+      },
+      "vo": "vo/b54.flac",
+      "vo_dur": 6.96,
+      "words": [
+        0.08,
+        0.72,
+        1.12,
+        1.76,
+        1.92,
+        2.16,
+        2.32,
+        2.72,
+        3.52,
+        3.68,
+        3.92,
+        4.4,
+        4.56,
+        4.88,
+        5.28,
+        5.68,
+        5.92,
+        6.24
+      ]
     },
     {
       "seg": "line",
@@ -766,6 +1929,17 @@
           "q": "Natalie Wood autopsy report",
           "star": false
         }
+      ],
+      "vo": "vo/b55.flac",
+      "vo_dur": 3.2,
+      "words": [
+        0.08,
+        0.24,
+        0.48,
+        1.04,
+        1.28,
+        1.52,
+        1.98
       ]
     },
     {
@@ -777,6 +1951,25 @@
           "q": "coroner press conference 1981 Natalie Wood",
           "star": false
         }
+      ],
+      "vo": "vo/b56.flac",
+      "vo_dur": 4.035,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.96,
+        1.12,
+        1.28,
+        1.6,
+        1.76,
+        2.08,
+        2.4,
+        2.56,
+        2.96,
+        3.12,
+        3.2,
+        3.44
       ]
     },
     {
@@ -788,6 +1981,16 @@
           "q": "Natalie Wood accidental drowning ruled 1981",
           "find": "accident"
         }
+      ],
+      "vo": "vo/b57.flac",
+      "vo_dur": 2.56,
+      "words": [
+        0.08,
+        0.8,
+        1.04,
+        1.44,
+        1.68,
+        2
       ]
     },
     {
@@ -812,7 +2015,32 @@
         "left_text": "She slipped tying off the dinghy.",
         "right_text": "She was afraid of dark water all her life.",
         "diagonal": true
-      }
+      },
+      "vo": "vo/b58.flac",
+      "vo_dur": 6,
+      "words": [
+        0.08,
+        0.16,
+        0.56,
+        0.8,
+        1.2,
+        1.44,
+        1.6,
+        2.08,
+        2.24,
+        2.48,
+        2.72,
+        2.88,
+        3.12,
+        3.28,
+        3.76,
+        4.32,
+        4.56,
+        4.72,
+        5.28,
+        5.36,
+        5.6
+      ]
     },
     {
       "seg": "line",
@@ -823,6 +2051,19 @@
           "q": "ocean water surface underwater dark",
           "star": false
         }
+      ],
+      "vo": "vo/b59.flac",
+      "vo_dur": 2.96,
+      "words": [
+        0.08,
+        0.4,
+        0.64,
+        1.04,
+        1.52,
+        1.76,
+        1.92,
+        2.24,
+        2.4
       ]
     },
     {
@@ -834,6 +2075,19 @@
           "q": "small boat rocking waves night",
           "star": false
         }
+      ],
+      "vo": "vo/b60.flac",
+      "vo_dur": 2.465,
+      "words": [
+        0.08,
+        0.32,
+        0.56,
+        0.72,
+        0.96,
+        1.2,
+        1.28,
+        1.76,
+        2.08
       ]
     },
     {
@@ -844,6 +2098,14 @@
           "kind": "photo",
           "q": "Natalie Wood 1981 Brainstorm still"
         }
+      ],
+      "vo": "vo/b61.flac",
+      "vo_dur": 2.24,
+      "words": [
+        0.08,
+        0.56,
+        0.72,
+        1.12
       ]
     },
     {
@@ -857,7 +2119,16 @@
       ],
       "kinetic": {
         "text": "I just don't buy it."
-      }
+      },
+      "vo": "vo/b62.flac",
+      "vo_dur": 1.76,
+      "words": [
+        0.08,
+        0.32,
+        0.64,
+        0.96,
+        1.2
+      ]
     },
     {
       "seg": "line",
@@ -873,6 +2144,55 @@
           "q": "Natalie Wood portrait 1980",
           "at": 14
         }
+      ],
+      "vo": "vo/b63.flac",
+      "vo_dur": 12.785,
+      "words": [
+        0.08,
+        0.24,
+        0.56,
+        0.72,
+        0.88,
+        1.12,
+        1.36,
+        1.52,
+        1.76,
+        1.92,
+        2.08,
+        2.4,
+        2.64,
+        2.88,
+        3.2,
+        3.52,
+        3.92,
+        4.32,
+        4.56,
+        4.72,
+        4.88,
+        5.12,
+        5.68,
+        6.32,
+        6.48,
+        6.56,
+        6.88,
+        7.28,
+        7.84,
+        8.16,
+        8.4,
+        8.56,
+        8.72,
+        9.025,
+        9.345,
+        9.505,
+        9.985,
+        10.305,
+        10.545,
+        10.705,
+        11.025,
+        11.345,
+        11.665,
+        11.905,
+        12.065
       ]
     },
     {
@@ -894,7 +2214,32 @@
       "lower": {
         "name": "Elia Kazan",
         "role": "Director, Splendor in the Grass"
-      }
+      },
+      "vo": "vo/b64.flac",
+      "vo_dur": 5.52,
+      "words": [
+        0.08,
+        0.24,
+        0.64,
+        0.8,
+        0.96,
+        1.36,
+        1.52,
+        1.68,
+        1.92,
+        2.24,
+        2.4,
+        2.48,
+        2.96,
+        3.28,
+        3.44,
+        3.6,
+        4.04,
+        4.24,
+        4.64,
+        4.8,
+        4.96
+      ]
     },
     {
       "seg": "line",
@@ -904,6 +2249,20 @@
           "kind": "clip",
           "q": "Splendor in the Grass 1961 trailer"
         }
+      ],
+      "vo": "vo/b65.flac",
+      "vo_dur": 2.72,
+      "words": [
+        0.08,
+        0.24,
+        0.48,
+        0.8,
+        1.12,
+        1.36,
+        1.44,
+        1.68,
+        1.84,
+        2.08
       ]
     },
     {
@@ -914,6 +2273,17 @@
           "kind": "photo",
           "q": "Natalie Wood 1961 portrait"
         }
+      ],
+      "vo": "vo/b66.flac",
+      "vo_dur": 2.56,
+      "words": [
+        0.08,
+        0.24,
+        0.56,
+        0.72,
+        1.12,
+        1.36,
+        1.68
       ]
     },
     {
@@ -924,6 +2294,11 @@
           "kind": "photo",
           "q": "Natalie Wood close up black and white"
         }
+      ],
+      "vo": "vo/b67.flac",
+      "vo_dur": 0.945,
+      "words": [
+        0.08
       ]
     },
     {
@@ -937,7 +2312,21 @@
           "year": 2012
         }
       ],
-      "year": 2012
+      "year": 2012,
+      "vo": "vo/b68.flac",
+      "vo_dur": 3.38,
+      "words": [
+        0.08,
+        0.6,
+        0.88,
+        1.2,
+        1.6,
+        1.76,
+        1.92,
+        2.4,
+        2.56,
+        2.64
+      ]
     },
     {
       "seg": "line",
@@ -952,7 +2341,33 @@
       "lower": {
         "name": "Dr. Lakshmanan Sathyavagiswaran",
         "role": "L.A. County chief medical examiner"
-      }
+      },
+      "vo": "vo/b69.flac",
+      "vo_dur": 8.06,
+      "words": [
+        0.08,
+        0.38,
+        1.02,
+        2.3,
+        2.38,
+        2.86,
+        3.02,
+        3.42,
+        4.22,
+        4.3,
+        4.54,
+        4.7,
+        4.86,
+        5.1,
+        5.26,
+        5.34,
+        6.06,
+        6.22,
+        6.62,
+        6.86,
+        7.26,
+        7.42
+      ]
     },
     {
       "seg": "line",
@@ -965,7 +2380,32 @@
         }
       ],
       "mode": "offair",
-      "truth": "Bruises looked fresh. / Possibly before / she was in the water."
+      "truth": "Bruises looked fresh. / Possibly before / she was in the water.",
+      "vo": "vo/b70.flac",
+      "vo_dur": 5.785,
+      "words": [
+        0.08,
+        0.32,
+        0.8,
+        1.04,
+        1.12,
+        1.28,
+        1.68,
+        1.84,
+        2,
+        2.32,
+        2.56,
+        2.96,
+        3.385,
+        3.625,
+        3.785,
+        3.945,
+        4.265,
+        4.665,
+        4.825,
+        5.065,
+        5.225
+      ]
     },
     {
       "seg": "line",
@@ -977,7 +2417,24 @@
           "star": false
         }
       ],
-      "mode": "offair"
+      "mode": "offair",
+      "vo": "vo/b71.flac",
+      "vo_dur": 3.84,
+      "words": [
+        0.08,
+        0.24,
+        0.48,
+        0.72,
+        1.2,
+        1.76,
+        1.92,
+        2.16,
+        2.32,
+        2.64,
+        2.88,
+        3.04,
+        3.2
+      ]
     },
     {
       "seg": "line",
@@ -989,7 +2446,24 @@
         }
       ],
       "mode": "offair",
-      "truth": "No history of suicide. / No note."
+      "truth": "No history of suicide. / No note.",
+      "vo": "vo/b72.flac",
+      "vo_dur": 4.27,
+      "words": [
+        0.08,
+        0.32,
+        0.56,
+        0.8,
+        1.04,
+        1.28,
+        1.52,
+        1.84,
+        2,
+        2.56,
+        2.8,
+        3.04,
+        3.28
+      ]
     },
     {
       "seg": "chapter",
@@ -1005,6 +2479,27 @@
           "film": "Brainstorm",
           "year": 1983
         }
+      ],
+      "vo": "vo/b74.flac",
+      "vo_dur": 4.865,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.64,
+        0.8,
+        0.96,
+        1.52,
+        1.76,
+        1.92,
+        2.24,
+        2.56,
+        2.72,
+        2.88,
+        3.04,
+        3.28,
+        3.6,
+        4.16
       ]
     },
     {
@@ -1032,7 +2527,26 @@
       "lower": {
         "name": "Douglas Trumbull",
         "role": "Director, Brainstorm"
-      }
+      },
+      "vo": "vo/b75.flac",
+      "vo_dur": 7.28,
+      "words": [
+        0.08,
+        0.72,
+        0.96,
+        1.12,
+        2.24,
+        2.72,
+        3.2,
+        3.68,
+        3.76,
+        4.16,
+        4.88,
+        5.04,
+        5.36,
+        5.76,
+        6.46
+      ]
     },
     {
       "seg": "line",
@@ -1042,6 +2556,30 @@
           "kind": "clip",
           "q": "Brainstorm 1983 trailer"
         }
+      ],
+      "vo": "vo/b76.flac",
+      "vo_dur": 5.755,
+      "words": [
+        0.08,
+        0.24,
+        0.64,
+        0.8,
+        0.96,
+        1.28,
+        1.44,
+        1.92,
+        2.32,
+        2.56,
+        2.88,
+        3.2,
+        3.6,
+        4,
+        4.4,
+        4.56,
+        4.64,
+        4.8,
+        5.04,
+        5.2
       ]
     },
     {
@@ -1053,6 +2591,26 @@
           "film": "Brainstorm",
           "year": 1983
         }
+      ],
+      "vo": "vo/b77.flac",
+      "vo_dur": 5.12,
+      "words": [
+        0.08,
+        0.32,
+        0.88,
+        1.04,
+        1.52,
+        2.08,
+        2.24,
+        2.4,
+        2.56,
+        2.72,
+        3.04,
+        3.36,
+        3.52,
+        4.08,
+        4.16,
+        4.56
       ]
     },
     {
@@ -1064,6 +2622,29 @@
           "q": "Douglas Trumbull Brainstorm set",
           "star": false
         }
+      ],
+      "vo": "vo/b78.flac",
+      "vo_dur": 5.2,
+      "words": [
+        0.08,
+        0.48,
+        0.72,
+        0.96,
+        1.12,
+        1.36,
+        1.44,
+        1.84,
+        2.08,
+        2.32,
+        2.64,
+        2.88,
+        2.96,
+        3.52,
+        3.68,
+        4,
+        4.16,
+        4.4,
+        4.56
       ]
     },
     {
@@ -1075,6 +2656,17 @@
           "q": "MGM studio Culver City 1981",
           "star": false
         }
+      ],
+      "vo": "vo/b79.flac",
+      "vo_dur": 2.035,
+      "words": [
+        0.08,
+        0.56,
+        0.96,
+        1.2,
+        1.44,
+        1.52,
+        1.76
       ]
     },
     {
@@ -1087,7 +2679,31 @@
           "find": "Brainstorm"
         }
       ],
-      "mode": "offair"
+      "mode": "offair",
+      "vo": "vo/b80.flac",
+      "vo_dur": 6,
+      "words": [
+        0.08,
+        0.32,
+        0.72,
+        0.96,
+        1.12,
+        1.6,
+        1.84,
+        2.08,
+        2.32,
+        2.72,
+        3.12,
+        3.28,
+        3.52,
+        3.68,
+        4.08,
+        4.32,
+        4.56,
+        4.88,
+        5.04,
+        5.12
+      ]
     },
     {
       "seg": "line",
@@ -1099,7 +2715,18 @@
           "star": false
         }
       ],
-      "mode": "offair"
+      "mode": "offair",
+      "vo": "vo/b81.flac",
+      "vo_dur": 2.24,
+      "words": [
+        0.08,
+        0.24,
+        0.64,
+        0.96,
+        1.12,
+        1.52,
+        1.6
+      ]
     },
     {
       "seg": "line",
@@ -1112,7 +2739,42 @@
         }
       ],
       "mode": "offair",
-      "truth": "Lloyd's of London: / the film could / still be finished."
+      "truth": "Lloyd's of London: / the film could / still be finished.",
+      "vo": "vo/b82.flac",
+      "vo_dur": 8.815,
+      "words": [
+        0.08,
+        0.48,
+        0.72,
+        1.28,
+        1.52,
+        1.92,
+        2.08,
+        2.4,
+        2.56,
+        2.64,
+        3.12,
+        3.44,
+        3.52,
+        3.68,
+        3.84,
+        4.08,
+        4.32,
+        4.56,
+        4.72,
+        5.215,
+        5.535,
+        6.015,
+        6.095,
+        6.335,
+        6.495,
+        6.655,
+        6.815,
+        7.055,
+        7.295,
+        7.615,
+        8.015
+      ]
     },
     {
       "seg": "line",
@@ -1124,7 +2786,23 @@
           "find": "Brainstorm"
         }
       ],
-      "mode": "offair"
+      "mode": "offair",
+      "vo": "vo/b83.flac",
+      "vo_dur": 2.88,
+      "words": [
+        0.08,
+        0.24,
+        0.32,
+        0.72,
+        0.88,
+        1.28,
+        1.52,
+        1.68,
+        1.76,
+        2,
+        2.16,
+        2.4
+      ]
     },
     {
       "seg": "line",
@@ -1141,6 +2819,43 @@
           "star": false,
           "at": 12
         }
+      ],
+      "vo": "vo/b84.flac",
+      "vo_dur": 9.415,
+      "words": [
+        0.08,
+        0.48,
+        0.88,
+        1.12,
+        1.28,
+        1.84,
+        2.08,
+        2.4,
+        2.72,
+        2.88,
+        3.04,
+        3.44,
+        3.6,
+        3.68,
+        4,
+        4.16,
+        4.32,
+        4.8,
+        4.96,
+        5.2,
+        5.6,
+        5.92,
+        6.4,
+        6.72,
+        6.8,
+        7.12,
+        7.36,
+        7.76,
+        7.92,
+        8.24,
+        8.48,
+        8.64,
+        8.96
       ]
     },
     {
@@ -1157,6 +2872,23 @@
           "q": "Brainstorm 1983 film ending",
           "at": 9
         }
+      ],
+      "vo": "vo/b85.flac",
+      "vo_dur": 6.56,
+      "words": [
+        0.08,
+        0.72,
+        1.04,
+        1.28,
+        2.187,
+        2.693,
+        3.2,
+        3.52,
+        3.68,
+        4.32,
+        4.56,
+        5.28,
+        5.6
       ]
     },
     {
@@ -1168,6 +2900,16 @@
           "q": "Douglas Trumbull portrait",
           "star": false
         }
+      ],
+      "vo": "vo/b86.flac",
+      "vo_dur": 3.28,
+      "words": [
+        0.08,
+        0.56,
+        0.88,
+        1.2,
+        1.68,
+        2.08
       ]
     },
     {
@@ -1178,6 +2920,16 @@
           "kind": "photo",
           "q": "Natalie Wood 1981 smiling portrait"
         }
+      ],
+      "vo": "vo/b87.flac",
+      "vo_dur": 1.44,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.64,
+        0.8,
+        0.96
       ]
     },
     {
@@ -1188,6 +2940,36 @@
           "kind": "photo",
           "q": "Natalie Wood 1981 last photo"
         }
+      ],
+      "vo": "vo/b88.flac",
+      "vo_dur": 7.155,
+      "words": [
+        0.08,
+        0.32,
+        0.4,
+        0.72,
+        1.04,
+        1.2,
+        1.795,
+        2.035,
+        2.275,
+        2.595,
+        2.675,
+        3.075,
+        3.235,
+        3.475,
+        3.715,
+        3.875,
+        4.195,
+        4.435,
+        4.675,
+        4.835,
+        4.995,
+        5.235,
+        5.475,
+        5.635,
+        5.795,
+        6.275
       ]
     },
     {
@@ -1204,6 +2986,25 @@
           "q": "Natalie Wood child 1946",
           "at": 8
         }
+      ],
+      "vo": "vo/b89.flac",
+      "vo_dur": 6.11,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        0.88,
+        1.28,
+        1.44,
+        1.68,
+        2,
+        2.56,
+        3.36,
+        3.52,
+        3.92,
+        4.4,
+        4.88,
+        5.12
       ]
     },
     {
@@ -1220,6 +3021,19 @@
           "q": "Catalina Island sea calm morning",
           "star": false
         }
+      ],
+      "vo": "vo/b91.flac",
+      "vo_dur": 2.495,
+      "words": [
+        0.08,
+        0.4,
+        0.8,
+        0.96,
+        1.2,
+        1.36,
+        1.52,
+        1.76,
+        1.84
       ]
     },
     {
@@ -1231,6 +3045,34 @@
           "q": "Valiant dinghy Natalie Wood 1981",
           "star": false
         }
+      ],
+      "vo": "vo/b92.flac",
+      "vo_dur": 6.96,
+      "words": [
+        0.08,
+        0.4,
+        0.8,
+        1.36,
+        1.52,
+        1.68,
+        1.84,
+        2,
+        2.24,
+        2.4,
+        2.8,
+        2.96,
+        3.12,
+        3.28,
+        3.6,
+        4.24,
+        4.4,
+        4.56,
+        4.96,
+        5.36,
+        5.84,
+        6,
+        6.24,
+        6.48
       ]
     },
     {
@@ -1244,7 +3086,14 @@
       ],
       "kinetic": {
         "text": "A fight happened."
-      }
+      },
+      "vo": "vo/b93.flac",
+      "vo_dur": 1.2,
+      "words": [
+        0.08,
+        0.24,
+        0.56
+      ]
     },
     {
       "seg": "line",
@@ -1261,6 +3110,31 @@
           "star": false,
           "at": 12
         }
+      ],
+      "vo": "vo/b94.flac",
+      "vo_dur": 7.085,
+      "words": [
+        0.08,
+        0.48,
+        0.96,
+        1.2,
+        1.36,
+        2.08,
+        2.48,
+        2.88,
+        3.36,
+        3.68,
+        3.84,
+        4.48,
+        4.64,
+        4.96,
+        5.12,
+        5.2,
+        5.44,
+        5.6,
+        5.84,
+        6.16,
+        6.32
       ]
     },
     {
@@ -1284,7 +3158,35 @@
         "name": "Lt. John Corina",
         "role": "L.A. County Sheriff's Department"
       },
-      "year": 2018
+      "year": 2018,
+      "vo": "vo/b95.flac",
+      "vo_dur": 8.4,
+      "words": [
+        0.08,
+        0.76,
+        1.2,
+        1.36,
+        1.84,
+        2.24,
+        2.4,
+        2.48,
+        2.88,
+        3.4,
+        3.76,
+        4,
+        4.4,
+        4.64,
+        4.96,
+        5.12,
+        5.52,
+        5.76,
+        6,
+        6.24,
+        6.72,
+        7.2,
+        7.44,
+        7.68
+      ]
     },
     {
       "seg": "line",
@@ -1295,6 +3197,24 @@
           "q": "Robert Wagner 2018",
           "star": false
         }
+      ],
+      "vo": "vo/b96.flac",
+      "vo_dur": 4.005,
+      "words": [
+        0.08,
+        0.32,
+        0.72,
+        0.8,
+        1.12,
+        1.28,
+        1.44,
+        1.68,
+        1.76,
+        2,
+        2.4,
+        2.72,
+        3.04,
+        3.28
       ]
     },
     {
@@ -1306,6 +3226,14 @@
           "q": "Robert Wagner portrait older",
           "star": false
         }
+      ],
+      "vo": "vo/b97.flac",
+      "vo_dur": 1.68,
+      "words": [
+        0.08,
+        0.56,
+        0.8,
+        1.12
       ]
     },
     {
@@ -1317,6 +3245,16 @@
           "q": "Robert Wagner interview 2010s",
           "star": false
         }
+      ],
+      "vo": "vo/b98.flac",
+      "vo_dur": 2.64,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.88,
+        1.36,
+        1.68
       ]
     },
     {
@@ -1341,7 +3279,37 @@
         "left_text": "Wagner named a person of interest.",
         "right_text": "All leads exhausted. The case stays open.",
         "diagonal": false
-      }
+      },
+      "vo": "vo/b99.flac",
+      "vo_dur": 8.64,
+      "words": [
+        0.08,
+        0.24,
+        1,
+        1.52,
+        1.68,
+        2.16,
+        2.48,
+        2.72,
+        3.12,
+        3.36,
+        3.6,
+        3.76,
+        4.48,
+        4.72,
+        4.96,
+        5.12,
+        5.2,
+        5.44,
+        5.6,
+        6.16,
+        6.24,
+        6.56,
+        6.72,
+        6.96,
+        7.44,
+        7.68
+      ]
     },
     {
       "seg": "line",
@@ -1352,6 +3320,15 @@
           "q": "Robert Wagner 96th birthday 2026",
           "star": false
         }
+      ],
+      "vo": "vo/b100.flac",
+      "vo_dur": 2.125,
+      "words": [
+        0.08,
+        0.32,
+        0.56,
+        1.28,
+        1.52
       ]
     },
     {
@@ -1369,6 +3346,31 @@
           "star": false,
           "at": 10
         }
+      ],
+      "vo": "vo/b101.flac",
+      "vo_dur": 6.08,
+      "words": [
+        0.08,
+        0.64,
+        0.88,
+        1.2,
+        1.44,
+        1.6,
+        1.84,
+        2,
+        2.24,
+        2.48,
+        2.72,
+        3.04,
+        3.84,
+        3.92,
+        4.4,
+        4.64,
+        4.8,
+        4.96,
+        5.2,
+        5.36,
+        5.6
       ]
     },
     {
@@ -1380,6 +3382,20 @@
           "q": "Natalie Wood family Robert Wagner daughters",
           "star": false
         }
+      ],
+      "vo": "vo/b102.flac",
+      "vo_dur": 3.04,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.88,
+        1.12,
+        1.36,
+        1.52,
+        1.84,
+        2.08,
+        2.4
       ]
     },
     {
@@ -1391,6 +3407,18 @@
           "q": "Lana Wood interview Natalie Wood",
           "star": false
         }
+      ],
+      "vo": "vo/b103.flac",
+      "vo_dur": 2.8,
+      "words": [
+        0.08,
+        0.48,
+        0.8,
+        1.28,
+        1.6,
+        1.84,
+        2.08,
+        2.16
       ]
     },
     {
@@ -1412,7 +3440,35 @@
       "lower": {
         "name": "Natasha Gregson Wagner",
         "role": "Natalie's daughter"
-      }
+      },
+      "vo": "vo/b104.flac",
+      "vo_dur": 9.385,
+      "words": [
+        0.08,
+        0.64,
+        0.8,
+        1.6,
+        1.68,
+        1.84,
+        2.16,
+        2.4,
+        2.905,
+        3.305,
+        3.745,
+        4.025,
+        4.585,
+        5.465,
+        5.705,
+        6.105,
+        6.905,
+        7.145,
+        7.545,
+        7.865,
+        8.025,
+        8.425,
+        8.505,
+        8.985
+      ]
     },
     {
       "seg": "line",
@@ -1422,6 +3478,15 @@
           "kind": "photo",
           "q": "Natalie Wood 1970s portrait black and white"
         }
+      ],
+      "vo": "vo/b105.flac",
+      "vo_dur": 1.68,
+      "words": [
+        0.08,
+        0.48,
+        0.56,
+        0.8,
+        0.96
       ]
     },
     {
@@ -1439,6 +3504,39 @@
           "star": false,
           "at": 12
         }
+      ],
+      "vo": "vo/b106.flac",
+      "vo_dur": 9.175,
+      "words": [
+        0.08,
+        0.48,
+        0.8,
+        0.96,
+        1.2,
+        1.76,
+        1.92,
+        2.16,
+        2.64,
+        2.8,
+        3.44,
+        3.68,
+        4.12,
+        4.4,
+        4.56,
+        4.8,
+        5.04,
+        5.2,
+        5.52,
+        5.68,
+        5.92,
+        6.24,
+        6.64,
+        7.04,
+        7.36,
+        7.735,
+        8.055,
+        8.295,
+        8.615
       ]
     },
     {
@@ -1450,6 +3548,46 @@
           "q": "dark sea waves night slow",
           "star": false
         }
+      ],
+      "vo": "vo/b107.flac",
+      "vo_dur": 12.395,
+      "words": [
+        0.08,
+        0.48,
+        0.72,
+        1.04,
+        1.36,
+        1.52,
+        2.24,
+        2.48,
+        3.12,
+        3.36,
+        3.52,
+        3.76,
+        4.24,
+        4.48,
+        4.64,
+        4.88,
+        5.04,
+        5.36,
+        5.52,
+        5.76,
+        6.64,
+        6.8,
+        7.04,
+        7.44,
+        7.76,
+        8.64,
+        8.8,
+        9.12,
+        9.36,
+        9.52,
+        9.68,
+        10,
+        10.32,
+        10.64,
+        11.04,
+        11.6
       ]
     },
     {
@@ -1461,6 +3599,25 @@
           "film": "Brainstorm",
           "year": 1983
         }
+      ],
+      "vo": "vo/b108.flac",
+      "vo_dur": 5.107,
+      "words": [
+        0.08,
+        0.56,
+        0.96,
+        1.28,
+        1.68,
+        2,
+        2.24,
+        2.4,
+        2.8,
+        2.96,
+        3.44,
+        3.76,
+        3.84,
+        4,
+        4.4
       ]
     },
     {
@@ -1472,6 +3629,15 @@
           "q": "Brainstorm 1983 headset machine",
           "star": false
         }
+      ],
+      "vo": "vo/b109.flac",
+      "vo_dur": 2.08,
+      "words": [
+        0.08,
+        0.32,
+        0.88,
+        1.2,
+        1.28
       ]
     },
     {
@@ -1488,6 +3654,37 @@
           "star": false,
           "at": 12
         }
+      ],
+      "vo": "vo/b110.flac",
+      "vo_dur": 8.723,
+      "words": [
+        0.08,
+        0.24,
+        0.48,
+        0.72,
+        0.88,
+        1.2,
+        1.36,
+        1.72,
+        1.92,
+        2.16,
+        2.56,
+        2.88,
+        3.68,
+        3.84,
+        4.08,
+        4.72,
+        5.36,
+        5.84,
+        6.08,
+        6.48,
+        6.64,
+        6.88,
+        7.12,
+        7.36,
+        7.6,
+        7.92,
+        8.16
       ]
     }
   ],
@@ -1508,5 +3705,6 @@
       "Cryptic Sorrow Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/",
       "Despair and Triumph Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/"
     ]
-  }
+  },
+  "rejected": []
 }
