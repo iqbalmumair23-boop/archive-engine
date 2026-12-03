@@ -4,9 +4,8 @@
 |---|---|---|---|---|
 | b00-0 | clip | StoryfulViral / Dailymotion | https://www.dailymotion.com/video/x16m4cd | 9.3 |
 | b00-1 | photo | TripBucket | https://tripbucket.com/dreams/dream/visit-isthmus-cove-catalina-island-california/ |  |
-| b01-0 | clip | OK.ru | https://ok.ru/video/1839918549581 | 755.4 |
 | b03-0 | photo | The Christian Science Monitor | https://www.csmonitor.com/The-Culture/Latest-News-Wires/2011/1123/Natalie-Wood-witness-says-she-heard-Help-me-I-m-drowning |  |
-| b04-0 | clip | SuperRedGames / ArchiveOrg | https://archive.org/details/superredgames-collection | 509.5 |
+| b04-0 | clip | archiverrichard-august@yahoo.com / ArchiveOrg | https://archive.org/details/VoyagetothePlanetofPrehistoricWomen | 650.2 |
 | b05-0 | clip | archivist.goals2@gmail.com / ArchiveOrg | https://archive.org/details/youtube-25kRDpYZrCA | 502 |
 | b05-1 | photo | Wikipedia | https://en.wikipedia.org/wiki/Natalie_Wood |  |
 | b08-0 | clip | OK.ru | https://ok.ru/video/10339319417556 | 1664.2 |
@@ -17,7 +16,7 @@
 | b14-0 | photo | Reddit | https://www.reddit.com/r/70s/comments/1csf63n/natalie_wood_1975_sad_we_lost_a_chance_to_see_her/ |  |
 | b15-0 | clip | Paul Landó in English / Dailymotion | https://www.dailymotion.com/video/xb8so42 | 315 |
 | b17-0 | photo | AARP | https://www.aarp.org/entertainment/celebrities/natalie-wood-new-questions-about-death-2018/ |  |
-| b17-1 | clip | Gripper / Facebook | https://www.facebook.com/GripperRock/videos/did-you-know-the-natalie-wood-mystery-finally-solved-and-isnt-good/1261704839266198/ | 788.6 |
+| b17-1 | clip | The Hollywood Reporter / Dailymotion | https://www.dailymotion.com/video/x6e2st6 | 111.2 |
 | b18-1 | photo | E! News | https://www.eonline.com/news/911264/inside-natalie-wood-and-robert-wagner-s-tumultuous-ultimately-tragic-romance |  |
 | b19-0 | photo | eBay | https://www.ebay.com/itm/193949269481 |  |
 | b20-0 | photo | Brainstorm (1983) / TMDB | https://www.themoviedb.org/movie/15050 |  |
@@ -28,42 +27,43 @@
 | b23-0 | photo | IMDb | https://www.imdb.com/name/nm9673610/ |  |
 | b26-0 | clip | Mister Buzz / Dailymotion | https://www.dailymotion.com/video/x1dhcfs | 76.5 |
 | b27-0 | photo | Time Out | https://www.timeout.com/los-angeles/restaurants/dougs-harbor-reef-restaurant-bar |  |
-| b27-1 | clip | etnguyen03@hotmail.com / ArchiveOrg | https://archive.org/details/youtube-NtriqubQE7M | 158.1 |
+| b27-1 | clip | This My India / Dailymotion | https://www.dailymotion.com/video/x7b4zec | 244.8 |
 | b28-0 | photo | Etsy | https://www.etsy.com/market/80s_cocktail_glasses |  |
 | b29-0 | photo | Biblio | https://www.biblio.com/book/pieces-my-heart-life-wagner-robert/d/1296916980?srsltid=AY6E961zBda6jPQvsj4kT71dRM44wjl9FCyejG1APd95tBfUNkm21LFU |  |
-| b30-0 | clip | OK.ru | https://ok.ru/video/2411499031222 | 2574.1 |
+| b30-0 | clip | Arience / Instagram | https://www.instagram.com/reel/Dak4hJesy91/ | 0.1 |
 | b32-0 | photo | eBay | https://www.ebay.com/itm/134934779508 |  |
-| b33-0 | clip | OK.ru | https://ok.ru/video/3694042745536 | 1055.5 |
+| b33-0 | clip | Larry King Now on Ora.TV / Dailymotion | https://www.dailymotion.com/video/x1kbs1v | 44 |
 | b33-1 | photo | Yahoo | https://www.yahoo.com/entertainment/celebrity/articles/christopher-walken-robert-wagner-still-181014005.html |  |
+| b34-0 | clip | Food and Wine / Dailymotion | https://www.dailymotion.com/video/x9kq5gy | 51.9 |
 | b35-0 | photo | Barefoot Yachts Indonesia | https://barefoot-yachts-indonesia.com/yachts/splendour/ |  |
 | b36-0 | photo | The Salt Lake Tribune | https://www.sltrib.com/news/nation-world/2018/02/02/new-witnesses-emerge-in-actress-natalie-woods-1981-drowning/AP%202018/ |  |
-| b37-0 | clip | ijasa.zwa762 / Dailymotion | https://www.dailymotion.com/video/xb4u846 | 37.1 |
 | b38-0 | photo | eBay | https://www.ebay.com/itm/201557126201 |  |
-| b40-0 | clip | FashionTV / Dailymotion | https://www.dailymotion.com/video/xmjoaq | 77.8 |
+| b38-1 | photo | YouTube | https://www.youtube.com/watch?v=bjK78BnwUhs |  |
+| b39-0 | clip | Internet Archive / ArchiveOrg | https://archive.org/details/thenavigators | 856.1 |
+| b40-0 | clip | admin@altcensored.com / ArchiveOrg | https://archive.org/details/youtube-r1TFNr8tcig | 123.9 |
 | b43-0 | clip | JOHN WAYNE / Facebook | https://www.facebook.com/johnwayne/videos/natalie-wood-on-john-wayne/2179465462180678/ | 26.9 |
 | b44-0 | print | The Guardian | https://www.theguardian.com/theguardian/from-the-archive-blog/2011/nov/18/1 |  |
 | b45-0 | clip | Moviepilot / Dailymotion | https://www.dailymotion.com/video/x7xcq41 | 80.5 |
 | b46-0 | clip | Crawley Films / ArchiveOrg | https://archive.org/details/HowMuchA1958 | 251.4 |
 | b47-0 | photo | YachtWorld | https://www.yachtworld.com/yacht/1985-catalina-30-10323131/ |  |
-| b48-0 | clip | etnguyen03@hotmail.com / ArchiveOrg | https://archive.org/details/youtube-_4_Mw6Eivow | 229.6 |
+| b48-0 | clip | Marc Istook / Facebook | https://www.facebook.com/MarcIstookTV/videos/catalina-from-the-clouds/4477044339231093/ | 3.1 |
 | b48-1 | print | Historic Explorations | https://historicexplorations.com/entertainment-history/blog-post-sample-3/ |  |
 | b49-0 | photo | Good Morning America | https://www.goodmorningamerica.com/culture/story/natalie-woods-unsolved-1981-drowning-death-52880042 |  |
 | b50-0 | clip | OK.ru | https://ok.ru/video/10025628406182 | 105.2 |
-| b51-0 | clip | Internet Archive / ArchiveOrg | https://archive.org/details/Norm_Macdonald_Live | 946.3 |
 | b52-0 | photo | The Seattle Times | https://www.seattletimes.com/nation-world/new-witnesses-emerge-in-actress-natalie-woods-1981-drowning/ |  |
 | b54-0 | photo | The New York Times | https://www.nytimes.com/2026/11/30/us/thomas-noguchi-dead.html |  |
 | b56-0 | photo | TIME | https://time.com/5131096/natalie-wood-robert-wagner/ |  |
-| b58-0 | photo | Hardin Marine | https://www.hardin-marine.com/p-81026-billet-aluminum-14-x-24-swim-step.aspx |  |
+| b58-0 | photo | Yachting Monthly | https://www.yachtingmonthly.com/sailing-skills/handling-rowing-a-dinghy-a-beginners-guide-88389 |  |
 | b58-1 | photo | Splendor in the Grass (1961) / TMDB | https://www.themoviedb.org/movie/28569 |  |
 | b59-0 | clip | Latest24news / Dailymotion | https://www.dailymotion.com/video/xb0mxb2 | 10.8 |
 | b61-0 | photo | Pinterest | https://www.pinterest.com/pin/natalie-wood-1981-while-filming-her-last-picture-brainstorm-released-in-1983--8373949285405042/ |  |
-| b63-0 | clip | Jukin Media / Dailymotion | https://www.dailymotion.com/video/x8109at | 96.1 |
-| b64-1 | photo | Britannica | https://www.britannica.com/topic/Splendor-in-the-Grass-film-1961 |  |
+| b63-0 | clip | jilly@poetryhut.com / ArchiveOrg | https://archive.org/details/NewsOfTheDay1943 | 284 |
+| b64-1 | photo | IMDb | https://www.imdb.com/name/nm0001415/ |  |
 | b65-0 | clip | FilmAffinity / Dailymotion | https://www.dailymotion.com/video/x7wcpun | 44 |
 | b66-0 | photo | Walmart | https://www.walmart.com/ip/Everett-Collection-EVCM8DWESIEC023H-West-Side-Story-Natalie-Wood-1961-Photo-Print-8-x-10/146056758 |  |
 | b69-0 | photo | International College of Surgeons, US Section | https://www.ficsonline.org/i4a/pages/index.cfm?pageid=3940 |  |
 | b71-0 | photo | Medical Examiner - LA County | https://me.lacounty.gov/los_angeles_county_coroner_building_bg/ |  |
-| b75-0 | poster | Film Art Gallery | https://filmartgallery.com/products/a-christmas-story-8720?srsltid=AY6E963jLrNLHBncUzCJr7Iy2KbXDKQ6r2iHqifetiBpNVpMlII3C8wb |  |
+| b75-0 | poster | eBay | https://www.ebay.com/itm/303107908551 |  |
 | b75-1 | photo | The Hollywood Reporter | https://www.hollywoodreporter.com/movies/movie-news/douglas-trumbull-dead-2001-space-odyssey-1235089009/attachment/brainstorm-director-douglas-trumbull-natalie-wood-on-set-1983-everett-collection-embed-2022/ |  |
 | b76-0 | clip | JustWatch / Dailymotion | https://www.dailymotion.com/video/x8hqrqz | 115.4 |
 | b78-0 | photo | American Cinematographer | https://theasc.com/article/richard-yuricich-asc-brainstorm/ |  |
@@ -82,5 +82,18 @@
 | b94-1 | photo | All That's Interesting | https://allthatsinteresting.com/natalie-wood-death |  |
 | b95-0 | clip | ODN / Dailymotion | https://www.dailymotion.com/video/xmfbmr | 64.7 |
 | b96-0 | photo | Diversity Networth Zone | https://pocketguides.animaldiversity.org/article/the-hidden-wealth-of-robert-wagner-decoding-his-2018-financial-standing |  |
-| b98-0 | clip | KCET / ArchiveOrg | https://archive.org/details/cosmos_1980 | 2101.4 |
+| b98-0 | clip | Gala.fr / Dailymotion | https://www.dailymotion.com/video/x86cesj | 62.7 |
 | b100-0 | photo | People.com | https://people.com/hart-to-hart-costars-stefanie-powers-and-robert-wagner-reunite-as-actor-turns-96-11908965 |  |
+| b101-0 | photo | Artsy | https://www.artsy.net/artwork/martin-schoeller-christopher-walken-2 |  |
+| b101-1 | photo | Reuters | https://www.reuters.com/article/lifestyle/police-say-media-interest-prompted-natalie-wood-inquiry-idUSTRE7AK02H/ |  |
+| b102-0 | photo | People.com | https://people.com/all-about-natalie-wood-children-8651188 |  |
+| b103-0 | clip | OK.ru | https://ok.ru/video/3382725380800 | 1228 |
+| b104-0 | photo | People.com | https://people.com/natalie-wood-death-anniversary-daughter-remembers-actress-exclusive-8752904 |  |
+| b104-1 | photo | Amblin | https://amblin.com/tv/natalie-wood-what-remains-behind/ |  |
+| b105-0 | photo | San Francisco Art Exchange | https://sfae.com/Artists/Guy-Webster/Natalie-Wood-Portrait-Malibu-CA-c-1971?srsltid=AY6E961bd0Uk23Wl2J8nvllQ9JCxysF-VJcKifair-P_9aejh29_Nu_A |  |
+| b106-0 | clip | Newsflare / Dailymotion | https://www.dailymotion.com/video/x7w46gu | 49.9 |
+| b106-1 | photo | Hawaii News Now | https://www.hawaiinewsnow.com/2020/01/30/yacht-tied-actress-natalie-woods-mysterious-death-is-out-oahu-waters/ |  |
+| b107-0 | clip | orangehd / Dailymotion | https://www.dailymotion.com/video/x26y501 | 45.4 |
+| b109-0 | photo | Prop Store Auction | https://usm.propstoreauction.com/lot-details/index/catalog/267/lot/62257/Lot-146-BRAINSTORM-1983-Douglas-Trumbull-Collection-Brain-Computer-Interface-Headset |  |
+| b110-0 | photo | Artsy | https://www.artsy.net/artwork/william-claxton-natalie-wood |  |
+| b110-1 | clip | AchievementHunter / ArchiveOrg | https://archive.org/details/AchievementHunter_2017 | 3635.8 |

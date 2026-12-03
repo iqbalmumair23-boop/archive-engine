@@ -83,7 +83,8 @@
         {
           "kind": "clip",
           "q": "dark ocean water at night slow waves",
-          "star": false
+          "star": false,
+          "tries": 1
         }
       ],
       "vo": "vo/b01.flac",
@@ -107,7 +108,7 @@
           "kind": "clip",
           "q": "dark water night moonlight surface",
           "star": false,
-          "tries": 1
+          "tries": 2
         }
       ],
       "vo": "vo/b02.flac",
@@ -160,7 +161,15 @@
         {
           "kind": "clip",
           "q": "black ocean night still water surface",
-          "star": false
+          "star": false,
+          "src": "assets/b04-0.mp4",
+          "credit": "archiverrichard-august@yahoo.com / ArchiveOrg",
+          "source": "https://archive.org/details/VoyagetothePlanetofPrehistoricWomen",
+          "src_t": 650.2,
+          "w": 1440,
+          "h": 1080,
+          "dur": 5,
+          "unchecked": true
         }
       ],
       "kinetic": {
@@ -227,7 +236,7 @@
         {
           "kind": "photo",
           "q": "Natalie Wood 1979 portrait smiling",
-          "tries": 1
+          "tries": 2
         }
       ],
       "figure": {
@@ -249,7 +258,7 @@
         {
           "kind": "clip",
           "q": "Natalie Wood Academy Awards arrival",
-          "tries": 1
+          "tries": 2
         }
       ],
       "figure": {
@@ -313,7 +322,7 @@
           "film": "The Green Promise",
           "year": 1949,
           "at": 6,
-          "tries": 1
+          "tries": 2
         }
       ],
       "vo": "vo/b09.flac",
@@ -330,7 +339,7 @@
         2,
         2.16,
         2.32,
-        2.4
+        2.48
       ]
     },
     {
@@ -437,7 +446,7 @@
           "q": "Natalie Wood death certificate amended 2012 newspaper",
           "find": "Wood",
           "year": 2012,
-          "tries": 1
+          "tries": 2
         }
       ],
       "file": {
@@ -484,7 +493,7 @@
           "kind": "print",
           "q": "Natalie Wood undetermined factors newspaper 2012",
           "find": "undetermined",
-          "tries": 1
+          "tries": 2
         }
       ],
       "vo": "vo/b13.flac",
@@ -553,7 +562,7 @@
           "kind": "photo",
           "q": "Splendour yacht Natalie Wood Robert Wagner deck",
           "at": 14,
-          "tries": 1
+          "tries": 2
         }
       ],
       "kinetic": {
@@ -591,7 +600,7 @@
         6.16,
         6.32,
         6.64,
-        6.96,
+        7.04,
         7.2,
         7.84,
         8,
@@ -642,7 +651,15 @@
         {
           "kind": "clip",
           "q": "Natalie Wood Robert Wagner on boat 1970s",
-          "at": 10
+          "at": 10,
+          "src": "assets/b17-1.mp4",
+          "credit": "The Hollywood Reporter / Dailymotion",
+          "source": "https://www.dailymotion.com/video/x6e2st6",
+          "src_t": 111.2,
+          "w": 1920,
+          "h": 1080,
+          "dur": 4.97,
+          "face": 0.63
         }
       ],
       "figure": {
@@ -665,7 +682,7 @@
         1.68,
         2,
         2.24,
-        2.68,
+        2.72,
         3.04,
         3.44,
         4,
@@ -686,7 +703,7 @@
           "kind": "photo",
           "q": "Natalie Wood Robert Wagner wedding 1957",
           "year": 1957,
-          "tries": 1
+          "tries": 2
         },
         {
           "kind": "photo",
@@ -859,7 +876,7 @@
         0.72,
         1.2,
         1.52,
-        1.76,
+        1.84,
         2.08,
         2.4,
         2.56,
@@ -951,7 +968,7 @@
           "kind": "photo",
           "q": "Dennis Davern interview",
           "star": false,
-          "tries": 1
+          "tries": 2
         }
       ],
       "vo": "vo/b24.flac",
@@ -970,7 +987,7 @@
           "kind": "print",
           "q": "Dennis Davern Natalie Wood case reopened newspaper 2011",
           "find": "Davern",
-          "tries": 1
+          "tries": 2
         }
       ],
       "vo": "vo/b25.flac",
@@ -1035,7 +1052,15 @@
           "kind": "clip",
           "q": "Two Harbors Catalina Island village aerial",
           "star": false,
-          "at": 12
+          "at": 12,
+          "src": "assets/b27-1.mp4",
+          "credit": "This My India / Dailymotion",
+          "source": "https://www.dailymotion.com/video/x7b4zec",
+          "src_t": 244.8,
+          "w": 1920,
+          "h": 1080,
+          "dur": 4.97,
+          "unchecked": true
         }
       ],
       "vo": "vo/b27.flac",
@@ -1125,7 +1150,14 @@
         {
           "kind": "clip",
           "q": "luxury yacht anchored at night lights",
-          "star": false
+          "star": false,
+          "src": "assets/b30-0.mp4",
+          "credit": "Arience / Instagram",
+          "source": "https://www.instagram.com/reel/Dak4hJesy91/",
+          "src_t": 0.1,
+          "w": 1440,
+          "h": 1080,
+          "dur": 2.13
         }
       ],
       "vo": "vo/b30.flac",
@@ -1185,7 +1217,14 @@
         {
           "kind": "clip",
           "q": "Robert Wagner 1981 interview",
-          "star": false
+          "star": false,
+          "src": "assets/b33-0.mp4",
+          "credit": "Larry King Now on Ora.TV / Dailymotion",
+          "source": "https://www.dailymotion.com/video/x1kbs1v",
+          "src_t": 44,
+          "w": 1920,
+          "h": 1080,
+          "dur": 5
         },
         {
           "kind": "photo",
@@ -1235,7 +1274,15 @@
           "kind": "clip",
           "q": "wine glasses table argument dramatic",
           "star": false,
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b34-0.mp4",
+          "credit": "Food and Wine / Dailymotion",
+          "source": "https://www.dailymotion.com/video/x9kq5gy",
+          "src_t": 51.9,
+          "w": 608,
+          "h": 1080,
+          "dur": 5,
+          "unchecked": true
         }
       ],
       "vo": "vo/b34.flac",
@@ -1321,7 +1368,8 @@
         {
           "kind": "clip",
           "q": "small rubber dinghy tied to boat at night",
-          "star": false
+          "star": false,
+          "tries": 1
         }
       ],
       "vo": "vo/b37.flac",
@@ -1362,7 +1410,13 @@
           "q": "Dennis Davern Goodbye Natalie Goodbye Splendour book",
           "star": false,
           "at": 7,
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b38-1.jpg",
+          "credit": "YouTube",
+          "source": "https://www.youtube.com/watch?v=bjK78BnwUhs",
+          "w": 1280,
+          "h": 720,
+          "unchecked": true
         }
       ],
       "split": {
@@ -1399,7 +1453,15 @@
           "kind": "clip",
           "q": "broken wine bottle glass",
           "star": false,
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b39-0.mp4",
+          "credit": "Internet Archive / ArchiveOrg",
+          "source": "https://archive.org/details/thenavigators",
+          "src_t": 856.1,
+          "w": 1920,
+          "h": 1080,
+          "dur": 5,
+          "unchecked": true
         }
       ],
       "vo": "vo/b39.flac",
@@ -1427,7 +1489,15 @@
         {
           "kind": "clip",
           "q": "boat stern deck at night dark",
-          "star": false
+          "star": false,
+          "src": "assets/b40-0.mp4",
+          "credit": "admin@altcensored.com / ArchiveOrg",
+          "source": "https://archive.org/details/youtube-r1TFNr8tcig",
+          "src_t": 123.9,
+          "w": 1920,
+          "h": 1080,
+          "dur": 3.03,
+          "unchecked": true
         }
       ],
       "vo": "vo/b40.flac",
@@ -1463,7 +1533,7 @@
           "kind": "clip",
           "q": "boat searchlight night sea",
           "star": false,
-          "tries": 1
+          "tries": 2
         }
       ],
       "vo": "vo/b41.flac",
@@ -1704,7 +1774,14 @@
         {
           "kind": "clip",
           "q": "Catalina Island rocky coastline aerial",
-          "star": false
+          "star": false,
+          "src": "assets/b48-0.mp4",
+          "credit": "Marc Istook / Facebook",
+          "source": "https://www.facebook.com/MarcIstookTV/videos/catalina-from-the-clouds/4477044339231093/",
+          "src_t": 3.1,
+          "w": 608,
+          "h": 1080,
+          "dur": 4.97
         },
         {
           "kind": "print",
@@ -1822,7 +1899,8 @@
         {
           "kind": "clip",
           "q": "clock hands spinning time lapse close up",
-          "star": false
+          "star": false,
+          "tries": 1
         }
       ],
       "mode": "offair",
@@ -2036,7 +2114,12 @@
         {
           "kind": "photo",
           "q": "small dinghy tied alongside yacht",
-          "star": false
+          "star": false,
+          "src": "assets/b58-0.jpg",
+          "credit": "Yachting Monthly",
+          "source": "https://www.yachtingmonthly.com/sailing-skills/handling-rowing-a-dinghy-a-beginners-guide-88389",
+          "w": 630,
+          "h": 840
         },
         {
           "kind": "photo",
@@ -2202,7 +2285,14 @@
         {
           "kind": "clip",
           "q": "rain falling on boat deck at night",
-          "star": false
+          "star": false,
+          "src": "assets/b63-0.mp4",
+          "credit": "jilly@poetryhut.com / ArchiveOrg",
+          "source": "https://archive.org/details/NewsOfTheDay1943",
+          "src_t": 284,
+          "w": 1920,
+          "h": 1080,
+          "dur": 3.27
         },
         {
           "kind": "photo",
@@ -2275,7 +2365,12 @@
           "kind": "photo",
           "q": "Elia Kazan director portrait black and white",
           "star": false,
-          "at": 11
+          "at": 11,
+          "src": "assets/b64-1.jpg",
+          "credit": "IMDb",
+          "source": "https://www.imdb.com/name/nm0001415/",
+          "w": 2048,
+          "h": 2044
         }
       ],
       "lower": {
@@ -2612,7 +2707,12 @@
           "kind": "poster",
           "film": "Brainstorm",
           "year": 1983,
-          "q": "Brainstorm 1983 movie poster Natalie Wood Christopher Walken"
+          "q": "Brainstorm 1983 movie poster Natalie Wood Christopher Walken",
+          "src": "assets/b75-0.jpg",
+          "credit": "eBay",
+          "source": "https://www.ebay.com/itm/303107908551",
+          "w": 1071,
+          "h": 1600
         },
         {
           "kind": "photo",
@@ -2761,7 +2861,7 @@
         2.32,
         2.64,
         2.88,
-        2.96,
+        3.04,
         3.52,
         3.68,
         4,
@@ -2890,7 +2990,7 @@
         2.64,
         3.12,
         3.44,
-        3.52,
+        3.6,
         3.68,
         3.84,
         4.08,
@@ -3235,7 +3335,7 @@
         1.2,
         1.36,
         1.52,
-        1.68,
+        1.76,
         1.84
       ]
     },
@@ -3400,7 +3500,7 @@
         1.36,
         1.84,
         2.24,
-        2.32,
+        2.4,
         2.48,
         2.88,
         3.4,
@@ -3450,7 +3550,7 @@
         1.76,
         2,
         2.4,
-        2.64,
+        2.72,
         3.04,
         3.28
       ]
@@ -3482,7 +3582,15 @@
         {
           "kind": "clip",
           "q": "Robert Wagner interview Natalie Wood",
-          "star": false
+          "star": false,
+          "src": "assets/b98-0.mp4",
+          "credit": "Gala.fr / Dailymotion",
+          "source": "https://www.dailymotion.com/video/x86cesj",
+          "src_t": 62.7,
+          "w": 1920,
+          "h": 1080,
+          "dur": 3.5,
+          "unchecked": true
         }
       ],
       "vo": "vo/b98.flac",
@@ -3584,13 +3692,25 @@
         {
           "kind": "photo",
           "q": "Christopher Walken portrait 2000s",
-          "star": false
+          "star": false,
+          "src": "assets/b101-0.jpg",
+          "credit": "Artsy",
+          "source": "https://www.artsy.net/artwork/martin-schoeller-christopher-walken-2",
+          "w": 640,
+          "h": 800,
+          "unchecked": true
         },
         {
           "kind": "photo",
           "q": "Dennis Davern 2011 interview",
           "star": false,
-          "at": 10
+          "at": 10,
+          "src": "assets/b101-1.jpg",
+          "credit": "Reuters",
+          "source": "https://www.reuters.com/article/lifestyle/police-say-media-interest-prompted-natalie-wood-inquiry-idUSTRE7AK02H/",
+          "w": 1920,
+          "h": 1237,
+          "unchecked": true
         }
       ],
       "vo": "vo/b101.flac",
@@ -3626,7 +3746,12 @@
         {
           "kind": "photo",
           "q": "Natalie Wood family Robert Wagner daughters",
-          "star": false
+          "star": false,
+          "src": "assets/b102-0.jpg",
+          "credit": "People.com",
+          "source": "https://people.com/all-about-natalie-wood-children-8651188",
+          "w": 1500,
+          "h": 996
         }
       ],
       "vo": "vo/b102.flac",
@@ -3651,7 +3776,15 @@
         {
           "kind": "clip",
           "q": "Lana Wood interview Natalie Wood",
-          "star": false
+          "star": false,
+          "src": "assets/b103-0.mp4",
+          "credit": "OK.ru",
+          "source": "https://ok.ru/video/3382725380800",
+          "src_t": 1228,
+          "w": 1986,
+          "h": 1080,
+          "dur": 2.23,
+          "unchecked": true
         }
       ],
       "vo": "vo/b103.flac",
@@ -3674,13 +3807,23 @@
         {
           "kind": "photo",
           "q": "Natasha Gregson Wagner",
-          "star": false
+          "star": false,
+          "src": "assets/b104-0.jpg",
+          "credit": "People.com",
+          "source": "https://people.com/natalie-wood-death-anniversary-daughter-remembers-actress-exclusive-8752904",
+          "w": 1500,
+          "h": 1000
         },
         {
           "kind": "photo",
           "q": "Natalie Wood What Remains Behind HBO 2020",
           "star": false,
-          "at": 12
+          "at": 12,
+          "src": "assets/b104-1.jpg",
+          "credit": "Amblin",
+          "source": "https://amblin.com/tv/natalie-wood-what-remains-behind/",
+          "w": 1920,
+          "h": 1080
         }
       ],
       "lower": {
@@ -3722,7 +3865,17 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Natalie Wood 1970s portrait black and white"
+          "q": "Natalie Wood 1970s portrait black and white",
+          "src": "assets/b105-0.jpg",
+          "credit": "San Francisco Art Exchange",
+          "source": "https://sfae.com/Artists/Guy-Webster/Natalie-Wood-Portrait-Malibu-CA-c-1971?srsltid=AY6E961bd0Uk23Wl2J8nvllQ9JCxysF-VJcKifair-P_9aejh29_Nu_A",
+          "w": 625,
+          "h": 800,
+          "focus": {
+            "x": 0.398,
+            "y": 0.216
+          },
+          "face": 0.55
         }
       ],
       "vo": "vo/b105.flac",
@@ -3742,13 +3895,26 @@
         {
           "kind": "clip",
           "q": "Catalina Island cove night water",
-          "star": false
+          "star": false,
+          "src": "assets/b106-0.mp4",
+          "credit": "Newsflare / Dailymotion",
+          "source": "https://www.dailymotion.com/video/x7w46gu",
+          "src_t": 49.9,
+          "w": 1920,
+          "h": 1080,
+          "dur": 5,
+          "unchecked": true
         },
         {
           "kind": "photo",
           "q": "Splendour yacht 1981",
           "star": false,
-          "at": 12
+          "at": 12,
+          "src": "assets/b106-1.jpg",
+          "credit": "Hawaii News Now",
+          "source": "https://www.hawaiinewsnow.com/2020/01/30/yacht-tied-actress-natalie-woods-mysterious-death-is-out-oahu-waters/",
+          "w": 1248,
+          "h": 663
         }
       ],
       "vo": "vo/b106.flac",
@@ -3792,7 +3958,14 @@
         {
           "kind": "clip",
           "q": "dark sea waves night slow",
-          "star": false
+          "star": false,
+          "src": "assets/b107-0.mp4",
+          "credit": "orangehd / Dailymotion",
+          "source": "https://www.dailymotion.com/video/x26y501",
+          "src_t": 45.4,
+          "w": 1920,
+          "h": 1080,
+          "dur": 4.97
         }
       ],
       "vo": "vo/b107.flac",
@@ -3843,7 +4016,8 @@
         {
           "kind": "photo",
           "film": "Brainstorm",
-          "year": 1983
+          "year": 1983,
+          "tries": 1
         }
       ],
       "vo": "vo/b108.flac",
@@ -3873,7 +4047,12 @@
         {
           "kind": "photo",
           "q": "Brainstorm 1983 headset machine",
-          "star": false
+          "star": false,
+          "src": "assets/b109-0.jpg",
+          "credit": "Prop Store Auction",
+          "source": "https://usm.propstoreauction.com/lot-details/index/catalog/267/lot/62257/Lot-146-BRAINSTORM-1983-Douglas-Trumbull-Collection-Brain-Computer-Interface-Headset",
+          "w": 1565,
+          "h": 1800
         }
       ],
       "vo": "vo/b109.flac",
@@ -3883,7 +4062,7 @@
         0.32,
         0.88,
         1.2,
-        1.28
+        1.36
       ]
     },
     {
@@ -3892,13 +4071,32 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Natalie Wood portrait 1960s"
+          "q": "Natalie Wood portrait 1960s",
+          "src": "assets/b110-0.jpg",
+          "credit": "Artsy",
+          "source": "https://www.artsy.net/artwork/william-claxton-natalie-wood",
+          "w": 800,
+          "h": 604,
+          "unchecked": true,
+          "focus": {
+            "x": 0.476,
+            "y": 0.475
+          },
+          "face": 0.68
         },
         {
           "kind": "clip",
           "q": "dark ocean at dawn",
           "star": false,
-          "at": 12
+          "at": 12,
+          "src": "assets/b110-1.mp4",
+          "credit": "AchievementHunter / ArchiveOrg",
+          "source": "https://archive.org/details/AchievementHunter_2017",
+          "src_t": 3635.8,
+          "w": 1920,
+          "h": 1080,
+          "dur": 4.97,
+          "unchecked": true
         }
       ],
       "vo": "vo/b110.flac",
