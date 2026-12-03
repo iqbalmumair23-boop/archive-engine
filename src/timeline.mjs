@@ -20,7 +20,8 @@ export const STAMP = 3;          // year stamp on screen
 export const LOWER = 4;          // lower third on screen
 export const FOOTNOTE = 3.5;
 export const FIGURE = 3.8;       // animated number graphic
-export const LEAK = 1.1;         // light-leak flash on a time jump
+export const LEAK = 1.1;
+export const POWER = 0.55;       // CRT power-off / power-on between on-air and off-air         // light-leak flash on a time jump
 export const SWELL = 1.6;        // music swell at chapter dips
 export const MAX_CLIP = 5;       // no piece of footage longer than 5 s, ever
 export const MAX_STRETCH = 1.25; // a clip may be slowed to at most 80 % speed to cover a line
@@ -69,6 +70,7 @@ export function buildTimeline(film) {
   let t = 0;
   let chapter = 0;
   let lastYear = null;     // for the rolling year counter
+  let lastMode = 'onair';  // broadcast style: on air / off air
   let afterChapter = false;
   const yearOf = (y) => { const m = /\d{4}/.exec(String(y ?? '')); return m ? +m[0] : null; };
 
@@ -113,7 +115,16 @@ export function buildTimeline(film) {
     // line (hook / line / outro): narration with shots under it
     const dur = speechDur(beat) + (beat.vo ? PAD : 0.15);
     if (beat.vo) audio.vo.push({file: beat.vo, start: t, bi});
-    for (const s of splitShots(beat, dur)) {
+    // broadcast style: note where the story goes off air (the record) and back on air
+    const mode = beat.mode === 'offair' ? 'offair' : 'onair';
+    if (film.style === 'broadcast' && mode !== lastMode) {
+      overlays.push({type: 'power', from: Math.max(0, t - 0.3), dur: POWER, reverse: mode === 'onair'});
+      lastMode = mode;
+    }
+    if (beat.truth) overlays.push({type: 'truth', from: t + 0.25, dur: Math.max(1.5, dur - 0.25), text: beat.truth, label: beat.truth_label});
+    if (beat.split && (beat.shots?.length ?? 0) >= 2) {
+      items.push({type: 'split', from: t, dur, beat, bi, shots: beat.shots.slice(0, 2)});
+    } else for (const s of splitShots(beat, dur)) {
       items.push({type: 'shot', from: t + s.start, dur: s.dur, shot: s.shot, beat, bi});
       if (s.shot.kind === 'print' || s.shot.kind === 'page') audio.whooshes.push(t + s.start);
     }

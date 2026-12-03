@@ -46,6 +46,12 @@ export type Beat = {
   note_at?: number;
   // an animated number graphic over the line: {value: 125, prefix: '$', label: 'a week', at: 9}
   figure?: Figure | Figure[];
+  // broadcast style: "offair" = the record (clean picture, modern type); truth = the line shown in that type ("/" breaks lines)
+  mode?: 'onair' | 'offair';
+  truth?: string;
+  truth_label?: string;
+  // split screen over the whole line: shots[0] on air on the left, shots[1] off air on the right
+  split?: {left?: string; right?: string; left_text?: string; right_text?: string; diagonal?: boolean};
   kinetic?: {text: string; at?: number; dur?: number; kind?: 'title'} | {text: string; at?: number; dur?: number; kind?: 'title'}[];
   file?: {title: string; lines: string[]; stamp?: string; at?: number; dur?: number};
   // filled by align.mjs
@@ -64,6 +70,7 @@ export type Film = {
   voice?: string;          // a Deepgram voice (aura-2-zeus-en ...) when there is no recording of your own
   look?: {grain?: number; vignette?: number};
   life?: [number, number];
+  style?: 'classic' | 'broadcast';  // broadcast = archive on period TVs (on air) vs the record in clean modern type (off air)
   music?: {level?: number; lowpass?: number; credits?: string[]};  // bed loudness (LUFS) and top-end cut (Hz) for scripts/mix.mjs  // birth and death years: drives the life timeline under year stamps
   beats: Beat[];
 };

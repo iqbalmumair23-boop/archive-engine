@@ -117,3 +117,25 @@ runs over 5 s the hunter keeps the first 5 s and subtitles only what is said in 
 6. YouTube is blocked from GitHub. YouTube-only shots (mostly soundbites) need either the `HUNT_PROXY`
    secret (a residential proxy URL) or the laptop hunt: `.\hunt\run.ps1 <name>`.
 7. Artifacts: MP4, contact sheet, credits.md and `<name>.description.txt` (credits block for YouTube).
+
+## Broadcast style: ON AIR vs OFF AIR (film.style = "broadcast")
+
+Turn it on with `"style": "broadcast"` in film.json. The edit itself tells the story:
+
+- **On air** (every line by default): archive shots play inside a period set. Chapters alternate between a
+  1960s wooden TV (4:3 screen) and a studio monitor with a blinking ON AIR light. Scanlines, flicker, a
+  tracking tear as each shot lands, and a VHS display: PLAY, the year, a running counter. Cuts between
+  lines on air are a burst of static (a channel change).
+- **Off air** (`"mode": "offair"` on a line): the record. The TV powers off (picture squeezes to a line,
+  then a dot), and the picture runs clean, darker and desaturated, with OFF AIR at the top right. Put the
+  fact in `"truth"`: it appears in modern dark-mode type, left-aligned with a teal bar ("/" breaks lines;
+  `"truth_label"` changes the small heading, default THE RECORD). The TV powers back on when the story
+  returns on air.
+- **Split** (`"split": {...}` on a line with at least two shots): myth vs reality for the whole line.
+  shots[0] plays on air on the left (sepia, scanlines), shots[1] off air on the right (clean, dark).
+  `left` / `right` are the labels (default ON AIR / OFF AIR), `left_text` the public claim in italic serif,
+  `right_text` the record in bold sans, `"diagonal": true` leans the divide.
+
+Use it with purpose: off air only where the script reveals what was really going on, a split only where a
+public story and the record contradict each other (3-6 per film), and keep `truth` / split text short (one
+or two lines). Never put an invented date, figure or quote on screen: the tape display shows only the year.

@@ -8,6 +8,7 @@ import '@fontsource/inter/600.css';
 import {buildTimeline} from './timeline.mjs';
 import type {Film as FilmT} from './types';
 import {Stack} from './components/Stack';
+import {OffAir, OnAir, PowerOff, Split, Static, Truth} from './components/Broadcast';
 import {CaseFile, ChapterCard, Figure, FilmBurn, FilmLook, Kinetic, LightLeak, LowerThird, QuoteCard, Subtitle, YearStamp} from './components/Overlays';
 import {Footnote} from './components/Footnote';
 import {Missing} from './components/Missing';
@@ -33,13 +34,34 @@ export const Film: React.FC<{film: FilmT}> = ({film}) => {
     return undefined;
   };
 
+  // broadcast style: which set each beat plays on (changes with the chapter) and the year shown on the tape
+  const broadcast = film.style === 'broadcast';
+  const setOf: number[] = [];
+  const yearOf: (string | number | undefined)[] = [];
+  {
+    let ch = 0;
+    let yr: string | number | undefined;
+    film.beats.forEach((b: any, bi: number) => {
+      if (b.seg === 'chapter') { ch++; if (b.year) yr = b.year; }
+      else if (b.year) yr = b.year;
+      setOf[bi] = ch % 2;
+      yearOf[bi] = yr;
+    });
+  }
+  const onAir = (it: any) => broadcast && it.beat?.mode !== 'offair' && (it.type === 'shot' || it.type === 'soundbite');
+  const dress = (it: any, i: number, durationInFrames: number, body: React.ReactNode) => {
+    if (!broadcast || !(it.type === 'shot' || it.type === 'soundbite')) return body;
+    if (it.beat?.mode === 'offair') return <OffAir text={!!it.beat.truth}>{body}</OffAir>;
+    return <OnAir kind={setOf[it.bi] ?? 0} seed={i} year={yearOf[it.bi]} clockFrom={it.from} durationInFrames={durationInFrames}>{body}</OnAir>;
+  };
+
   return (
     <AbsoluteFill style={{backgroundColor: '#000'}}>
       {tl.items.map((it: any, i: number) => {
         let f = frames(it.from, it.dur);
         // shot after shot: the new one starts a moment early and moves in over the old one
         const prev = tl.items[i - 1];
-        const lead = it.type === 'shot' && prev && (prev.type === 'shot' || prev.type === 'soundbite') ? Math.min(Math.round(TRANSITION * fps), Math.round(prev.dur * fps * 0.4)) : 0;
+        const lead = (it.type === 'shot' || it.type === 'split') && prev && (prev.type === 'shot' || prev.type === 'soundbite' || prev.type === 'split') ? Math.min(Math.round(TRANSITION * fps), Math.round(prev.dur * fps * 0.4)) : 0;
         if (lead > 0) f = {from: f.from - lead, durationInFrames: f.durationInFrames + lead};
         // the shot before a chapter keeps playing under the film burn
         const next = tl.items[i + 1];
@@ -51,7 +73,7 @@ export const Film: React.FC<{film: FilmT}> = ({film}) => {
         else if (it.type === 'soundbite')
           body = it.shot.src ? (
             <AbsoluteFill>
-              <Stack shot={it.shot} url={url(it.shot.src)} variant={i} durationInFrames={f.durationInFrames} />
+              {dress(it, i, f.durationInFrames, <Stack shot={it.shot} url={url(it.shot.src)} variant={i} durationInFrames={f.durationInFrames} />)}
               <Subtitle text={it.shot.say ?? it.shot.find ?? ''} durationInFrames={f.durationInFrames} />
             </AbsoluteFill>
           ) : (
@@ -59,13 +81,20 @@ export const Film: React.FC<{film: FilmT}> = ({film}) => {
           );
         else if (it.type === 'shot')
           body = it.shot.src ? (
-            <Stack shot={it.shot} url={url(it.shot.src)} variant={i} durationInFrames={f.durationInFrames} />
+            dress(it, i, f.durationInFrames, <Stack shot={it.shot} url={url(it.shot.src)} variant={i} durationInFrames={f.durationInFrames} />)
           ) : (
             <Missing label={`${it.shot.kind}: ${it.shot.q ?? it.shot.film ?? it.shot.url ?? ''}`} />
           );
+        else if (it.type === 'split') {
+          const sp = it.beat.split ?? {};
+          const half = (s: any, k: number) => (s?.src ? <Stack shot={s} url={url(s.src)} variant={i + k} durationInFrames={f.durationInFrames} /> : <Missing label={`${s?.kind}: ${s?.q ?? ''}`} />);
+          body = <Split left={half(it.shots[0], 0)} right={half(it.shots[1], 1)} leftLabel={sp.left ?? 'ON AIR'} rightLabel={sp.right ?? 'OFF AIR'}
+            leftText={sp.left_text} rightText={sp.right_text} diagonal={sp.diagonal} seed={i} year={yearOf[it.bi]} clockFrom={it.from} durationInFrames={f.durationInFrames} />;
+        }
         return (
           <Sequence key={i} {...f} name={`${it.type} ${it.bi ?? ''}`}>
-            {lead > 0 ? <Transition lead={lead} kind={Math.floor(random(`tr${i}`) * KINDS)}>{body}</Transition> : body}
+            {lead > 0 && onAir(it) && onAir(prev) && it.bi !== prev.bi ? <Static lead={lead}>{body}</Static>
+              : lead > 0 ? <Transition lead={lead} kind={onAir(it) && onAir(prev) ? 0 : Math.floor(random(`tr${i}`) * KINDS)}>{body}</Transition> : body}
           </Sequence>
         );
       })}
@@ -77,6 +106,8 @@ export const Film: React.FC<{film: FilmT}> = ({film}) => {
           o.type === 'figure' ? <Figure value={o.value} prefix={o.prefix} suffix={o.suffix} label={o.label} durationInFrames={f.durationInFrames} /> :
           o.type === 'leak' ? <LightLeak seed={o.seed} durationInFrames={f.durationInFrames} /> :
           o.type === 'kinetic' ? <Kinetic text={o.text} kind={o.kind} durationInFrames={f.durationInFrames} /> :
+          o.type === 'truth' ? <Truth text={o.text} label={o.label} durationInFrames={f.durationInFrames} /> :
+          o.type === 'power' ? <PowerOff reverse={o.reverse} durationInFrames={f.durationInFrames} /> :
           o.type === 'file' ? <CaseFile title={o.title} lines={o.lines} stamp={o.stamp} durationInFrames={f.durationInFrames} /> :
           o.type === 'lower' ? <LowerThird name={o.name} role={o.role} high={o.high} durationInFrames={f.durationInFrames} /> :
           <Footnote text={o.text} durationInFrames={f.durationInFrames} />;
