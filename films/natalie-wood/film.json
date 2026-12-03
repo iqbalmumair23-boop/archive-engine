@@ -1,0 +1,1512 @@
+{
+  "title": "Natalie Wood: The Two Missing Hours",
+  "star": {
+    "name": "Natalie Wood",
+    "era": [
+      1943,
+      1981
+    ]
+  },
+  "look": {
+    "grain": 0.06,
+    "vignette": 0.45
+  },
+  "beats": [
+    {
+      "seg": "hook",
+      "text": "At around five past eleven on the night of November 28th, 1981, a stockbroker named Marilyn Wayne woke up on a boat called the Capricorn, anchored off Catalina Island.",
+      "shots": [
+        {
+          "kind": "clip",
+          "q": "Catalina Island Two Harbors night harbor boats",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "Isthmus Cove Catalina Island moored boats 1980s",
+          "star": false,
+          "at": 14
+        }
+      ]
+    },
+    {
+      "seg": "hook",
+      "text": "A woman's voice was coming across the water.",
+      "shots": [
+        {
+          "kind": "clip",
+          "q": "dark ocean water night waves",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "hook",
+      "text": "\"Help me, someone please help me, I'm drowning.\"",
+      "shots": [
+        {
+          "kind": "clip",
+          "q": "dark water night moonlight surface",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "hook",
+      "text": "Wayne says it went on for about twenty minutes.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Marilyn Wayne witness Natalie Wood",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "hook",
+      "text": "Then it stopped.",
+      "shots": [
+        {
+          "kind": "clip",
+          "q": "calm black sea at night",
+          "star": false
+        }
+      ],
+      "kinetic": {
+        "text": "Then it stopped."
+      }
+    },
+    {
+      "seg": "hook",
+      "text": "Somewhere out in that same water was Natalie Wood.",
+      "shots": [
+        {
+          "kind": "clip",
+          "q": "Natalie Wood 1981 interview"
+        },
+        {
+          "kind": "photo",
+          "q": "Natalie Wood 1980 portrait",
+          "at": 5
+        }
+      ]
+    },
+    {
+      "seg": "hook",
+      "text": "Forty-three years old.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Natalie Wood 1979 portrait smiling"
+        }
+      ],
+      "figure": {
+        "value": 43,
+        "label": "years old"
+      }
+    },
+    {
+      "seg": "hook",
+      "text": "Three Oscar nominations.",
+      "shots": [
+        {
+          "kind": "clip",
+          "q": "Natalie Wood Academy Awards arrival"
+        }
+      ],
+      "figure": {
+        "value": 3,
+        "label": "Oscar nominations"
+      }
+    },
+    {
+      "seg": "hook",
+      "text": "And she couldn't swim.",
+      "shots": [
+        {
+          "kind": "clip",
+          "q": "Natalie Wood Splendor in the Grass 1961 scene"
+        }
+      ]
+    },
+    {
+      "seg": "hook",
+      "text": "She'd been afraid of dark water since she was a little girl.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Natalie Wood child actress 1940s"
+        },
+        {
+          "kind": "photo",
+          "film": "The Green Promise",
+          "year": 1949,
+          "at": 6
+        }
+      ]
+    },
+    {
+      "seg": "hook",
+      "text": "So how does a woman who wouldn't go near the ocean at night end up in it, alone, a mile from her own yacht, wearing a flannel nightgown and a down jacket?",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Natalie Wood Robert Wagner yacht Splendour"
+        },
+        {
+          "kind": "clip",
+          "q": "Catalina Island coastline night",
+          "star": false,
+          "at": 12
+        }
+      ]
+    },
+    {
+      "seg": "hook",
+      "text": "Her death certificate can't tell you.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Natalie Wood death certificate",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "hook",
+      "text": "In 2012, more than thirty years after the fact, the Los Angeles County coroner went back and changed it.",
+      "shots": [
+        {
+          "kind": "print",
+          "q": "Natalie Wood death certificate amended 2012 newspaper",
+          "find": "Wood",
+          "year": 2012
+        }
+      ],
+      "file": {
+        "title": "Los Angeles County Coroner",
+        "lines": [
+          "NAME:  Natalie Wood",
+          "DIED:  November 29, 1981",
+          "1981:  Accidental drowning",
+          "2012:  Drowning and other",
+          "       undetermined factors"
+        ],
+        "stamp": "AMENDED"
+      },
+      "year": 2012
+    },
+    {
+      "seg": "hook",
+      "text": "\"Accidental drowning\" became \"drowning and other undetermined factors.\"",
+      "shots": [
+        {
+          "kind": "print",
+          "q": "Natalie Wood undetermined factors newspaper 2012",
+          "find": "undetermined"
+        }
+      ]
+    },
+    {
+      "seg": "hook",
+      "text": "A reversal like that, three decades on, is rare.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Natalie Wood 1970s portrait"
+        }
+      ]
+    },
+    {
+      "seg": "hook",
+      "text": "I'm going to take you through those last hours as close to minute by minute as the record allows, put the three men on that boat side by side, and then show you what the studio tried to do with her unfinished film while the case was still warm.",
+      "shots": [
+        {
+          "kind": "clip",
+          "q": "Natalie Wood Robert Wagner Christopher Walken 1981",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "Splendour yacht Natalie Wood Robert Wagner deck",
+          "at": 14
+        }
+      ],
+      "kinetic": {
+        "text": "Natalie Wood: The Two Missing Hours",
+        "kind": "title",
+        "dur": 4
+      }
+    },
+    {
+      "seg": "chapter",
+      "title": "Thanksgiving Weekend",
+      "year": "1981"
+    },
+    {
+      "seg": "line",
+      "text": "Thanksgiving weekend. The boat was the Splendour, sixty feet, owned by Natalie and her husband, Robert Wagner.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Robert Wagner Natalie Wood Splendour yacht 1976",
+          "year": 1981
+        },
+        {
+          "kind": "clip",
+          "q": "Natalie Wood Robert Wagner boating home movie",
+          "at": 10
+        }
+      ],
+      "figure": {
+        "value": 60,
+        "suffix": " ft",
+        "label": "the Splendour",
+        "at": 6
+      },
+      "lower": {
+        "name": "Robert Wagner",
+        "role": "Natalie's husband"
+      },
+      "year": 1981
+    },
+    {
+      "seg": "line",
+      "text": "They'd married in 1957, divorced in 1962, and remarried in 1972, and Hollywood adored that second-chance story.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Natalie Wood Robert Wagner wedding 1957",
+          "year": 1957
+        },
+        {
+          "kind": "photo",
+          "q": "Natalie Wood Robert Wagner remarry 1972",
+          "at": 13
+        }
+      ],
+      "year": 1957
+    },
+    {
+      "seg": "line",
+      "text": "The guest that weekend was Christopher Walken.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Christopher Walken 1981 portrait",
+          "star": false
+        }
+      ],
+      "lower": {
+        "name": "Christopher Walken",
+        "role": "Co-star, Brainstorm"
+      }
+    },
+    {
+      "seg": "line",
+      "text": "Natalie had spent the autumn shooting a science fiction picture called Brainstorm with him, and the production was on a holiday break.",
+      "shots": [
+        {
+          "kind": "photo",
+          "film": "Brainstorm",
+          "year": 1983
+        },
+        {
+          "kind": "photo",
+          "q": "Natalie Wood Christopher Walken Brainstorm set",
+          "at": 9
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Walken was thirty-eight and two years past his Oscar for The Deer Hunter.",
+      "shots": [
+        {
+          "kind": "clip",
+          "q": "Christopher Walken Oscar The Deer Hunter 1979",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "film": "The Deer Hunter",
+          "year": 1978,
+          "star": false,
+          "at": 6
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Natalie's sister Lana and the boat's captain have both said the couple fought about Walken that weekend.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Lana Wood actress portrait",
+          "star": false
+        }
+      ],
+      "lower": {
+        "name": "Lana Wood",
+        "role": "Natalie's sister"
+      }
+    },
+    {
+      "seg": "line",
+      "text": "That captain, Dennis Davern, is the fourth person aboard.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Dennis Davern captain Splendour",
+          "star": false
+        }
+      ],
+      "lower": {
+        "name": "Dennis Davern",
+        "role": "Captain of the Splendour"
+      }
+    },
+    {
+      "seg": "line",
+      "text": "Remember his name.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Dennis Davern interview",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "He's the reason this case refused to stay closed.",
+      "shots": [
+        {
+          "kind": "print",
+          "q": "Dennis Davern Natalie Wood case reopened newspaper 2011",
+          "find": "Davern"
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "On Saturday the 28th the weather turned ugly.",
+      "shots": [
+        {
+          "kind": "clip",
+          "q": "stormy sea rain boats harbor",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "The Splendour was moored off Two Harbors, and Natalie, Wagner and Walken went ashore for dinner at Doug's Harbor Reef.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Doug's Harbor Reef restaurant Two Harbors Catalina",
+          "star": false
+        },
+        {
+          "kind": "clip",
+          "q": "Two Harbors Catalina Island",
+          "star": false,
+          "at": 12
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "They drank a lot.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "cocktail glasses bar 1980s",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Wagner's own memoir has them back on the yacht around ten.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Pieces of My Heart Robert Wagner book cover",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "After that, the accounts stop agreeing.",
+      "shots": [
+        {
+          "kind": "clip",
+          "q": "yacht at night harbor lights",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "chapter",
+      "title": "Two Stories",
+      "year": "1981"
+    },
+    {
+      "seg": "line",
+      "text": "Wagner tells it this way in his 2008 memoir, Pieces of My Heart.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Robert Wagner 2008 book signing Pieces of My Heart",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "He and Walken got into an argument about Natalie's career, about how much of herself an actress should hand over to a role.",
+      "shots": [
+        {
+          "kind": "clip",
+          "q": "Robert Wagner interview Natalie Wood",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "Robert Wagner Christopher Walken",
+          "star": false,
+          "at": 10
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "It got loud.",
+      "shots": [
+        {
+          "kind": "clip",
+          "q": "wine glasses table argument dramatic",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Natalie left the table and went to the stateroom.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Splendour yacht stateroom interior",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "When Wagner went to find her later, she was gone, and so was the yacht's little dinghy, the Valiant.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Valiant dinghy Natalie Wood",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "He assumed she'd taken it ashore to get away from the two of them.",
+      "shots": [
+        {
+          "kind": "clip",
+          "q": "small dinghy boat night water",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Davern's version, from his 2009 book Goodbye Natalie, Goodbye Splendour, is a lot darker.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Robert Wagner portrait 1980s",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "Dennis Davern Goodbye Natalie Goodbye Splendour book",
+          "star": false,
+          "at": 7
+        }
+      ],
+      "split": {
+        "left": "WAGNER'S VERSION",
+        "right": "DAVERN'S VERSION",
+        "left_text": "An argument about her career.",
+        "right_text": "A smashed bottle. A fight on the back deck.",
+        "diagonal": true
+      }
+    },
+    {
+      "seg": "line",
+      "text": "He says Wagner smashed a wine bottle on the table during that argument.",
+      "shots": [
+        {
+          "kind": "clip",
+          "q": "broken wine bottle glass",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "He says he heard Natalie and Wagner fighting in the stateroom, then out on the back deck, and then nothing.",
+      "shots": [
+        {
+          "kind": "clip",
+          "q": "yacht back deck night",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "He also claims that when he wanted to switch on the searchlight and radio for help, Wagner told him not to.",
+      "shots": [
+        {
+          "kind": "clip",
+          "q": "boat searchlight night sea",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Now lay the clock over both stories.",
+      "shots": [
+        {
+          "kind": "clip",
+          "q": "old clock ticking close up",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Wayne puts the cries between roughly 11:05 and 11:25.",
+      "shots": [
+        {
+          "kind": "clip",
+          "q": "Marilyn Wayne interview Natalie Wood screams",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Her boyfriend, John Payne, told police it was closer to midnight, so the paper trail gets messy right here.",
+      "shots": [
+        {
+          "kind": "print",
+          "q": "Natalie Wood cries for help witness newspaper",
+          "find": "help"
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Wayne says someone shouted back across the water, something like, hold on, we're coming to get you.",
+      "shots": [
+        {
+          "kind": "clip",
+          "q": "dark water night harbor",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Nobody came.",
+      "shots": [
+        {
+          "kind": "clip",
+          "q": "empty sea at night",
+          "star": false
+        }
+      ],
+      "kinetic": {
+        "text": "Nobody came."
+      }
+    },
+    {
+      "seg": "line",
+      "text": "The first radio call from the Splendour went out at about 1:30 in the morning.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "marine radio 1980s boat",
+          "star": false
+        }
+      ],
+      "mode": "offair",
+      "truth": "First call for help: / about 1:30 a.m."
+    },
+    {
+      "seg": "line",
+      "text": "Natalie's body was found just before eight, floating face down near Blue Cavern Point, about a mile from the boat.",
+      "shots": [
+        {
+          "kind": "clip",
+          "q": "Blue Cavern Point Catalina Island",
+          "star": false
+        },
+        {
+          "kind": "print",
+          "q": "Natalie Wood drowns newspaper 1981",
+          "find": "Natalie Wood",
+          "at": 10
+        }
+      ],
+      "mode": "offair"
+    },
+    {
+      "seg": "line",
+      "text": "The dinghy had washed up in a cove nearby.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Natalie Wood dinghy found cove 1981",
+          "star": false
+        }
+      ],
+      "mode": "offair"
+    },
+    {
+      "seg": "line",
+      "text": "Between the screams and that radio call there's a hole.",
+      "shots": [
+        {
+          "kind": "clip",
+          "q": "night sea waves slow",
+          "star": false
+        }
+      ],
+      "mode": "offair"
+    },
+    {
+      "seg": "line",
+      "text": "Depending on whose clock you trust, it runs from ninety minutes to well over two hours.",
+      "shots": [
+        {
+          "kind": "clip",
+          "q": "clock hands time passing",
+          "star": false
+        }
+      ],
+      "mode": "offair",
+      "truth": "A gap of 90 minutes / to over two hours."
+    },
+    {
+      "seg": "line",
+      "text": "Everything people have argued about for forty-five years lives inside it.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Natalie Wood 1981 portrait"
+        }
+      ],
+      "mode": "offair"
+    },
+    {
+      "seg": "chapter",
+      "title": "The Official Version",
+      "year": "1981"
+    },
+    {
+      "seg": "line",
+      "text": "The 1981 autopsy was done by Thomas Noguchi, the same coroner who handled Marilyn Monroe and Robert Kennedy.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Thomas Noguchi coroner 1981",
+          "star": false
+        },
+        {
+          "kind": "print",
+          "q": "Noguchi Natalie Wood autopsy 1981 newspaper",
+          "find": "Noguchi",
+          "at": 12
+        }
+      ],
+      "file": {
+        "title": "Autopsy, 1981",
+        "lines": [
+          "EXAMINER: Thomas Noguchi",
+          "BLOOD ALCOHOL: 0.14",
+          "BRUISES: arms and legs",
+          "SCRAPE: left cheek"
+        ],
+        "stamp": "ACCIDENTAL",
+        "at": 2
+      },
+      "lower": {
+        "name": "Dr. Thomas Noguchi",
+        "role": "Los Angeles County coroner"
+      }
+    },
+    {
+      "seg": "line",
+      "text": "Her blood alcohol came back at 0.14.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Natalie Wood autopsy report",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "She had bruises on her arms and legs and a scrape on her left cheek.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "coroner press conference 1981 Natalie Wood",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Noguchi's reading became the official one.",
+      "shots": [
+        {
+          "kind": "print",
+          "q": "Natalie Wood accidental drowning ruled 1981",
+          "find": "accident"
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "The dinghy was banging against the hull, she went down to tie it off, slipped, hit her face, and went in.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Valiant dinghy Splendour stern swim step",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "film": "Splendor in the Grass",
+          "year": 1961,
+          "at": 10
+        }
+      ],
+      "split": {
+        "left": "THE OFFICIAL VERSION",
+        "right": "THE PROBLEM",
+        "left_text": "She slipped tying off the dinghy.",
+        "right_text": "She was afraid of dark water all her life.",
+        "diagonal": true
+      }
+    },
+    {
+      "seg": "line",
+      "text": "The down jacket soaked through and pulled her down.",
+      "shots": [
+        {
+          "kind": "clip",
+          "q": "ocean water surface underwater dark",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "She tried to climb into the Valiant and couldn't.",
+      "shots": [
+        {
+          "kind": "clip",
+          "q": "small boat rocking waves night",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "It's a tidy explanation.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Natalie Wood 1981 Brainstorm still"
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "I just don't buy it.",
+      "shots": [
+        {
+          "kind": "clip",
+          "q": "Natalie Wood 1970s interview"
+        }
+      ],
+      "kinetic": {
+        "text": "I just don't buy it."
+      }
+    },
+    {
+      "seg": "line",
+      "text": "It asks you to believe that a woman who was frightened of water her whole life climbed down to the swim step, drunk, in the rain, around midnight, to sort out a rope, with a professional captain on board whose whole job was that rope.",
+      "shots": [
+        {
+          "kind": "clip",
+          "q": "yacht swim step rain night",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "Natalie Wood portrait 1980",
+          "at": 14
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "On Splendor in the Grass she was so scared of the reservoir scene that she asked Elia Kazan for a double.",
+      "shots": [
+        {
+          "kind": "photo",
+          "film": "Splendor in the Grass",
+          "year": 1961
+        },
+        {
+          "kind": "photo",
+          "q": "Elia Kazan 1961 portrait",
+          "star": false,
+          "at": 11
+        }
+      ],
+      "lower": {
+        "name": "Elia Kazan",
+        "role": "Director, Splendor in the Grass"
+      }
+    },
+    {
+      "seg": "line",
+      "text": "He said no, and got her into the water anyway.",
+      "shots": [
+        {
+          "kind": "clip",
+          "q": "Splendor in the Grass 1961 trailer"
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "She didn't go near dark water casually.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Natalie Wood 1961 portrait"
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Ever.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Natalie Wood close up black and white"
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "The 2012 review backs up the doubt, at least partly.",
+      "shots": [
+        {
+          "kind": "print",
+          "q": "Natalie Wood coroner report bruises 2013",
+          "find": "bruises",
+          "year": 2012
+        }
+      ],
+      "year": 2012
+    },
+    {
+      "seg": "line",
+      "text": "Dr. Lakshmanan Sathyavagiswaran, the county's chief medical examiner, went through what was left of the evidence, and several key pieces were missing.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Lakshmanan Sathyavagiswaran medical examiner",
+          "star": false
+        }
+      ],
+      "lower": {
+        "name": "Dr. Lakshmanan Sathyavagiswaran",
+        "role": "L.A. County chief medical examiner"
+      }
+    },
+    {
+      "seg": "line",
+      "text": "His conclusion was that the bruises on her upper arms looked fresh and could have happened before she hit the water.",
+      "shots": [
+        {
+          "kind": "print",
+          "q": "Natalie Wood bruises before death report",
+          "find": "bruise"
+        }
+      ],
+      "mode": "offair",
+      "truth": "Bruises looked fresh. / Possibly before / she was in the water."
+    },
+    {
+      "seg": "line",
+      "text": "With that many unanswered questions, he could no longer call it an accident.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Los Angeles County coroner building",
+          "star": false
+        }
+      ],
+      "mode": "offair"
+    },
+    {
+      "seg": "line",
+      "text": "He also noted she had no history of suicide and left no note.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Natalie Wood 1979 portrait"
+        }
+      ],
+      "mode": "offair",
+      "truth": "No history of suicide. / No note."
+    },
+    {
+      "seg": "chapter",
+      "title": "The Machine",
+      "year": "1983"
+    },
+    {
+      "seg": "line",
+      "text": "Before I give you my verdict, there's a second story from that week that almost nobody tells.",
+      "shots": [
+        {
+          "kind": "photo",
+          "film": "Brainstorm",
+          "year": 1983
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Brainstorm was an eighteen-million-dollar MGM picture directed by Douglas Trumbull, the effects genius behind 2001.",
+      "shots": [
+        {
+          "kind": "poster",
+          "film": "Brainstorm",
+          "year": 1983
+        },
+        {
+          "kind": "photo",
+          "q": "Douglas Trumbull director 1983",
+          "star": false,
+          "at": 9
+        }
+      ],
+      "figure": {
+        "value": 18000000,
+        "prefix": "$",
+        "label": "budget, MGM",
+        "at": 2
+      },
+      "lower": {
+        "name": "Douglas Trumbull",
+        "role": "Director, Brainstorm"
+      }
+    },
+    {
+      "seg": "line",
+      "text": "The premise was a machine that records everything a person feels onto tape, right up to the moment of death.",
+      "shots": [
+        {
+          "kind": "clip",
+          "q": "Brainstorm 1983 trailer"
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "By November her crucial scenes, the ones where the machine reads her mind, were already done.",
+      "shots": [
+        {
+          "kind": "photo",
+          "film": "Brainstorm",
+          "year": 1983
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Trumbull later said that if she'd died one day earlier in the schedule, he couldn't have finished the film.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Douglas Trumbull Brainstorm set",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "MGM didn't want him to finish it.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "MGM studio Culver City 1981",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "The studio was in financial trouble, and its executives moved to shut the production down and collect on the insurance.",
+      "shots": [
+        {
+          "kind": "print",
+          "q": "MGM Brainstorm insurance Natalie Wood 1981 newspaper",
+          "find": "Brainstorm"
+        }
+      ],
+      "mode": "offair"
+    },
+    {
+      "seg": "line",
+      "text": "The policy sat with Lloyd's of London.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Lloyd's of London building",
+          "star": false
+        }
+      ],
+      "mode": "offair"
+    },
+    {
+      "seg": "line",
+      "text": "Lloyd's took depositions from Trumbull and others on the film, worked out that the film could still be completed, and refused to pay out for a picture that wasn't actually ruined.",
+      "shots": [
+        {
+          "kind": "print",
+          "q": "Lloyd's of London Brainstorm finish film 1982",
+          "find": "Lloyd"
+        }
+      ],
+      "mode": "offair",
+      "truth": "Lloyd's of London: / the film could / still be finished."
+    },
+    {
+      "seg": "line",
+      "text": "In the end the insurer put up the money to finish it.",
+      "shots": [
+        {
+          "kind": "print",
+          "q": "Brainstorm filming resumes 1982 newspaper",
+          "find": "Brainstorm"
+        }
+      ],
+      "mode": "offair"
+    },
+    {
+      "seg": "line",
+      "text": "Trumbull rewrote around the gaps, used Lana Wood as a stand-in for the shots he was missing, and cut several water scenes, one of them Natalie and Walken jumping into a swimming pool.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Lana Wood 1980s",
+          "star": false
+        },
+        {
+          "kind": "clip",
+          "q": "Brainstorm 1983 Christopher Walken scene",
+          "star": false,
+          "at": 12
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Brainstorm opened on September 30th, 1983, with a dedication on screen: \"To Natalie.\"",
+      "shots": [
+        {
+          "kind": "poster",
+          "film": "Brainstorm",
+          "year": 1983
+        },
+        {
+          "kind": "clip",
+          "q": "Brainstorm 1983 film ending",
+          "at": 9
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Trumbull never directed another Hollywood feature.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Douglas Trumbull portrait",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Sit with that for a second.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Natalie Wood 1981 smiling portrait"
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "In the weeks after her death, the people who'd been paying her were running the numbers on whether she was worth more as an insurance claim.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Natalie Wood 1981 last photo"
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "That's the industry she'd given her whole childhood to, since before Miracle on 34th Street.",
+      "shots": [
+        {
+          "kind": "photo",
+          "film": "Miracle on 34th Street",
+          "year": 1947
+        },
+        {
+          "kind": "photo",
+          "q": "Natalie Wood child 1946",
+          "at": 8
+        }
+      ]
+    },
+    {
+      "seg": "chapter",
+      "title": "The Verdict",
+      "year": "2022"
+    },
+    {
+      "seg": "line",
+      "text": "So where do I come down on that night?",
+      "shots": [
+        {
+          "kind": "clip",
+          "q": "Catalina Island sea calm morning",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "The accident theory, the one where she goes out alone to fix a noisy dinghy, is the weakest story anyone has told about it.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Valiant dinghy Natalie Wood 1981",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "A fight happened.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Robert Wagner Natalie Wood 1981"
+        }
+      ],
+      "kinetic": {
+        "text": "A fight happened."
+      }
+    },
+    {
+      "seg": "line",
+      "text": "Wagner describes one with Walken, Davern describes Wagner fighting with Natalie, and both of them put it right before she vanished.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Robert Wagner Christopher Walken 1981",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "Dennis Davern portrait",
+          "star": false,
+          "at": 12
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "In 2018 the sheriff's lieutenant on the case, John Corina, named Wagner a person of interest and said his story \"doesn't really add up.\"",
+      "shots": [
+        {
+          "kind": "clip",
+          "q": "John Corina Natalie Wood press conference 2018",
+          "star": false,
+          "year": 2018
+        },
+        {
+          "kind": "print",
+          "q": "Robert Wagner person of interest 2018",
+          "find": "person of interest",
+          "at": 12
+        }
+      ],
+      "lower": {
+        "name": "Lt. John Corina",
+        "role": "L.A. County Sheriff's Department"
+      },
+      "year": 2018
+    },
+    {
+      "seg": "line",
+      "text": "But I'd be lying to you if I said anyone has proven a crime.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Robert Wagner 2018",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Wagner was never charged.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Robert Wagner portrait older",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "He has always denied any wrongdoing.",
+      "shots": [
+        {
+          "kind": "clip",
+          "q": "Robert Wagner interview 2010s",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "In May 2022 the Sheriff's Department said every lead had been exhausted, dropped him as a person of interest, and left the case open and unsolved.",
+      "shots": [
+        {
+          "kind": "print",
+          "q": "Natalie Wood case leads exhausted 2018",
+          "find": "person of interest"
+        },
+        {
+          "kind": "print",
+          "q": "Natalie Wood case open unsolved 2022",
+          "find": "unsolved",
+          "at": 13
+        }
+      ],
+      "split": {
+        "left": "2018",
+        "right": "2022",
+        "left_text": "Wagner named a person of interest.",
+        "right_text": "All leads exhausted. The case stays open.",
+        "diagonal": false
+      }
+    },
+    {
+      "seg": "line",
+      "text": "He turned ninety-six this year.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Robert Wagner 96th birthday 2026",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Walken has barely said a word about that night in four decades, and Davern has told it more than one way.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Christopher Walken portrait 2000s",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "Dennis Davern 2011 interview",
+          "star": false,
+          "at": 10
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "And the family doesn't line up behind one story either.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Natalie Wood family Robert Wagner daughters",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Lana believes Wagner knows more than he's said.",
+      "shots": [
+        {
+          "kind": "clip",
+          "q": "Lana Wood interview Natalie Wood",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Natalie's daughter Natasha, who was eleven that weekend, produced the 2020 HBO documentary What Remains Behind, sat Wagner down for it, and defends him.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Natasha Gregson Wagner",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "Natalie Wood What Remains Behind HBO 2020",
+          "star": false,
+          "at": 12
+        }
+      ],
+      "lower": {
+        "name": "Natasha Gregson Wagner",
+        "role": "Natalie's daughter"
+      }
+    },
+    {
+      "seg": "line",
+      "text": "Here's what I'm sure of.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Natalie Wood 1970s portrait black and white"
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Somebody heard a woman screaming for help across that cove, and the Splendour's first call for help didn't go out until somewhere between ninety minutes and two hours later.",
+      "shots": [
+        {
+          "kind": "clip",
+          "q": "Catalina Island cove night water",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "Splendour yacht 1981",
+          "star": false,
+          "at": 12
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Whether that delay came from panic, from drink, from a husband assuming his wife had gone ashore to cool off, or from something much worse, the evidence that might have settled it was lost decades ago.",
+      "shots": [
+        {
+          "kind": "clip",
+          "q": "dark sea waves night slow",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Natalie Wood's last film is about a machine that records what's in a person's mind.",
+      "shots": [
+        {
+          "kind": "photo",
+          "film": "Brainstorm",
+          "year": 1983
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "The machine was a prop.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Brainstorm 1983 headset machine",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "outro",
+      "text": "The three men who walked off the Splendour that morning were real, and in forty-five years nobody has managed to play back the two hours that matter.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Natalie Wood portrait 1960s"
+        },
+        {
+          "kind": "clip",
+          "q": "dark ocean at dawn",
+          "star": false,
+          "at": 12
+        }
+      ]
+    }
+  ],
+  "style": "broadcast",
+  "show_credits": false,
+  "life": [
+    1938,
+    1981
+  ],
+  "music": {
+    "level": -25,
+    "lowpass": 9000,
+    "credits": [
+      "Lightless Dawn Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/",
+      "Ghost Story Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/",
+      "Sad Trio Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/",
+      "Floating Cities Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/",
+      "Cryptic Sorrow Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/",
+      "Despair and Triumph Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/"
+    ]
+  }
+}
