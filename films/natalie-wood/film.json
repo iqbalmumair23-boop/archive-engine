@@ -114,17 +114,8 @@
       "shots": [
         {
           "kind": "clip",
-          "q": "dark water night moonlight surface",
-          "star": false,
-          "tries": 2,
-          "src": "assets/b02-0.mp4",
-          "credit": "montymole2000@hotmail.com / ArchiveOrg",
-          "source": "https://archive.org/details/C64GVA285-SilentService",
-          "src_t": 796,
-          "w": 1440,
-          "h": 1080,
-          "dur": 5,
-          "unchecked": true
+          "q": "Natalie Wood 1981 photo",
+          "star": false
         }
       ],
       "vo": "vo/b02.flac",
@@ -338,18 +329,7 @@
           "film": "The Green Promise",
           "year": 1949,
           "at": 6,
-          "tries": 2,
-          "src": "assets/b09-1.jpg",
-          "credit": "Simon & Schuster",
-          "source": "https://www.simonandschuster.com/books/1949/Dustin-Weaver/9781534397101",
-          "w": 1400,
-          "h": 2153,
-          "unchecked": true,
-          "focus": {
-            "x": 0.497,
-            "y": 0.389
-          },
-          "face": 0.37
+          "q": "The Green Promise 1949 Natalie Wood"
         }
       ],
       "vo": "vo/b09.flac",
@@ -993,15 +973,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Dennis Davern interview",
-          "star": false,
-          "tries": 2,
-          "src": "assets/b24-0.jpg",
-          "credit": "Fox News",
-          "source": "https://www.foxnews.com/entertainment/natalie-wood-mystery-who-is-yacht-captain-dennis-davern",
-          "w": 1200,
-          "h": 675,
-          "unchecked": true
+          "q": "Dennis Davern 1980s",
+          "star": false
         }
       ],
       "vo": "vo/b24.flac",
@@ -1298,16 +1271,8 @@
       "shots": [
         {
           "kind": "clip",
-          "q": "spilled red wine glass on table",
-          "star": false,
-          "src": "assets/b34-0.mp4",
-          "credit": "WatchMojo / Dailymotion",
-          "source": "https://www.dailymotion.com/video/xdn7ik",
-          "src_t": 70.6,
-          "w": 1920,
-          "h": 1080,
-          "dur": 3.57,
-          "unchecked": true
+          "q": "Natalie Wood Robert Wagner 1980 photo",
+          "star": false
         }
       ],
       "vo": "vo/b34.flac",
@@ -1484,15 +1449,8 @@
       "shots": [
         {
           "kind": "clip",
-          "q": "broken glass bottle shattering slow motion",
-          "star": false,
-          "src": "assets/b39-0.mp4",
-          "credit": "Mister Buzz / Dailymotion",
-          "source": "https://www.dailymotion.com/video/x1hxsff",
-          "src_t": 9.9,
-          "w": 1688,
-          "h": 1080,
-          "dur": 4.93
+          "q": "Natalie Wood Christopher Walken Brainstorm photo",
+          "star": false
         }
       ],
       "vo": "vo/b39.flac",
@@ -1519,16 +1477,8 @@
       "shots": [
         {
           "kind": "clip",
-          "q": "boat deck at night with lights reflection water",
-          "star": false,
-          "src": "assets/b40-0.mp4",
-          "credit": "mediarakyat / Dailymotion",
-          "source": "https://www.dailymotion.com/video/x45g1nz",
-          "src_t": 122.2,
-          "w": 1920,
-          "h": 1080,
-          "dur": 4.97,
-          "unchecked": true
+          "q": "Natalie Wood on yacht",
+          "star": false
         }
       ],
       "vo": "vo/b40.flac",
@@ -1599,17 +1549,8 @@
       "shots": [
         {
           "kind": "clip",
-          "q": "old clock ticking close up",
-          "star": false,
-          "tries": 1,
-          "src": "assets/b42-0.mp4",
-          "credit": "Markiplier, CrankGameplays / ArchiveOrg",
-          "source": "https://archive.org/details/unus-annus",
-          "src_t": 67.4,
-          "w": 1920,
-          "h": 1080,
-          "dur": 5,
-          "unchecked": true
+          "q": "Natalie Wood 1980 interview",
+          "star": false
         }
       ],
       "vo": "vo/b42.flac",
@@ -2255,17 +2196,8 @@
       "shots": [
         {
           "kind": "clip",
-          "q": "small boat rocking waves night",
-          "star": false,
-          "tries": 1,
-          "src": "assets/b60-0.mp4",
-          "credit": "5 GO FISHING / Dailymotion",
-          "source": "https://www.dailymotion.com/video/x7wev8j",
-          "src_t": 100,
-          "w": 1920,
-          "h": 1080,
-          "dur": 5,
-          "unchecked": true
+          "q": "Natalie Wood 1970s photo by the sea",
+          "star": false
         }
       ],
       "vo": "vo/b60.flac",
@@ -2348,16 +2280,8 @@
       "shots": [
         {
           "kind": "clip",
-          "q": "rain on water surface at night",
-          "star": false,
-          "src": "assets/b63-0.mp4",
-          "credit": "Newsflare / Dailymotion",
-          "source": "https://www.dailymotion.com/video/x5rowgc",
-          "src_t": 148.8,
-          "w": 1920,
-          "h": 1080,
-          "dur": 5,
-          "unchecked": true
+          "q": "Natalie Wood 1978 photo",
+          "star": false
         },
         {
           "kind": "photo",
@@ -3082,22 +3006,8 @@
       "shots": [
         {
           "kind": "print",
-          "q": "Brainstorm filming resumes 1982 newspaper",
-          "find": "Brainstorm",
-          "tries": 1,
-          "src": "assets/b83-0.jpg",
-          "credit": "Reddit",
-          "source": "https://www.reddit.com/r/TwinCities/comments/sewioz/1982_twin_cities_computer_user_newspaper/",
-          "w": 1812,
-          "h": 2800,
-          "highlight": [
-            {
-              "x": 0.693,
-              "y": 0.1451,
-              "w": 0.0539,
-              "h": 0.0078
-            }
-          ]
+          "q": "Brainstorm 1983 film still Natalie Wood",
+          "find": "Brainstorm"
         }
       ],
       "mode": "offair",
@@ -3189,16 +3099,8 @@
       "text": "Brainstorm opened on September 30th, 1983, with a dedication on screen: \"To Natalie.\"",
       "shots": [
         {
-          "kind": "poster",
-          "film": "Brainstorm",
-          "year": 1983,
-          "tries": 1,
-          "src": "assets/b85-0.jpg",
-          "credit": "Film Art Gallery",
-          "source": "https://filmartgallery.com/products/a-christmas-story-8720?srsltid=AY6E962OWj07QqRULFqc9v-zm3v1xsW2HoUWsYXiXQB1n9Zyexh5cITg",
-          "w": 1877,
-          "h": 2800,
-          "unchecked": true
+          "kind": "photo",
+          "q": "Brainstorm 1983 Christopher Walken Louise Fletcher still"
         },
         {
           "kind": "clip",
@@ -3404,17 +3306,8 @@
       "shots": [
         {
           "kind": "clip",
-          "q": "Catalina Island sea calm morning",
-          "star": false,
-          "tries": 1,
-          "src": "assets/b91-0.mp4",
-          "credit": "Newsbreaker on Ora.tv / Dailymotion",
-          "source": "https://www.dailymotion.com/video/x2sp60i",
-          "src_t": 42.9,
-          "w": 1920,
-          "h": 1080,
-          "dur": 5,
-          "unchecked": true
+          "q": "Catalina Island Two Harbors 1980s",
+          "star": false
         }
       ],
       "vo": "vo/b91.flac",
@@ -3685,16 +3578,8 @@
       "shots": [
         {
           "kind": "clip",
-          "q": "Robert Wagner television interview 2000s",
-          "star": false,
-          "src": "assets/b98-0.mp4",
-          "credit": "Stephen Spielberg 20th century Fox Dreamworks Productions / ArchiveOrg",
-          "source": "https://archive.org/details/minority-report_202211",
-          "src_t": 9,
-          "w": 1440,
-          "h": 1080,
-          "dur": 4.97,
-          "unchecked": true
+          "q": "Robert Wagner talks about Natalie Wood interview",
+          "star": false
         }
       ],
       "vo": "vo/b98.flac",
@@ -3879,16 +3764,8 @@
       "shots": [
         {
           "kind": "clip",
-          "q": "Lana Wood talks about sister Natalie Wood",
-          "star": false,
-          "src": "assets/b103-0.mp4",
-          "credit": "VOICI / Dailymotion",
-          "source": "https://www.dailymotion.com/video/x868vn4",
-          "src_t": 18.6,
-          "w": 1920,
-          "h": 1080,
-          "dur": 4.4,
-          "unchecked": true
+          "q": "Lana Wood interview",
+          "star": false
         }
       ],
       "vo": "vo/b103.flac",
@@ -3998,16 +3875,8 @@
       "shots": [
         {
           "kind": "clip",
-          "q": "Catalina Island harbor at dusk",
-          "star": false,
-          "src": "assets/b106-0.mp4",
-          "credit": "LittleBigWorld / Dailymotion",
-          "source": "https://www.dailymotion.com/video/x2fqot4",
-          "src_t": 82.6,
-          "w": 1920,
-          "h": 1080,
-          "dur": 4.97,
-          "unchecked": true
+          "q": "Natalie Wood Robert Wagner Splendour 1970s",
+          "star": false
         },
         {
           "kind": "photo",
@@ -4281,6 +4150,21 @@
     "https://archive.org/details/youtube-r1TFNr8tcig",
     "https://www.facebook.com/MarcIstookTV/videos/catalina-from-the-clouds/4477044339231093/",
     "https://archive.org/details/NewsOfTheDay1943",
-    "https://www.dailymotion.com/video/x86cesj"
+    "https://www.dailymotion.com/video/x86cesj",
+    "https://archive.org/details/C64GVA285-SilentService",
+    "https://www.simonandschuster.com/books/1949/Dustin-Weaver/9781534397101",
+    "https://www.dailymotion.com/video/x868vn4",
+    "https://www.dailymotion.com/video/x2fqot4",
+    "https://www.foxnews.com/entertainment/natalie-wood-mystery-who-is-yacht-captain-dennis-davern",
+    "https://www.dailymotion.com/video/xdn7ik",
+    "https://www.dailymotion.com/video/x1hxsff",
+    "https://www.dailymotion.com/video/x45g1nz",
+    "https://archive.org/details/unus-annus",
+    "https://www.dailymotion.com/video/x7wev8j",
+    "https://www.dailymotion.com/video/x5rowgc",
+    "https://www.reddit.com/r/TwinCities/comments/sewioz/1982_twin_cities_computer_user_newspaper/",
+    "https://filmartgallery.com/products/a-christmas-story-8720?srsltid=AY6E962OWj07QqRULFqc9v-zm3v1xsW2HoUWsYXiXQB1n9Zyexh5cITg",
+    "https://www.dailymotion.com/video/x2sp60i",
+    "https://archive.org/details/minority-report_202211"
   ]
 }
