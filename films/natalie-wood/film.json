@@ -281,9 +281,8 @@
       "text": "Three Oscar nominations.",
       "shots": [
         {
-          "kind": "clip",
-          "q": "Natalie Wood Academy Awards arrival",
-          "tries": 5
+          "kind": "photo",
+          "q": "Natalie Wood Oscars red carpet"
         }
       ],
       "figure": {
@@ -477,11 +476,8 @@
       "text": "In 2012, more than thirty years after the fact, the Los Angeles County coroner went back and changed it.",
       "shots": [
         {
-          "kind": "print",
-          "q": "Natalie Wood death certificate amended 2012 newspaper",
-          "find": "Wood",
-          "year": 2012,
-          "tries": 5
+          "kind": "photo",
+          "q": "Natalie Wood 1981 news headline"
         }
       ],
       "file": {
@@ -525,10 +521,8 @@
       "text": "\"Accidental drowning\" became \"drowning and other undetermined factors.\"",
       "shots": [
         {
-          "kind": "print",
-          "q": "Natalie Wood undetermined factors newspaper 2012",
-          "find": "undetermined",
-          "tries": 5
+          "kind": "photo",
+          "q": "Natalie Wood case 2012 coroner"
         }
       ],
       "vo": "vo/b13.flac",
@@ -595,9 +589,8 @@
         },
         {
           "kind": "photo",
-          "q": "Splendour yacht Natalie Wood Robert Wagner deck",
-          "at": 14,
-          "tries": 5
+          "q": "Robert Wagner Natalie Wood boat",
+          "at": 14
         }
       ],
       "kinetic": {
@@ -736,9 +729,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Natalie Wood Robert Wagner wedding 1957",
-          "year": 1957,
-          "tries": 5
+          "q": "Natalie Wood Robert Wagner 1957",
+          "year": 1957
         },
         {
           "kind": "photo",
@@ -1024,10 +1016,8 @@
       "text": "He's the reason this case refused to stay closed.",
       "shots": [
         {
-          "kind": "print",
-          "q": "Dennis Davern Natalie Wood case reopened newspaper 2011",
-          "find": "Davern",
-          "tries": 5
+          "kind": "photo",
+          "q": "Dennis Davern 2011"
         }
       ],
       "vo": "vo/b25.flac",
@@ -2051,11 +2041,9 @@
           "h": 908
         },
         {
-          "kind": "print",
-          "q": "Noguchi Natalie Wood autopsy 1981 newspaper",
-          "find": "Noguchi",
-          "at": 12,
-          "tries": 4
+          "kind": "photo",
+          "q": "Thomas Noguchi press conference",
+          "at": 12
         }
       ],
       "file": {
@@ -2102,9 +2090,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Natalie Wood autopsy report",
-          "star": false,
-          "tries": 4
+          "q": "Natalie Wood 1981 newspaper",
+          "star": false
         }
       ],
       "vo": "vo/b55.flac",
@@ -2159,10 +2146,8 @@
       "text": "Noguchi's reading became the official one.",
       "shots": [
         {
-          "kind": "print",
-          "q": "Natalie Wood accidental drowning ruled 1981",
-          "find": "accident",
-          "tries": 4
+          "kind": "photo",
+          "q": "Natalie Wood funeral 1981"
         }
       ],
       "vo": "vo/b57.flac",
@@ -2454,9 +2439,8 @@
       "shots": [
         {
           "kind": "photo",
-          "film": "Splendor in the Grass",
-          "year": 1961,
-          "tries": 4
+          "q": "Splendor in the Grass Natalie Wood Warren Beatty",
+          "year": 1961
         },
         {
           "kind": "photo",
@@ -2570,8 +2554,7 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Natalie Wood close up black and white",
-          "tries": 4
+          "q": "Natalie Wood black and white portrait"
         }
       ],
       "vo": "vo/b67.flac",
@@ -2585,11 +2568,8 @@
       "text": "The 2012 review backs up the doubt, at least partly.",
       "shots": [
         {
-          "kind": "print",
-          "q": "Natalie Wood coroner report bruises 2013",
-          "find": "bruises",
-          "year": 2012,
-          "tries": 4
+          "kind": "photo",
+          "q": "Natalie Wood investigation 2012 sheriff"
         }
       ],
       "year": 2012,
@@ -2660,10 +2640,8 @@
       "text": "His conclusion was that the bruises on her upper arms looked fresh and could have happened before she hit the water.",
       "shots": [
         {
-          "kind": "print",
-          "q": "Natalie Wood bruises before death report",
-          "find": "bruise",
-          "tries": 4
+          "kind": "photo",
+          "q": "Natalie Wood 1981 photo smiling"
         }
       ],
       "mode": "offair",
@@ -2734,8 +2712,7 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Natalie Wood 1979 portrait",
-          "tries": 4
+          "q": "Natalie Wood 1970s glamour portrait"
         }
       ],
       "mode": "offair",
@@ -2769,9 +2746,8 @@
       "shots": [
         {
           "kind": "photo",
-          "film": "Brainstorm",
-          "year": 1983,
-          "tries": 4
+          "q": "Brainstorm 1983 Natalie Wood",
+          "year": 1983
         }
       ],
       "vo": "vo/b74.flac",
@@ -2902,9 +2878,8 @@
       "shots": [
         {
           "kind": "photo",
-          "film": "Brainstorm",
-          "year": 1983,
-          "tries": 4
+          "q": "Brainstorm 1983 film still",
+          "year": 1983
         }
       ],
       "vo": "vo/b77.flac",
@@ -2999,10 +2974,8 @@
       "text": "The studio was in financial trouble, and its executives moved to shut the production down and collect on the insurance.",
       "shots": [
         {
-          "kind": "print",
-          "q": "MGM Brainstorm insurance Natalie Wood 1981 newspaper",
-          "find": "Brainstorm",
-          "tries": 4
+          "kind": "photo",
+          "q": "MGM studios 1980s"
         }
       ],
       "mode": "offair",
@@ -3064,10 +3037,8 @@
       "text": "Lloyd's took depositions from Trumbull and others on the film, worked out that the film could still be completed, and refused to pay out for a picture that wasn't actually ruined.",
       "shots": [
         {
-          "kind": "print",
-          "q": "Lloyd's of London Brainstorm finish film 1982",
-          "find": "Lloyd",
-          "tries": 4
+          "kind": "photo",
+          "q": "Lloyds of London 1980s"
         }
       ],
       "mode": "offair",
@@ -3611,11 +3582,9 @@
           "dur": 5
         },
         {
-          "kind": "print",
-          "q": "Robert Wagner person of interest 2018",
-          "find": "person of interest",
-          "at": 12,
-          "tries": 4
+          "kind": "photo",
+          "q": "Robert Wagner 2018",
+          "at": 12
         }
       ],
       "lower": {
@@ -3747,17 +3716,13 @@
       "text": "In May 2022 the Sheriff's Department said every lead had been exhausted, dropped him as a person of interest, and left the case open and unsolved.",
       "shots": [
         {
-          "kind": "print",
-          "q": "Natalie Wood case leads exhausted 2018",
-          "find": "person of interest",
-          "tries": 4
+          "kind": "photo",
+          "q": "Los Angeles County Sheriff press conference Natalie Wood"
         },
         {
-          "kind": "print",
-          "q": "Natalie Wood case open unsolved 2022",
-          "find": "unsolved",
-          "at": 13,
-          "tries": 4
+          "kind": "photo",
+          "q": "Natalie Wood star Hollywood Walk of Fame",
+          "at": 13
         }
       ],
       "split": {
@@ -4153,9 +4118,8 @@
       "shots": [
         {
           "kind": "photo",
-          "film": "Brainstorm",
-          "year": 1983,
-          "tries": 4
+          "q": "Brainstorm 1983 Christopher Walken Natalie Wood",
+          "year": 1983
         }
       ],
       "vo": "vo/b108.flac",
