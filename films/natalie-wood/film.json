@@ -82,17 +82,16 @@
       "shots": [
         {
           "kind": "clip",
-          "q": "dark ocean water at night slow waves",
+          "q": "night sea waves slow",
           "star": false,
-          "tries": 1,
-          "src": "assets/b01-0.mp4",
-          "credit": "BreakStation / ArchiveOrg",
-          "source": "https://archive.org/details/BreakStationFm",
-          "src_t": 783.1,
-          "w": 1920,
+          "src": "assets/b50-0.mp4",
+          "credit": "OK.ru",
+          "source": "https://ok.ru/video/10025628406182",
+          "src_t": 105.2,
+          "w": 1926,
           "h": 1080,
-          "dur": 5,
-          "unchecked": true
+          "dur": 4.97,
+          "reused": "b50-0"
         }
       ],
       "vo": "vo/b01.flac",
@@ -1113,18 +1112,17 @@
         },
         {
           "kind": "clip",
-          "q": "Avalon Catalina Island harbor aerial",
+          "q": "Catalina Island coastline night",
           "star": false,
-          "at": 12,
-          "tries": 1,
-          "src": "assets/b27-1.mp4",
-          "credit": "VDiscovery / Dailymotion",
-          "source": "https://www.dailymotion.com/video/x7vmtqq",
-          "src_t": 145.3,
-          "w": 1920,
+          "src": "assets/b10-1.mp4",
+          "credit": "Nicola Slone / Dailymotion",
+          "source": "https://www.dailymotion.com/video/x35barg",
+          "src_t": 619.9,
+          "w": 1890,
           "h": 1080,
-          "dur": 4.47,
-          "unchecked": true
+          "dur": 5,
+          "at": 12,
+          "reused": "b10-1"
         }
       ],
       "vo": "vo/b27.flac",
@@ -1431,18 +1429,15 @@
       "text": "He assumed she'd taken it ashore to get away from the two of them.",
       "shots": [
         {
-          "kind": "clip",
-          "q": "small rubber dinghy tied to boat at night",
+          "kind": "photo",
+          "q": "Valiant dinghy Natalie Wood 1981",
           "star": false,
-          "tries": 1,
-          "src": "assets/b37-0.mp4",
-          "credit": "ODN / Dailymotion",
-          "source": "https://www.dailymotion.com/video/x840c70",
-          "src_t": 100.6,
-          "w": 1920,
-          "h": 1080,
-          "dur": 4.97,
-          "unchecked": true
+          "src": "assets/b92-0.jpg",
+          "credit": "KATV",
+          "source": "https://katv.com/news/entertainment/new-twists-in-probe-of-natalie-woods-mysterious-1981-death",
+          "w": 1174,
+          "h": 660,
+          "reused": "b92-0"
         }
       ],
       "vo": "vo/b37.flac",
@@ -1984,17 +1979,16 @@
       "shots": [
         {
           "kind": "clip",
-          "q": "clock hands spinning time lapse close up",
+          "q": "Catalina Island coast cliffs ocean",
           "star": false,
-          "tries": 1,
-          "src": "assets/b51-0.mp4",
-          "credit": "Newsflare / Dailymotion",
-          "source": "https://www.dailymotion.com/video/x7t72xq",
-          "src_t": 81.4,
-          "w": 1920,
+          "src": "assets/b48-0.mp4",
+          "credit": "Derry Journal / Dailymotion",
+          "source": "https://www.dailymotion.com/video/x8cyo2m",
+          "src_t": 173.7,
+          "w": 1908,
           "h": 1080,
-          "dur": 4.97,
-          "unchecked": true
+          "dur": 5,
+          "reused": "b48-0"
         }
       ],
       "mode": "offair",
@@ -4161,17 +4155,19 @@
       "text": "Somebody heard a woman screaming for help across that cove, and the Splendour's first call for help didn't go out until somewhere between ninety minutes and two hours later.",
       "shots": [
         {
-          "kind": "clip",
-          "q": "Natalie Wood Robert Wagner sailing 1970s photo",
-          "star": false,
-          "src": "assets/b106-0.mp4",
-          "credit": "RadarOnline / Dailymotion",
-          "source": "https://www.dailymotion.com/video/x6tkhsx",
-          "src_t": 6.6,
-          "w": 1920,
-          "h": 1080,
-          "dur": 5,
-          "unchecked": true
+          "kind": "photo",
+          "q": "Robert Wagner Natalie Wood Splendour yacht 1976",
+          "src": "assets/b17-0.jpg",
+          "credit": "AARP",
+          "source": "https://www.aarp.org/entertainment/celebrities/natalie-wood-new-questions-about-death-2018/",
+          "w": 1140,
+          "h": 655,
+          "focus": {
+            "x": 0.554,
+            "y": 0.275
+          },
+          "face": 0.49,
+          "reused": "b17-0"
         },
         {
           "kind": "photo",
