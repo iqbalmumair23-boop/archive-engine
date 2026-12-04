@@ -486,9 +486,23 @@
       "text": "In 2012, more than thirty years after the fact, the Los Angeles County coroner went back and changed it.",
       "shots": [
         {
-          "kind": "photo",
-          "q": "Natalie Wood 1981 news headline",
-          "tries": 1
+          "kind": "print",
+          "q": "Natalie Wood drowns newspaper 1981",
+          "find": "Natalie Wood",
+          "src": "assets/b48-1.jpg",
+          "credit": "Historic Explorations",
+          "source": "https://historicexplorations.com/entertainment-history/blog-post-sample-3/",
+          "w": 1080,
+          "h": 1080,
+          "highlight": [
+            {
+              "x": 0.2306,
+              "y": 0.4648,
+              "w": 0.3935,
+              "h": 0.0801
+            }
+          ],
+          "reused": "b48-1"
         }
       ],
       "file": {
@@ -533,18 +547,18 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Natalie Wood case 2012 coroner",
-          "src": "assets/b13-0.jpg",
-          "credit": "FOX 8 News",
-          "source": "https://fox8.com/news/entertainment/new-ruling-on-natalie-woods-death-certificate/",
-          "w": 900,
-          "h": 506,
-          "unchecked": true,
+          "q": "Natalie Wood 1981 Brainstorm still",
+          "src": "assets/b61-0.jpg",
+          "credit": "Pinterest",
+          "source": "https://www.pinterest.com/pin/natalie-wood-1981-while-filming-her-last-picture-brainstorm-released-in-1983--8373949285405042/",
+          "w": 510,
+          "h": 1448,
           "focus": {
-            "x": 0.549,
-            "y": 0.526
+            "x": 0.524,
+            "y": 0.237
           },
-          "face": 0.45
+          "face": 0.61,
+          "reused": "b61-0"
         }
       ],
       "vo": "vo/b13.flac",
@@ -608,12 +622,6 @@
           "w": 1920,
           "h": 1080,
           "dur": 5
-        },
-        {
-          "kind": "photo",
-          "q": "Robert Wagner Natalie Wood boat",
-          "at": 14,
-          "tries": 1
         }
       ],
       "kinetic": {
@@ -752,14 +760,7 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Natalie Wood Robert Wagner 1957",
-          "year": 1957,
-          "tries": 1
-        },
-        {
-          "kind": "photo",
           "q": "Natalie Wood Robert Wagner remarry 1972",
-          "at": 13,
           "src": "assets/b18-1.jpg",
           "credit": "E! News",
           "source": "https://www.eonline.com/news/911264/inside-natalie-wood-and-robert-wagner-s-tumultuous-ultimately-tragic-romance",
@@ -1041,8 +1042,15 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Dennis Davern 2011",
-          "tries": 1
+          "q": "Dennis Davern 2011 interview",
+          "star": false,
+          "src": "assets/b101-1.jpg",
+          "credit": "Reuters",
+          "source": "https://www.reuters.com/article/lifestyle/police-say-media-interest-prompted-natalie-wood-inquiry-idUSTRE7AK02H/",
+          "w": 1920,
+          "h": 1237,
+          "unchecked": true,
+          "reused": "b101-1"
         }
       ],
       "vo": "vo/b25.flac",
@@ -1328,8 +1336,18 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Natalie Wood Robert Wagner 1980 party",
-          "star": false
+          "q": "Robert Wagner Natalie Wood 1981",
+          "src": "assets/b93-0.jpg",
+          "credit": "Variety",
+          "source": "https://variety.com/2018/tv/news/robert-wagner-natalie-wood-person-of-interest-1981-death-investigation-1202684047/",
+          "w": 1000,
+          "h": 563,
+          "focus": {
+            "x": 0.637,
+            "y": 0.516
+          },
+          "face": 0.64,
+          "reused": "b93-0"
         }
       ],
       "vo": "vo/b34.flac",
@@ -1541,9 +1559,17 @@
       "text": "He says he heard Natalie and Wagner fighting in the stateroom, then out on the back deck, and then nothing.",
       "shots": [
         {
-          "kind": "photo",
-          "q": "Natalie Wood 1980 photo",
-          "star": false
+          "kind": "clip",
+          "q": "luxury yacht anchored at night lights",
+          "star": false,
+          "src": "assets/b30-0.mp4",
+          "credit": "Arience / Instagram",
+          "source": "https://www.instagram.com/reel/Dak4hJesy91/",
+          "src_t": 0.1,
+          "w": 1440,
+          "h": 1080,
+          "dur": 2.13,
+          "reused": "b30-0"
         }
       ],
       "vo": "vo/b40.flac",
@@ -1576,9 +1602,17 @@
       "text": "He also claims that when he wanted to switch on the searchlight and radio for help, Wagner told him not to.",
       "shots": [
         {
-          "kind": "photo",
-          "q": "Robert Wagner Natalie Wood 1981 event",
-          "star": false
+          "kind": "clip",
+          "q": "stormy sea rain boats harbor",
+          "star": false,
+          "src": "assets/b26-0.mp4",
+          "credit": "Mister Buzz / Dailymotion",
+          "source": "https://www.dailymotion.com/video/x1dhcfs",
+          "src_t": 76.5,
+          "w": 1920,
+          "h": 1080,
+          "dur": 4.97,
+          "reused": "b26-0"
         }
       ],
       "vo": "vo/b41.flac",
@@ -2040,12 +2074,6 @@
           "source": "https://www.nytimes.com/2026/11/30/us/thomas-noguchi-dead.html",
           "w": 600,
           "h": 908
-        },
-        {
-          "kind": "photo",
-          "q": "Thomas Noguchi press conference",
-          "at": 12,
-          "tries": 1
         }
       ],
       "file": {
@@ -2153,9 +2181,23 @@
       "text": "Noguchi's reading became the official one.",
       "shots": [
         {
-          "kind": "photo",
-          "q": "Natalie Wood funeral 1981",
-          "tries": 1
+          "kind": "print",
+          "q": "Natalie Wood cries for help witness newspaper",
+          "find": "help",
+          "src": "assets/b44-0.jpg",
+          "credit": "The Guardian",
+          "source": "https://www.theguardian.com/theguardian/from-the-archive-blog/2011/nov/18/1",
+          "w": 1539,
+          "h": 1825,
+          "highlight": [
+            {
+              "x": 0.1306,
+              "y": 0.8014,
+              "w": 0.0201,
+              "h": 0.0079
+            }
+          ],
+          "reused": "b44-0"
         }
       ],
       "vo": "vo/b57.flac",
@@ -2269,9 +2311,18 @@
       "text": "She tried to climb into the Valiant and couldn't.",
       "shots": [
         {
-          "kind": "photo",
-          "q": "Natalie Wood swimsuit 1970s",
-          "star": false
+          "kind": "clip",
+          "q": "Natalie Wood 1981 Brainstorm set photo",
+          "star": false,
+          "src": "assets/b42-0.mp4",
+          "credit": "Reuters / Dailymotion",
+          "source": "https://www.dailymotion.com/video/xmfxwe",
+          "src_t": 63.2,
+          "w": 1920,
+          "h": 1080,
+          "dur": 4.97,
+          "unchecked": true,
+          "reused": "b42-0"
         }
       ],
       "vo": "vo/b60.flac",
@@ -2672,8 +2723,18 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Natalie Wood 1981 photo smiling",
-          "tries": 1
+          "q": "Natalie Wood 1981 last photo",
+          "src": "assets/b88-0.jpg",
+          "credit": "The New York Times",
+          "source": "https://www.nytimes.com/2026/03/06/movies/natalie-wood-dead.html",
+          "w": 600,
+          "h": 750,
+          "focus": {
+            "x": 0.579,
+            "y": 0.483
+          },
+          "face": 0.6,
+          "reused": "b88-0"
         }
       ],
       "mode": "offair",
@@ -3036,9 +3097,18 @@
       "text": "The studio was in financial trouble, and its executives moved to shut the production down and collect on the insurance.",
       "shots": [
         {
-          "kind": "photo",
-          "q": "MGM studios 1980s",
-          "tries": 1
+          "kind": "clip",
+          "q": "Brainstorm 1983 trailer",
+          "src": "assets/b76-0.mp4",
+          "credit": "JustWatch / Dailymotion",
+          "source": "https://www.dailymotion.com/video/x8hqrqz",
+          "src_t": 115.4,
+          "w": 1964,
+          "h": 1080,
+          "dur": 5,
+          "face": 0.47,
+          "unchecked": true,
+          "reused": "b76-0"
         }
       ],
       "mode": "offair",
@@ -3100,9 +3170,17 @@
       "text": "Lloyd's took depositions from Trumbull and others on the film, worked out that the film could still be completed, and refused to pay out for a picture that wasn't actually ruined.",
       "shots": [
         {
-          "kind": "photo",
-          "q": "Lloyds of London 1980s",
-          "tries": 1
+          "kind": "clip",
+          "q": "Brainstorm 1983 Christopher Walken scene",
+          "star": false,
+          "src": "assets/b84-1.mp4",
+          "credit": "Teaser Trailer / Dailymotion",
+          "source": "https://www.dailymotion.com/video/x7p08n0",
+          "src_t": 46.9,
+          "w": 1920,
+          "h": 1080,
+          "dur": 4.97,
+          "reused": "b84-1"
         }
       ],
       "mode": "offair",
@@ -3648,8 +3726,15 @@
         {
           "kind": "photo",
           "q": "Robert Wagner 2018",
-          "at": 12,
-          "tries": 1
+          "star": false,
+          "src": "assets/b96-0.jpg",
+          "credit": "Diversity Networth Zone",
+          "source": "https://pocketguides.animaldiversity.org/article/the-hidden-wealth-of-robert-wagner-decoding-his-2018-financial-standing",
+          "w": 576,
+          "h": 864,
+          "unchecked": true,
+          "reused": "b96-0",
+          "at": 12
         }
       ],
       "lower": {
@@ -3752,9 +3837,17 @@
       "text": "He has always denied any wrongdoing.",
       "shots": [
         {
-          "kind": "photo",
-          "q": "Robert Wagner portrait 2000s",
-          "star": false
+          "kind": "clip",
+          "q": "Robert Wagner 1981 interview",
+          "star": false,
+          "src": "assets/b33-0.mp4",
+          "credit": "Larry King Now on Ora.TV / Dailymotion",
+          "source": "https://www.dailymotion.com/video/x1kbs1v",
+          "src_t": 44,
+          "w": 1920,
+          "h": 1080,
+          "dur": 5,
+          "reused": "b33-0"
         }
       ],
       "vo": "vo/b98.flac",
@@ -3774,14 +3867,27 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Los Angeles County Sheriff press conference Natalie Wood",
-          "tries": 1
+          "q": "Robert Wagner portrait older",
+          "star": false,
+          "src": "assets/b97-0.jpg",
+          "credit": "IMDb",
+          "source": "https://www.imdb.com/name/nm0001822/",
+          "w": 1867,
+          "h": 2800,
+          "unchecked": true,
+          "reused": "b97-0"
         },
         {
           "kind": "photo",
-          "q": "Natalie Wood star Hollywood Walk of Fame",
+          "q": "Los Angeles County coroner building",
+          "star": false,
+          "src": "assets/b71-0.jpg",
+          "credit": "Medical Examiner - LA County",
+          "source": "https://me.lacounty.gov/los_angeles_county_coroner_building_bg/",
+          "w": 1632,
+          "h": 1082,
           "at": 13,
-          "tries": 1
+          "reused": "b71-0"
         }
       ],
       "split": {
@@ -4128,6 +4234,21 @@
           "w": 1920,
           "h": 1080,
           "dur": 4.97
+        },
+        {
+          "kind": "clip",
+          "q": "ocean waves at night stock footage",
+          "star": false,
+          "src": "assets/b04-0.mp4",
+          "credit": "Mario Xavier / Dailymotion",
+          "source": "https://www.dailymotion.com/video/xa8r4pk",
+          "src_t": 13.8,
+          "w": 1584,
+          "h": 1080,
+          "dur": 4.97,
+          "unchecked": true,
+          "reused": "b04-0",
+          "at": 18
         }
       ],
       "vo": "vo/b107.flac",
@@ -4177,9 +4298,18 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Brainstorm 1983 Christopher Walken Natalie Wood",
-          "year": 1983,
-          "tries": 1
+          "q": "Brainstorm 1983 film still",
+          "src": "assets/b77-0.jpg",
+          "credit": "Qwipster | Movie Reviews",
+          "source": "https://qwipster.net/2019/04/22/brainstorm-1983/",
+          "w": 1200,
+          "h": 630,
+          "focus": {
+            "x": 0.676,
+            "y": 0.307
+          },
+          "face": 0.55,
+          "reused": "b77-0"
         }
       ],
       "vo": "vo/b108.flac",
