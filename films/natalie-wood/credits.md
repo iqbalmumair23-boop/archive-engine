@@ -4,7 +4,7 @@
 |---|---|---|---|---|
 | b00-0 | clip | StoryfulViral / Dailymotion | https://www.dailymotion.com/video/x16m4cd | 9.3 |
 | b00-1 | photo | TripBucket | https://tripbucket.com/dreams/dream/visit-isthmus-cove-catalina-island-california/ |  |
-| b01-0 | clip | BreakStation / ArchiveOrg | https://archive.org/details/BreakStationFm | 783.1 |
+| b01-0 | clip | OK.ru | https://ok.ru/video/10025628406182 | 105.2 |
 | b02-0 | clip | Rose Salerno Melillo / Facebook | https://www.facebook.com/rose.salernomelillo/videos/the-late-natalie-wood-she-was-so-beautiful/2822128638157692/ | 69.8 |
 | b03-0 | photo | The Christian Science Monitor | https://www.csmonitor.com/The-Culture/Latest-News-Wires/2011/1123/Natalie-Wood-witness-says-she-heard-Help-me-I-m-drowning |  |
 | b04-0 | clip | Mario Xavier / Dailymotion | https://www.dailymotion.com/video/xa8r4pk | 13.8 |
@@ -36,7 +36,7 @@
 | b25-0 | photo | Reuters | https://www.reuters.com/article/lifestyle/police-say-media-interest-prompted-natalie-wood-inquiry-idUSTRE7AK02H/ |  |
 | b26-0 | clip | Mister Buzz / Dailymotion | https://www.dailymotion.com/video/x1dhcfs | 76.5 |
 | b27-0 | photo | Time Out | https://www.timeout.com/los-angeles/restaurants/dougs-harbor-reef-restaurant-bar |  |
-| b27-1 | clip | VDiscovery / Dailymotion | https://www.dailymotion.com/video/x7vmtqq | 145.3 |
+| b27-1 | clip | Nicola Slone / Dailymotion | https://www.dailymotion.com/video/x35barg | 619.9 |
 | b28-0 | photo | Etsy | https://www.etsy.com/market/80s_cocktail_glasses |  |
 | b29-0 | photo | Biblio | https://www.biblio.com/book/pieces-my-heart-life-wagner-robert/d/1296916980?srsltid=AY6E961zBda6jPQvsj4kT71dRM44wjl9FCyejG1APd95tBfUNkm21LFU |  |
 | b30-0 | clip | Arience / Instagram | https://www.instagram.com/reel/Dak4hJesy91/ | 0.1 |
@@ -46,7 +46,7 @@
 | b34-0 | photo | Variety | https://variety.com/2018/tv/news/robert-wagner-natalie-wood-person-of-interest-1981-death-investigation-1202684047/ |  |
 | b35-0 | photo | Barefoot Yachts Indonesia | https://barefoot-yachts-indonesia.com/yachts/splendour/ |  |
 | b36-0 | photo | The Salt Lake Tribune | https://www.sltrib.com/news/nation-world/2018/02/02/new-witnesses-emerge-in-actress-natalie-woods-1981-drowning/AP%202018/ |  |
-| b37-0 | clip | ODN / Dailymotion | https://www.dailymotion.com/video/x840c70 | 100.6 |
+| b37-0 | photo | KATV | https://katv.com/news/entertainment/new-twists-in-probe-of-natalie-woods-mysterious-1981-death |  |
 | b38-0 | photo | eBay | https://www.ebay.com/itm/201557126201 |  |
 | b38-1 | photo | YouTube | https://www.youtube.com/watch?v=bjK78BnwUhs |  |
 | b39-0 | clip | Veuer / Dailymotion | https://www.dailymotion.com/video/x6e2awb | 56.7 |
@@ -62,7 +62,7 @@
 | b48-1 | print | Historic Explorations | https://historicexplorations.com/entertainment-history/blog-post-sample-3/ |  |
 | b49-0 | photo | Good Morning America | https://www.goodmorningamerica.com/culture/story/natalie-woods-unsolved-1981-drowning-death-52880042 |  |
 | b50-0 | clip | OK.ru | https://ok.ru/video/10025628406182 | 105.2 |
-| b51-0 | clip | Newsflare / Dailymotion | https://www.dailymotion.com/video/x7t72xq | 81.4 |
+| b51-0 | clip | Derry Journal / Dailymotion | https://www.dailymotion.com/video/x8cyo2m | 173.7 |
 | b52-0 | photo | The Seattle Times | https://www.seattletimes.com/nation-world/new-witnesses-emerge-in-actress-natalie-woods-1981-drowning/ |  |
 | b54-0 | photo | The New York Times | https://www.nytimes.com/2026/11/30/us/thomas-noguchi-dead.html |  |
 | b55-0 | photo | Etsy | https://www.etsy.com/listing/1824193187/natalie-wood-newspaper-article-passing |  |
@@ -126,7 +126,7 @@
 | b104-0 | photo | People.com | https://people.com/natalie-wood-death-anniversary-daughter-remembers-actress-exclusive-8752904 |  |
 | b104-1 | photo | Amblin | https://amblin.com/tv/natalie-wood-what-remains-behind/ |  |
 | b105-0 | photo | San Francisco Art Exchange | https://sfae.com/Artists/Guy-Webster/Natalie-Wood-Portrait-Malibu-CA-c-1971?srsltid=AY6E961bd0Uk23Wl2J8nvllQ9JCxysF-VJcKifair-P_9aejh29_Nu_A |  |
-| b106-0 | clip | RadarOnline / Dailymotion | https://www.dailymotion.com/video/x6tkhsx | 6.6 |
+| b106-0 | photo | AARP | https://www.aarp.org/entertainment/celebrities/natalie-wood-new-questions-about-death-2018/ |  |
 | b106-1 | photo | The Times Herald | https://www.timesherald.com/2011/11/18/captain-wagner-responsible-for-natalie-wood-death/ |  |
 | b107-0 | clip | orangehd / Dailymotion | https://www.dailymotion.com/video/x26y501 | 45.4 |
 | b107-1 | clip | Mario Xavier / Dailymotion | https://www.dailymotion.com/video/xa8r4pk | 13.8 |
