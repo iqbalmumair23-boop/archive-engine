@@ -160,16 +160,8 @@
       "shots": [
         {
           "kind": "clip",
-          "q": "black ocean night still water surface",
-          "star": false,
-          "src": "assets/b04-0.mp4",
-          "credit": "archiverrichard-august@yahoo.com / ArchiveOrg",
-          "source": "https://archive.org/details/VoyagetothePlanetofPrehistoricWomen",
-          "src_t": 650.2,
-          "w": 1440,
-          "h": 1080,
-          "dur": 5,
-          "unchecked": true
+          "q": "ocean waves at night stock footage",
+          "star": false
         }
       ],
       "kinetic": {
@@ -1050,17 +1042,9 @@
         },
         {
           "kind": "clip",
-          "q": "Two Harbors Catalina Island village aerial",
+          "q": "Avalon Catalina Island harbor aerial",
           "star": false,
-          "at": 12,
-          "src": "assets/b27-1.mp4",
-          "credit": "This My India / Dailymotion",
-          "source": "https://www.dailymotion.com/video/x7b4zec",
-          "src_t": 244.8,
-          "w": 1920,
-          "h": 1080,
-          "dur": 4.97,
-          "unchecked": true
+          "at": 12
         }
       ],
       "vo": "vo/b27.flac",
@@ -1272,17 +1256,8 @@
       "shots": [
         {
           "kind": "clip",
-          "q": "wine glasses table argument dramatic",
-          "star": false,
-          "tries": 1,
-          "src": "assets/b34-0.mp4",
-          "credit": "Food and Wine / Dailymotion",
-          "source": "https://www.dailymotion.com/video/x9kq5gy",
-          "src_t": 51.9,
-          "w": 608,
-          "h": 1080,
-          "dur": 5,
-          "unchecked": true
+          "q": "spilled red wine glass on table",
+          "star": false
         }
       ],
       "vo": "vo/b34.flac",
@@ -1451,17 +1426,8 @@
       "shots": [
         {
           "kind": "clip",
-          "q": "broken wine bottle glass",
-          "star": false,
-          "tries": 1,
-          "src": "assets/b39-0.mp4",
-          "credit": "Internet Archive / ArchiveOrg",
-          "source": "https://archive.org/details/thenavigators",
-          "src_t": 856.1,
-          "w": 1920,
-          "h": 1080,
-          "dur": 5,
-          "unchecked": true
+          "q": "broken glass bottle shattering slow motion",
+          "star": false
         }
       ],
       "vo": "vo/b39.flac",
@@ -1488,16 +1454,8 @@
       "shots": [
         {
           "kind": "clip",
-          "q": "boat stern deck at night dark",
-          "star": false,
-          "src": "assets/b40-0.mp4",
-          "credit": "admin@altcensored.com / ArchiveOrg",
-          "source": "https://archive.org/details/youtube-r1TFNr8tcig",
-          "src_t": 123.9,
-          "w": 1920,
-          "h": 1080,
-          "dur": 3.03,
-          "unchecked": true
+          "q": "boat deck at night with lights reflection water",
+          "star": false
         }
       ],
       "vo": "vo/b40.flac",
@@ -1773,15 +1731,8 @@
       "shots": [
         {
           "kind": "clip",
-          "q": "Catalina Island rocky coastline aerial",
-          "star": false,
-          "src": "assets/b48-0.mp4",
-          "credit": "Marc Istook / Facebook",
-          "source": "https://www.facebook.com/MarcIstookTV/videos/catalina-from-the-clouds/4477044339231093/",
-          "src_t": 3.1,
-          "w": 608,
-          "h": 1080,
-          "dur": 4.97
+          "q": "Catalina Island coast cliffs ocean",
+          "star": false
         },
         {
           "kind": "print",
@@ -2284,15 +2235,8 @@
       "shots": [
         {
           "kind": "clip",
-          "q": "rain falling on boat deck at night",
-          "star": false,
-          "src": "assets/b63-0.mp4",
-          "credit": "jilly@poetryhut.com / ArchiveOrg",
-          "source": "https://archive.org/details/NewsOfTheDay1943",
-          "src_t": 284,
-          "w": 1920,
-          "h": 1080,
-          "dur": 3.27
+          "q": "rain on water surface at night",
+          "star": false
         },
         {
           "kind": "photo",
@@ -3581,16 +3525,8 @@
       "shots": [
         {
           "kind": "clip",
-          "q": "Robert Wagner interview Natalie Wood",
-          "star": false,
-          "src": "assets/b98-0.mp4",
-          "credit": "Gala.fr / Dailymotion",
-          "source": "https://www.dailymotion.com/video/x86cesj",
-          "src_t": 62.7,
-          "w": 1920,
-          "h": 1080,
-          "dur": 3.5,
-          "unchecked": true
+          "q": "Robert Wagner television interview 2000s",
+          "star": false
         }
       ],
       "vo": "vo/b98.flac",
@@ -3775,16 +3711,8 @@
       "shots": [
         {
           "kind": "clip",
-          "q": "Lana Wood interview Natalie Wood",
-          "star": false,
-          "src": "assets/b103-0.mp4",
-          "credit": "OK.ru",
-          "source": "https://ok.ru/video/3382725380800",
-          "src_t": 1228,
-          "w": 1986,
-          "h": 1080,
-          "dur": 2.23,
-          "unchecked": true
+          "q": "Lana Wood talks about sister Natalie Wood",
+          "star": false
         }
       ],
       "vo": "vo/b103.flac",
@@ -3894,27 +3822,14 @@
       "shots": [
         {
           "kind": "clip",
-          "q": "Catalina Island cove night water",
-          "star": false,
-          "src": "assets/b106-0.mp4",
-          "credit": "Newsflare / Dailymotion",
-          "source": "https://www.dailymotion.com/video/x7w46gu",
-          "src_t": 49.9,
-          "w": 1920,
-          "h": 1080,
-          "dur": 5,
-          "unchecked": true
+          "q": "Catalina Island harbor at dusk",
+          "star": false
         },
         {
           "kind": "photo",
-          "q": "Splendour yacht 1981",
+          "q": "Splendour yacht Natalie Wood Robert Wagner boat",
           "star": false,
-          "at": 12,
-          "src": "assets/b106-1.jpg",
-          "credit": "Hawaii News Now",
-          "source": "https://www.hawaiinewsnow.com/2020/01/30/yacht-tied-actress-natalie-woods-mysterious-death-is-out-oahu-waters/",
-          "w": 1248,
-          "h": 663
+          "at": 12
         }
       ],
       "vo": "vo/b106.flac",
@@ -4086,17 +4001,9 @@
         },
         {
           "kind": "clip",
-          "q": "dark ocean at dawn",
+          "q": "ocean sunrise horizon calm water",
           "star": false,
-          "at": 12,
-          "src": "assets/b110-1.mp4",
-          "credit": "AchievementHunter / ArchiveOrg",
-          "source": "https://archive.org/details/AchievementHunter_2017",
-          "src_t": 3635.8,
-          "w": 1920,
-          "h": 1080,
-          "dur": 4.97,
-          "unchecked": true
+          "at": 12
         }
       ],
       "vo": "vo/b110.flac",
@@ -4165,6 +4072,18 @@
     "https://www.dailymotion.com/video/x8109at",
     "https://www.britannica.com/topic/Splendor-in-the-Grass-film-1961",
     "https://filmartgallery.com/products/a-christmas-story-8720?srsltid=AY6E963jLrNLHBncUzCJr7Iy2KbXDKQ6r2iHqifetiBpNVpMlII3C8wb",
-    "https://archive.org/details/cosmos_1980"
+    "https://archive.org/details/cosmos_1980",
+    "https://archive.org/details/VoyagetothePlanetofPrehistoricWomen",
+    "https://ok.ru/video/3382725380800",
+    "https://www.dailymotion.com/video/x7w46gu",
+    "https://www.hawaiinewsnow.com/2020/01/30/yacht-tied-actress-natalie-woods-mysterious-death-is-out-oahu-waters/",
+    "https://archive.org/details/AchievementHunter_2017",
+    "https://www.dailymotion.com/video/x7b4zec",
+    "https://www.dailymotion.com/video/x9kq5gy",
+    "https://archive.org/details/thenavigators",
+    "https://archive.org/details/youtube-r1TFNr8tcig",
+    "https://www.facebook.com/MarcIstookTV/videos/catalina-from-the-clouds/4477044339231093/",
+    "https://archive.org/details/NewsOfTheDay1943",
+    "https://www.dailymotion.com/video/x86cesj"
   ]
 }
