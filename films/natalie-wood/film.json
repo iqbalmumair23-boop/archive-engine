@@ -1302,16 +1302,8 @@
       "shots": [
         {
           "kind": "clip",
-          "q": "Natalie Wood Robert Wagner 1980 photo",
-          "star": false,
-          "src": "assets/b34-0.mp4",
-          "credit": "franceinfo / Dailymotion",
-          "source": "https://www.dailymotion.com/video/x6e7yb8",
-          "src_t": 125.1,
-          "w": 1920,
-          "h": 1080,
-          "dur": 5,
-          "unchecked": true
+          "q": "Natalie Wood Robert Wagner dinner 1981",
+          "star": false
         }
       ],
       "vo": "vo/b34.flac",
@@ -1524,16 +1516,8 @@
       "shots": [
         {
           "kind": "clip",
-          "q": "Natalie Wood on yacht",
-          "star": false,
-          "src": "assets/b40-0.mp4",
-          "credit": "OK.ru",
-          "source": "https://ok.ru/video/292412394147",
-          "src_t": 935.2,
-          "w": 1440,
-          "h": 1080,
-          "dur": 5,
-          "unchecked": true
+          "q": "Natalie Wood 1980 candid photo",
+          "star": false
         }
       ],
       "vo": "vo/b40.flac",
@@ -1567,17 +1551,8 @@
       "shots": [
         {
           "kind": "clip",
-          "q": "boat searchlight night sea",
-          "star": false,
-          "tries": 3,
-          "src": "assets/b41-0.mp4",
-          "credit": "contact@periscopefilm.com / ArchiveOrg",
-          "source": "https://archive.org/details/91294-mare-island-vwr",
-          "src_t": 399.9,
-          "w": 1920,
-          "h": 1080,
-          "dur": 3.37,
-          "unchecked": true
+          "q": "Natalie Wood Robert Wagner 1979 photo",
+          "star": false
         }
       ],
       "vo": "vo/b41.flac",
@@ -1612,16 +1587,8 @@
       "shots": [
         {
           "kind": "clip",
-          "q": "Natalie Wood 1980 interview",
-          "star": false,
-          "src": "assets/b42-0.mp4",
-          "credit": "OK.ru",
-          "source": "https://ok.ru/video/3749716626112",
-          "src_t": 2411,
-          "w": 1470,
-          "h": 1080,
-          "dur": 4.97,
-          "unchecked": true
+          "q": "Natalie Wood 1981 Brainstorm set photo",
+          "star": false
         }
       ],
       "vo": "vo/b42.flac",
@@ -2267,16 +2234,8 @@
       "shots": [
         {
           "kind": "clip",
-          "q": "Natalie Wood 1970s photo by the sea",
-          "star": false,
-          "src": "assets/b60-0.mp4",
-          "credit": "Selected / Dailymotion",
-          "source": "https://www.dailymotion.com/video/x69jlav",
-          "src_t": 75.7,
-          "w": 1920,
-          "h": 1080,
-          "dur": 4.97,
-          "unchecked": true
+          "q": "Natalie Wood 1970s beach photo",
+          "star": false
         }
       ],
       "vo": "vo/b60.flac",
@@ -3687,16 +3646,8 @@
       "shots": [
         {
           "kind": "clip",
-          "q": "Robert Wagner talks about Natalie Wood interview",
-          "star": false,
-          "src": "assets/b98-0.mp4",
-          "credit": "RadarOnline / Dailymotion",
-          "source": "https://www.dailymotion.com/video/x6e2hxx",
-          "src_t": 91.1,
-          "w": 1920,
-          "h": 1080,
-          "dur": 4.97,
-          "unchecked": true
+          "q": "Robert Wagner 2009 interview",
+          "star": false
         }
       ],
       "vo": "vo/b98.flac",
@@ -4000,16 +3951,8 @@
       "shots": [
         {
           "kind": "clip",
-          "q": "Natalie Wood Robert Wagner Splendour 1970s",
-          "star": false,
-          "src": "assets/b106-0.mp4",
-          "credit": "Dr. Mehmet Oz / Facebook",
-          "source": "https://www.facebook.com/droz/videos/true-crime-exclusive-natalie-woods-boat-captain-one-on-one-discussing-the-fatefu/509374199912527/",
-          "src_t": 16.8,
-          "w": 1920,
-          "h": 1080,
-          "dur": 4.33,
-          "unchecked": true
+          "q": "Natalie Wood Robert Wagner sailing 1970s photo",
+          "star": false
         },
         {
           "kind": "photo",
@@ -4298,6 +4241,13 @@
     "https://www.reddit.com/r/TwinCities/comments/sewioz/1982_twin_cities_computer_user_newspaper/",
     "https://filmartgallery.com/products/a-christmas-story-8720?srsltid=AY6E962OWj07QqRULFqc9v-zm3v1xsW2HoUWsYXiXQB1n9Zyexh5cITg",
     "https://www.dailymotion.com/video/x2sp60i",
-    "https://archive.org/details/minority-report_202211"
+    "https://archive.org/details/minority-report_202211",
+    "https://www.facebook.com/droz/videos/true-crime-exclusive-natalie-woods-boat-captain-one-on-one-discussing-the-fatefu/509374199912527/",
+    "https://www.dailymotion.com/video/x6e7yb8",
+    "https://ok.ru/video/292412394147",
+    "https://archive.org/details/91294-mare-island-vwr",
+    "https://ok.ru/video/3749716626112",
+    "https://www.dailymotion.com/video/x69jlav",
+    "https://www.dailymotion.com/video/x6e2hxx"
   ]
 }

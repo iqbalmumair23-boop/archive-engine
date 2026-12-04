@@ -38,9 +38,19 @@ for (let a = first; a <= last; a += chunk) {
   const b = Math.min(last, a + chunk - 1);
   const part = path.join(tmp, `part-${String(parts.length).padStart(3, '0')}.mp4`);
   console.log(`rendering frames ${a}-${b} of ${total} (${((Date.now() - t0) / 1000).toFixed(0)}s so far)`);
-  execFileSync(process.execPath, [cli, 'render', 'src/index.ts', 'Film', part, `--props=${propsFile}`, `--frames=${a}-${b}`,
-    `--scale=${scale}`, `--concurrency=${process.env.REMOTION_CONCURRENCY || 2}`, '--muted', '--color-space=bt709',
-    '--crf=18', '--log=error', ...(browser ? [`--browser-executable=${browser}`] : [])], {stdio: 'inherit'});
+  // Chrome sometimes fails to start on a busy runner (25 s connect timeout): try each chunk up to 3 times.
+  for (let attempt = 1; ; attempt++) {
+    try {
+      execFileSync(process.execPath, [cli, 'render', 'src/index.ts', 'Film', part, `--props=${propsFile}`, `--frames=${a}-${b}`,
+        `--scale=${scale}`, `--concurrency=${process.env.REMOTION_CONCURRENCY || 2}`, '--muted', '--color-space=bt709',
+        '--crf=18', '--log=error', ...(browser ? [`--browser-executable=${browser}`] : [])], {stdio: 'inherit'});
+      break;
+    } catch (e) {
+      if (attempt >= 3) throw e;
+      console.log(`render of frames ${a}-${b} failed (attempt ${attempt}), retrying in 10 s`);
+      execFileSync('sleep', ['10']);
+    }
+  }
   parts.push(part);
 }
 if (parts.length === 1) fs.copyFileSync(parts[0], video);
