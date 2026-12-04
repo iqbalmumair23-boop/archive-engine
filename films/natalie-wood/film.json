@@ -84,7 +84,15 @@
           "kind": "clip",
           "q": "dark ocean water at night slow waves",
           "star": false,
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b01-0.mp4",
+          "credit": "BreakStation / ArchiveOrg",
+          "source": "https://archive.org/details/BreakStationFm",
+          "src_t": 783.1,
+          "w": 1920,
+          "h": 1080,
+          "dur": 5,
+          "unchecked": true
         }
       ],
       "vo": "vo/b01.flac",
@@ -92,7 +100,7 @@
       "words": [
         0.08,
         0.32,
-        0.72,
+        0.8,
         1.04,
         1.36,
         1.6,
@@ -108,7 +116,15 @@
           "kind": "clip",
           "q": "dark water night moonlight surface",
           "star": false,
-          "tries": 2
+          "tries": 2,
+          "src": "assets/b02-0.mp4",
+          "credit": "montymole2000@hotmail.com / ArchiveOrg",
+          "source": "https://archive.org/details/C64GVA285-SilentService",
+          "src_t": 796,
+          "w": 1440,
+          "h": 1080,
+          "dur": 5,
+          "unchecked": true
         }
       ],
       "vo": "vo/b02.flac",
@@ -161,7 +177,15 @@
         {
           "kind": "clip",
           "q": "ocean waves at night stock footage",
-          "star": false
+          "star": false,
+          "src": "assets/b04-0.mp4",
+          "credit": "Mario Xavier / Dailymotion",
+          "source": "https://www.dailymotion.com/video/xa8r4pk",
+          "src_t": 13.8,
+          "w": 1584,
+          "h": 1080,
+          "dur": 4.97,
+          "unchecked": true
         }
       ],
       "kinetic": {
@@ -228,7 +252,7 @@
         {
           "kind": "photo",
           "q": "Natalie Wood 1979 portrait smiling",
-          "tries": 2
+          "tries": 3
         }
       ],
       "figure": {
@@ -250,7 +274,7 @@
         {
           "kind": "clip",
           "q": "Natalie Wood Academy Awards arrival",
-          "tries": 2
+          "tries": 3
         }
       ],
       "figure": {
@@ -314,7 +338,18 @@
           "film": "The Green Promise",
           "year": 1949,
           "at": 6,
-          "tries": 2
+          "tries": 2,
+          "src": "assets/b09-1.jpg",
+          "credit": "Simon & Schuster",
+          "source": "https://www.simonandschuster.com/books/1949/Dustin-Weaver/9781534397101",
+          "w": 1400,
+          "h": 2153,
+          "unchecked": true,
+          "focus": {
+            "x": 0.497,
+            "y": 0.389
+          },
+          "face": 0.37
         }
       ],
       "vo": "vo/b09.flac",
@@ -331,7 +366,7 @@
         2,
         2.16,
         2.32,
-        2.48
+        2.4
       ]
     },
     {
@@ -438,7 +473,7 @@
           "q": "Natalie Wood death certificate amended 2012 newspaper",
           "find": "Wood",
           "year": 2012,
-          "tries": 2
+          "tries": 3
         }
       ],
       "file": {
@@ -485,7 +520,7 @@
           "kind": "print",
           "q": "Natalie Wood undetermined factors newspaper 2012",
           "find": "undetermined",
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b13.flac",
@@ -554,7 +589,7 @@
           "kind": "photo",
           "q": "Splendour yacht Natalie Wood Robert Wagner deck",
           "at": 14,
-          "tries": 2
+          "tries": 3
         }
       ],
       "kinetic": {
@@ -674,7 +709,7 @@
         1.68,
         2,
         2.24,
-        2.72,
+        2.68,
         3.04,
         3.44,
         4,
@@ -695,7 +730,7 @@
           "kind": "photo",
           "q": "Natalie Wood Robert Wagner wedding 1957",
           "year": 1957,
-          "tries": 2
+          "tries": 3
         },
         {
           "kind": "photo",
@@ -960,7 +995,13 @@
           "kind": "photo",
           "q": "Dennis Davern interview",
           "star": false,
-          "tries": 2
+          "tries": 2,
+          "src": "assets/b24-0.jpg",
+          "credit": "Fox News",
+          "source": "https://www.foxnews.com/entertainment/natalie-wood-mystery-who-is-yacht-captain-dennis-davern",
+          "w": 1200,
+          "h": 675,
+          "unchecked": true
         }
       ],
       "vo": "vo/b24.flac",
@@ -979,7 +1020,7 @@
           "kind": "print",
           "q": "Dennis Davern Natalie Wood case reopened newspaper 2011",
           "find": "Davern",
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b25.flac",
@@ -1044,7 +1085,8 @@
           "kind": "clip",
           "q": "Avalon Catalina Island harbor aerial",
           "star": false,
-          "at": 12
+          "at": 12,
+          "tries": 1
         }
       ],
       "vo": "vo/b27.flac",
@@ -1257,7 +1299,15 @@
         {
           "kind": "clip",
           "q": "spilled red wine glass on table",
-          "star": false
+          "star": false,
+          "src": "assets/b34-0.mp4",
+          "credit": "WatchMojo / Dailymotion",
+          "source": "https://www.dailymotion.com/video/xdn7ik",
+          "src_t": 70.6,
+          "w": 1920,
+          "h": 1080,
+          "dur": 3.57,
+          "unchecked": true
         }
       ],
       "vo": "vo/b34.flac",
@@ -1344,7 +1394,15 @@
           "kind": "clip",
           "q": "small rubber dinghy tied to boat at night",
           "star": false,
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b37-0.mp4",
+          "credit": "ODN / Dailymotion",
+          "source": "https://www.dailymotion.com/video/x840c70",
+          "src_t": 100.6,
+          "w": 1920,
+          "h": 1080,
+          "dur": 4.97,
+          "unchecked": true
         }
       ],
       "vo": "vo/b37.flac",
@@ -1427,7 +1485,14 @@
         {
           "kind": "clip",
           "q": "broken glass bottle shattering slow motion",
-          "star": false
+          "star": false,
+          "src": "assets/b39-0.mp4",
+          "credit": "Mister Buzz / Dailymotion",
+          "source": "https://www.dailymotion.com/video/x1hxsff",
+          "src_t": 9.9,
+          "w": 1688,
+          "h": 1080,
+          "dur": 4.93
         }
       ],
       "vo": "vo/b39.flac",
@@ -1455,7 +1520,15 @@
         {
           "kind": "clip",
           "q": "boat deck at night with lights reflection water",
-          "star": false
+          "star": false,
+          "src": "assets/b40-0.mp4",
+          "credit": "mediarakyat / Dailymotion",
+          "source": "https://www.dailymotion.com/video/x45g1nz",
+          "src_t": 122.2,
+          "w": 1920,
+          "h": 1080,
+          "dur": 4.97,
+          "unchecked": true
         }
       ],
       "vo": "vo/b40.flac",
@@ -1491,7 +1564,7 @@
           "kind": "clip",
           "q": "boat searchlight night sea",
           "star": false,
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b41.flac",
@@ -1528,7 +1601,15 @@
           "kind": "clip",
           "q": "old clock ticking close up",
           "star": false,
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b42-0.mp4",
+          "credit": "Markiplier, CrankGameplays / ArchiveOrg",
+          "source": "https://archive.org/details/unus-annus",
+          "src_t": 67.4,
+          "w": 1920,
+          "h": 1080,
+          "dur": 5,
+          "unchecked": true
         }
       ],
       "vo": "vo/b42.flac",
@@ -1732,7 +1813,14 @@
         {
           "kind": "clip",
           "q": "Catalina Island coast cliffs ocean",
-          "star": false
+          "star": false,
+          "src": "assets/b48-0.mp4",
+          "credit": "Derry Journal / Dailymotion",
+          "source": "https://www.dailymotion.com/video/x8cyo2m",
+          "src_t": 173.7,
+          "w": 1908,
+          "h": 1080,
+          "dur": 5
         },
         {
           "kind": "print",
@@ -1851,7 +1939,15 @@
           "kind": "clip",
           "q": "clock hands spinning time lapse close up",
           "star": false,
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b51-0.mp4",
+          "credit": "Newsflare / Dailymotion",
+          "source": "https://www.dailymotion.com/video/x7t72xq",
+          "src_t": 81.4,
+          "w": 1920,
+          "h": 1080,
+          "dur": 4.97,
+          "unchecked": true
         }
       ],
       "mode": "offair",
@@ -1871,7 +1967,7 @@
         2.56,
         2.96,
         3.36,
-        3.6,
+        3.68,
         3.92,
         4.24,
         4.56
@@ -1901,7 +1997,7 @@
       "vo_dur": 4.51,
       "words": [
         0.08,
-        0.56,
+        0.48,
         0.88,
         1.04,
         1.44,
@@ -1937,7 +2033,7 @@
           "q": "Noguchi Natalie Wood autopsy 1981 newspaper",
           "find": "Noguchi",
           "at": 12,
-          "tries": 1
+          "tries": 2
         }
       ],
       "file": {
@@ -1986,7 +2082,7 @@
           "kind": "photo",
           "q": "Natalie Wood autopsy report",
           "star": false,
-          "tries": 1
+          "tries": 2
         }
       ],
       "vo": "vo/b55.flac",
@@ -2044,7 +2140,7 @@
           "kind": "print",
           "q": "Natalie Wood accidental drowning ruled 1981",
           "find": "accident",
-          "tries": 1
+          "tries": 2
         }
       ],
       "vo": "vo/b57.flac",
@@ -2161,7 +2257,15 @@
           "kind": "clip",
           "q": "small boat rocking waves night",
           "star": false,
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b60-0.mp4",
+          "credit": "5 GO FISHING / Dailymotion",
+          "source": "https://www.dailymotion.com/video/x7wev8j",
+          "src_t": 100,
+          "w": 1920,
+          "h": 1080,
+          "dur": 5,
+          "unchecked": true
         }
       ],
       "vo": "vo/b60.flac",
@@ -2213,7 +2317,16 @@
         {
           "kind": "clip",
           "q": "Natalie Wood 1970s interview",
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b62-0.mp4",
+          "credit": "Johnny Carson / Facebook",
+          "source": "https://www.facebook.com/JohnnyCarson/videos/robert-wagner-and-natalie-wood-joke-about-their-marriage-carson-tonight-show/175348875490475/",
+          "src_t": 214.2,
+          "w": 1440,
+          "h": 1080,
+          "dur": 4.97,
+          "face": 0.63,
+          "unchecked": true
         }
       ],
       "kinetic": {
@@ -2236,13 +2349,21 @@
         {
           "kind": "clip",
           "q": "rain on water surface at night",
-          "star": false
+          "star": false,
+          "src": "assets/b63-0.mp4",
+          "credit": "Newsflare / Dailymotion",
+          "source": "https://www.dailymotion.com/video/x5rowgc",
+          "src_t": 148.8,
+          "w": 1920,
+          "h": 1080,
+          "dur": 5,
+          "unchecked": true
         },
         {
           "kind": "photo",
           "q": "Natalie Wood portrait 1980",
           "at": 14,
-          "tries": 1
+          "tries": 2
         }
       ],
       "vo": "vo/b63.flac",
@@ -2303,7 +2424,7 @@
           "kind": "photo",
           "film": "Splendor in the Grass",
           "year": 1961,
-          "tries": 1
+          "tries": 2
         },
         {
           "kind": "photo",
@@ -2418,7 +2539,7 @@
         {
           "kind": "photo",
           "q": "Natalie Wood close up black and white",
-          "tries": 1
+          "tries": 2
         }
       ],
       "vo": "vo/b67.flac",
@@ -2436,7 +2557,7 @@
           "q": "Natalie Wood coroner report bruises 2013",
           "find": "bruises",
           "year": 2012,
-          "tries": 1
+          "tries": 2
         }
       ],
       "year": 2012,
@@ -2510,7 +2631,7 @@
           "kind": "print",
           "q": "Natalie Wood bruises before death report",
           "find": "bruise",
-          "tries": 1
+          "tries": 2
         }
       ],
       "mode": "offair",
@@ -2582,7 +2703,7 @@
         {
           "kind": "photo",
           "q": "Natalie Wood 1979 portrait",
-          "tries": 1
+          "tries": 2
         }
       ],
       "mode": "offair",
@@ -2618,7 +2739,7 @@
           "kind": "photo",
           "film": "Brainstorm",
           "year": 1983,
-          "tries": 1
+          "tries": 2
         }
       ],
       "vo": "vo/b74.flac",
@@ -2751,7 +2872,7 @@
           "kind": "photo",
           "film": "Brainstorm",
           "year": 1983,
-          "tries": 1
+          "tries": 2
         }
       ],
       "vo": "vo/b77.flac",
@@ -2805,7 +2926,7 @@
         2.32,
         2.64,
         2.88,
-        3.04,
+        2.96,
         3.52,
         3.68,
         4,
@@ -2849,7 +2970,7 @@
           "kind": "print",
           "q": "MGM Brainstorm insurance Natalie Wood 1981 newspaper",
           "find": "Brainstorm",
-          "tries": 1
+          "tries": 2
         }
       ],
       "mode": "offair",
@@ -2914,7 +3035,7 @@
           "kind": "print",
           "q": "Lloyd's of London Brainstorm finish film 1982",
           "find": "Lloyd",
-          "tries": 1
+          "tries": 2
         }
       ],
       "mode": "offair",
@@ -2963,7 +3084,20 @@
           "kind": "print",
           "q": "Brainstorm filming resumes 1982 newspaper",
           "find": "Brainstorm",
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b83-0.jpg",
+          "credit": "Reddit",
+          "source": "https://www.reddit.com/r/TwinCities/comments/sewioz/1982_twin_cities_computer_user_newspaper/",
+          "w": 1812,
+          "h": 2800,
+          "highlight": [
+            {
+              "x": 0.693,
+              "y": 0.1451,
+              "w": 0.0539,
+              "h": 0.0078
+            }
+          ]
         }
       ],
       "mode": "offair",
@@ -3058,7 +3192,13 @@
           "kind": "poster",
           "film": "Brainstorm",
           "year": 1983,
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b85-0.jpg",
+          "credit": "Film Art Gallery",
+          "source": "https://filmartgallery.com/products/a-christmas-story-8720?srsltid=AY6E962OWj07QqRULFqc9v-zm3v1xsW2HoUWsYXiXQB1n9Zyexh5cITg",
+          "w": 1877,
+          "h": 2800,
+          "unchecked": true
         },
         {
           "kind": "clip",
@@ -3266,7 +3406,15 @@
           "kind": "clip",
           "q": "Catalina Island sea calm morning",
           "star": false,
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b91-0.mp4",
+          "credit": "Newsbreaker on Ora.tv / Dailymotion",
+          "source": "https://www.dailymotion.com/video/x2sp60i",
+          "src_t": 42.9,
+          "w": 1920,
+          "h": 1080,
+          "dur": 5,
+          "unchecked": true
         }
       ],
       "vo": "vo/b91.flac",
@@ -3365,7 +3513,13 @@
           "kind": "photo",
           "q": "Robert Wagner Christopher Walken 1981",
           "star": false,
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b94-0.jpg",
+          "credit": "People.com",
+          "source": "https://people.com/crime/natalie-wood-death-witness-says-robert-wagner-jealous-christopher-walken/",
+          "w": 1500,
+          "h": 1000,
+          "unchecked": true
         },
         {
           "kind": "photo",
@@ -3427,7 +3581,7 @@
           "q": "Robert Wagner person of interest 2018",
           "find": "person of interest",
           "at": 12,
-          "tries": 1
+          "tries": 2
         }
       ],
       "lower": {
@@ -3444,7 +3598,7 @@
         1.36,
         1.84,
         2.24,
-        2.4,
+        2.32,
         2.48,
         2.88,
         3.4,
@@ -3494,7 +3648,7 @@
         1.76,
         2,
         2.4,
-        2.72,
+        2.64,
         3.04,
         3.28
       ]
@@ -3507,7 +3661,13 @@
           "kind": "photo",
           "q": "Robert Wagner portrait older",
           "star": false,
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b97-0.jpg",
+          "credit": "IMDb",
+          "source": "https://www.imdb.com/name/nm0001822/",
+          "w": 1867,
+          "h": 2800,
+          "unchecked": true
         }
       ],
       "vo": "vo/b97.flac",
@@ -3526,7 +3686,15 @@
         {
           "kind": "clip",
           "q": "Robert Wagner television interview 2000s",
-          "star": false
+          "star": false,
+          "src": "assets/b98-0.mp4",
+          "credit": "Stephen Spielberg 20th century Fox Dreamworks Productions / ArchiveOrg",
+          "source": "https://archive.org/details/minority-report_202211",
+          "src_t": 9,
+          "w": 1440,
+          "h": 1080,
+          "dur": 4.97,
+          "unchecked": true
         }
       ],
       "vo": "vo/b98.flac",
@@ -3548,14 +3716,14 @@
           "kind": "print",
           "q": "Natalie Wood case leads exhausted 2018",
           "find": "person of interest",
-          "tries": 1
+          "tries": 2
         },
         {
           "kind": "print",
           "q": "Natalie Wood case open unsolved 2022",
           "find": "unsolved",
           "at": 13,
-          "tries": 1
+          "tries": 2
         }
       ],
       "split": {
@@ -3712,7 +3880,15 @@
         {
           "kind": "clip",
           "q": "Lana Wood talks about sister Natalie Wood",
-          "star": false
+          "star": false,
+          "src": "assets/b103-0.mp4",
+          "credit": "VOICI / Dailymotion",
+          "source": "https://www.dailymotion.com/video/x868vn4",
+          "src_t": 18.6,
+          "w": 1920,
+          "h": 1080,
+          "dur": 4.4,
+          "unchecked": true
         }
       ],
       "vo": "vo/b103.flac",
@@ -3823,13 +3999,26 @@
         {
           "kind": "clip",
           "q": "Catalina Island harbor at dusk",
-          "star": false
+          "star": false,
+          "src": "assets/b106-0.mp4",
+          "credit": "LittleBigWorld / Dailymotion",
+          "source": "https://www.dailymotion.com/video/x2fqot4",
+          "src_t": 82.6,
+          "w": 1920,
+          "h": 1080,
+          "dur": 4.97,
+          "unchecked": true
         },
         {
           "kind": "photo",
           "q": "Splendour yacht Natalie Wood Robert Wagner boat",
           "star": false,
-          "at": 12
+          "at": 12,
+          "src": "assets/b106-1.jpg",
+          "credit": "The Times Herald",
+          "source": "https://www.timesherald.com/2011/11/18/captain-wagner-responsible-for-natalie-wood-death/",
+          "w": 1800,
+          "h": 1800
         }
       ],
       "vo": "vo/b106.flac",
@@ -3932,7 +4121,7 @@
           "kind": "photo",
           "film": "Brainstorm",
           "year": 1983,
-          "tries": 1
+          "tries": 2
         }
       ],
       "vo": "vo/b108.flac",
@@ -3977,7 +4166,7 @@
         0.32,
         0.88,
         1.2,
-        1.36
+        1.28
       ]
     },
     {
@@ -4003,7 +4192,15 @@
           "kind": "clip",
           "q": "ocean sunrise horizon calm water",
           "star": false,
-          "at": 12
+          "at": 12,
+          "src": "assets/b110-1.mp4",
+          "credit": "Poxufecij / Dailymotion",
+          "source": "https://www.dailymotion.com/video/x3cdf4h",
+          "src_t": 416.7,
+          "w": 1920,
+          "h": 1080,
+          "dur": 4.97,
+          "unchecked": true
         }
       ],
       "vo": "vo/b110.flac",

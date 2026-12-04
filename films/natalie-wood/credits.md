@@ -4,12 +4,15 @@
 |---|---|---|---|---|
 | b00-0 | clip | StoryfulViral / Dailymotion | https://www.dailymotion.com/video/x16m4cd | 9.3 |
 | b00-1 | photo | TripBucket | https://tripbucket.com/dreams/dream/visit-isthmus-cove-catalina-island-california/ |  |
+| b01-0 | clip | BreakStation / ArchiveOrg | https://archive.org/details/BreakStationFm | 783.1 |
+| b02-0 | clip | montymole2000@hotmail.com / ArchiveOrg | https://archive.org/details/C64GVA285-SilentService | 796 |
 | b03-0 | photo | The Christian Science Monitor | https://www.csmonitor.com/The-Culture/Latest-News-Wires/2011/1123/Natalie-Wood-witness-says-she-heard-Help-me-I-m-drowning |  |
-| b04-0 | clip | archiverrichard-august@yahoo.com / ArchiveOrg | https://archive.org/details/VoyagetothePlanetofPrehistoricWomen | 650.2 |
+| b04-0 | clip | Mario Xavier / Dailymotion | https://www.dailymotion.com/video/xa8r4pk | 13.8 |
 | b05-0 | clip | archivist.goals2@gmail.com / ArchiveOrg | https://archive.org/details/youtube-25kRDpYZrCA | 502 |
 | b05-1 | photo | Wikipedia | https://en.wikipedia.org/wiki/Natalie_Wood |  |
 | b08-0 | clip | OK.ru | https://ok.ru/video/10339319417556 | 1664.2 |
 | b09-0 | photo | Hometowns to Hollywood | https://hometownstohollywood.com/book-reviews/biographies/natalie-wood-a-life/ |  |
+| b09-1 | photo | Simon & Schuster | https://www.simonandschuster.com/books/1949/Dustin-Weaver/9781534397101 |  |
 | b10-0 | photo | Reddit | https://www.reddit.com/r/OldSchoolCool/comments/11npjvw/natalie_wood_and_robert_wagner_on_their_yacht/ |  |
 | b10-1 | clip | Nicola Slone / Dailymotion | https://www.dailymotion.com/video/x35barg | 619.9 |
 | b11-0 | photo | eBay | https://www.ebay.com/itm/267174522274 |  |
@@ -25,39 +28,44 @@
 | b21-1 | photo | The Deer Hunter (1978) / TMDB | https://www.themoviedb.org/movie/11778 |  |
 | b22-0 | photo | Wikipedia | https://en.wikipedia.org/wiki/Lana_Wood |  |
 | b23-0 | photo | IMDb | https://www.imdb.com/name/nm9673610/ |  |
+| b24-0 | photo | Fox News | https://www.foxnews.com/entertainment/natalie-wood-mystery-who-is-yacht-captain-dennis-davern |  |
 | b26-0 | clip | Mister Buzz / Dailymotion | https://www.dailymotion.com/video/x1dhcfs | 76.5 |
 | b27-0 | photo | Time Out | https://www.timeout.com/los-angeles/restaurants/dougs-harbor-reef-restaurant-bar |  |
-| b27-1 | clip | This My India / Dailymotion | https://www.dailymotion.com/video/x7b4zec | 244.8 |
 | b28-0 | photo | Etsy | https://www.etsy.com/market/80s_cocktail_glasses |  |
 | b29-0 | photo | Biblio | https://www.biblio.com/book/pieces-my-heart-life-wagner-robert/d/1296916980?srsltid=AY6E961zBda6jPQvsj4kT71dRM44wjl9FCyejG1APd95tBfUNkm21LFU |  |
 | b30-0 | clip | Arience / Instagram | https://www.instagram.com/reel/Dak4hJesy91/ | 0.1 |
 | b32-0 | photo | eBay | https://www.ebay.com/itm/134934779508 |  |
 | b33-0 | clip | Larry King Now on Ora.TV / Dailymotion | https://www.dailymotion.com/video/x1kbs1v | 44 |
 | b33-1 | photo | Yahoo | https://www.yahoo.com/entertainment/celebrity/articles/christopher-walken-robert-wagner-still-181014005.html |  |
-| b34-0 | clip | Food and Wine / Dailymotion | https://www.dailymotion.com/video/x9kq5gy | 51.9 |
+| b34-0 | clip | WatchMojo / Dailymotion | https://www.dailymotion.com/video/xdn7ik | 70.6 |
 | b35-0 | photo | Barefoot Yachts Indonesia | https://barefoot-yachts-indonesia.com/yachts/splendour/ |  |
 | b36-0 | photo | The Salt Lake Tribune | https://www.sltrib.com/news/nation-world/2018/02/02/new-witnesses-emerge-in-actress-natalie-woods-1981-drowning/AP%202018/ |  |
+| b37-0 | clip | ODN / Dailymotion | https://www.dailymotion.com/video/x840c70 | 100.6 |
 | b38-0 | photo | eBay | https://www.ebay.com/itm/201557126201 |  |
 | b38-1 | photo | YouTube | https://www.youtube.com/watch?v=bjK78BnwUhs |  |
-| b39-0 | clip | Internet Archive / ArchiveOrg | https://archive.org/details/thenavigators | 856.1 |
-| b40-0 | clip | admin@altcensored.com / ArchiveOrg | https://archive.org/details/youtube-r1TFNr8tcig | 123.9 |
+| b39-0 | clip | Mister Buzz / Dailymotion | https://www.dailymotion.com/video/x1hxsff | 9.9 |
+| b40-0 | clip | mediarakyat / Dailymotion | https://www.dailymotion.com/video/x45g1nz | 122.2 |
+| b42-0 | clip | Markiplier, CrankGameplays / ArchiveOrg | https://archive.org/details/unus-annus | 67.4 |
 | b43-0 | clip | JOHN WAYNE / Facebook | https://www.facebook.com/johnwayne/videos/natalie-wood-on-john-wayne/2179465462180678/ | 26.9 |
 | b44-0 | print | The Guardian | https://www.theguardian.com/theguardian/from-the-archive-blog/2011/nov/18/1 |  |
 | b45-0 | clip | Moviepilot / Dailymotion | https://www.dailymotion.com/video/x7xcq41 | 80.5 |
 | b46-0 | clip | Crawley Films / ArchiveOrg | https://archive.org/details/HowMuchA1958 | 251.4 |
 | b47-0 | photo | YachtWorld | https://www.yachtworld.com/yacht/1985-catalina-30-10323131/ |  |
-| b48-0 | clip | Marc Istook / Facebook | https://www.facebook.com/MarcIstookTV/videos/catalina-from-the-clouds/4477044339231093/ | 3.1 |
+| b48-0 | clip | Derry Journal / Dailymotion | https://www.dailymotion.com/video/x8cyo2m | 173.7 |
 | b48-1 | print | Historic Explorations | https://historicexplorations.com/entertainment-history/blog-post-sample-3/ |  |
 | b49-0 | photo | Good Morning America | https://www.goodmorningamerica.com/culture/story/natalie-woods-unsolved-1981-drowning-death-52880042 |  |
 | b50-0 | clip | OK.ru | https://ok.ru/video/10025628406182 | 105.2 |
+| b51-0 | clip | Newsflare / Dailymotion | https://www.dailymotion.com/video/x7t72xq | 81.4 |
 | b52-0 | photo | The Seattle Times | https://www.seattletimes.com/nation-world/new-witnesses-emerge-in-actress-natalie-woods-1981-drowning/ |  |
 | b54-0 | photo | The New York Times | https://www.nytimes.com/2026/11/30/us/thomas-noguchi-dead.html |  |
 | b56-0 | photo | TIME | https://time.com/5131096/natalie-wood-robert-wagner/ |  |
 | b58-0 | photo | Yachting Monthly | https://www.yachtingmonthly.com/sailing-skills/handling-rowing-a-dinghy-a-beginners-guide-88389 |  |
 | b58-1 | photo | Splendor in the Grass (1961) / TMDB | https://www.themoviedb.org/movie/28569 |  |
 | b59-0 | clip | Latest24news / Dailymotion | https://www.dailymotion.com/video/xb0mxb2 | 10.8 |
+| b60-0 | clip | 5 GO FISHING / Dailymotion | https://www.dailymotion.com/video/x7wev8j | 100 |
 | b61-0 | photo | Pinterest | https://www.pinterest.com/pin/natalie-wood-1981-while-filming-her-last-picture-brainstorm-released-in-1983--8373949285405042/ |  |
-| b63-0 | clip | jilly@poetryhut.com / ArchiveOrg | https://archive.org/details/NewsOfTheDay1943 | 284 |
+| b62-0 | clip | Johnny Carson / Facebook | https://www.facebook.com/JohnnyCarson/videos/robert-wagner-and-natalie-wood-joke-about-their-marriage-carson-tonight-show/175348875490475/ | 214.2 |
+| b63-0 | clip | Newsflare / Dailymotion | https://www.dailymotion.com/video/x5rowgc | 148.8 |
 | b64-1 | photo | IMDb | https://www.imdb.com/name/nm0001415/ |  |
 | b65-0 | clip | FilmAffinity / Dailymotion | https://www.dailymotion.com/video/x7wcpun | 44 |
 | b66-0 | photo | Walmart | https://www.walmart.com/ip/Everett-Collection-EVCM8DWESIEC023H-West-Side-Story-Natalie-Wood-1961-Photo-Print-8-x-10/146056758 |  |
@@ -69,31 +77,36 @@
 | b78-0 | photo | American Cinematographer | https://theasc.com/article/richard-yuricich-asc-brainstorm/ |  |
 | b79-0 | photo | Martin Turnbull | https://martinturnbull.com/photo-blog/2023/01/12/the-mgm-front-gate-and-thalberg-building-culver-city-as-seen-in-the-metro-goldwyn-mayer-story-1951/ |  |
 | b81-0 | photo | Dezeen | https://www.dezeen.com/2019/11/19/lloyds-building-richard-rogers-high-tech-london/ |  |
+| b83-0 | print | Reddit | https://www.reddit.com/r/TwinCities/comments/sewioz/1982_twin_cities_computer_user_newspaper/ |  |
 | b84-0 | photo | IMDb | https://www.imdb.com/name/nm0939836/ |  |
 | b84-1 | clip | Teaser Trailer / Dailymotion | https://www.dailymotion.com/video/x7p08n0 | 46.9 |
+| b85-0 | poster | Film Art Gallery | https://filmartgallery.com/products/a-christmas-story-8720?srsltid=AY6E962OWj07QqRULFqc9v-zm3v1xsW2HoUWsYXiXQB1n9Zyexh5cITg |  |
 | b85-1 | clip | MGG France / Dailymotion | https://www.dailymotion.com/video/xwokz3 | 78.5 |
 | b86-0 | photo | The New York Times | https://www.nytimes.com/2022/02/11/movies/douglas-trumbull-dead.html |  |
 | b87-0 | photo | Pinterest | https://mx.pinterest.com/pin/488499890827199895/ |  |
 | b88-0 | photo | The New York Times | https://www.nytimes.com/2026/03/06/movies/natalie-wood-dead.html |  |
 | b89-0 | photo | Miracle on 34th Street (1947) / TMDB | https://www.themoviedb.org/movie/11881 |  |
 | b89-1 | photo | Movies, Of Course! - WordPress.com | https://moviesofcourse.wordpress.com/2014/10/06/natalie-wood/ |  |
+| b91-0 | clip | Newsbreaker on Ora.tv / Dailymotion | https://www.dailymotion.com/video/x2sp60i | 42.9 |
 | b92-0 | photo | KATV | https://katv.com/news/entertainment/new-twists-in-probe-of-natalie-woods-mysterious-1981-death |  |
 | b93-0 | photo | Variety | https://variety.com/2018/tv/news/robert-wagner-natalie-wood-person-of-interest-1981-death-investigation-1202684047/ |  |
+| b94-0 | photo | People.com | https://people.com/crime/natalie-wood-death-witness-says-robert-wagner-jealous-christopher-walken/ |  |
 | b94-1 | photo | All That's Interesting | https://allthatsinteresting.com/natalie-wood-death |  |
 | b95-0 | clip | ODN / Dailymotion | https://www.dailymotion.com/video/xmfbmr | 64.7 |
 | b96-0 | photo | Diversity Networth Zone | https://pocketguides.animaldiversity.org/article/the-hidden-wealth-of-robert-wagner-decoding-his-2018-financial-standing |  |
-| b98-0 | clip | Gala.fr / Dailymotion | https://www.dailymotion.com/video/x86cesj | 62.7 |
+| b97-0 | photo | IMDb | https://www.imdb.com/name/nm0001822/ |  |
+| b98-0 | clip | Stephen Spielberg 20th century Fox Dreamworks Productions / ArchiveOrg | https://archive.org/details/minority-report_202211 | 9 |
 | b100-0 | photo | People.com | https://people.com/hart-to-hart-costars-stefanie-powers-and-robert-wagner-reunite-as-actor-turns-96-11908965 |  |
 | b101-0 | photo | Artsy | https://www.artsy.net/artwork/martin-schoeller-christopher-walken-2 |  |
 | b101-1 | photo | Reuters | https://www.reuters.com/article/lifestyle/police-say-media-interest-prompted-natalie-wood-inquiry-idUSTRE7AK02H/ |  |
 | b102-0 | photo | People.com | https://people.com/all-about-natalie-wood-children-8651188 |  |
-| b103-0 | clip | OK.ru | https://ok.ru/video/3382725380800 | 1228 |
+| b103-0 | clip | VOICI / Dailymotion | https://www.dailymotion.com/video/x868vn4 | 18.6 |
 | b104-0 | photo | People.com | https://people.com/natalie-wood-death-anniversary-daughter-remembers-actress-exclusive-8752904 |  |
 | b104-1 | photo | Amblin | https://amblin.com/tv/natalie-wood-what-remains-behind/ |  |
 | b105-0 | photo | San Francisco Art Exchange | https://sfae.com/Artists/Guy-Webster/Natalie-Wood-Portrait-Malibu-CA-c-1971?srsltid=AY6E961bd0Uk23Wl2J8nvllQ9JCxysF-VJcKifair-P_9aejh29_Nu_A |  |
-| b106-0 | clip | Newsflare / Dailymotion | https://www.dailymotion.com/video/x7w46gu | 49.9 |
-| b106-1 | photo | Hawaii News Now | https://www.hawaiinewsnow.com/2020/01/30/yacht-tied-actress-natalie-woods-mysterious-death-is-out-oahu-waters/ |  |
+| b106-0 | clip | LittleBigWorld / Dailymotion | https://www.dailymotion.com/video/x2fqot4 | 82.6 |
+| b106-1 | photo | The Times Herald | https://www.timesherald.com/2011/11/18/captain-wagner-responsible-for-natalie-wood-death/ |  |
 | b107-0 | clip | orangehd / Dailymotion | https://www.dailymotion.com/video/x26y501 | 45.4 |
 | b109-0 | photo | Prop Store Auction | https://usm.propstoreauction.com/lot-details/index/catalog/267/lot/62257/Lot-146-BRAINSTORM-1983-Douglas-Trumbull-Collection-Brain-Computer-Interface-Headset |  |
 | b110-0 | photo | Artsy | https://www.artsy.net/artwork/william-claxton-natalie-wood |  |
-| b110-1 | clip | AchievementHunter / ArchiveOrg | https://archive.org/details/AchievementHunter_2017 | 3635.8 |
+| b110-1 | clip | Poxufecij / Dailymotion | https://www.dailymotion.com/video/x3cdf4h | 416.7 |
