@@ -282,7 +282,17 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Natalie Wood Oscars red carpet"
+          "q": "Natalie Wood Oscars red carpet",
+          "src": "assets/b07-0.jpg",
+          "credit": "The Glossary magazine",
+          "source": "https://theglossarymagazine.com/arts-culture/red-carpet-oscars-hollywood/",
+          "w": 940,
+          "h": 1183,
+          "focus": {
+            "x": 0.433,
+            "y": 0.198
+          },
+          "face": 0.61
         }
       ],
       "figure": {
@@ -477,7 +487,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Natalie Wood 1981 news headline"
+          "q": "Natalie Wood 1981 news headline",
+          "tries": 1
         }
       ],
       "file": {
@@ -522,7 +533,18 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Natalie Wood case 2012 coroner"
+          "q": "Natalie Wood case 2012 coroner",
+          "src": "assets/b13-0.jpg",
+          "credit": "FOX 8 News",
+          "source": "https://fox8.com/news/entertainment/new-ruling-on-natalie-woods-death-certificate/",
+          "w": 900,
+          "h": 506,
+          "unchecked": true,
+          "focus": {
+            "x": 0.549,
+            "y": 0.526
+          },
+          "face": 0.45
         }
       ],
       "vo": "vo/b13.flac",
@@ -590,7 +612,8 @@
         {
           "kind": "photo",
           "q": "Robert Wagner Natalie Wood boat",
-          "at": 14
+          "at": 14,
+          "tries": 1
         }
       ],
       "kinetic": {
@@ -730,7 +753,8 @@
         {
           "kind": "photo",
           "q": "Natalie Wood Robert Wagner 1957",
-          "year": 1957
+          "year": 1957,
+          "tries": 1
         },
         {
           "kind": "photo",
@@ -1017,7 +1041,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Dennis Davern 2011"
+          "q": "Dennis Davern 2011",
+          "tries": 1
         }
       ],
       "vo": "vo/b25.flac",
@@ -2019,7 +2044,8 @@
         {
           "kind": "photo",
           "q": "Thomas Noguchi press conference",
-          "at": 12
+          "at": 12,
+          "tries": 1
         }
       ],
       "file": {
@@ -2067,7 +2093,12 @@
         {
           "kind": "photo",
           "q": "Natalie Wood 1981 newspaper",
-          "star": false
+          "star": false,
+          "src": "assets/b55-0.jpg",
+          "credit": "Etsy",
+          "source": "https://www.etsy.com/listing/1824193187/natalie-wood-newspaper-article-passing",
+          "w": 2100,
+          "h": 2800
         }
       ],
       "vo": "vo/b55.flac",
@@ -2123,7 +2154,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Natalie Wood funeral 1981"
+          "q": "Natalie Wood funeral 1981",
+          "tries": 1
         }
       ],
       "vo": "vo/b57.flac",
@@ -2408,7 +2440,17 @@
         {
           "kind": "photo",
           "q": "Splendor in the Grass Natalie Wood Warren Beatty",
-          "year": 1961
+          "year": 1961,
+          "src": "assets/b64-0.jpg",
+          "credit": "TCM",
+          "source": "https://www.tcm.com/articles/224401/splendor-in-the-grass-natalie-wood-and-warren-beatty-in-splendor-in-the-grass-on-dvd",
+          "w": 1200,
+          "h": 798,
+          "focus": {
+            "x": 0.583,
+            "y": 0.604
+          },
+          "face": 0.51
         },
         {
           "kind": "photo",
@@ -2522,7 +2564,17 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Natalie Wood black and white portrait"
+          "q": "Natalie Wood black and white portrait",
+          "src": "assets/b67-0.jpg",
+          "credit": "Composition Gallery",
+          "source": "https://www.composition.gallery/art/frank-worth-natalie-wood/",
+          "w": 2162,
+          "h": 2800,
+          "focus": {
+            "x": 0.537,
+            "y": 0.185
+          },
+          "face": 0.69
         }
       ],
       "vo": "vo/b67.flac",
@@ -2537,7 +2589,18 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Natalie Wood investigation 2012 sheriff"
+          "q": "Natalie Wood investigation 2012 sheriff",
+          "src": "assets/b68-0.jpg",
+          "credit": "The Hollywood Reporter",
+          "source": "https://www.hollywoodreporter.com/news/general-news/la-county-sheriffs-officials-natalie-wood-investigation-were-closer-understanding-what-happened-1081797/",
+          "w": 1296,
+          "h": 730,
+          "unchecked": true,
+          "focus": {
+            "x": 0.673,
+            "y": 0.494
+          },
+          "face": 0.61
         }
       ],
       "year": 2012,
@@ -2609,7 +2672,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Natalie Wood 1981 photo smiling"
+          "q": "Natalie Wood 1981 photo smiling",
+          "tries": 1
         }
       ],
       "mode": "offair",
@@ -2680,7 +2744,17 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Natalie Wood 1970s glamour portrait"
+          "q": "Natalie Wood 1970s glamour portrait",
+          "src": "assets/b72-0.jpg",
+          "credit": "eBay",
+          "source": "https://www.ebay.com/itm/146567826457",
+          "w": 600,
+          "h": 739,
+          "focus": {
+            "x": 0.491,
+            "y": 0.187
+          },
+          "face": 0.54
         }
       ],
       "mode": "offair",
@@ -2715,7 +2789,17 @@
         {
           "kind": "photo",
           "q": "Brainstorm 1983 Natalie Wood",
-          "year": 1983
+          "year": 1983,
+          "src": "assets/b74-0.jpg",
+          "credit": "IMDb",
+          "source": "https://www.imdb.com/title/tt0085271/characters/nm0000081/",
+          "w": 1200,
+          "h": 985,
+          "focus": {
+            "x": 0.596,
+            "y": 0.399
+          },
+          "face": 0.52
         }
       ],
       "vo": "vo/b74.flac",
@@ -2847,7 +2931,17 @@
         {
           "kind": "photo",
           "q": "Brainstorm 1983 film still",
-          "year": 1983
+          "year": 1983,
+          "src": "assets/b77-0.jpg",
+          "credit": "Qwipster | Movie Reviews",
+          "source": "https://qwipster.net/2019/04/22/brainstorm-1983/",
+          "w": 1200,
+          "h": 630,
+          "focus": {
+            "x": 0.676,
+            "y": 0.307
+          },
+          "face": 0.55
         }
       ],
       "vo": "vo/b77.flac",
@@ -2901,7 +2995,7 @@
         2.32,
         2.64,
         2.88,
-        2.96,
+        3.04,
         3.52,
         3.68,
         4,
@@ -2943,7 +3037,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "MGM studios 1980s"
+          "q": "MGM studios 1980s",
+          "tries": 1
         }
       ],
       "mode": "offair",
@@ -3006,7 +3101,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Lloyds of London 1980s"
+          "q": "Lloyds of London 1980s",
+          "tries": 1
         }
       ],
       "mode": "offair",
@@ -3026,7 +3122,7 @@
         2.64,
         3.12,
         3.44,
-        3.52,
+        3.6,
         3.68,
         3.84,
         4.08,
@@ -3552,7 +3648,8 @@
         {
           "kind": "photo",
           "q": "Robert Wagner 2018",
-          "at": 12
+          "at": 12,
+          "tries": 1
         }
       ],
       "lower": {
@@ -3677,12 +3774,14 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Los Angeles County Sheriff press conference Natalie Wood"
+          "q": "Los Angeles County Sheriff press conference Natalie Wood",
+          "tries": 1
         },
         {
           "kind": "photo",
           "q": "Natalie Wood star Hollywood Walk of Fame",
-          "at": 13
+          "at": 13,
+          "tries": 1
         }
       ],
       "split": {
@@ -4079,7 +4178,8 @@
         {
           "kind": "photo",
           "q": "Brainstorm 1983 Christopher Walken Natalie Wood",
-          "year": 1983
+          "year": 1983,
+          "tries": 1
         }
       ],
       "vo": "vo/b108.flac",

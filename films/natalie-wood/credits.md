@@ -11,12 +11,14 @@
 | b05-0 | clip | archivist.goals2@gmail.com / ArchiveOrg | https://archive.org/details/youtube-25kRDpYZrCA | 502 |
 | b05-1 | photo | Wikipedia | https://en.wikipedia.org/wiki/Natalie_Wood |  |
 | b06-0 | photo | KTLA | https://ktla.com/news/local-news/mystery-over-natalie-woods-death-endures-40-years-after-drowning-off-catalina/ |  |
+| b07-0 | photo | The Glossary magazine | https://theglossarymagazine.com/arts-culture/red-carpet-oscars-hollywood/ |  |
 | b08-0 | clip | OK.ru | https://ok.ru/video/10339319417556 | 1664.2 |
 | b09-0 | photo | Hometowns to Hollywood | https://hometownstohollywood.com/book-reviews/biographies/natalie-wood-a-life/ |  |
 | b09-1 | photo | TCM | https://www.tcm.com/articles/247086/the-green-promise |  |
 | b10-0 | photo | Reddit | https://www.reddit.com/r/OldSchoolCool/comments/11npjvw/natalie_wood_and_robert_wagner_on_their_yacht/ |  |
 | b10-1 | clip | Nicola Slone / Dailymotion | https://www.dailymotion.com/video/x35barg | 619.9 |
 | b11-0 | photo | eBay | https://www.ebay.com/itm/267174522274 |  |
+| b13-0 | photo | FOX 8 News | https://fox8.com/news/entertainment/new-ruling-on-natalie-woods-death-certificate/ |  |
 | b14-0 | photo | Reddit | https://www.reddit.com/r/70s/comments/1csf63n/natalie_wood_1975_sad_we_lost_a_chance_to_see_her/ |  |
 | b15-0 | clip | Paul Landó in English / Dailymotion | https://www.dailymotion.com/video/xb8so42 | 315 |
 | b17-0 | photo | AARP | https://www.aarp.org/entertainment/celebrities/natalie-wood-new-questions-about-death-2018/ |  |
@@ -61,6 +63,7 @@
 | b51-0 | clip | Newsflare / Dailymotion | https://www.dailymotion.com/video/x7t72xq | 81.4 |
 | b52-0 | photo | The Seattle Times | https://www.seattletimes.com/nation-world/new-witnesses-emerge-in-actress-natalie-woods-1981-drowning/ |  |
 | b54-0 | photo | The New York Times | https://www.nytimes.com/2026/11/30/us/thomas-noguchi-dead.html |  |
+| b55-0 | photo | Etsy | https://www.etsy.com/listing/1824193187/natalie-wood-newspaper-article-passing |  |
 | b56-0 | photo | TIME | https://time.com/5131096/natalie-wood-robert-wagner/ |  |
 | b58-0 | photo | Yachting Monthly | https://www.yachtingmonthly.com/sailing-skills/handling-rowing-a-dinghy-a-beginners-guide-88389 |  |
 | b58-1 | photo | Splendor in the Grass (1961) / TMDB | https://www.themoviedb.org/movie/28569 |  |
@@ -70,14 +73,20 @@
 | b62-0 | clip | Johnny Carson / Facebook | https://www.facebook.com/JohnnyCarson/videos/robert-wagner-and-natalie-wood-joke-about-their-marriage-carson-tonight-show/175348875490475/ | 214.2 |
 | b63-0 | clip | www.vodeo.tv / Dailymotion | https://www.dailymotion.com/video/x34y7j | 5.7 |
 | b63-1 | photo | TV Insider | https://www.tvinsider.com/people/natalie-wood/ |  |
+| b64-0 | photo | TCM | https://www.tcm.com/articles/224401/splendor-in-the-grass-natalie-wood-and-warren-beatty-in-splendor-in-the-grass-on-dvd |  |
 | b64-1 | photo | IMDb | https://www.imdb.com/name/nm0001415/ |  |
 | b65-0 | clip | FilmAffinity / Dailymotion | https://www.dailymotion.com/video/x7wcpun | 44 |
 | b66-0 | photo | Walmart | https://www.walmart.com/ip/Everett-Collection-EVCM8DWESIEC023H-West-Side-Story-Natalie-Wood-1961-Photo-Print-8-x-10/146056758 |  |
+| b67-0 | photo | Composition Gallery | https://www.composition.gallery/art/frank-worth-natalie-wood/ |  |
+| b68-0 | photo | The Hollywood Reporter | https://www.hollywoodreporter.com/news/general-news/la-county-sheriffs-officials-natalie-wood-investigation-were-closer-understanding-what-happened-1081797/ |  |
 | b69-0 | photo | International College of Surgeons, US Section | https://www.ficsonline.org/i4a/pages/index.cfm?pageid=3940 |  |
 | b71-0 | photo | Medical Examiner - LA County | https://me.lacounty.gov/los_angeles_county_coroner_building_bg/ |  |
+| b72-0 | photo | eBay | https://www.ebay.com/itm/146567826457 |  |
+| b74-0 | photo | IMDb | https://www.imdb.com/title/tt0085271/characters/nm0000081/ |  |
 | b75-0 | poster | eBay | https://www.ebay.com/itm/303107908551 |  |
 | b75-1 | photo | The Hollywood Reporter | https://www.hollywoodreporter.com/movies/movie-news/douglas-trumbull-dead-2001-space-odyssey-1235089009/attachment/brainstorm-director-douglas-trumbull-natalie-wood-on-set-1983-everett-collection-embed-2022/ |  |
 | b76-0 | clip | JustWatch / Dailymotion | https://www.dailymotion.com/video/x8hqrqz | 115.4 |
+| b77-0 | photo | Qwipster | Movie Reviews | https://qwipster.net/2019/04/22/brainstorm-1983/ |  |
 | b78-0 | photo | American Cinematographer | https://theasc.com/article/richard-yuricich-asc-brainstorm/ |  |
 | b79-0 | photo | Martin Turnbull | https://martinturnbull.com/photo-blog/2023/01/12/the-mgm-front-gate-and-thalberg-building-culver-city-as-seen-in-the-metro-goldwyn-mayer-story-1951/ |  |
 | b81-0 | photo | Dezeen | https://www.dezeen.com/2019/11/19/lloyds-building-richard-rogers-high-tech-london/ |  |
