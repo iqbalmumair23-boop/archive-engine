@@ -250,7 +250,18 @@
         {
           "kind": "photo",
           "q": "Natalie Wood 1979 portrait smiling",
-          "tries": 4
+          "tries": 4,
+          "src": "assets/b06-0.jpg",
+          "credit": "KTLA",
+          "source": "https://ktla.com/news/local-news/mystery-over-natalie-woods-death-endures-40-years-after-drowning-off-catalina/",
+          "w": 2400,
+          "h": 1440,
+          "unchecked": true,
+          "focus": {
+            "x": 0.527,
+            "y": 0.471
+          },
+          "face": 0.63
         }
       ],
       "figure": {
@@ -272,7 +283,7 @@
         {
           "kind": "clip",
           "q": "Natalie Wood Academy Awards arrival",
-          "tries": 4
+          "tries": 5
         }
       ],
       "figure": {
@@ -470,7 +481,7 @@
           "q": "Natalie Wood death certificate amended 2012 newspaper",
           "find": "Wood",
           "year": 2012,
-          "tries": 4
+          "tries": 5
         }
       ],
       "file": {
@@ -517,7 +528,7 @@
           "kind": "print",
           "q": "Natalie Wood undetermined factors newspaper 2012",
           "find": "undetermined",
-          "tries": 4
+          "tries": 5
         }
       ],
       "vo": "vo/b13.flac",
@@ -586,7 +597,7 @@
           "kind": "photo",
           "q": "Splendour yacht Natalie Wood Robert Wagner deck",
           "at": 14,
-          "tries": 4
+          "tries": 5
         }
       ],
       "kinetic": {
@@ -624,7 +635,7 @@
         6.16,
         6.32,
         6.64,
-        6.96,
+        7.04,
         7.2,
         7.84,
         8,
@@ -727,7 +738,7 @@
           "kind": "photo",
           "q": "Natalie Wood Robert Wagner wedding 1957",
           "year": 1957,
-          "tries": 4
+          "tries": 5
         },
         {
           "kind": "photo",
@@ -900,7 +911,7 @@
         0.72,
         1.2,
         1.52,
-        1.76,
+        1.84,
         2.08,
         2.4,
         2.56,
@@ -1016,7 +1027,7 @@
           "kind": "print",
           "q": "Dennis Davern Natalie Wood case reopened newspaper 2011",
           "find": "Davern",
-          "tries": 4
+          "tries": 5
         }
       ],
       "vo": "vo/b25.flac",
@@ -1303,7 +1314,15 @@
         {
           "kind": "clip",
           "q": "Natalie Wood Robert Wagner dinner 1981",
-          "star": false
+          "star": false,
+          "src": "assets/b34-0.mp4",
+          "credit": "RadarOnline / Dailymotion",
+          "source": "https://www.dailymotion.com/video/x6e2hxr",
+          "src_t": 24.7,
+          "w": 1920,
+          "h": 1080,
+          "dur": 5,
+          "unchecked": true
         }
       ],
       "vo": "vo/b34.flac",
@@ -1517,7 +1536,15 @@
         {
           "kind": "clip",
           "q": "Natalie Wood 1980 candid photo",
-          "star": false
+          "star": false,
+          "src": "assets/b40-0.mp4",
+          "credit": "Teaser Trailer / Dailymotion",
+          "source": "https://www.dailymotion.com/video/x81ugbq",
+          "src_t": 36.9,
+          "w": 1920,
+          "h": 1080,
+          "dur": 4.97,
+          "unchecked": true
         }
       ],
       "vo": "vo/b40.flac",
@@ -1552,7 +1579,15 @@
         {
           "kind": "clip",
           "q": "Natalie Wood Robert Wagner 1979 photo",
-          "star": false
+          "star": false,
+          "src": "assets/b41-0.mp4",
+          "credit": "RadarOnline / Dailymotion",
+          "source": "https://www.dailymotion.com/video/x6e2dfx",
+          "src_t": 24.7,
+          "w": 1920,
+          "h": 1080,
+          "dur": 5,
+          "unchecked": true
         }
       ],
       "vo": "vo/b41.flac",
@@ -1588,7 +1623,15 @@
         {
           "kind": "clip",
           "q": "Natalie Wood 1981 Brainstorm set photo",
-          "star": false
+          "star": false,
+          "src": "assets/b42-0.mp4",
+          "credit": "Reuters / Dailymotion",
+          "source": "https://www.dailymotion.com/video/xmfxwe",
+          "src_t": 63.2,
+          "w": 1920,
+          "h": 1080,
+          "dur": 4.97,
+          "unchecked": true
         }
       ],
       "vo": "vo/b42.flac",
@@ -1946,7 +1989,7 @@
         2.56,
         2.96,
         3.36,
-        3.6,
+        3.68,
         3.92,
         4.24,
         4.56
@@ -1976,7 +2019,7 @@
       "vo_dur": 4.51,
       "words": [
         0.08,
-        0.56,
+        0.48,
         0.88,
         1.04,
         1.44,
@@ -2012,7 +2055,7 @@
           "q": "Noguchi Natalie Wood autopsy 1981 newspaper",
           "find": "Noguchi",
           "at": 12,
-          "tries": 3
+          "tries": 4
         }
       ],
       "file": {
@@ -2061,7 +2104,7 @@
           "kind": "photo",
           "q": "Natalie Wood autopsy report",
           "star": false,
-          "tries": 3
+          "tries": 4
         }
       ],
       "vo": "vo/b55.flac",
@@ -2119,7 +2162,7 @@
           "kind": "print",
           "q": "Natalie Wood accidental drowning ruled 1981",
           "find": "accident",
-          "tries": 3
+          "tries": 4
         }
       ],
       "vo": "vo/b57.flac",
@@ -2235,7 +2278,15 @@
         {
           "kind": "clip",
           "q": "Natalie Wood 1970s beach photo",
-          "star": false
+          "star": false,
+          "src": "assets/b60-0.mp4",
+          "credit": "Vintage Treasure / Dailymotion",
+          "source": "https://www.dailymotion.com/video/xb4qw4q",
+          "src_t": 100,
+          "w": 1920,
+          "h": 1080,
+          "dur": 5,
+          "unchecked": true
         }
       ],
       "vo": "vo/b60.flac",
@@ -2333,7 +2384,18 @@
           "kind": "photo",
           "q": "Natalie Wood portrait 1980",
           "at": 14,
-          "tries": 3
+          "tries": 3,
+          "src": "assets/b63-1.jpg",
+          "credit": "TV Insider",
+          "source": "https://www.tvinsider.com/people/natalie-wood/",
+          "w": 1080,
+          "h": 1440,
+          "unchecked": true,
+          "focus": {
+            "x": 0.524,
+            "y": 0.403
+          },
+          "face": 0.75
         }
       ],
       "vo": "vo/b63.flac",
@@ -2394,7 +2456,7 @@
           "kind": "photo",
           "film": "Splendor in the Grass",
           "year": 1961,
-          "tries": 3
+          "tries": 4
         },
         {
           "kind": "photo",
@@ -2509,7 +2571,7 @@
         {
           "kind": "photo",
           "q": "Natalie Wood close up black and white",
-          "tries": 3
+          "tries": 4
         }
       ],
       "vo": "vo/b67.flac",
@@ -2527,7 +2589,7 @@
           "q": "Natalie Wood coroner report bruises 2013",
           "find": "bruises",
           "year": 2012,
-          "tries": 3
+          "tries": 4
         }
       ],
       "year": 2012,
@@ -2601,7 +2663,7 @@
           "kind": "print",
           "q": "Natalie Wood bruises before death report",
           "find": "bruise",
-          "tries": 3
+          "tries": 4
         }
       ],
       "mode": "offair",
@@ -2673,7 +2735,7 @@
         {
           "kind": "photo",
           "q": "Natalie Wood 1979 portrait",
-          "tries": 3
+          "tries": 4
         }
       ],
       "mode": "offair",
@@ -2709,7 +2771,7 @@
           "kind": "photo",
           "film": "Brainstorm",
           "year": 1983,
-          "tries": 3
+          "tries": 4
         }
       ],
       "vo": "vo/b74.flac",
@@ -2842,7 +2904,7 @@
           "kind": "photo",
           "film": "Brainstorm",
           "year": 1983,
-          "tries": 3
+          "tries": 4
         }
       ],
       "vo": "vo/b77.flac",
@@ -2896,7 +2958,7 @@
         2.32,
         2.64,
         2.88,
-        3.04,
+        2.96,
         3.52,
         3.68,
         4,
@@ -2940,7 +3002,7 @@
           "kind": "print",
           "q": "MGM Brainstorm insurance Natalie Wood 1981 newspaper",
           "find": "Brainstorm",
-          "tries": 3
+          "tries": 4
         }
       ],
       "mode": "offair",
@@ -3005,7 +3067,7 @@
           "kind": "print",
           "q": "Lloyd's of London Brainstorm finish film 1982",
           "find": "Lloyd",
-          "tries": 3
+          "tries": 4
         }
       ],
       "mode": "offair",
@@ -3160,7 +3222,18 @@
         {
           "kind": "photo",
           "q": "Brainstorm 1983 Christopher Walken Louise Fletcher still",
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b85-0.jpg",
+          "credit": "eBay",
+          "source": "https://www.ebay.com/itm/315307749207",
+          "w": 700,
+          "h": 1000,
+          "unchecked": true,
+          "focus": {
+            "x": 0.612,
+            "y": 0.257
+          },
+          "face": 0.61
         },
         {
           "kind": "clip",
@@ -3388,7 +3461,7 @@
         1.2,
         1.36,
         1.52,
-        1.68,
+        1.76,
         1.84
       ]
     },
@@ -3542,7 +3615,7 @@
           "q": "Robert Wagner person of interest 2018",
           "find": "person of interest",
           "at": 12,
-          "tries": 3
+          "tries": 4
         }
       ],
       "lower": {
@@ -3559,7 +3632,7 @@
         1.36,
         1.84,
         2.24,
-        2.32,
+        2.4,
         2.48,
         2.88,
         3.4,
@@ -3609,7 +3682,7 @@
         1.76,
         2,
         2.4,
-        2.64,
+        2.72,
         3.04,
         3.28
       ]
@@ -3647,7 +3720,15 @@
         {
           "kind": "clip",
           "q": "Robert Wagner 2009 interview",
-          "star": false
+          "star": false,
+          "src": "assets/b98-0.mp4",
+          "credit": "FaceCulture / Dailymotion",
+          "source": "https://www.dailymotion.com/video/xwj5s5",
+          "src_t": 175.9,
+          "w": 1930,
+          "h": 1080,
+          "dur": 4.97,
+          "unchecked": true
         }
       ],
       "vo": "vo/b98.flac",
@@ -3669,14 +3750,14 @@
           "kind": "print",
           "q": "Natalie Wood case leads exhausted 2018",
           "find": "person of interest",
-          "tries": 3
+          "tries": 4
         },
         {
           "kind": "print",
           "q": "Natalie Wood case open unsolved 2022",
           "find": "unsolved",
           "at": 13,
-          "tries": 3
+          "tries": 4
         }
       ],
       "split": {
@@ -3952,7 +4033,15 @@
         {
           "kind": "clip",
           "q": "Natalie Wood Robert Wagner sailing 1970s photo",
-          "star": false
+          "star": false,
+          "src": "assets/b106-0.mp4",
+          "credit": "RadarOnline / Dailymotion",
+          "source": "https://www.dailymotion.com/video/x6tkhsx",
+          "src_t": 6.6,
+          "w": 1920,
+          "h": 1080,
+          "dur": 5,
+          "unchecked": true
         },
         {
           "kind": "photo",
@@ -4066,7 +4155,7 @@
           "kind": "photo",
           "film": "Brainstorm",
           "year": 1983,
-          "tries": 3
+          "tries": 4
         }
       ],
       "vo": "vo/b108.flac",
