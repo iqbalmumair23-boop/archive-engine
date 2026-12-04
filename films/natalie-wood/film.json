@@ -1302,17 +1302,9 @@
       "text": "It got loud.",
       "shots": [
         {
-          "kind": "clip",
-          "q": "Natalie Wood Robert Wagner dinner 1981",
-          "star": false,
-          "src": "assets/b34-0.mp4",
-          "credit": "RadarOnline / Dailymotion",
-          "source": "https://www.dailymotion.com/video/x6e2hxr",
-          "src_t": 24.7,
-          "w": 1920,
-          "h": 1080,
-          "dur": 5,
-          "unchecked": true
+          "kind": "photo",
+          "q": "Natalie Wood Robert Wagner 1980 party",
+          "star": false
         }
       ],
       "vo": "vo/b34.flac",
@@ -1524,17 +1516,9 @@
       "text": "He says he heard Natalie and Wagner fighting in the stateroom, then out on the back deck, and then nothing.",
       "shots": [
         {
-          "kind": "clip",
-          "q": "Natalie Wood 1980 candid photo",
-          "star": false,
-          "src": "assets/b40-0.mp4",
-          "credit": "Teaser Trailer / Dailymotion",
-          "source": "https://www.dailymotion.com/video/x81ugbq",
-          "src_t": 36.9,
-          "w": 1920,
-          "h": 1080,
-          "dur": 4.97,
-          "unchecked": true
+          "kind": "photo",
+          "q": "Natalie Wood 1980 photo",
+          "star": false
         }
       ],
       "vo": "vo/b40.flac",
@@ -1567,17 +1551,9 @@
       "text": "He also claims that when he wanted to switch on the searchlight and radio for help, Wagner told him not to.",
       "shots": [
         {
-          "kind": "clip",
-          "q": "Natalie Wood Robert Wagner 1979 photo",
-          "star": false,
-          "src": "assets/b41-0.mp4",
-          "credit": "RadarOnline / Dailymotion",
-          "source": "https://www.dailymotion.com/video/x6e2dfx",
-          "src_t": 24.7,
-          "w": 1920,
-          "h": 1080,
-          "dur": 5,
-          "unchecked": true
+          "kind": "photo",
+          "q": "Robert Wagner Natalie Wood 1981 event",
+          "star": false
         }
       ],
       "vo": "vo/b41.flac",
@@ -2261,17 +2237,9 @@
       "text": "She tried to climb into the Valiant and couldn't.",
       "shots": [
         {
-          "kind": "clip",
-          "q": "Natalie Wood 1970s beach photo",
-          "star": false,
-          "src": "assets/b60-0.mp4",
-          "credit": "Vintage Treasure / Dailymotion",
-          "source": "https://www.dailymotion.com/video/xb4qw4q",
-          "src_t": 100,
-          "w": 1920,
-          "h": 1080,
-          "dur": 5,
-          "unchecked": true
+          "kind": "photo",
+          "q": "Natalie Wood swimsuit 1970s",
+          "star": false
         }
       ],
       "vo": "vo/b60.flac",
@@ -3687,17 +3655,9 @@
       "text": "He has always denied any wrongdoing.",
       "shots": [
         {
-          "kind": "clip",
-          "q": "Robert Wagner 2009 interview",
-          "star": false,
-          "src": "assets/b98-0.mp4",
-          "credit": "FaceCulture / Dailymotion",
-          "source": "https://www.dailymotion.com/video/xwj5s5",
-          "src_t": 175.9,
-          "w": 1930,
-          "h": 1080,
-          "dur": 4.97,
-          "unchecked": true
+          "kind": "photo",
+          "q": "Robert Wagner portrait 2000s",
+          "star": false
         }
       ],
       "vo": "vo/b98.flac",
