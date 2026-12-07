@@ -13,6 +13,7 @@ const film = loadFilm(dir);
 const voice = arg('--voice', film.voice);
 // optional pace: "voice_speed": 0.9 in film.json (Aura-2 accepts 0.7-1.5; below 1 is slower and calmer)
 const speed = Number(arg('--speed', film.voice_speed || 0)) || 0;
+let noSpeed = false;
 const voDir = path.join(dir, 'vo');
 const existing = fs.existsSync(voDir) ? fs.readdirSync(voDir).find((f) => /^voice\.(wav|mp3|m4a|flac|aac|ogg)$/i.test(f)) : null;
 if (!voice) { console.log('vo_tts: no "voice" in film.json, expecting your own recording'); process.exit(0); }
@@ -23,12 +24,14 @@ fs.mkdirSync(voDir, {recursive: true});
 
 async function speak(text, file) {
   for (let attempt = 1; attempt <= 4; attempt++) {
-    const r = await fetch(`https://api.deepgram.com/v1/speak?model=${voice}&encoding=linear16&sample_rate=48000&container=wav${speed ? `&speed=${speed}` : ''}`, {
+    const r = await fetch(`https://api.deepgram.com/v1/speak?model=${voice}&encoding=linear16&sample_rate=48000&container=wav${speed && !noSpeed ? `&speed=${speed}` : ''}`, {
       method: 'POST', headers: {Authorization: `Token ${key}`, 'content-type': 'application/json'}, body: JSON.stringify({text}),
     });
     if (r.ok) { fs.writeFileSync(file, Buffer.from(await r.arrayBuffer())); return; }
     const body = await r.text();
     if (r.status === 429 || r.status >= 500) { await new Promise((s) => setTimeout(s, 2000 * attempt)); continue; }
+    // an account or voice without speed control answers 400: carry on at normal speed rather than fail
+    if (r.status === 400 && speed && !noSpeed) { console.log(`\nvo_tts: speed ${speed} refused (${body.slice(0, 120)}), using normal speed`); noSpeed = true; continue; }
     throw new Error(`Deepgram ${r.status}: ${body}`);
   }
   throw new Error('Deepgram kept failing');

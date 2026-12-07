@@ -119,6 +119,7 @@ jobs:
 
       - name: Save footage to the release and the film to the repo
         id: save
+        if: ${{ !cancelled() }}   # keep what the hunt found even if the voice step failed
         run: |
           f="films/${{ steps.pick.outputs.film }}"
           node scripts/assets.mjs push "$f"
