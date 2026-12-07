@@ -11,6 +11,8 @@ import {arg, ff, filmDir, flag, loadFilm} from './lib.mjs';
 const dir = filmDir(process.argv[2]);
 const film = loadFilm(dir);
 const voice = arg('--voice', film.voice);
+// optional pace: "voice_speed": 0.9 in film.json (Aura-2 accepts 0.7-1.5; below 1 is slower and calmer)
+const speed = Number(arg('--speed', film.voice_speed || 0)) || 0;
 const voDir = path.join(dir, 'vo');
 const existing = fs.existsSync(voDir) ? fs.readdirSync(voDir).find((f) => /^voice\.(wav|mp3|m4a|flac|aac|ogg)$/i.test(f)) : null;
 if (!voice) { console.log('vo_tts: no "voice" in film.json, expecting your own recording'); process.exit(0); }
@@ -21,7 +23,7 @@ fs.mkdirSync(voDir, {recursive: true});
 
 async function speak(text, file) {
   for (let attempt = 1; attempt <= 4; attempt++) {
-    const r = await fetch(`https://api.deepgram.com/v1/speak?model=${voice}&encoding=linear16&sample_rate=48000&container=wav`, {
+    const r = await fetch(`https://api.deepgram.com/v1/speak?model=${voice}&encoding=linear16&sample_rate=48000&container=wav${speed ? `&speed=${speed}` : ''}`, {
       method: 'POST', headers: {Authorization: `Token ${key}`, 'content-type': 'application/json'}, body: JSON.stringify({text}),
     });
     if (r.ok) { fs.writeFileSync(file, Buffer.from(await r.arrayBuffer())); return; }

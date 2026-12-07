@@ -1,0 +1,2930 @@
+{
+  "title": "The Forgotten Mansions of 1970s Hollywood Legends",
+  "star": {
+    "name": "Burt Reynolds",
+    "era": [
+      1965,
+      1985
+    ]
+  },
+  "look": {
+    "grain": 0.06,
+    "vignette": 0.45
+  },
+  "beats": [
+    {
+      "seg": "hook",
+      "text": "These homes once hosted Hollywood's biggest parties.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "1970s Hollywood pool party photo",
+          "star": false
+        }
+      ],
+      "kinetic": {
+        "text": "The Forgotten Mansions",
+        "kind": "title",
+        "dur": 4
+      }
+    },
+    {
+      "seg": "hook",
+      "text": "Behind their iron gates and tall hedges, the most recognizable faces of the 1970s laughed by the pool, signed million-dollar movie contracts, and watched the sun drop below the California hills.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Beverly Hills mansion iron gates 1970s",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "Hollywood stars poolside party 1970s",
+          "star": false,
+          "at": 14
+        }
+      ]
+    },
+    {
+      "seg": "hook",
+      "text": "Today, some of them are almost unrecognizable.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "abandoned mansion overgrown Los Angeles",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "hook",
+      "text": "A few have been bulldozed down to bare dirt.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Beverly Hills mansion demolition bulldozer",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "hook",
+      "text": "Others were swallowed by concrete mega-mansions, or left to rot in silence until almost no one remembered who used to live there.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Beverly Hills modern mega mansion aerial",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "abandoned Hollywood mansion empty pool",
+          "star": false,
+          "at": 11
+        }
+      ]
+    },
+    {
+      "seg": "hook",
+      "text": "If you grew up watching movies and television in the 1970s, you remember how larger-than-life these stars felt.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "1970s family watching television living room",
+          "star": false
+        }
+      ],
+      "mode": "onair"
+    },
+    {
+      "seg": "hook",
+      "text": "It was a remarkable decade in American entertainment.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Hollywood sign 1970s",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "hook",
+      "text": "The old studio system had faded away, and for the first time in history, actors and entertainers held the keys to the kingdom.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Hollywood studio backlot 1970s",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "1970s movie stars Academy Awards",
+          "star": false,
+          "at": 12
+        }
+      ]
+    },
+    {
+      "seg": "hook",
+      "text": "They were earning fortunes, buying hilltop estates in Beverly Hills, sleek desert hideaways in Palm Springs, and sprawling waterfront compounds in Florida.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Beverly Hills hilltop estate 1970s aerial",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "Palm Springs mid century house 1970s",
+          "star": false,
+          "at": 9
+        },
+        {
+          "kind": "photo",
+          "q": "Florida waterfront estate intracoastal aerial",
+          "star": false,
+          "at": 16
+        }
+      ]
+    },
+    {
+      "seg": "hook",
+      "text": "Those houses were monuments to a golden era of American pop culture.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Beverly Hills mansion 1970s photograph",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "hook",
+      "text": "Yet Hollywood has a short memory.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Hollywood Walk of Fame stars sidewalk",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "hook",
+      "text": "As the decades rolled by, tastes changed, fortunes rose and fell, and the real estate market in Southern California and South Florida turned ruthless.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Beverly Hills real estate for sale sign mansion",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "Los Angeles hills aerial houses",
+          "star": false,
+          "at": 13
+        }
+      ]
+    },
+    {
+      "seg": "hook",
+      "text": "Land became far more valuable than nostalgia.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "vacant lot Beverly Hills",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "hook",
+      "text": "Buyers did not care that a screen legend had spent twenty years tending an orchid greenhouse in the backyard, or that a Rat Pack icon had hosted quiet family dinners in the kitchen.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Rock Hudson orchid greenhouse",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "Dean Martin family dinner 1960s",
+          "star": false,
+          "at": 19
+        }
+      ]
+    },
+    {
+      "seg": "hook",
+      "text": "When the stars were gone, their homes were stripped, sold, remodeled, or erased entirely.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "mansion being remodeled construction Beverly Hills",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "hook",
+      "text": "Today, we are going to take a quiet drive back through the 1970s.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "vintage convertible car Sunset Boulevard 1970s",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "hook",
+      "text": "We are going to visit seven legendary estates belonging to Burt Reynolds, Marlon Brando, Steve McQueen, Sonny and Cher, Rock Hudson, Elvis Presley, and Dean Martin.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Burt Reynolds 1970s portrait"
+        },
+        {
+          "kind": "photo",
+          "q": "Marlon Brando 1972 portrait",
+          "star": false,
+          "at": 6
+        },
+        {
+          "kind": "photo",
+          "q": "Steve McQueen 1970 portrait",
+          "star": false,
+          "at": 9
+        },
+        {
+          "kind": "photo",
+          "q": "Sonny and Cher 1970s",
+          "star": false,
+          "at": 13
+        },
+        {
+          "kind": "photo",
+          "q": "Rock Hudson 1970s portrait",
+          "star": false,
+          "at": 17
+        },
+        {
+          "kind": "photo",
+          "q": "Elvis Presley 1970s portrait",
+          "star": false,
+          "at": 20
+        },
+        {
+          "kind": "photo",
+          "q": "Dean Martin 1970s portrait",
+          "star": false,
+          "at": 23
+        }
+      ]
+    },
+    {
+      "seg": "hook",
+      "text": "We will step inside the rooms as they used to be, remember the real people who lived behind the famous names, and uncover what actually happened to these forgotten mansions after the lights went out.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "vintage Beverly Hills living room 1970s interior",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "Hollywood mansion at night 1970s",
+          "star": false,
+          "at": 22
+        }
+      ]
+    },
+    {
+      "seg": "chapter",
+      "title": "Burt Reynolds: Valhalla",
+      "year": "1977"
+    },
+    {
+      "seg": "line",
+      "text": "In the late 1970s, there was no bigger box office draw in America than Burt Reynolds.",
+      "shots": [
+        {
+          "kind": "clip",
+          "q": "Burt Reynolds Smokey and the Bandit 1977 trailer"
+        }
+      ],
+      "mode": "onair"
+    },
+    {
+      "seg": "line",
+      "text": "Between Deliverance in 1972 and Smokey and the Bandit in 1977, he became the number-one movie star in the world, holding that title for five consecutive years.",
+      "shots": [
+        {
+          "kind": "photo",
+          "film": "Deliverance",
+          "year": 1972,
+          "star": false
+        },
+        {
+          "kind": "poster",
+          "film": "Smokey and the Bandit",
+          "year": 1977,
+          "star": false,
+          "at": 9
+        },
+        {
+          "kind": "photo",
+          "q": "Burt Reynolds 1978 portrait",
+          "at": 19
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "While most actors of his stature poured their money into Beverly Hills, Burt never forgot where he came from.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Burt Reynolds 1970s candid smiling"
+        },
+        {
+          "kind": "photo",
+          "q": "Beverly Hills mansion 1970s",
+          "star": false,
+          "at": 11
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "He had grown up in Palm Beach County, Florida, and when he made his fortune, he came right back home to the water.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Palm Beach County Florida 1970s",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "Burt Reynolds Jupiter Florida",
+          "at": 14
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "In Hobe Sound, just north of Jupiter, Reynolds settled into a sprawling waterfront estate along the Intracoastal Waterway.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Hobe Sound Florida intracoastal waterway",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "Burt Reynolds Hobe Sound estate aerial",
+          "star": false,
+          "at": 9
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "He called it Valhalla, a nod to the Norse hall of the fallen warriors, though in its prime, the place felt much more like a Southern gentleman's paradise.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Burt Reynolds Valhalla Hobe Sound house",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "Burt Reynolds Hobe Sound mansion exterior",
+          "star": false,
+          "at": 14
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "The main residence stretched across more than 12,500 square feet, with five bedrooms, seven bathrooms, and a separate 2,000-square-foot guesthouse for visiting friends and co-stars.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Burt Reynolds Hobe Sound house living room",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "Burt Reynolds Hobe Sound guest house",
+          "star": false,
+          "at": 16
+        }
+      ],
+      "figure": {
+        "value": 12500,
+        "suffix": " sq ft",
+        "label": "Valhalla",
+        "at": 4
+      }
+    },
+    {
+      "seg": "line",
+      "text": "Walking through Valhalla in its heyday was like stepping into a private resort built for a king of the cinema.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Burt Reynolds Florida estate interior",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "Burt Reynolds at home 1980s",
+          "at": 11
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Inside, there was a 20-seat movie theater where Burt screened his films, a billiard room, a wine room, and even an indoor waterfall.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Burt Reynolds home theater Hobe Sound",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "Burt Reynolds house billiard room",
+          "star": false,
+          "at": 13
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Outside, the grounds featured a swimming pool, a private yacht dock jutting into the waterway, and a helicopter landing pad so Reynolds could fly directly to and from movie sets or his nearby ranch in Jupiter.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Burt Reynolds Hobe Sound pool dock",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "Burt Reynolds helicopter",
+          "star": false,
+          "at": 16
+        },
+        {
+          "kind": "photo",
+          "q": "Burt Reynolds ranch Jupiter Florida",
+          "star": false,
+          "at": 27
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "For years, it was the centerpiece of his personal empire, a place where Hollywood royalty mingled with Florida locals.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Burt Reynolds Loni Anderson party 1980s"
+        },
+        {
+          "kind": "photo",
+          "q": "Burt Reynolds Jupiter Florida 1980s",
+          "star": false,
+          "at": 10
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "But if Valhalla represented the dizzying height of 1970s stardom, its later years told a much more sobering story.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Burt Reynolds 1979 portrait"
+        }
+      ],
+      "mode": "onair"
+    },
+    {
+      "seg": "line",
+      "text": "Burt Reynolds was famously generous, and just as famously careless with his finances.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Burt Reynolds laughing 1970s"
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "A string of bad business investments, restaurant ventures that folded, lavish spending, and a bitter, expensive divorce from Loni Anderson steadily drained a fortune once estimated in the tens of millions.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Burt Reynolds restaurant Florida",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "Burt Reynolds Loni Anderson divorce 1993",
+          "star": false,
+          "at": 19
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "By the mid-1990s, he had filed for Chapter 11 bankruptcy, and though he kept working, the financial pressure never truly lifted.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Burt Reynolds bankruptcy 1996 newspaper",
+          "star": false,
+          "year": 1996
+        }
+      ],
+      "mode": "offair",
+      "truth": "Chapter 11 bankruptcy: / mid-1990s.",
+      "year": 1996
+    },
+    {
+      "seg": "line",
+      "text": "By 2006, Valhalla was on the market for an astonishing 15 million dollars.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Burt Reynolds Hobe Sound house for sale",
+          "star": false,
+          "year": 2006
+        }
+      ],
+      "figure": {
+        "value": 15000000,
+        "prefix": "$",
+        "label": "asking price, 2006",
+        "at": 4
+      },
+      "year": 2006
+    },
+    {
+      "seg": "line",
+      "text": "Yet as the real estate market shifted and Reynolds' debts mounted, the house became a burden he could no longer carry.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Burt Reynolds Hobe Sound mansion",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "In 2011, Merrill Lynch filed a foreclosure lawsuit against the 75-year-old star, alleging he had stopped making mortgage payments on the waterfront estate the year before.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Burt Reynolds foreclosure Hobe Sound 2011",
+          "star": false,
+          "year": 2011
+        }
+      ],
+      "file": {
+        "title": "Martin County, Florida",
+        "lines": [
+          "PLAINTIFF:  Merrill Lynch",
+          "DEFENDANT:  Burt Reynolds, 75",
+          "PROPERTY:  Hobe Sound estate",
+          "CLAIM:  mortgage unpaid since 2010"
+        ],
+        "stamp": "FORECLOSURE"
+      },
+      "year": 2011
+    },
+    {
+      "seg": "line",
+      "text": "For several years, the house sat in legal limbo, a fading reminder of a grander era, slowly losing its luster while lawyers argued in Martin County courtrooms.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Martin County courthouse Stuart Florida",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "Burt Reynolds Hobe Sound estate gate",
+          "star": false,
+          "at": 14
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Finally, over Labor Day weekend in 2015, Valhalla was sold.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Burt Reynolds Hobe Sound house sold 2015",
+          "star": false,
+          "year": 2015
+        }
+      ],
+      "year": 2015
+    },
+    {
+      "seg": "line",
+      "text": "A property once listed for 15 million dollars went for just three point three million.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Burt Reynolds Hobe Sound house for sale listing",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "Burt Reynolds Hobe Sound house aerial",
+          "star": false,
+          "at": 8
+        }
+      ],
+      "split": {
+        "left": "LISTED, 2006",
+        "right": "SOLD, 2015",
+        "left_text": "$15 million",
+        "right_text": "$3.3 million",
+        "diagonal": true
+      }
+    },
+    {
+      "seg": "line",
+      "text": "It could have been the saddest ending imaginable for a beloved American icon, forced out of the home he loved in his final years.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Burt Reynolds 2015"
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Instead, something quietly remarkable happened.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Burt Reynolds Hobe Sound waterfront",
+          "star": false
+        }
+      ],
+      "kinetic": {
+        "text": "Something quietly remarkable happened."
+      }
+    },
+    {
+      "seg": "line",
+      "text": "The buyer was Charles Modica, a neighbor and co-founder of St. George's University.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Charles Modica St. George's University",
+          "star": false
+        }
+      ],
+      "lower": {
+        "name": "Charles Modica",
+        "role": "Neighbor, co-founder of St. George's University"
+      }
+    },
+    {
+      "seg": "line",
+      "text": "In a rare act of genuine kindness, Modica allowed Reynolds to lease the house back so he would never have to pack up his memories and leave.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Burt Reynolds Jupiter Florida 2010s"
+        },
+        {
+          "kind": "photo",
+          "q": "Burt Reynolds home Florida waterway",
+          "star": false,
+          "at": 14
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Burt Reynolds lived out the rest of his days at Valhalla, passing away in September of 2018 at the age of 82.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Burt Reynolds 2017",
+          "year": 2018
+        },
+        {
+          "kind": "photo",
+          "q": "Burt Reynolds Hobe Sound house",
+          "star": false,
+          "at": 12
+        }
+      ],
+      "year": 2018
+    },
+    {
+      "seg": "line",
+      "text": "The grand parties were long gone, and the fortune had vanished, but thanks to a neighbor's grace, the Bandit got to stay home until the very end.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Burt Reynolds Smokey and the Bandit Trans Am"
+        },
+        {
+          "kind": "photo",
+          "q": "Burt Reynolds Florida sunset waterway",
+          "star": false,
+          "at": 14
+        }
+      ]
+    },
+    {
+      "seg": "chapter",
+      "title": "Marlon Brando: Mulholland Drive",
+      "year": "1972"
+    },
+    {
+      "seg": "line",
+      "text": "High above Los Angeles, winding along the crest of the Santa Monica Mountains, sits Mulholland Drive.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Mulholland Drive sign Los Angeles",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "Mulholland Drive view Los Angeles",
+          "star": false,
+          "at": 8
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "In the 1970s, one quiet, heavily wooded stretch of that road became known in Hollywood circles as \"Bad Boy Drive.\"",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Mulholland Drive 1970s",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "Jack Nicholson Mulholland Drive home",
+          "star": false,
+          "at": 10
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Living side by side, hidden behind thick foliage and iron gates, were three of the most formidable personalities in cinema: Warren Beatty, Jack Nicholson, and at 12900 Mulholland Drive, the greatest screen actor of his generation, Marlon Brando.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Warren Beatty 1970s portrait",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "Jack Nicholson 1970s portrait",
+          "star": false,
+          "at": 14
+        },
+        {
+          "kind": "photo",
+          "q": "Marlon Brando 1970s portrait",
+          "star": false,
+          "at": 28
+        }
+      ],
+      "lower": {
+        "name": "Jack Nicholson",
+        "role": "Mulholland Drive neighbor"
+      }
+    },
+    {
+      "seg": "line",
+      "text": "Brando had moved into the sprawling, ranch-style compound in 1960, and it remained his sanctuary through the triumphant 1970s, the decade of The Godfather, Last Tango in Paris, and Apocalypse Now, right up until his death in 2004.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Marlon Brando Mulholland Drive house",
+          "star": false,
+          "year": 1960
+        },
+        {
+          "kind": "photo",
+          "film": "The Godfather",
+          "year": 1972,
+          "star": false,
+          "at": 17
+        },
+        {
+          "kind": "photo",
+          "film": "Last Tango in Paris",
+          "year": 1972,
+          "star": false,
+          "at": 21
+        },
+        {
+          "kind": "photo",
+          "film": "Apocalypse Now",
+          "year": 1979,
+          "star": false,
+          "at": 26
+        }
+      ],
+      "year": 1960
+    },
+    {
+      "seg": "line",
+      "text": "Unlike the gleaming marble palaces of Beverly Hills, Brando's house was understated, sprawling, and deeply private.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Marlon Brando house Mulholland",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "It was a one-story home surrounded by acres of trees, offering sweeping views of the canyon and total insulation from the press he despised.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Marlon Brando at home 1970s",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "Benedict Canyon trees view Los Angeles",
+          "star": false,
+          "at": 13
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "For more than thirty years, Brando and Jack Nicholson were next-door neighbors and close friends.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Marlon Brando Jack Nicholson",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "They had worked together on the 1976 Western The Missouri Breaks, and over the decades they shared a quiet, fiercely loyal bond.",
+      "shots": [
+        {
+          "kind": "photo",
+          "film": "The Missouri Breaks",
+          "year": 1976,
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "Marlon Brando Jack Nicholson Missouri Breaks set",
+          "star": false,
+          "at": 12
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Nicholson later recalled in Rolling Stone that in thirty years of living next door to one another, they never had a single neighborly argument.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Jack Nicholson Rolling Stone",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "Jack Nicholson laughing 1970s",
+          "star": false,
+          "at": 14
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Brando even loved to tease him, once writing Nicholson a fake letter claiming he was selling his house to a stranger, just to watch Jack panic, and then laughing endlessly when Nicholson fell for the prank.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Marlon Brando laughing",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "Jack Nicholson 1980s",
+          "star": false,
+          "at": 18
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Yet as the decades passed, Brando withdrew further and further from the world.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Marlon Brando 1980s",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Personal tragedies, mounting debts, and declining health took a heavy toll.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Marlon Brando 1990s",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "The once-inviting Mulholland Drive home began to mirror its owner's isolation.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Marlon Brando house Mulholland Drive aerial",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Repairs went undone.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "old house water damage ceiling",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Leaks were ignored.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "mold on wall old house",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Moisture crept into the walls, and the house slowly fell into severe disrepair.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "abandoned house overgrown",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "By the time Marlon Brando passed away in July of 2004 at the age of 80, the estate was in rough shape, and his financial affairs were deeply tangled.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Marlon Brando 2004 death newspaper",
+          "star": false,
+          "year": 2004
+        },
+        {
+          "kind": "photo",
+          "q": "Marlon Brando older",
+          "star": false,
+          "at": 16
+        }
+      ],
+      "mode": "offair",
+      "truth": "Nicholson paid $5 million. / Then tore it down.",
+      "year": 2004
+    },
+    {
+      "seg": "line",
+      "text": "When the property went up for sale in 2005, Jack Nicholson stepped in and bought his old friend's house for 5 million dollars.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Jack Nicholson buys Marlon Brando house 2005",
+          "star": false,
+          "year": 2005
+        },
+        {
+          "kind": "photo",
+          "q": "Jack Nicholson 2005",
+          "star": false,
+          "at": 12
+        }
+      ],
+      "figure": {
+        "value": 5000000,
+        "prefix": "$",
+        "label": "Nicholson buys, 2005",
+        "at": 12
+      },
+      "year": 2005
+    },
+    {
+      "seg": "line",
+      "text": "Many fans assumed Nicholson was buying it to preserve it as a shrine to Brando's legacy.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Marlon Brando portrait black and white",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Instead, Nicholson had it demolished.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Marlon Brando house demolished",
+          "star": false
+        }
+      ],
+      "kinetic": {
+        "text": "He had it demolished."
+      }
+    },
+    {
+      "seg": "line",
+      "text": "The reason was practical.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Jack Nicholson 2000s portrait",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "The house had become so overrun with mold and structural decay that restoring it was nearly impossible.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Marlon Brando house Mulholland mold",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Rather than let a developer tear it down and build a towering modern mansion right next to his own home, Nicholson razed the decaying structure and turned the land into a quiet, private garden.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Jack Nicholson home Mulholland Drive aerial",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "private garden trees Los Angeles hills",
+          "star": false,
+          "at": 20
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Today, if you pass 12900 Mulholland Drive, the house where the man who played Vito Corleone lived for forty-four years is completely gone, replaced by trees, silence, and the memory of a friendship that outlasted the walls.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "12900 Mulholland Drive",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "film": "The Godfather",
+          "year": 1972,
+          "star": false,
+          "at": 10
+        },
+        {
+          "kind": "photo",
+          "q": "Marlon Brando Jack Nicholson friends",
+          "star": false,
+          "at": 25
+        }
+      ]
+    },
+    {
+      "seg": "chapter",
+      "title": "Steve McQueen: The Desert Retreat",
+      "year": "1969"
+    },
+    {
+      "seg": "line",
+      "text": "If Marlon Brando wanted to disappear into the trees above Los Angeles, Steve McQueen wanted the wide-open desert.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Mojave desert landscape",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "Steve McQueen desert motorcycle",
+          "star": false,
+          "at": 10
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "By 1969, McQueen was the undisputed \"King of Cool\", a man who had ridden a motorcycle over barbed wire in The Great Escape, raced a green Mustang through the streets of San Francisco in Bullitt, and was about to become the highest-paid actor in Hollywood.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Steve McQueen 1969 portrait",
+          "star": false,
+          "year": 1969
+        },
+        {
+          "kind": "photo",
+          "film": "The Great Escape",
+          "year": 1963,
+          "star": false,
+          "at": 13
+        },
+        {
+          "kind": "photo",
+          "film": "Bullitt",
+          "year": 1968,
+          "star": false,
+          "at": 24
+        },
+        {
+          "kind": "photo",
+          "q": "Steve McQueen 1970s",
+          "star": false,
+          "at": 38
+        }
+      ],
+      "year": 1969
+    },
+    {
+      "seg": "line",
+      "text": "He hated the phoniness of Los Angeles cocktail parties.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Steve McQueen candid 1970",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "What he loved were motorcycles, fast cars, and the stark, quiet beauty of the Mojave Desert.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Steve McQueen motorcycle desert 1970s",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "Steve McQueen Porsche",
+          "star": false,
+          "at": 10
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "In 1969, McQueen purchased a striking mid-century modern home in the exclusive Southridge neighborhood of Palm Springs.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Steve McQueen Palm Springs house",
+          "star": false,
+          "year": 1969
+        },
+        {
+          "kind": "photo",
+          "q": "Southridge Palm Springs aerial",
+          "star": false,
+          "at": 10
+        }
+      ],
+      "year": 1969
+    },
+    {
+      "seg": "line",
+      "text": "Perched high on a rocky hillside overlooking the Coachella Valley, the house had been built in 1964 by young architect Hugh Kaptur for music executive Edwin H. Morris.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Steve McQueen house Palm Springs Kaptur",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "Hugh Kaptur architect",
+          "star": false,
+          "at": 16
+        }
+      ],
+      "lower": {
+        "name": "Hugh Kaptur",
+        "role": "Architect"
+      }
+    },
+    {
+      "seg": "line",
+      "text": "It was a masterpiece of cantilevered steel, glass, and warm pecky cypress paneling, designed to float right over the desert floor while framing panoramic views of the San Jacinto Mountains.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Steve McQueen house Palm Springs steel glass",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "San Jacinto Mountains Palm Springs view",
+          "star": false,
+          "at": 20
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "For seven years, from 1969 to 1976, this house was Steve McQueen's true refuge.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Steve McQueen Palm Springs house exterior",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "He brought his motorcycles out to the desert, spent time with his son Chad and close friends, and escaped the relentless pressure of stardom.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Steve McQueen son Chad motorcycle",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "Steve McQueen Chad McQueen 1970s",
+          "star": false,
+          "at": 14
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Inside, the home featured a pool-facing rumpus room with folding bar doors and bamboo paneling, a relaxed, masculine 1970s hangout where McQueen could simply be himself.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Steve McQueen house Palm Springs interior bar",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "Steve McQueen residence rumpus room",
+          "star": false,
+          "at": 15
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "After McQueen sold the residence in 1976, the house passed through other hands, and for a long time, its connection to the King of Cool faded into local lore.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Steve McQueen Palm Springs house 1976",
+          "star": false,
+          "year": 1976
+        },
+        {
+          "kind": "photo",
+          "q": "Palm Springs Southridge houses",
+          "star": false,
+          "at": 15
+        }
+      ],
+      "year": 1976
+    },
+    {
+      "seg": "line",
+      "text": "Unlike many Beverly Hills mansions that were bulldozed for their land, the Palm Springs house survived, but it did not escape the ravages of time.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Palm Springs mid century house exterior",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "By 2017, more than half a century after Hugh Kaptur had drawn its clean, daring lines, the iconic steel-and-glass residence had fallen into serious disrepair.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Steve McQueen house Palm Springs before restoration",
+          "star": false,
+          "year": 2017
+        }
+      ],
+      "mode": "offair",
+      "truth": "By 2017: / serious disrepair.",
+      "year": 2017
+    },
+    {
+      "seg": "line",
+      "text": "The desert sun and decades of neglect had weathered its wood, faded its finishes, and left one of the most celebrated celebrity homes of the 1970s looking tired and forgotten.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Steve McQueen residence disrepair",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "weathered wood mid century house",
+          "star": false,
+          "at": 16
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Fortunately, this is one chapter with a rare second act.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Steve McQueen residence Palm Springs restored",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Preservationists and dedicated owners recognized what was sitting on that Southridge hillside before it was too late.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Palm Springs Southridge hillside",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "In 2017, a new owner, Mark Haddawy, began a painstaking restoration to bring back the original pecky cypress paneling, the restored bamboo bar doors, and the crisp mid-century elegance that McQueen had fallen in love with in 1969.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Steve McQueen residence restoration",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "Steve McQueen residence pecky cypress",
+          "star": false,
+          "at": 18
+        },
+        {
+          "kind": "photo",
+          "q": "Steve McQueen residence restored interior",
+          "star": false,
+          "at": 30
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "In 2019, the Palm Springs City Council named it a Class 1 Historic Site.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Steve McQueen residence Class 1 historic site Palm Springs",
+          "star": false,
+          "year": 2019
+        }
+      ],
+      "file": {
+        "title": "City of Palm Springs",
+        "lines": [
+          "SITE:  The Steve McQueen Residence",
+          "ARCHITECT:  Hugh Kaptur, 1964",
+          "OWNER 1969-1976:  Steve McQueen",
+          "VOTE:  unanimous"
+        ],
+        "stamp": "CLASS 1 HISTORIC"
+      },
+      "year": 2019
+    },
+    {
+      "seg": "line",
+      "text": "While so many 1970s Hollywood homes have vanished forever, Steve McQueen's desert sanctuary stands as a quiet reminder of what can be saved when someone cares enough to remember.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Steve McQueen residence Palm Springs night",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "Steve McQueen portrait smiling",
+          "star": false,
+          "at": 16
+        }
+      ]
+    },
+    {
+      "seg": "chapter",
+      "title": "Sonny & Cher: Owlwood",
+      "year": "1974"
+    },
+    {
+      "seg": "line",
+      "text": "Few images capture the glamour and excess of 1970s television quite like Sonny and Cher.",
+      "shots": [
+        {
+          "kind": "clip",
+          "q": "Sonny and Cher Comedy Hour 1971 opening",
+          "star": false
+        }
+      ],
+      "mode": "onair"
+    },
+    {
+      "seg": "line",
+      "text": "Every week, tens of millions of Americans tuned in to The Sonny & Cher Comedy Hour, drawn by their sharp banter, Cher's dazzling Bob Mackie gowns, and the sense that they were the hippest couple in show business.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Sonny and Cher Comedy Hour 1972",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "Cher Bob Mackie gown 1970s",
+          "star": false,
+          "at": 18
+        },
+        {
+          "kind": "photo",
+          "q": "Sonny and Cher 1973",
+          "star": false,
+          "at": 30
+        }
+      ],
+      "mode": "onair"
+    },
+    {
+      "seg": "line",
+      "text": "At the very peak of that fame, in 1974, they bought one of the grandest, most storied mansions in all of Los Angeles: the Owlwood Estate in Holmby Hills.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Owlwood estate Holmby Hills",
+          "star": false,
+          "year": 1974
+        },
+        {
+          "kind": "photo",
+          "q": "Sonny and Cher 1974",
+          "star": false,
+          "at": 12
+        }
+      ],
+      "year": 1974
+    },
+    {
+      "seg": "line",
+      "text": "Owlwood was already Hollywood royalty long before Sonny and Cher arrived.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Owlwood estate mansion exterior",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Built in 1936 and designed by noted architect Robert D. Farquhar, the Italian Renaissance-style palazzo sat on sprawling, park-like grounds in the heart of Holmby Hills, the ultra-exclusive enclave sandwiched between Beverly Hills and Bel Air.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Owlwood estate 141 South Carolwood Drive",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "Owlwood estate aerial",
+          "star": false,
+          "at": 22
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Over the decades, it had been home to movie mogul Joseph Schenck, and in 1966, actor Tony Curtis had purchased it.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Joseph Schenck portrait",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "Tony Curtis 1966",
+          "star": false,
+          "at": 13
+        }
+      ],
+      "lower": {
+        "name": "Tony Curtis",
+        "role": "Actor"
+      }
+    },
+    {
+      "seg": "line",
+      "text": "When Sonny and Cher bought Owlwood in 1974, they paid 750,000 dollars, a fortune in those days, though it sounds almost unbelievable by today's standards.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Sonny and Cher at home 1970s",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "Owlwood estate front",
+          "star": false,
+          "at": 14
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Inside, the estate was breathtaking.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Owlwood estate interior",
+          "star": false
+        }
+      ],
+      "figure": {
+        "value": 750000,
+        "prefix": "$",
+        "label": "Sonny & Cher, 1974",
+        "at": 8
+      }
+    },
+    {
+      "seg": "line",
+      "text": "Tall ceilings, grand fireplaces, sunlit living rooms, and floor-to-ceiling windows looked out over lush, private gardens, a swimming pool, and a tennis court.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Owlwood estate living room",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "Owlwood estate pool tennis court",
+          "star": false,
+          "at": 14
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "It was the kind of old-world Hollywood palace that signaled you had truly arrived.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Owlwood estate grand staircase",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Yet there was a bittersweet irony woven into Owlwood's 1970s chapter.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Sonny and Cher 1974 photo",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "The very same year they purchased the mansion, 1974, was the year Cher filed for divorce from Sonny.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Cher 1974 divorce news",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "Cher 1974 portrait",
+          "star": false,
+          "at": 10
+        }
+      ],
+      "mode": "offair",
+      "truth": "1974: the year they bought it. / 1974: the year she filed."
+    },
+    {
+      "seg": "line",
+      "text": "Behind the glittering televised smiles and the grand marble hallways, their marriage was unraveling.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Sonny and Cher television 1974",
+          "star": false
+        }
+      ],
+      "mode": "onair"
+    },
+    {
+      "seg": "line",
+      "text": "Even as their personal lives went in different directions, Owlwood remained a symbol of that electric 1970s moment when pop music and television wealth collided with Old Hollywood grandeur.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Sonny and Cher 1975",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "Owlwood estate gardens",
+          "star": false,
+          "at": 18
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Cher eventually moved on to her own beloved oceanfront sanctuary in Malibu, and Sonny later built a new life in Palm Springs, eventually serving as mayor and a U. S. Congressman before his tragic death in a 1998 skiing accident.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Cher Malibu house",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "Sonny Bono Palm Springs mayor",
+          "star": false,
+          "at": 16,
+          "year": 1988
+        },
+        {
+          "kind": "photo",
+          "q": "Sonny Bono Congressman",
+          "star": false,
+          "at": 28
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "As for Owlwood, the estate did not crumble, instead, it became almost unrecognizable in a different way: it was absorbed into the stratosphere of billionaire real estate.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Owlwood estate aerial view",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "Owlwood mansion Holmby Hills today",
+          "star": false,
+          "at": 18
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Updated and expanded over the decades, the mansion that Sonny and Cher bought for 750,000 dollars in 1974 sold in 2016 for an astonishing 90 million dollars, at the time, one of the highest residential sales in Los Angeles County history.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Owlwood estate sold 90 million",
+          "star": false,
+          "year": 2016
+        },
+        {
+          "kind": "photo",
+          "q": "Owlwood estate pool",
+          "star": false,
+          "at": 22
+        }
+      ],
+      "split": {
+        "left": "1974",
+        "right": "2016",
+        "left_text": "Sonny & Cher pay $750,000",
+        "right_text": "Sold for $90 million",
+        "diagonal": true
+      },
+      "year": 2016
+    },
+    {
+      "seg": "line",
+      "text": "Just a year later, it was relisted for 180 million dollars.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Owlwood estate listing 2017",
+          "star": false,
+          "year": 2017
+        }
+      ],
+      "year": 2017
+    },
+    {
+      "seg": "line",
+      "text": "To the modern world, Owlwood is a trophy asset for mega-developers and billionaires.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Holmby Hills mansions aerial",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Few passing by its tall, guarded gates today ever pause to think of Sonny and Cher walking those grounds in 1974, right as an era of American television was coming to a close.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Owlwood estate gate Carolwood Drive",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "Sonny and Cher smiling 1970s",
+          "star": false,
+          "at": 17
+        }
+      ]
+    },
+    {
+      "seg": "chapter",
+      "title": "Rock Hudson: The Castle",
+      "year": "1971"
+    },
+    {
+      "seg": "line",
+      "text": "In the 1970s, Rock Hudson was still one of the most beloved leading men in America.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Rock Hudson 1970s portrait",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Having ruled the box office in the 1950s and 1960s with classics like Giant and Pillow Talk, he had seamlessly transitioned to television, starring as Police Commissioner Stewart McMillan in the hit NBC mystery series McMillan & Wife from 1971 to 1977.",
+      "shots": [
+        {
+          "kind": "photo",
+          "film": "Giant",
+          "year": 1956,
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "film": "Pillow Talk",
+          "year": 1959,
+          "star": false,
+          "at": 10
+        },
+        {
+          "kind": "clip",
+          "q": "McMillan and Wife opening credits",
+          "star": false,
+          "at": 20,
+          "year": 1971
+        },
+        {
+          "kind": "photo",
+          "q": "Rock Hudson Susan Saint James McMillan",
+          "star": false,
+          "at": 33
+        }
+      ],
+      "mode": "onair"
+    },
+    {
+      "seg": "line",
+      "text": "To millions of viewers, he was the tall, warm, handsome embodiment of American charm.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Rock Hudson smiling portrait",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "And for twenty-three years, his private world was centered at 9402 Beverly Crest Drive, a Spanish-style estate perched on a ridge overlooking Beverly Hills that he affectionately called \"The Castle.\"",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Rock Hudson house Beverly Crest Drive",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "Rock Hudson The Castle Beverly Hills",
+          "star": false,
+          "at": 17
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Universal had helped Hudson acquire the home in 1962 as part of his contract renewal.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Rock Hudson 1962",
+          "star": false,
+          "year": 1962
+        },
+        {
+          "kind": "photo",
+          "q": "Universal Studios 1960s",
+          "star": false,
+          "at": 8
+        }
+      ],
+      "year": 1962
+    },
+    {
+      "seg": "line",
+      "text": "Surrounded by high cliffs on three sides and guarded by a massive gate in the front, the three-and-a-half-acre property offered the privacy that Hudson desperately needed.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Rock Hudson The Castle gate",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "Beverly Crest ridge Beverly Hills aerial",
+          "star": false,
+          "at": 14
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Yet friends noted a charming quirk about the star: despite the imposing gate, he almost never locked it, and rarely locked his front door.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Rock Hudson at home with friends",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "Rock Hudson front door",
+          "star": false,
+          "at": 14
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "He loved welcoming friends into the house he had spent more than two decades meticulously restoring.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Rock Hudson home interior 1970s",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "The Castle was deeply personal in every detail.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Rock Hudson The Castle interior",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Inside, it featured two living rooms, four fireplaces, a steam room and gym, and a converted garage that Hudson had turned into a private theater complete with a wooden stage, footlights, projection equipment, and a wall lined with rare records.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Rock Hudson living room fireplace",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "Rock Hudson home theater stage",
+          "star": false,
+          "at": 20
+        },
+        {
+          "kind": "photo",
+          "q": "vintage records wall collection",
+          "star": false,
+          "at": 33
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "He even named the rooms, christening his bedroom \"the blue room\" for its rich royal-blue carpeting.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Rock Hudson bedroom",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Outside, a red-tiled patio led to a 40-foot swimming pool with a lion's-head fountain, a 20-foot barbecue built to feed a hundred guests, and Hudson's pride and joy: a lush greenhouse overflowing with orchids.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Rock Hudson pool Beverly Hills",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "lion head fountain pool",
+          "star": false,
+          "at": 12
+        },
+        {
+          "kind": "photo",
+          "q": "Rock Hudson orchids greenhouse",
+          "star": false,
+          "at": 26
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "For years, he lived there with his housekeeper and seven dogs, hosting warm, relaxed gatherings far from the glare of the tabloids.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Rock Hudson dogs at home",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "Rock Hudson party friends 1970s",
+          "star": false,
+          "at": 12
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "When Rock Hudson passed away in October of 1985 from complications of AIDS, a moment that forever changed public awareness of the disease in America, his memorial service was held right there at The Castle.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Rock Hudson 1985",
+          "star": false,
+          "year": 1985
+        },
+        {
+          "kind": "photo",
+          "q": "Rock Hudson news 1985",
+          "star": false,
+          "at": 18
+        }
+      ],
+      "mode": "offair",
+      "truth": "Hundreds came. / Chili, margaritas, / a mariachi band.",
+      "year": 1985
+    },
+    {
+      "seg": "line",
+      "text": "Hundreds of friends gathered on the grounds he loved, sharing chili, margaritas, and the music of a mariachi band, just as he would have wanted.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Rock Hudson memorial 1985",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "mariachi band 1980s",
+          "star": false,
+          "at": 16
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "After his death, the property passed to new owners, among them Microsoft co-founder Paul Allen, and the house grew far beyond the one Hudson knew.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Rock Hudson house aerial",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "Paul Allen",
+          "star": false,
+          "at": 10
+        }
+      ],
+      "lower": {
+        "name": "Paul Allen",
+        "role": "Microsoft co-founder"
+      }
+    },
+    {
+      "seg": "line",
+      "text": "In 2022, it sold for 45 million dollars.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Rock Hudson estate 9402 Beverly Crest listing",
+          "star": false,
+          "year": 2022
+        }
+      ],
+      "figure": {
+        "value": 45000000,
+        "prefix": "$",
+        "label": "sold, 2022",
+        "at": 2
+      },
+      "year": 2022
+    },
+    {
+      "seg": "line",
+      "text": "The ridge still looks out over Beverly Hills, just as it did in the 1970s.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Beverly Hills view from ridge",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "But the life Hudson built there, the orchid greenhouse, the blue room, the little theater where he rehearsed his lines, lives on only in old photographs and in the memories of the friends who once walked through his unlocked gate.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Rock Hudson at home candid",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "Rock Hudson portrait black and white",
+          "star": false,
+          "at": 24
+        }
+      ]
+    },
+    {
+      "seg": "chapter",
+      "title": "Elvis Presley: Hillcrest Road",
+      "year": "1967"
+    },
+    {
+      "seg": "line",
+      "text": "When people think of Elvis Presley's homes, Graceland in Memphis is always the first name that comes to mind.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Graceland Memphis mansion",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "Elvis Presley Graceland 1970s",
+          "star": false,
+          "at": 10
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Yet during one of the most important chapters of his life, the late 1960s and early 1970s, Elvis had a beloved California sanctuary that many fans today have nearly forgotten.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Elvis Presley 1970 portrait",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "Elvis Presley Beverly Hills home 1970",
+          "star": false,
+          "at": 16
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Located at 1174 North Hillcrest Road in the sleek Trousdale Estates neighborhood of Beverly Hills, this French Regency-style home was where Elvis and Priscilla Presley lived during the years of his legendary 1968 Comeback Special and his triumphant return to live performing in Las Vegas.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Elvis Presley Hillcrest Road house",
+          "star": false
+        },
+        {
+          "kind": "clip",
+          "q": "Elvis 1968 Comeback Special",
+          "star": false,
+          "at": 28,
+          "year": 1968
+        },
+        {
+          "kind": "photo",
+          "q": "Elvis Las Vegas 1969 International Hotel",
+          "star": false,
+          "at": 38,
+          "year": 1969
+        }
+      ],
+      "mode": "onair"
+    },
+    {
+      "seg": "line",
+      "text": "Originally built in 1958, the house was purchased by Elvis and Priscilla in November of 1967 for 400,000 dollars.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Elvis Priscilla Presley 1967 wedding",
+          "star": false,
+          "year": 1967
+        },
+        {
+          "kind": "photo",
+          "q": "Elvis Hillcrest Road Trousdale",
+          "star": false,
+          "at": 11
+        }
+      ],
+      "figure": {
+        "value": 400000,
+        "prefix": "$",
+        "label": "Elvis & Priscilla, 1967",
+        "at": 12
+      },
+      "year": 1967
+    },
+    {
+      "seg": "line",
+      "text": "Perched on a private promontory with sweeping views of Los Angeles all the way to the Pacific Ocean, it was bright, modern, and intimate, a stark contrast to the heavy Southern grandeur of Graceland.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Elvis house 1174 Hillcrest Road view",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "Trousdale Estates Beverly Hills aerial",
+          "star": false,
+          "at": 20
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "It was here that Elvis spent time with his young daughter Lisa Marie, entertained friends from the Memphis Mafia, and often walked right out to the front gates to greet fans, sign autographs, and pose for photographs.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Elvis Priscilla Lisa Marie 1970",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "Elvis Memphis Mafia 1970s",
+          "star": false,
+          "at": 17
+        },
+        {
+          "kind": "photo",
+          "q": "Elvis signing autographs gate fans",
+          "star": false,
+          "at": 27
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Some of the most candid, relaxed photos of Elvis in the early 1970s were taken right outside those Hillcrest Road gates.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Elvis Presley gate fans Beverly Hills 1970",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "Elvis Presley candid sunglasses 1970s",
+          "star": false,
+          "at": 12
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Elvis and Priscilla lived in the house until their divorce in 1973, after which the property was sold.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Elvis Priscilla 1972",
+          "star": false,
+          "year": 1972
+        },
+        {
+          "kind": "photo",
+          "q": "Elvis Priscilla divorce 1973",
+          "star": false,
+          "at": 11,
+          "year": 1973
+        }
+      ],
+      "year": 1972
+    },
+    {
+      "seg": "line",
+      "text": "For decades, the home remained standing in Trousdale Estates, a quiet pilgrimage site for devoted fans who would drive up Hillcrest Road just to glimpse the gates where the King had once stood smiling in his sunglasses.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "1174 Hillcrest Road Beverly Hills",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "Elvis fans Beverly Hills",
+          "star": false,
+          "at": 20
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Then, in 2012, the property was bought by Hard Rock Cafe co-founder Peter Morton for nine point eight million dollars.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Peter Morton Hard Rock Cafe",
+          "star": false,
+          "year": 2012
+        }
+      ],
+      "lower": {
+        "name": "Peter Morton",
+        "role": "Hard Rock Cafe co-founder"
+      },
+      "year": 2012
+    },
+    {
+      "seg": "line",
+      "text": "Word spread that he planned to tear it down and build something far larger, and Elvis fans around the world rallied.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Elvis Beverly Hills house demolition plan 2012",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "Elvis fans protest",
+          "star": false,
+          "at": 14
+        }
+      ],
+      "split": {
+        "left": "THE PLAN, 2012",
+        "right": "WHAT HAPPENED",
+        "left_text": "Tear it down. Build bigger.",
+        "right_text": "The fans saved it.",
+        "diagonal": false
+      }
+    },
+    {
+      "seg": "line",
+      "text": "They wrote letters and petitioned the City of Beverly Hills, and the city reviewed the house under its historic preservation program.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Beverly Hills City Hall",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "Elvis house historic preservation",
+          "star": false,
+          "at": 12
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "This time, the fans won.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Elvis Presley smiling 1970",
+          "star": false
+        }
+      ],
+      "kinetic": {
+        "text": "This time, the fans won."
+      }
+    },
+    {
+      "seg": "line",
+      "text": "Morton dropped the plan and sold the house in 2014, and the new owners renovated it instead.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Elvis house Hillcrest Road renovated",
+          "star": false,
+          "year": 2014
+        }
+      ],
+      "mode": "offair",
+      "truth": "Sold in 2014. / Renovated, not demolished.",
+      "year": 2014
+    },
+    {
+      "seg": "line",
+      "text": "Years later, it came back on the market for 30 million dollars.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Elvis Beverly Hills house for sale 30 million",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "The gates are still there on Hillcrest Road, the same gates where the King once stood smiling in his sunglasses, signing autographs for anyone who made the drive.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Elvis Presley sunglasses 1970s fans",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "Elvis Presley signing autographs 1970",
+          "star": false,
+          "at": 16
+        }
+      ]
+    },
+    {
+      "seg": "chapter",
+      "title": "Dean Martin: Mountain Drive",
+      "year": "1975"
+    },
+    {
+      "seg": "line",
+      "text": "Our final stop takes us to one of the most prestigious streets in all of Beverly Hills: 601 North Mountain Drive.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Mountain Drive Beverly Hills street",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "Beverly Hills street palm trees 1970s",
+          "star": false,
+          "at": 12
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "For roughly two decades, stretching from the 1950s right into the 1970s, this was the family home of Dean Martin.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Dean Martin family 1960s home",
+          "star": false,
+          "year": 1955
+        },
+        {
+          "kind": "photo",
+          "q": "Dean Martin Jeanne Martin",
+          "star": false,
+          "at": 12
+        }
+      ],
+      "year": 1955
+    },
+    {
+      "seg": "line",
+      "text": "While America knew Dean as the effortless, tuxedo-clad crooner holding a glass of scotch on The Dean Martin Show, the man who lived behind the doors of 601 Mountain Drive was surprisingly different from his stage persona.",
+      "shots": [
+        {
+          "kind": "clip",
+          "q": "The Dean Martin Show opening",
+          "star": false,
+          "year": 1965
+        },
+        {
+          "kind": "photo",
+          "q": "Dean Martin tuxedo scotch",
+          "star": false,
+          "at": 14
+        },
+        {
+          "kind": "photo",
+          "q": "Dean Martin at home 1960s",
+          "star": false,
+          "at": 27
+        }
+      ],
+      "mode": "onair",
+      "year": 1965
+    },
+    {
+      "seg": "line",
+      "text": "Dean and his second wife, Jeanne, bought the property, about an acre and a half, in the 1950s.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Dean Martin Jeanne Martin 1950s",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "Dean Martin house Beverly Hills",
+          "star": false,
+          "at": 11
+        }
+      ],
+      "lower": {
+        "name": "Jeanne Martin",
+        "role": "Dean's second wife"
+      }
+    },
+    {
+      "seg": "line",
+      "text": "It was a warm wood-and-fieldstone dream house, complete with a swimming pool, a tennis court, a private screening room with professional projectors, and room for a bustling household of seven children.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Dean Martin home pool 1960s",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "Dean Martin children family",
+          "star": false,
+          "at": 20
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Jeanne Martin loved throwing glamorous Hollywood parties, and on any given weekend, stars like Frank Sinatra, Tony Curtis, and Janet Leigh might be pulling into the driveway.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Jeanne Martin party 1960s",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "Frank Sinatra Dean Martin 1960s",
+          "star": false,
+          "at": 15
+        },
+        {
+          "kind": "photo",
+          "q": "Tony Curtis Janet Leigh 1960s",
+          "star": false,
+          "at": 21
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Dean, however, quietly hated big parties.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Dean Martin relaxed candid",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "His son Ricci Martin later wrote fondly in his memoir, That's Amore, that despite the celebrity circle swirling around them, the heart and soul of the house was shielded from the glare of Hollywood.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Ricci Martin That's Amore book",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "Dean Martin family Christmas",
+          "star": false,
+          "at": 20
+        }
+      ],
+      "lower": {
+        "name": "Ricci Martin",
+        "role": "Dean's son"
+      }
+    },
+    {
+      "seg": "line",
+      "text": "Dean was happiest playing a round of golf, sitting down to a quiet family dinner, watching Westerns on television, and heading to bed early, sometimes slipping upstairs while his own guests were still clinking glasses downstairs.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Dean Martin golf",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "Dean Martin watching television",
+          "star": false,
+          "at": 20
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "It was a real, lived-in family home, full of laughter, kids running across the lawn, and the warmth of an era when even the biggest stars in the world wanted a normal life behind closed doors.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Dean Martin kids home 1960s",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "Dean Martin family portrait",
+          "star": false,
+          "at": 20
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Today, if you drive up Mountain Drive and stop at number 601, you will not find a single fieldstone or wooden beam from Dean Martin's house.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "601 Mountain Drive Beverly Hills",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "Dean Martin portrait smiling",
+          "star": false,
+          "at": 16
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "The original residence was torn down, and in 1995, it was replaced by a massive, 27,500-square-foot modern concrete mansion built by commercial real estate developer Guilford Glazer.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Glazer Estate 601 Mountain Drive",
+          "star": false,
+          "year": 1995
+        },
+        {
+          "kind": "photo",
+          "q": "Guilford Glazer",
+          "star": false,
+          "at": 18
+        }
+      ],
+      "figure": {
+        "value": 27500,
+        "suffix": " sq ft",
+        "label": "the new house, 1995",
+        "at": 12
+      },
+      "lower": {
+        "name": "Guilford Glazer",
+        "role": "Developer"
+      },
+      "year": 1995
+    },
+    {
+      "seg": "line",
+      "text": "With its museum-style walls, two-story atrium, theatrical water lounges, and ballroom designed to entertain a thousand guests, the new estate was later listed for 75 million dollars.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Glazer Estate Beverly Hills atrium",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "Glazer Estate ballroom",
+          "star": false,
+          "at": 16
+        }
+      ],
+      "mode": "offair",
+      "truth": "Listed at / $75 million."
+    },
+    {
+      "seg": "line",
+      "text": "It is an impressive piece of modern architecture, but it could not be further in spirit from the cozy wood-and-fieldstone house where Dean Martin just wanted to eat dinner with his kids and turn in early.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Glazer Estate exterior concrete",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "Dean Martin family dinner",
+          "star": false,
+          "at": 20
+        }
+      ]
+    },
+    {
+      "seg": "chapter",
+      "title": "After the Lights Went Out"
+    },
+    {
+      "seg": "line",
+      "text": "When you step back and look at all seven of these estates, a quiet truth comes into focus.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Beverly Hills sunset hills",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "The 1970s was one of the last eras when Hollywood mansions still felt like actual homes.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "1970s Hollywood home interior vintage",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "They had personality, quirks, and warmth.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "vintage 1970s living room",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "They had orchid greenhouses, backyard barbecues, wood-and-fieldstone living rooms, and unlocked front gates where fans could walk up and say hello.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Rock Hudson orchids",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "vintage backyard barbecue 1970s",
+          "star": false,
+          "at": 6
+        },
+        {
+          "kind": "photo",
+          "q": "Elvis gate fans 1970",
+          "star": false,
+          "at": 15
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "They were built to be lived in.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "1970s family home Los Angeles",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Over the years, bulldozers, mold, foreclosures, and billionaire budgets have erased most of those walls.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "bulldozer demolition house",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "mega mansion construction Los Angeles",
+          "star": false,
+          "at": 8
+        }
+      ],
+      "kinetic": {
+        "text": "They were built to be lived in."
+      }
+    },
+    {
+      "seg": "line",
+      "text": "The land was simply too valuable, and time moves forward without looking back.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Los Angeles hills sunset aerial",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Yet even when a house is torn down or remodeled beyond recognition, the memories it held never truly disappear.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Hollywood sign sunset",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "They live on in the films we still love, the songs that still stop us in our tracks, and the golden afternoons of a decade we were lucky enough to witness.",
+      "shots": [
+        {
+          "kind": "photo",
+          "film": "Smokey and the Bandit",
+          "year": 1977,
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "film": "The Godfather",
+          "year": 1972,
+          "star": false,
+          "at": 8
+        },
+        {
+          "kind": "photo",
+          "q": "Elvis Presley 1970 concert",
+          "star": false,
+          "at": 16
+        },
+        {
+          "kind": "photo",
+          "q": "Sonny and Cher singing 1970s",
+          "star": false,
+          "at": 24
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Which of these 1970s Hollywood legends was your favorite, and which of their homes would you have loved to visit in its prime?",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Burt Reynolds Steve McQueen Elvis Dean Martin 1970s",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "vintage photos table nostalgia",
+          "star": false,
+          "at": 14
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Share your memories in the comments below.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Dean Martin smiling",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "outro",
+      "text": "Thank you for taking this trip down memory lane with us, and we will see you in the next story.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Beverly Hills mansion night lights",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "Hollywood hills night",
+          "star": false,
+          "at": 12
+        }
+      ]
+    }
+  ],
+  "style": "broadcast",
+  "tv": "some",
+  "show_credits": false,
+  "voice": "aura-2-zeus-en",
+  "voice_speed": 0.9,
+  "hunt_minutes": 270,
+  "music": {
+    "level": -26,
+    "lowpass": 9000,
+    "credits": [
+      "Bittersweet Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/",
+      "Dreamer Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/",
+      "Lasting Hope Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/",
+      "Long Road Ahead B Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/",
+      "Healing Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/",
+      "Wholesome Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/",
+      "At Rest Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/",
+      "Heartwarming Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/"
+    ]
+  }
+}

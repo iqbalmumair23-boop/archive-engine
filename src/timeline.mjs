@@ -70,7 +70,7 @@ export function buildTimeline(film) {
   let t = 0;
   let chapter = 0;
   let lastYear = null;     // for the rolling year counter
-  let lastMode = 'onair';  // broadcast style: on air / off air
+  let lastMode = film.tv === 'some' ? 'clean' : 'onair';  // broadcast style: on air / off air (/ clean)
   let afterChapter = false;
   const yearOf = (y) => { const m = /\d{4}/.exec(String(y ?? '')); return m ? +m[0] : null; };
 
@@ -116,9 +116,12 @@ export function buildTimeline(film) {
     const dur = speechDur(beat) + (beat.vo ? PAD : 0.15);
     if (beat.vo) audio.vo.push({file: beat.vo, start: t, bi});
     // broadcast style: note where the story goes off air (the record) and back on air
-    const mode = beat.mode === 'offair' ? 'offair' : 'onair';
+    // film.tv = "some": lines are full-frame ("clean") unless marked "mode": "onair", so the TV set is an accent
+    const tvSome = film.tv === 'some';
+    const mode = beat.mode === 'offair' ? 'offair' : !tvSome || beat.mode === 'onair' ? 'onair' : 'clean';
     if (film.style === 'broadcast' && mode !== lastMode) {
-      overlays.push({type: 'power', from: Math.max(0, t - 0.3), dur: POWER, reverse: mode === 'onair'});
+      if (!tvSome || (mode === 'onair') !== (lastMode === 'onair'))
+        overlays.push({type: 'power', from: Math.max(0, t - 0.3), dur: POWER, reverse: mode === 'onair'});
       lastMode = mode;
     }
     if (beat.truth) overlays.push({type: 'truth', from: t + 0.25, dur: Math.max(1.5, dur - 0.25), text: beat.truth, label: beat.truth_label});

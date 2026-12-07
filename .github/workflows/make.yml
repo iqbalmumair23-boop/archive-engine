@@ -44,7 +44,7 @@ env:
 jobs:
   prepare:
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 340
     outputs:
       film: ${{ steps.pick.outputs.film }}
       sha: ${{ steps.save.outputs.sha }}
@@ -93,7 +93,7 @@ jobs:
       - name: Hunt footage (what GitHub can reach)
         if: github.event_name != 'workflow_dispatch' || inputs.hunt
         continue-on-error: true
-        timeout-minutes: 95   # backstop; the hunt stops itself at 75 so what it found still gets saved
+        timeout-minutes: 300  # backstop; the hunt stops itself (film.hunt_minutes, default 75) so what it found still gets saved
         env:
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
           SERPER_API_KEY: ${{ secrets.SERPER_API_KEY }}
@@ -101,7 +101,7 @@ jobs:
           DEEPGRAM_API_KEY: ${{ secrets.DEEPGRAM_API_KEY }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           HUNT_PROXY: ${{ secrets.HUNT_PROXY }}
-        run: python hunt/hunt.py "films/${{ steps.pick.outputs.film }}" --minutes 75
+        run: python hunt/hunt.py "films/${{ steps.pick.outputs.film }}" --minutes "$(node -p "require('./films/${{ steps.pick.outputs.film }}/film.json').hunt_minutes || 75")"
 
       - name: Page screenshots
         continue-on-error: true

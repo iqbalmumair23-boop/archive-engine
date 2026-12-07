@@ -50,10 +50,13 @@ export const Film: React.FC<{film: FilmT}> = ({film}) => {
   }
   // film.show_credits = false: no source line on screen (the credits go in the description instead)
   const sh = (shot: any) => (film.show_credits === false && shot ? {...shot, credit: undefined} : shot);
-  const onAir = (it: any) => broadcast && it.beat?.mode !== 'offair' && (it.type === 'shot' || it.type === 'soundbite');
+  // film.tv = "some": only lines marked "mode": "onair" play inside the TV set; the rest run full-frame
+  const tvSome = film.tv === 'some';
+  const onAir = (it: any) => broadcast && (tvSome ? it.beat?.mode === 'onair' : it.beat?.mode !== 'offair') && (it.type === 'shot' || it.type === 'soundbite');
   const dress = (it: any, i: number, durationInFrames: number, body: React.ReactNode) => {
     if (!broadcast || !(it.type === 'shot' || it.type === 'soundbite')) return body;
     if (it.beat?.mode === 'offair') return <OffAir text={!!it.beat.truth}>{body}</OffAir>;
+    if (!onAir(it)) return body;
     return <OnAir kind={setOf[it.bi] ?? 0} seed={i} year={yearOf[it.bi]} clockFrom={it.from} durationInFrames={durationInFrames}>{body}</OnAir>;
   };
 

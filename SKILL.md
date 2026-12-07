@@ -136,6 +136,11 @@ Turn it on with `"style": "broadcast"` in film.json. The edit itself tells the s
   `left` / `right` are the labels (default ON AIR / THE RECORD), `left_text` the public claim in italic serif,
   `right_text` the record in bold sans, `"diagonal": true` leans the divide.
 
+**TV only now and then** (`"tv": "some"` in film.json): lines run full-frame with the normal camera moves,
+and only lines marked `"mode": "onair"` play inside the TV set (with the power-on / power-off between).
+Use it when the TV look on every line would feel boxed in: put the set on a handful of lines per chapter
+(an archive TV clip, a news moment, a chapter opener), keep off air and splits as before.
+
 Use it with purpose: off air only where the script reveals what was really going on, a split only where a
 public story and the record contradict each other (3-6 per film), and keep `truth` / split text short (one
 or two lines). Never put an invented date, figure or quote on screen: the tape display shows only the year.

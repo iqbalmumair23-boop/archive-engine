@@ -72,6 +72,7 @@ export type Film = {
   life?: [number, number];
   show_credits?: boolean;  // false = no source line on screen; credits only in the description
   style?: 'classic' | 'broadcast';  // broadcast = archive on period TVs (on air) vs the record in clean modern type (off air)
+  tv?: 'all' | 'some';  // broadcast: 'some' = full-frame by default, TV set only on lines with mode 'onair'
   music?: {level?: number; lowpass?: number; credits?: string[]};  // bed loudness (LUFS) and top-end cut (Hz) for scripts/mix.mjs  // birth and death years: drives the life timeline under year stamps
   beats: Beat[];
 };
