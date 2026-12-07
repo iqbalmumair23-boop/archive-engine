@@ -38,6 +38,7 @@
 | b20-2 | photo | Pinterest | https://se.pinterest.com/pin/389631805244066441/ |  |
 | b21-0 | photo | Vanity Fair | https://www.vanityfair.com/hollywood/2018/09/burt-reynolds-dead-obituary?srsltid=AY6E9631o59_Hm1blktGzqu0tcs4sUBeUfWrwruGRsU0q-z3QFAtVaic |  |
 | b21-1 | photo | Wikipedia | https://en.wikipedia.org/wiki/Harold_Lloyd_Estate |  |
+| b22-1 | photo | YouTube | https://www.youtube.com/watch?v=lLbUw4G1WCc |  |
 | b23-0 | photo | Florida Hikes | https://floridahikes.com/hobe-sound/ |  |
 | b23-1 | photo | The Christian Science Monitor | https://www.csmonitor.com/Business/new-economy/2011/0818/Burt-Reynolds-sees-his-Florida-mansion-go-into-foreclosure |  |
 | b24-0 | photo | Daily Mail | https://www.dailymail.com/news/article-3233225/Burt-Reynolds-Florida-mansion-sells-3-3million-nine-years-sale-Hollywood-star-allowed-LIVE-longtime-home.html |  |
@@ -54,19 +55,22 @@
 | b30-0 | photo | Reddit | https://www.reddit.com/r/OldSchoolCool/comments/1q0n4p0/i_meet_burt_reynolds_in_1979_at_the_at_the_burt/ |  |
 | b31-0 | photo | YouTube | https://www.youtube.com/watch?v=WrZ2V2gefoQ |  |
 | b32-0 | photo | Sun Sentinel | https://www.sun-sentinel.com/2018/09/07/remembering-burt-reynolds-and-burt-jacks-restaurant-in-fort-lauderdale/ |  |
-| b32-1 | photo | The Wow Factor | https://951thewowfactor.com/wowfactor/burt-lonnie-22-years-later-hes-paid-in-full/ |  |
+| b32-1 | photo | People.com | https://people.com/loni-anderson-stood-by-burt-reynolds-as-he-took-50-pain-pills-a-day-11784240 |  |
 | b33-0 | photo | Vanity Fair | https://www.vanityfair.com/hollywood/2015/11/burt-reynolds-on-career-bankruptcy-regrets?srsltid=AY6E960cbZMcqltmgJnQcjh1kQZWz0aSnWOexxPk0jqOLQHv_aLv9__N |  |
+| b34-0 | photo | Zillow | https://www.zillow.com/homedetails/1210-King-Gap-Rd-Highlands-NC-28741/65650467_zpid/ |  |
+| b35-0 | photo | Pinterest | https://mx.pinterest.com/pin/413134965795824188/ |  |
 | b36-0 | photo | WTSP | https://www.wtsp.com/article/entertainment/judge-rules-against-burt-reynolds-on-foreclosure/67-300379244 |  |
 | b37-0 | photo | Martin County Florida | https://www.martin.fl.us/old-martin-county-courthouse |  |
+| b38-0 | photo | This is Money | https://www.thisismoney.co.uk/money/celebritymoney/article-2026997/Burt-Reynolds-lose-mansion-falling-700k-mortgage.html |  |
+| b39-1 | photo | Tampa Bay Times | https://www.tampabay.com/archive/2011/08/17/burt-reynolds-house-in-hobe-sound-being-foreclosed-on/ |  |
 | b40-0 | photo | ABC News | https://abcnews.com/video/35249997/ |  |
-| b41-0 | photo | This is Money | https://www.thisismoney.co.uk/money/celebritymoney/article-2026997/Burt-Reynolds-lose-mansion-falling-700k-mortgage.html |  |
 | b43-0 | photo | Jupiter, FL | https://www.jupiter.fl.us/1584/Remembering-Burt |  |
 | b43-1 | photo | ActiveRain | https://activerain.com/blogsview/1877713/burt-reynolds-16m-jupiter-estate-dropped-to-asking-price-of-8-995m |  |
 | b44-0 | photo | IMDb | https://www.imdb.com/name/nm0000608/ |  |
-| b44-1 | photo | Realtor.com | https://www.realtor.com/news/celebrity-real-estate/north-carolina-mountain-retreat-burt-reynolds-once-called-home/ |  |
+| b44-1 | photo | The Christian Science Monitor | https://www.csmonitor.com/Business/new-economy/2011/0818/Burt-Reynolds-sees-his-Florida-mansion-go-into-foreclosure |  |
 | b45-0 | photo | FOX 13 Memphis | https://www.fox13memphis.com/trending_archives/burt-reynolds-smokey-and-the-bandit-firebird-trans-am-sells-for-nearly-500k/article_d6441dd8-ef58-51ef-a3e2-392a05e47a81.html |  |
 | b47-1 | photo | Jason Daniel Shaw | https://jasondanielshaw.com/blog/mulholland-drive-overlook |  |
-| b48-0 | photo | Harvard Film Archive | https://harvardfilmarchive.org/calendar/mulholland-drive-2015-09 |  |
+| b48-0 | photo | Curbside Classic - | https://www.curbsideclassic.com/blog/racing-memories-from-mulholland-drive-1970s-l-a-car-culture-remembered/ |  |
 | b48-1 | photo | HELLO! Magazine | https://www.hellomagazine.com/homes/814979/jack-nicholson-secluded-10m-estate-is-his-private-haven/ |  |
 | b49-0 | photo | eBay | https://www.ebay.com/itm/355280103041 |  |
 | b49-1 | photo | Morrison Hotel Gallery | https://morrisonhotelgallery.com/products/jack-nicholson-1975?srsltid=AY6E9639tMPkknC9gN-meVWpkH2O00og2PvE8N0HOIB_WYIxvz2qbbFO |  |
@@ -91,14 +95,14 @@
 | b60-0 | photo | U&S Companies | https://www.uandscompanies.com/water-stain-on-ceiling/ |  |
 | b61-0 | photo | Certified Mold Assessments | https://certifiedmoldassessments.com/older-buildings-susceptible-mold/ |  |
 | b62-0 | photo | Reddit | https://www.reddit.com/r/AbandonedPorn/comments/v5eajy/abandoned_and_overgrown_house/ |  |
-| b63-1 | photo | The Hollywood Reporter | https://www.hollywoodreporter.com/news/general-news/marlon-brandos-real-last-tango-801232/ |  |
+| b63-1 | photo | IMDb | https://www.imdb.com/name/nm0000008/ |  |
 | b64-0 | photo | HELLO! Magazine | https://www.hellomagazine.com/homes/895136/jack-nicholsons-secluded-10m-estate-he-bought-from-hollywood-legend-is-his-private-haven/ |  |
 | b65-0 | photo | LIFE | https://www.life.com/people/marlon-brando-rare-photos-by-margaret-bourke-white-1952/ |  |
 | b66-0 | photo | Virtual Globetrotting | https://virtualglobetrotting.com/map/marlon-brandos-house-former-1/view/google/ |  |
 | b67-0 | photo | Wikipedia | https://en.wikipedia.org/wiki/Jack_Nicholson |  |
 | b69-0 | photo | Pinterest | https://www.pinterest.com/pin/jack-nicholsons-beverly-hills-mansion--997195542481116527/ |  |
 | b69-1 | photo | LA Times | https://www.latimes.com/lifestyle/story/2022-04-06/best-garden-tours-los-angeles |  |
-| b70-1 | photo | BourbonAndVinyl | https://bourbonandvinyl.net/2022/01/22/playlist-1972-a-celebration-we-look-back-50-years/ |  |
+| b70-1 | photo | The Godfather (1972) / TMDB | https://www.themoviedb.org/movie/238 |  |
 | b70-2 | photo | Reddit | https://www.reddit.com/r/OldSchoolCool/comments/fflymm/marlon_brando_and_jack_nicholson_in_1976/ |  |
 | b72-0 | photo | Alta Journal | https://www.altaonline.com/dispatches/a5695/our-magnificent-mojave/ |  |
 | b72-1 | photo | Metisse Motorcycles | https://www.metisse-motorcycles.com/motorcycle/steve-mcqueen-desert-racer/ |  |
@@ -146,6 +150,8 @@
 | b100-0 | photo | Plus Real Estate | https://plusrealestategroup.com/project/owlwood-estate/ |  |
 | b100-1 | photo | PLUS Real Estate | https://plusrealestate.com/properties/owlwood-estate |  |
 | b101-0 | photo | Pinterest | https://www.pinterest.com/pin/owlwood-estate--5488830774398109/ |  |
+| b102-0 | photo | Parade | https://parade.com/entertainment/sonny-and-cher-owlwood-estae-los-angeles-holmby-hills |  |
+| b103-0 | photo | Gold Radio | https://www.goldradio.com/news/music/cher-sonny-bono-apology-reunion/ |  |
 | b103-1 | photo | Reddit | https://www.reddit.com/r/vintagecats/comments/1urrlie/cher_and_her_cat_midnight_posing_for_the_cover_of/ |  |
 | b104-0 | photo | Royal Books | https://www.royalbooks.com/pages/books/167748/sonny-bono-cher-starring-subjects/the-sonny-and-cher-comedy-hour-original-color-photograph-from-the-1971-1974-television-series |  |
 | b105-0 | photo | IMDb | https://www.imdb.com/title/tt0074058/ |  |
@@ -171,18 +177,15 @@
 | b117-1 | photo | Pinterest | https://www.pinterest.com/pin/1965-universal-city-studios-california-advertising-souvenir-tour-booklet-tpnc--478718635369591571/ |  |
 | b118-0 | photo | Yahoo | https://www.yahoo.com/entertainment/celebrity/articles/rock-hudson-home-10-photos-000313205.html |  |
 | b118-1 | photo | Daily News | https://www.dailynews.com/2020/09/15/brush-fire-burns-nearly-2-acres-in-beverly-crest-area-of-la/ |  |
-| b119-0 | photo | Barbary Lane Dispatches - Substack | https://armisteadmaupin.substack.com/p/my-relationship-with-rock-hudson |  |
-| b120-0 | photo | Architectural Digest | https://www.architecturaldigest.com/story/rock-hudson-studio-city-california-bungalow |  |
+| b119-0 | photo | Fine Art Storehouse | https://www.fineartstorehouse.com/bettmann-archive/actors-rock-hudson-friends-attending-party-38993329.html?srsltid=AY6E960qkGg5Ze1iv_Sk1tkwFmwQME99mQghUReKwBpwp8CaWA3BMuTC |  |
 | b121-0 | photo | The Rock Hudson Project - WordPress.com | https://therockhudsonproject.wordpress.com/2011/02/20/rock-hudson-house/ |  |
-| b122-0 | photo | Stephanie Drenka | https://stephaniedrenka.com/rock-hudson-suite-hotel-paisano/ |  |
-| b122-1 | photo | Man in Chair | https://simonparrismaninchair.com/2013/11/23/playing-rock-hudson-review/ |  |
-| b122-2 | photo | Reddit | https://www.reddit.com/r/vinyl/comments/1fm16eb/collection_wall/ |  |
+| b122-0 | photo | Wikimedia Commons - Wikimedia.org | https://commons.wikimedia.org/wiki/File:Actor_Rock_Hudson_lounging_on_couch_at_his_home_in_Los_Angeles,_Calif.,_1974.jpg |  |
+| b122-2 | photo | LA Times | https://www.latimes.com/business/real-estate/story/2020-05-05/onetime-rock-hudson-home-lists-above-the-sunset-strip |  |
 | b123-0 | photo | Vintage Paparazzi | https://vintagepaparazzi.com/bachelors-bedlam-rock-hudson/ |  |
 | b124-0 | photo | Gayety | https://gayety.com/rock-hudson |  |
 | b124-1 | photo | Majestic Fountains | https://www.majesticfountains.com/products/lion-head-wall-fountain-sculpture-in-bronze?srsltid=AY6E9600omWKmPpX-Wc-ARU_bQMGpQNp0J9zgmsLOD8TFDPMQLib4rze |  |
 | b124-2 | photo | Enchanted Gardens | https://www.enchantedgardensdesign.com/blog?offset=1674163800142 |  |
 | b125-0 | photo | Pinterest | https://in.pinterest.com/pin/famous-people-rock-hudson-dogs--803470389740812258/ |  |
-| b126-0 | photo | The Hollywood Reporter | https://www.hollywoodreporter.com/movies/movie-news/hollywood-facing-aids-crisis-80s-694482/ |  |
 | b127-1 | photo | Texas Archive of the Moving Image | https://texasarchive.org/2020_02310 |  |
 | b128-0 | photo | OddStops | https://oddstops.com/rock-hudson-house |  |
 | b128-1 | photo | The New Yorker | https://www.newyorker.com/culture/culture-desk/the-rare-humanism-behind-paul-allens-technological-vision |  |
@@ -192,9 +195,9 @@
 | b133-0 | photo | Wikipedia | https://en.wikipedia.org/wiki/Graceland |  |
 | b133-1 | photo | Architectural Digest | https://www.architecturaldigest.com/gallery/where-is-graceland-elvis-home-photos |  |
 | b134-0 | photo | Wikimedia Commons - Wikimedia.org | https://commons.wikimedia.org/wiki/File:Elvis_Presley_1970.jpg |  |
-| b134-1 | photo | Business Insider | https://www.businessinsider.com/elvis-former-home-photos-holmby-hills-90210-los-angeles-california-2020-9 |  |
+| b134-1 | photo | kr.pinterest.com | https://kr.pinterest.com/pin/1007469379144258381/ |  |
 | b135-0 | photo | Robb Report | https://robbreport.com/shelter/homes-for-sale/elviss-former-home-hits-market-30-million-265583/ |  |
-| b135-1 | clip | thebraveandtheawesome@gmail.com / ArchiveOrg | https://archive.org/details/titansandelvis | 6005.7 |
+| b135-1 | photo | Etsy | https://www.etsy.com/listing/4516880090/elvis-presley-1968-comeback-special |  |
 | b135-2 | photo | Elvis Presley Music | https://www.elvispresleymusic.com.au/pictures/1969-july-31.html |  |
 | b136-0 | photo | Wikimedia Commons - Wikimedia.org | https://commons.wikimedia.org/wiki/File:Elvis_%26_Priscilla_Presley_wedding_1967.jpg |  |
 | b136-1 | photo | Top L.A. Condos | https://toplacondos.com/blog/1174-n-hillcrest-rd-trousdale-estates/ |  |
@@ -211,22 +214,20 @@
 | b143-0 | photo | Elite Agent | https://eliteagent.com/check-out-elvis-presleys-former-beverly-hills-retreat-with-million-dollar-views/ |  |
 | b143-1 | photo | Flashback Miami | https://flashbackmiami.com/2014/03/26/elvis-in-miami-2/ |  |
 | b144-0 | photo | Love Beverly Hills | https://lovebeverlyhills.com/things-to-do/view/beverly-hills-city-hall-and-civic-center |  |
-| b144-1 | photo | Wikipedia | https://en.wikipedia.org/wiki/Elvis_Presley_Birthplace |  |
+| b144-1 | photo | Zillow | https://www.zillow.com/homedetails/1174-N-Hillcrest-Rd-Beverly-Hills-CA-90210/20534655_zpid/ |  |
 | b145-0 | photo | The Guardian | https://www.theguardian.com/film/2020/aug/12/elvis-thats-the-way-it-is-review |  |
 | b146-0 | photo | cococozy | https://cococozy.com/elvis-presley-home-30-million-dollars/ |  |
 | b147-0 | photo | Home Stratosphere | https://www.homestratosphere.com/elvis-presleys-home-in-beverly-hills-ca-listed-for-30-million/ |  |
-| b148-0 | photo | eBay | https://www.ebay.com/itm/117451818824 |  |
+| b148-0 | photo | Paul Fraser Collectibles | https://www.paulfrasercollectibles.com/products/elvis-presley-souvenir-photo-album-signed-three-times-by-elvis?srsltid=AY6E961oH-r_Gq75CT_ApNYqZXbS0-xwW3R2mb3YGtXuOyRyPIh8CuM5 |  |
 | b148-1 | photo | Pinterest | https://www.pinterest.com/pin/elvis-signing-autographs-sometime-in-1970--424816177321142817/ |  |
 | b150-0 | photo | Carolwood Estates | https://carolwoodre.com/properties/601-mountain-dr-1 |  |
 | b150-1 | photo | RIOS | https://www.rios.com/news/one-beverly-hills-palm-gardens/ |  |
 | b151-0 | photo | Pinterest | https://www.pinterest.com/pin/dean-martin-at-home-with-his-family-c-late-1960s--321796335848567645/ |  |
-| b151-1 | photo | The Hollywood Reporter | https://www.hollywoodreporter.com/music/music-news/jeanne-martin-dead-wife-dean-922701/ |  |
-| b152-0 | clip | bobomonkey@dlm-movies.com / ArchiveOrg | https://archive.org/details/Colgate-Comedy-Hour-S6E1 | 1159.9 |
+| b152-0 | photo | Wikipedia | https://en.wikipedia.org/wiki/The_Dean_Martin_Show |  |
 | b152-1 | photo | BAMF Style | https://bamfstyle.com/2017/06/07/dean-martin-tuxedo/ |  |
 | b152-2 | photo | Architectural Digest | https://www.architecturaldigest.com/story/dean-martin-at-home-photos |  |
 | b153-0 | photo | Reddit | https://www.reddit.com/r/OldSchoolCool/comments/ajzdcq/dean_martin_and_jeanne_soontobe_martin_at_their/ |  |
-| b153-1 | photo | YouTube | https://www.youtube.com/watch?v=CDA2SqAsZgg |  |
-| b154-0 | photo | Dwell | https://www.dwell.com/article/tea-dance-house-dean-martin-palm-springs-real-estate-8da629b2 |  |
+| b153-1 | photo | Morrison Hotel Gallery | https://morrisonhotelgallery.com/products/dean-martin-beverly-hills-ca-1966-3rqsq0?srsltid=AY6E960WDVZTFABVt3E5KmXkEsMSYRQHf9EtxxseQ5NEKCCgC7XwJTvq |  |
 | b154-1 | photo | InStyle | https://www.instyle.com/dean-martin-kids-12075607 |  |
 | b155-1 | photo | LIFE | https://www.life.com/people/frank-sinatra-dean-martin-sammy-davis-jr-rare-photos-of-the-rat-pack/ |  |
 | b155-2 | photo | People.com | https://people.com/jamie-lee-curtis-remembers-late-parents-janet-leigh-tony-curtis-8346926 |  |
@@ -234,27 +235,28 @@
 | b157-0 | photo | eBay | https://www.ebay.com/itm/177348193356 |  |
 | b157-1 | photo | Frank Sinatra | https://www.sinatra.com/legendary-dean-martin-and-frank-sinatra-family-christmas-show-premieres-on-pbs-stations-beginning-october-29/ |  |
 | b158-0 | photo | eBay | https://www.ebay.com/itm/352725901422 |  |
-| b158-1 | photo | Rock and Roll Photo Gallery | https://rockandrollphotogallery.com/images/10-bob-dylan-watching-dean-martin_1964-jpg/ |  |
+| b158-1 | photo | TIME | https://time.com/3879954/dean-martin-photos-of-a-laid-back-legend/ |  |
 | b159-1 | photo | People.com | https://people.com/parents/all-about-dean-martin-8-kids/ |  |
 | b160-0 | photo | WSJ | https://www.wsj.com/articles/beverly-hills-mansion-with-dean-martin-ties-hits-the-market-for-75-million-11564154428 |  |
 | b160-1 | photo | Amazon.com | https://www.amazon.com/Dean-Martin-smiling-Photo-Print/dp/B07C4LN5GS |  |
 | b161-0 | photo | Pricey Pads | https://www.priceypads.com/beverly-hills-27000-sq-ft-glazer-estate-hits-market-for-75m-photos/ |  |
 | b161-1 | photo | The Diane and Guilford Glazer Foundation | https://theglazerfoundation.org/our-founders |  |
 | b162-0 | photo | Francis York | https://www.francisyork.com/blog/the-glazer-estate-a-beverly-hills-icon |  |
-| b162-1 | photo | Zola | https://www.zola.com/wedding-vendors/wedding-venues/bryan-glazer-family-jcc-venue |  |
+| b162-1 | photo | Pricey Pads | https://www.priceypads.com/the-glazer-estate-reduced-to-59m-in-beverly-hills-ca-photos/ |  |
 | b163-0 | photo | THE AMERICAN MAN$ION | https://www.theamericanmansion.com/2019/08/27000-square-foot-modern-mega-mansion.html |  |
 | b165-0 | photo | Fine Art America | https://fineartamerica.com/featured/sunset-in-beverly-hills-serge-ramelli.html |  |
 | b166-0 | photo | Country Living Magazine | https://www.countryliving.com/life/g30246378/decorating-trends-70s/ |  |
 | b167-0 | photo | Pinterest | https://es.pinterest.com/pin/668714244648521286/ |  |
-| b168-0 | photo | The Rock Hudson Project - WordPress.com | https://therockhudsonproject.wordpress.com/tag/rock-hudson/page/5/ |  |
+| b168-0 | photo | Wheree | https://orchid-greenhouse.wheree.com/ |  |
 | b168-1 | photo | Cheapism | https://www.cheapism.com/1970s-summer-cookouts/ |  |
 | b168-2 | photo | Pinterest | https://se.pinterest.com/pin/718113103054292779/ |  |
 | b169-0 | photo | Click Americana | https://clickamericana.com/topics/home-garden/tour-a-1970s-california-home |  |
 | b170-0 | photo | Supreme Court Observer | https://www.scobserver.in/journal/sc-hearings-on-bulldozer-justice-what-has-happened-so-far/ |  |
 | b170-1 | photo | LA Times | https://www.latimes.com/business/story/2026-11-16/billionaire-exodus-gentrification-la-megamansion |  |
 | b172-0 | photo | Griffith Observatory - City of Los Angeles | https://griffithobservatory.lacity.gov/explore/hollywood-sign/ |  |
-| b173-0 | photo | The Atlantic | https://www.theatlantic.com/photo/2017/10/40-years-ago-a-look-back-at-1977/542997/ |  |
+| b173-0 | photo | FOX 13 Memphis | https://www.fox13memphis.com/trending_archives/burt-reynolds-smokey-and-the-bandit-firebird-trans-am-sells-for-nearly-500k/article_d6441dd8-ef58-51ef-a3e2-392a05e47a81.html |  |
 | b173-1 | photo | Collider | https://collider.com/best-movies-1972-ranked/ |  |
+| b173-3 | photo | Britannica | https://www.britannica.com/topic/Sonny-and-Cher |  |
 | b174-0 | photo | Mike's Take On the Movies | https://mikestakeonthemovies.com/2018/09/07/remembering-the-burt-at-mikes-take/ |  |
 | b174-1 | photo | Pinterest | https://www.pinterest.com/pin/vintage-painting-of-people-sitting-around-a-table--457748749631245636/ |  |
 | b175-0 | photo | Pinterest | https://www.pinterest.com/pin/dean-martin-on-the-dean-martin-show-1967--914862402438383/ |  |
