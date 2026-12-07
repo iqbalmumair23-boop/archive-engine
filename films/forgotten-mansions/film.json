@@ -1574,14 +1574,9 @@
         },
         {
           "kind": "photo",
-          "q": "Burt Reynolds Loni Anderson divorce 1993",
-          "star": false,
+          "q": "Burt Reynolds Loni Anderson 1990",
           "at": 19,
-          "src": "assets/b32-1.jpg",
-          "credit": "The Wow Factor",
-          "source": "https://951thewowfactor.com/wowfactor/burt-lonnie-22-years-later-hes-paid-in-full/",
-          "w": 1338,
-          "h": 1200
+          "star": false
         }
       ],
       "vo": "vo/b32.flac",
@@ -1979,13 +1974,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Burt Reynolds Hobe Sound waterfront",
-          "star": false,
-          "src": "assets/b41-0.jpg",
-          "credit": "This is Money",
-          "source": "https://www.thisismoney.co.uk/money/celebritymoney/article-2026997/Burt-Reynolds-lose-mansion-falling-700k-mortgage.html",
-          "w": 1024,
-          "h": 615
+          "q": "Burt Reynolds Hobe Sound estate aerial view",
+          "star": false
         }
       ],
       "kinetic": {
@@ -2117,15 +2107,15 @@
         },
         {
           "kind": "photo",
-          "q": "Burt Reynolds Hobe Sound house",
+          "q": "Burt Reynolds Hobe Sound estate aerial",
           "star": false,
+          "src": "assets/b23-1.jpg",
+          "credit": "The Christian Science Monitor",
+          "source": "https://www.csmonitor.com/Business/new-economy/2011/0818/Burt-Reynolds-sees-his-Florida-mansion-go-into-foreclosure",
+          "w": 900,
+          "h": 600,
           "at": 12,
-          "src": "assets/b44-1.jpg",
-          "credit": "Realtor.com",
-          "source": "https://www.realtor.com/news/celebrity-real-estate/north-carolina-mountain-retreat-burt-reynolds-once-called-home/",
-          "w": 1280,
-          "h": 720,
-          "unchecked": true
+          "reused": "b23-1"
         }
       ],
       "year": 2018,
@@ -2268,13 +2258,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Mulholland Drive 1970s",
-          "star": false,
-          "src": "assets/b48-0.jpg",
-          "credit": "Harvard Film Archive",
-          "source": "https://harvardfilmarchive.org/calendar/mulholland-drive-2015-09",
-          "w": 969,
-          "h": 546
+          "q": "Mulholland Drive Los Angeles 1970s photo",
+          "star": false
         },
         {
           "kind": "photo",
@@ -2984,14 +2969,9 @@
         },
         {
           "kind": "photo",
-          "q": "Marlon Brando older",
-          "star": false,
+          "q": "Marlon Brando 1990s portrait",
           "at": 16,
-          "src": "assets/b63-1.jpg",
-          "credit": "The Hollywood Reporter",
-          "source": "https://www.hollywoodreporter.com/news/general-news/marlon-brandos-real-last-tango-801232/",
-          "w": 1296,
-          "h": 730
+          "star": false
         }
       ],
       "mode": "offair",
@@ -3289,15 +3269,14 @@
         {
           "kind": "photo",
           "film": "The Godfather",
-          "year": 1972,
           "star": false,
+          "src": "assets/b50-1.jpg",
+          "credit": "The Godfather (1972) / TMDB",
+          "source": "https://www.themoviedb.org/movie/238",
+          "w": 1920,
+          "h": 1080,
           "at": 10,
-          "src": "assets/b70-1.jpg",
-          "credit": "BourbonAndVinyl",
-          "source": "https://bourbonandvinyl.net/2022/01/22/playlist-1972-a-celebration-we-look-back-50-years/",
-          "w": 840,
-          "h": 560,
-          "unchecked": true
+          "reused": "b50-1"
         },
         {
           "kind": "photo",
@@ -5752,13 +5731,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Rock Hudson at home with friends",
-          "star": false,
-          "src": "assets/b119-0.jpg",
-          "credit": "Barbary Lane Dispatches - Substack",
-          "source": "https://armisteadmaupin.substack.com/p/my-relationship-with-rock-hudson",
-          "w": 1600,
-          "h": 1581
+          "q": "Rock Hudson friends party 1970s Beverly Hills",
+          "star": false
         },
         {
           "kind": "photo",
@@ -5803,13 +5777,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Rock Hudson home interior 1970s",
-          "star": false,
-          "src": "assets/b120-0.jpg",
-          "credit": "Architectural Digest",
-          "source": "https://www.architecturaldigest.com/story/rock-hudson-studio-city-california-bungalow",
-          "w": 1600,
-          "h": 1067
+          "q": "Rock Hudson at home 1960s candid",
+          "star": false
         }
       ],
       "vo": "vo/b120.flac",
@@ -5868,37 +5837,20 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Rock Hudson living room fireplace",
-          "star": false,
-          "src": "assets/b122-0.jpg",
-          "credit": "Stephanie Drenka",
-          "source": "https://stephaniedrenka.com/rock-hudson-suite-hotel-paisano/",
-          "w": 1024,
-          "h": 683
+          "q": "Rock Hudson home 1970s photo",
+          "star": false
         },
         {
           "kind": "photo",
-          "q": "Rock Hudson home theater stage",
-          "star": false,
+          "q": "Rock Hudson reading script at home",
           "at": 20,
-          "src": "assets/b122-1.jpg",
-          "credit": "Man in Chair",
-          "source": "https://simonparrismaninchair.com/2013/11/23/playing-rock-hudson-review/",
-          "w": 1821,
-          "h": 1167,
-          "unchecked": true
+          "star": false
         },
         {
           "kind": "photo",
-          "q": "vintage records wall collection",
-          "star": false,
+          "q": "Rock Hudson 1970s relaxing at home",
           "at": 33,
-          "src": "assets/b122-2.jpg",
-          "credit": "Reddit",
-          "source": "https://www.reddit.com/r/vinyl/comments/1fm16eb/collection_wall/",
-          "w": 1536,
-          "h": 2048,
-          "unchecked": true
+          "star": false
         }
       ],
       "vo": "vo/b122.flac",
@@ -6114,14 +6066,9 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Rock Hudson 1985",
+          "q": "Rock Hudson 1980 portrait",
           "star": false,
-          "year": 1985,
-          "src": "assets/b126-0.jpg",
-          "credit": "The Hollywood Reporter",
-          "source": "https://www.hollywoodreporter.com/movies/movie-news/hollywood-facing-aids-crisis-80s-694482/",
-          "w": 1047,
-          "h": 1572
+          "year": 1985
         },
         {
           "kind": "photo",
@@ -6498,14 +6445,9 @@
         },
         {
           "kind": "photo",
-          "q": "Elvis Presley Beverly Hills home 1970",
-          "star": false,
+          "q": "Elvis Presley 1970 Beverly Hills",
           "at": 16,
-          "src": "assets/b134-1.jpg",
-          "credit": "Business Insider",
-          "source": "https://www.businessinsider.com/elvis-former-home-photos-holmby-hills-90210-los-angeles-california-2020-9",
-          "w": 800,
-          "h": 600
+          "star": false
         }
       ],
       "vo": "vo/b134.flac",
@@ -6558,18 +6500,11 @@
           "h": 795
         },
         {
-          "kind": "clip",
-          "q": "Elvis 1968 Comeback Special",
-          "star": false,
+          "kind": "photo",
+          "q": "Elvis Presley 1968 Comeback Special black leather",
           "at": 28,
-          "year": 1968,
-          "src": "assets/b135-1.mp4",
-          "credit": "thebraveandtheawesome@gmail.com / ArchiveOrg",
-          "source": "https://archive.org/details/titansandelvis",
-          "src_t": 6005.7,
-          "w": 1584,
-          "h": 1080,
-          "dur": 4.93
+          "star": false,
+          "year": 1968
         },
         {
           "kind": "photo",
@@ -7125,14 +7060,15 @@
         },
         {
           "kind": "photo",
-          "q": "Elvis house historic preservation",
+          "q": "1174 Hillcrest Road Beverly Hills",
           "star": false,
+          "src": "assets/b141-0.jpg",
+          "credit": "Zillow",
+          "source": "https://www.zillow.com/homedetails/1174-N-Hillcrest-Rd-Beverly-Hills-CA-90210/20534655_zpid/",
+          "w": 960,
+          "h": 720,
           "at": 12,
-          "src": "assets/b144-1.jpg",
-          "credit": "Wikipedia",
-          "source": "https://en.wikipedia.org/wiki/Elvis_Presley_Birthplace",
-          "w": 2800,
-          "h": 1869
+          "reused": "b141-0"
         }
       ],
       "vo": "vo/b144.flac",
@@ -7268,13 +7204,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Elvis Presley sunglasses 1970s fans",
-          "star": false,
-          "src": "assets/b148-0.jpg",
-          "credit": "eBay",
-          "source": "https://www.ebay.com/itm/117451818824",
-          "w": 900,
-          "h": 1200
+          "q": "Elvis Presley fans 1970 autographs",
+          "star": false
         },
         {
           "kind": "photo",
@@ -7397,14 +7328,9 @@
         },
         {
           "kind": "photo",
-          "q": "Dean Martin Jeanne Martin",
-          "star": false,
+          "q": "Dean Martin Jeanne Martin 1960s photo",
           "at": 12,
-          "src": "assets/b151-1.jpg",
-          "credit": "The Hollywood Reporter",
-          "source": "https://www.hollywoodreporter.com/music/music-news/jeanne-martin-dead-wife-dean-922701/",
-          "w": 1296,
-          "h": 730
+          "star": false
         }
       ],
       "year": 1955,
@@ -7438,17 +7364,10 @@
       "text": "While America knew Dean as the effortless, tuxedo-clad crooner holding a glass of scotch on The Dean Martin Show, the man who lived behind the doors of 601 Mountain Drive was surprisingly different from his stage persona.",
       "shots": [
         {
-          "kind": "clip",
-          "q": "The Dean Martin Show opening",
+          "kind": "photo",
+          "q": "The Dean Martin Show 1970 set",
           "star": false,
-          "year": 1965,
-          "src": "assets/b152-0.mp4",
-          "credit": "bobomonkey@dlm-movies.com / ArchiveOrg",
-          "source": "https://archive.org/details/Colgate-Comedy-Hour-S6E1",
-          "src_t": 1159.9,
-          "w": 1620,
-          "h": 1080,
-          "dur": 4.87
+          "year": 1965
         },
         {
           "kind": "photo",
@@ -7533,15 +7452,9 @@
         },
         {
           "kind": "photo",
-          "q": "Dean Martin house Beverly Hills",
-          "star": false,
+          "q": "Dean Martin Beverly Hills home 1960s",
           "at": 11,
-          "src": "assets/b153-1.jpg",
-          "credit": "YouTube",
-          "source": "https://www.youtube.com/watch?v=CDA2SqAsZgg",
-          "w": 1280,
-          "h": 720,
-          "unchecked": true
+          "star": false
         }
       ],
       "lower": {
@@ -7577,14 +7490,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Dean Martin home pool 1960s",
-          "star": false,
-          "src": "assets/b154-0.jpg",
-          "credit": "Dwell",
-          "source": "https://www.dwell.com/article/tea-dance-house-dean-martin-palm-springs-real-estate-8da629b2",
-          "w": 2800,
-          "h": 2800,
-          "unchecked": true
+          "q": "Dean Martin family pool 1960s",
+          "star": false
         },
         {
           "kind": "photo",
@@ -7811,15 +7718,9 @@
         },
         {
           "kind": "photo",
-          "q": "Dean Martin watching television",
-          "star": false,
+          "q": "Dean Martin relaxing at home",
           "at": 20,
-          "src": "assets/b158-1.jpg",
-          "credit": "Rock and Roll Photo Gallery",
-          "source": "https://rockandrollphotogallery.com/images/10-bob-dylan-watching-dean-martin_1964-jpg/",
-          "w": 778,
-          "h": 500,
-          "unchecked": true
+          "star": false
         }
       ],
       "vo": "vo/b158.flac",
@@ -8070,14 +7971,9 @@
         },
         {
           "kind": "photo",
-          "q": "Glazer Estate ballroom",
-          "star": false,
+          "q": "Glazer Estate Beverly Hills interior",
           "at": 16,
-          "src": "assets/b162-1.jpg",
-          "credit": "Zola",
-          "source": "https://www.zola.com/wedding-vendors/wedding-venues/bryan-glazer-family-jcc-venue",
-          "w": 1200,
-          "h": 675
+          "star": false
         }
       ],
       "mode": "offair",
@@ -8288,14 +8184,15 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Rock Hudson orchids",
+          "q": "Rock Hudson orchid greenhouse",
           "star": false,
-          "src": "assets/b168-0.jpg",
-          "credit": "The Rock Hudson Project - WordPress.com",
-          "source": "https://therockhudsonproject.wordpress.com/tag/rock-hudson/page/5/",
-          "w": 500,
-          "h": 503,
-          "unchecked": true
+          "src": "assets/b13-0.jpg",
+          "credit": "Wheree",
+          "source": "https://orchid-greenhouse.wheree.com/",
+          "w": 1000,
+          "h": 562,
+          "unchecked": true,
+          "reused": "b13-0"
         },
         {
           "kind": "photo",
@@ -8499,14 +8396,18 @@
       "shots": [
         {
           "kind": "photo",
-          "film": "Smokey and the Bandit",
-          "year": 1977,
-          "star": false,
-          "src": "assets/b173-0.jpg",
-          "credit": "The Atlantic",
-          "source": "https://www.theatlantic.com/photo/2017/10/40-years-ago-a-look-back-at-1977/542997/",
-          "w": 900,
-          "h": 600
+          "q": "Burt Reynolds Smokey and the Bandit Trans Am",
+          "src": "assets/b45-0.jpg",
+          "credit": "FOX 13 Memphis",
+          "source": "https://www.fox13memphis.com/trending_archives/burt-reynolds-smokey-and-the-bandit-firebird-trans-am-sells-for-nearly-500k/article_d6441dd8-ef58-51ef-a3e2-392a05e47a81.html",
+          "w": 1280,
+          "h": 720,
+          "focus": {
+            "x": 0.627,
+            "y": 0.317
+          },
+          "face": 0.69,
+          "reused": "b45-0"
         },
         {
           "kind": "photo",
