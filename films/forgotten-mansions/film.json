@@ -5,7 +5,8 @@
     "era": [
       1965,
       1985
-    ]
+    ],
+    "tmdb": 16475
   },
   "look": {
     "grain": 0.06,
@@ -19,14 +20,30 @@
         {
           "kind": "photo",
           "q": "1970s Hollywood pool party photo",
-          "star": false
+          "star": false,
+          "src": "assets/b00-0.jpg",
+          "credit": "Reddit",
+          "source": "https://www.reddit.com/r/OldSchoolCool/comments/12hkas6/poolside_party_in_1970/",
+          "w": 2800,
+          "h": 1881
         }
       ],
       "kinetic": {
         "text": "The Forgotten Mansions",
         "kind": "title",
         "dur": 4
-      }
+      },
+      "vo": "vo/b00.flac",
+      "vo_dur": 4.32,
+      "words": [
+        0.08,
+        0.4,
+        0.8,
+        1.2,
+        1.68,
+        2.48,
+        2.96
+      ]
     },
     {
       "seg": "hook",
@@ -35,14 +52,59 @@
         {
           "kind": "photo",
           "q": "Beverly Hills mansion iron gates 1970s",
-          "star": false
+          "star": false,
+          "src": "assets/b01-0.jpg",
+          "credit": "Pinterest",
+          "source": "https://www.pinterest.com/pin/greystone-mansion-garden-gate-in-beverly-hills--78390849741760640/",
+          "w": 640,
+          "h": 640
         },
         {
           "kind": "photo",
           "q": "Hollywood stars poolside party 1970s",
           "star": false,
-          "at": 14
+          "at": 14,
+          "src": "assets/b01-1.jpg",
+          "credit": "Reddit",
+          "source": "https://www.reddit.com/r/pics/comments/mh8wo5/poolside_party_in_palm_springs_california_1970/",
+          "w": 2800,
+          "h": 1879
         }
+      ],
+      "vo": "vo/b01.flac",
+      "vo_dur": 12.475,
+      "words": [
+        0.08,
+        0.4,
+        0.64,
+        0.96,
+        1.2,
+        1.44,
+        1.68,
+        2.24,
+        2.4,
+        2.64,
+        3.44,
+        3.84,
+        4,
+        4.56,
+        4.96,
+        5.44,
+        5.6,
+        5.76,
+        6.56,
+        6.88,
+        7.52,
+        7.92,
+        8.795,
+        9.115,
+        9.435,
+        9.595,
+        9.915,
+        10.235,
+        10.475,
+        10.715,
+        11.275
       ]
     },
     {
@@ -52,8 +114,25 @@
         {
           "kind": "photo",
           "q": "abandoned mansion overgrown Los Angeles",
-          "star": false
+          "star": false,
+          "src": "assets/b02-0.jpg",
+          "credit": "L.A. Castle Studios",
+          "source": "https://www.lacastlestudios.com/set-library/rooms/abandoned-ruins/",
+          "w": 1600,
+          "h": 900,
+          "unchecked": true
         }
+      ],
+      "vo": "vo/b02.flac",
+      "vo_dur": 3.28,
+      "words": [
+        0.08,
+        0.72,
+        0.8,
+        0.88,
+        1.04,
+        1.2,
+        1.44
       ]
     },
     {
@@ -63,8 +142,27 @@
         {
           "kind": "photo",
           "q": "Beverly Hills mansion demolition bulldozer",
-          "star": false
+          "star": false,
+          "src": "assets/b03-0.jpg",
+          "credit": "LA Times",
+          "source": "https://www.latimes.com/local/la-me-beverly-hills-teardown-pictures-photogallery.html",
+          "w": 1440,
+          "h": 939,
+          "unchecked": true
         }
+      ],
+      "vo": "vo/b03.flac",
+      "vo_dur": 3.36,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        0.72,
+        0.96,
+        1.52,
+        1.76,
+        1.92,
+        2.24
       ]
     },
     {
@@ -74,14 +172,51 @@
         {
           "kind": "photo",
           "q": "Beverly Hills modern mega mansion aerial",
-          "star": false
+          "star": false,
+          "src": "assets/b04-0.jpg",
+          "credit": "LA Times",
+          "source": "https://www.latimes.com/business/story/la-timeless/la-fi-the-one-niles-niami-don-hankey-mansion-trustee-sale",
+          "w": 1486,
+          "h": 967,
+          "unchecked": true
         },
         {
           "kind": "photo",
           "q": "abandoned Hollywood mansion empty pool",
           "star": false,
-          "at": 11
+          "at": 11,
+          "src": "assets/b04-1.jpg",
+          "credit": "Reddit",
+          "source": "https://www.reddit.com/r/AbandonedPorn/comments/ebjzao/biggest_swimming_pool_i_have_even_seen_inside_an/",
+          "w": 640,
+          "h": 640
         }
+      ],
+      "vo": "vo/b04.flac",
+      "vo_dur": 9.215,
+      "words": [
+        0.08,
+        0.48,
+        0.72,
+        1.2,
+        1.44,
+        2,
+        3.455,
+        3.775,
+        4.095,
+        4.335,
+        4.575,
+        4.815,
+        5.295,
+        5.775,
+        6.175,
+        6.495,
+        6.735,
+        7.215,
+        7.535,
+        7.775,
+        7.935,
+        8.175
       ]
     },
     {
@@ -91,10 +226,38 @@
         {
           "kind": "photo",
           "q": "1970s family watching television living room",
-          "star": false
+          "star": false,
+          "src": "assets/b05-0.jpg",
+          "credit": "Etsy",
+          "source": "https://www.etsy.com/listing/4433187040/black-family-living-room-wall-art-print",
+          "w": 1080,
+          "h": 1620,
+          "unchecked": true
         }
       ],
-      "mode": "onair"
+      "mode": "onair",
+      "vo": "vo/b05.flac",
+      "vo_dur": 6.655,
+      "words": [
+        0.08,
+        0.32,
+        0.4,
+        0.64,
+        0.8,
+        1.2,
+        1.6,
+        1.84,
+        2.24,
+        2.48,
+        3.04,
+        3.44,
+        3.6,
+        3.92,
+        4.16,
+        5.04,
+        5.28,
+        5.6
+      ]
     },
     {
       "seg": "hook",
@@ -103,8 +266,26 @@
         {
           "kind": "photo",
           "q": "Hollywood sign 1970s",
-          "star": false
+          "star": false,
+          "src": "assets/b06-0.jpg",
+          "credit": "Business Insider",
+          "source": "https://www.businessinsider.com/hollywood-sign-history-photos-2023-11",
+          "w": 1200,
+          "h": 900,
+          "unchecked": true
         }
+      ],
+      "vo": "vo/b06.flac",
+      "vo_dur": 3.92,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        0.72,
+        1.36,
+        1.76,
+        2,
+        2.48
       ]
     },
     {
@@ -114,14 +295,51 @@
         {
           "kind": "photo",
           "q": "Hollywood studio backlot 1970s",
-          "star": false
+          "star": false,
+          "src": "assets/b07-0.jpg",
+          "credit": "phantomofthebacklots.com",
+          "source": "https://phantomofthebacklots.com/",
+          "w": 1024,
+          "h": 706
         },
         {
           "kind": "photo",
           "q": "1970s movie stars Academy Awards",
           "star": false,
-          "at": 12
+          "at": 12,
+          "src": "assets/b07-1.jpg",
+          "credit": "Scott Tobias - Substack",
+          "source": "https://thereveal.substack.com/p/lets-watch-the-1975-academy-awards",
+          "w": 2035,
+          "h": 2048
         }
+      ],
+      "vo": "vo/b07.flac",
+      "vo_dur": 7.44,
+      "words": [
+        0.08,
+        0.32,
+        0.56,
+        1.04,
+        1.44,
+        1.68,
+        2,
+        2.4,
+        2.48,
+        2.72,
+        2.8,
+        3.04,
+        3.2,
+        3.44,
+        4,
+        4.32,
+        4.56,
+        5.2,
+        5.44,
+        5.6,
+        5.84,
+        6.08,
+        6.24
       ]
     },
     {
@@ -131,20 +349,61 @@
         {
           "kind": "photo",
           "q": "Beverly Hills hilltop estate 1970s aerial",
-          "star": false
+          "star": false,
+          "src": "assets/b08-0.jpg",
+          "credit": "loveproperty.com",
+          "source": "https://www.loveproperty.com/news/567283/a-look-inside-the-legendary-beverly-hills-home-of-hollywood-royalty",
+          "w": 940,
+          "h": 625
         },
         {
           "kind": "photo",
           "q": "Palm Springs mid century house 1970s",
           "star": false,
-          "at": 9
+          "at": 9,
+          "src": "assets/b08-1.jpg",
+          "credit": "The Wry Home",
+          "source": "https://thewryhome.com/50s-60s-70s-mid-century-modern-homes/",
+          "w": 1024,
+          "h": 973
         },
         {
           "kind": "photo",
           "q": "Florida waterfront estate intracoastal aerial",
           "star": false,
-          "at": 16
+          "at": 16,
+          "src": "assets/b08-2.jpg",
+          "credit": "South Florida Waterfront Homes and Condos",
+          "source": "https://isabellascott.com/luxury-homes/",
+          "w": 1300,
+          "h": 520
         }
+      ],
+      "vo": "vo/b08.flac",
+      "vo_dur": 11.925,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.88,
+        1.845,
+        2.405,
+        2.965,
+        3.445,
+        3.685,
+        4.165,
+        5.125,
+        5.605,
+        6.005,
+        6.645,
+        6.885,
+        7.285,
+        8.405,
+        8.565,
+        9.205,
+        9.845,
+        10.405,
+        10.725
       ]
     },
     {
@@ -154,8 +413,29 @@
         {
           "kind": "photo",
           "q": "Beverly Hills mansion 1970s photograph",
-          "star": false
+          "star": false,
+          "src": "assets/b09-0.jpg",
+          "credit": "TopTenRealEstateDeals.com",
+          "source": "https://www.toptenrealestatedeals.com/weekly-ten-best-home-deals/home/chers-1970s-beverly-hills-mansion",
+          "w": 640,
+          "h": 515
         }
+      ],
+      "vo": "vo/b09.flac",
+      "vo_dur": 5.085,
+      "words": [
+        0.08,
+        0.4,
+        0.72,
+        1.04,
+        1.68,
+        1.92,
+        2.08,
+        2.48,
+        2.88,
+        3.12,
+        3.6,
+        3.92
       ]
     },
     {
@@ -165,8 +445,24 @@
         {
           "kind": "photo",
           "q": "Hollywood Walk of Fame stars sidewalk",
-          "star": false
+          "star": false,
+          "src": "assets/b10-0.jpg",
+          "credit": "Hoteles",
+          "source": "https://www.hoteles.com/go/usa/hollywood-walk-of-fame-los-angeles",
+          "w": 1600,
+          "h": 1066,
+          "unchecked": true
         }
+      ],
+      "vo": "vo/b10.flac",
+      "vo_dur": 2.72,
+      "words": [
+        0.08,
+        0.4,
+        0.88,
+        1.2,
+        1.28,
+        1.6
       ]
     },
     {
@@ -176,14 +472,44 @@
         {
           "kind": "photo",
           "q": "Beverly Hills real estate for sale sign mansion",
-          "star": false
+          "star": false,
+          "tries": 1
         },
         {
           "kind": "photo",
           "q": "Los Angeles hills aerial houses",
           "star": false,
-          "at": 13
+          "at": 13,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b11.flac",
+      "vo_dur": 10.165,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.88,
+        1.28,
+        2.16,
+        2.64,
+        3.76,
+        4.24,
+        4.56,
+        4.8,
+        5.52,
+        5.68,
+        5.84,
+        6.08,
+        6.4,
+        6.72,
+        6.96,
+        7.28,
+        7.84,
+        8,
+        8.24,
+        8.56,
+        8.96
       ]
     },
     {
@@ -193,8 +519,24 @@
         {
           "kind": "photo",
           "q": "vacant lot Beverly Hills",
-          "star": false
+          "star": false,
+          "src": "assets/b12-0.jpg",
+          "credit": "Business Insider",
+          "source": "https://www.businessinsider.com/la-real-estate-listed-for-1-billion-sells-for-100k-2019-8",
+          "w": 700,
+          "h": 525
         }
+      ],
+      "vo": "vo/b12.flac",
+      "vo_dur": 3.28,
+      "words": [
+        0.08,
+        0.56,
+        0.96,
+        1.2,
+        1.36,
+        1.76,
+        1.92
       ]
     },
     {
@@ -204,14 +546,62 @@
         {
           "kind": "photo",
           "q": "Rock Hudson orchid greenhouse",
-          "star": false
+          "star": false,
+          "src": "assets/b13-0.jpg",
+          "credit": "Wheree",
+          "source": "https://orchid-greenhouse.wheree.com/",
+          "w": 1000,
+          "h": 562,
+          "unchecked": true
         },
         {
           "kind": "photo",
           "q": "Dean Martin family dinner 1960s",
           "star": false,
-          "at": 19
+          "at": 19,
+          "src": "assets/b13-1.jpg",
+          "credit": "LIFE",
+          "source": "https://www.life.com/people/dean-martin-photos-of-a-laid-back-legend/",
+          "w": 1024,
+          "h": 842
         }
+      ],
+      "vo": "vo/b13.flac",
+      "vo_dur": 11.635,
+      "words": [
+        0.08,
+        0.56,
+        0.8,
+        1.04,
+        1.28,
+        1.52,
+        1.68,
+        2,
+        2.32,
+        2.64,
+        2.96,
+        3.28,
+        3.52,
+        3.92,
+        4.16,
+        4.56,
+        5.04,
+        5.28,
+        5.44,
+        6.56,
+        6.8,
+        7.04,
+        7.2,
+        7.52,
+        7.76,
+        8.24,
+        8.48,
+        8.96,
+        9.36,
+        9.84,
+        10.16,
+        10.4,
+        10.48
       ]
     },
     {
@@ -221,8 +611,31 @@
         {
           "kind": "photo",
           "q": "mansion being remodeled construction Beverly Hills",
-          "star": false
+          "star": false,
+          "src": "assets/b14-0.jpg",
+          "credit": "Mansion Global",
+          "source": "https://www.mansionglobal.com/articles/beverly-hills-home-with-plans-for-a-futuristic-remodel-gets-a-7-million-price-cut-9dfe4461",
+          "w": 1920,
+          "h": 1080
         }
+      ],
+      "vo": "vo/b14.flac",
+      "vo_dur": 6.08,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.8,
+        1.04,
+        1.44,
+        1.6,
+        1.84,
+        2.08,
+        3.04,
+        3.52,
+        4.16,
+        4.24,
+        4.72
       ]
     },
     {
@@ -232,8 +645,30 @@
         {
           "kind": "photo",
           "q": "vintage convertible car Sunset Boulevard 1970s",
-          "star": false
+          "star": false,
+          "src": "assets/b15-0.jpg",
+          "credit": "Classic Cars Arena",
+          "source": "https://classiccarsarena.com/magazine/features/eldo-colors-decades-story",
+          "w": 2752,
+          "h": 1536
         }
+      ],
+      "vo": "vo/b15.flac",
+      "vo_dur": 4.62,
+      "words": [
+        0.08,
+        0.48,
+        0.64,
+        0.8,
+        1.04,
+        1.12,
+        1.36,
+        1.52,
+        1.92,
+        2.32,
+        2.72,
+        2.96,
+        3.42
       ]
     },
     {
@@ -242,44 +677,116 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Burt Reynolds 1970s portrait"
+          "q": "Burt Reynolds 1970s portrait",
+          "src": "assets/b16-0.jpg",
+          "credit": "Fresh Air Archive",
+          "source": "https://freshairarchive.org/guests/burt-reynolds",
+          "w": 800,
+          "h": 800,
+          "focus": {
+            "x": 0.453,
+            "y": 0.425
+          },
+          "face": 0.71
         },
         {
           "kind": "photo",
           "q": "Marlon Brando 1972 portrait",
           "star": false,
-          "at": 6
+          "at": 6,
+          "src": "assets/b16-1.jpg",
+          "credit": "Marlon Brando",
+          "source": "https://marlonbrando.com/see-marlon-brandos-godfather-transformation-2/",
+          "w": 640,
+          "h": 640,
+          "unchecked": true
         },
         {
           "kind": "photo",
           "q": "Steve McQueen 1970 portrait",
           "star": false,
-          "at": 9
+          "at": 9,
+          "src": "assets/b16-2.jpg",
+          "credit": "Artsy",
+          "source": "https://www.artsy.net/artwork/al-satterwhite-steve-mcqueen-16",
+          "w": 640,
+          "h": 800
         },
         {
           "kind": "photo",
           "q": "Sonny and Cher 1970s",
           "star": false,
-          "at": 13
+          "at": 13,
+          "src": "assets/b16-3.jpg",
+          "credit": "Click Americana",
+          "source": "https://clickamericana.com/media/television-shows/sonny-and-chers-hit-tv-variety-show-music-comedy-divorce-1976",
+          "w": 750,
+          "h": 750
         },
         {
           "kind": "photo",
           "q": "Rock Hudson 1970s portrait",
           "star": false,
-          "at": 17
+          "at": 17,
+          "src": "assets/b16-4.jpg",
+          "credit": "Vanity Fair",
+          "source": "https://www.vanityfair.com/hollywood/2021/06/rock-hudson-biography-all-that-heaven-allows?srsltid=AY6E962NqY4RYbJqHYNolueZTNEhY4cgofylJNslEybKyXWmiVHj-A4W",
+          "w": 2000,
+          "h": 1637,
+          "unchecked": true
         },
         {
           "kind": "photo",
           "q": "Elvis Presley 1970s portrait",
           "star": false,
-          "at": 20
+          "at": 20,
+          "src": "assets/b16-5.jpg",
+          "credit": "Wikipedia",
+          "source": "https://en.wikipedia.org/wiki/File:Elvis_Presley_1970.jpg",
+          "w": 960,
+          "h": 1479
         },
         {
           "kind": "photo",
           "q": "Dean Martin 1970s portrait",
           "star": false,
-          "at": 23
+          "at": 23,
+          "src": "assets/b16-6.jpg",
+          "credit": "eBay",
+          "source": "https://www.ebay.com/itm/312895151708",
+          "w": 800,
+          "h": 1028
         }
+      ],
+      "vo": "vo/b16.flac",
+      "vo_dur": 13.735,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.72,
+        0.88,
+        1.2,
+        1.68,
+        2.24,
+        2.72,
+        3.2,
+        3.44,
+        3.76,
+        4.615,
+        5.175,
+        6.295,
+        6.695,
+        7.815,
+        8.135,
+        8.375,
+        9.335,
+        9.655,
+        10.615,
+        11.015,
+        12.135,
+        12.295,
+        12.615
       ]
     },
     {
@@ -289,14 +796,64 @@
         {
           "kind": "photo",
           "q": "vintage Beverly Hills living room 1970s interior",
-          "star": false
+          "star": false,
+          "src": "assets/b17-0.jpg",
+          "credit": "Pinterest",
+          "source": "https://at.pinterest.com/pin/490188740691301340/",
+          "w": 1280,
+          "h": 1586
         },
         {
           "kind": "photo",
           "q": "Hollywood mansion at night 1970s",
           "star": false,
-          "at": 22
+          "at": 22,
+          "src": "assets/b17-1.jpg",
+          "credit": "Peerspace",
+          "source": "https://www.peerspace.com/pages/listings/66f354c471bcfe6b6d8ac842",
+          "w": 2800,
+          "h": 1573,
+          "unchecked": true
         }
+      ],
+      "vo": "vo/b17.flac",
+      "vo_dur": 11.225,
+      "words": [
+        0.08,
+        0.32,
+        0.56,
+        0.8,
+        1.2,
+        1.36,
+        1.68,
+        1.84,
+        2,
+        2.24,
+        2.4,
+        3.035,
+        3.515,
+        3.755,
+        3.995,
+        4.315,
+        4.475,
+        4.715,
+        5.115,
+        5.275,
+        5.675,
+        6.475,
+        6.635,
+        7.115,
+        7.355,
+        7.675,
+        7.995,
+        8.155,
+        8.395,
+        8.875,
+        9.355,
+        9.675,
+        9.835,
+        10.155,
+        10.395
       ]
     },
     {
@@ -310,10 +867,38 @@
       "shots": [
         {
           "kind": "clip",
-          "q": "Burt Reynolds Smokey and the Bandit 1977 trailer"
+          "q": "Burt Reynolds Smokey and the Bandit 1977 trailer",
+          "src": "assets/b19-0.mp4",
+          "credit": "alxjkdd@gmail.com / ArchiveOrg",
+          "source": "https://archive.org/details/smokey-and-the-bandit_202109",
+          "src_t": 39.3,
+          "w": 1518,
+          "h": 1080,
+          "dur": 5,
+          "face": 0.43
         }
       ],
-      "mode": "onair"
+      "mode": "onair",
+      "vo": "vo/b19.flac",
+      "vo_dur": 6.035,
+      "words": [
+        0.08,
+        0.4,
+        0.48,
+        1.2,
+        1.68,
+        1.84,
+        2,
+        2.24,
+        2.64,
+        2.96,
+        3.36,
+        3.6,
+        3.92,
+        4.32,
+        4.56,
+        4.88
+      ]
     },
     {
       "seg": "line",
@@ -323,20 +908,71 @@
           "kind": "photo",
           "film": "Deliverance",
           "year": 1972,
-          "star": false
+          "star": false,
+          "src": "assets/b20-0.jpg",
+          "credit": "Deliverance (1972) / TMDB",
+          "source": "https://www.themoviedb.org/movie/10669",
+          "w": 1920,
+          "h": 1080
         },
         {
           "kind": "poster",
           "film": "Smokey and the Bandit",
           "year": 1977,
           "star": false,
-          "at": 9
+          "at": 9,
+          "src": "assets/b20-1.jpg",
+          "credit": "Smokey and the Bandit (1977) / TMDB",
+          "source": "https://www.themoviedb.org/movie/11006",
+          "w": 1000,
+          "h": 1500
         },
         {
           "kind": "photo",
           "q": "Burt Reynolds 1978 portrait",
-          "at": 19
+          "at": 19,
+          "src": "assets/b20-2.jpg",
+          "credit": "Pinterest",
+          "source": "https://se.pinterest.com/pin/389631805244066441/",
+          "w": 736,
+          "h": 934,
+          "focus": {
+            "x": 0.566,
+            "y": 0.36
+          },
+          "face": 0.59
         }
+      ],
+      "vo": "vo/b20.flac",
+      "vo_dur": 10.96,
+      "words": [
+        0.08,
+        0.64,
+        1.2,
+        1.8,
+        2.24,
+        2.48,
+        2.96,
+        3.04,
+        3.2,
+        3.6,
+        4.32,
+        4.88,
+        5.04,
+        5.36,
+        5.52,
+        6,
+        6.32,
+        6.64,
+        6.8,
+        6.88,
+        7.76,
+        8.08,
+        8.32,
+        8.64,
+        8.88,
+        9.2,
+        9.84
       ]
     },
     {
@@ -345,14 +981,52 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Burt Reynolds 1970s candid smiling"
+          "q": "Burt Reynolds 1970s candid smiling",
+          "src": "assets/b21-0.jpg",
+          "credit": "Vanity Fair",
+          "source": "https://www.vanityfair.com/hollywood/2018/09/burt-reynolds-dead-obituary?srsltid=AY6E9631o59_Hm1blktGzqu0tcs4sUBeUfWrwruGRsU0q-z3QFAtVaic",
+          "w": 1333,
+          "h": 1333,
+          "focus": {
+            "x": 0.319,
+            "y": 0.232
+          },
+          "face": 0.58
         },
         {
           "kind": "photo",
           "q": "Beverly Hills mansion 1970s",
           "star": false,
-          "at": 11
+          "at": 11,
+          "src": "assets/b21-1.jpg",
+          "credit": "Wikipedia",
+          "source": "https://en.wikipedia.org/wiki/Harold_Lloyd_Estate",
+          "w": 977,
+          "h": 684
         }
+      ],
+      "vo": "vo/b21.flac",
+      "vo_dur": 6.625,
+      "words": [
+        0.08,
+        0.4,
+        0.72,
+        1.04,
+        1.28,
+        1.44,
+        1.92,
+        2.32,
+        2.56,
+        2.8,
+        3.04,
+        3.44,
+        3.992,
+        4.225,
+        4.545,
+        4.945,
+        5.105,
+        5.265,
+        5.585
       ]
     },
     {
@@ -362,13 +1036,42 @@
         {
           "kind": "photo",
           "q": "Palm Beach County Florida 1970s",
-          "star": false
+          "star": false,
+          "tries": 1
         },
         {
           "kind": "photo",
           "q": "Burt Reynolds Jupiter Florida",
-          "at": 14
+          "at": 14,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b22.flac",
+      "vo_dur": 6.96,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.72,
+        0.88,
+        1.04,
+        1.36,
+        1.6,
+        2.08,
+        2.56,
+        2.64,
+        2.8,
+        2.96,
+        3.2,
+        3.44,
+        4.24,
+        4.48,
+        4.72,
+        5.04,
+        5.28,
+        5.52,
+        5.76,
+        5.84
       ]
     },
     {
@@ -378,14 +1081,46 @@
         {
           "kind": "photo",
           "q": "Hobe Sound Florida intracoastal waterway",
-          "star": false
+          "star": false,
+          "src": "assets/b23-0.jpg",
+          "credit": "Florida Hikes",
+          "source": "https://floridahikes.com/hobe-sound/",
+          "w": 2560,
+          "h": 1440
         },
         {
           "kind": "photo",
           "q": "Burt Reynolds Hobe Sound estate aerial",
           "star": false,
-          "at": 9
+          "at": 9,
+          "src": "assets/b23-1.jpg",
+          "credit": "The Christian Science Monitor",
+          "source": "https://www.csmonitor.com/Business/new-economy/2011/0818/Burt-Reynolds-sees-his-Florida-mansion-go-into-foreclosure",
+          "w": 900,
+          "h": 600
         }
+      ],
+      "vo": "vo/b23.flac",
+      "vo_dur": 7.815,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        0.88,
+        1.12,
+        1.44,
+        1.6,
+        2.08,
+        2.4,
+        2.8,
+        3.12,
+        3.28,
+        3.76,
+        4.32,
+        5.095,
+        5.495,
+        5.655,
+        6.535
       ]
     },
     {
@@ -395,14 +1130,52 @@
         {
           "kind": "photo",
           "q": "Burt Reynolds Valhalla Hobe Sound house",
-          "star": false
+          "star": false,
+          "src": "assets/b24-0.jpg",
+          "credit": "Daily Mail",
+          "source": "https://www.dailymail.com/news/article-3233225/Burt-Reynolds-Florida-mansion-sells-3-3million-nine-years-sale-Hollywood-star-allowed-LIVE-longtime-home.html",
+          "w": 634,
+          "h": 773
         },
         {
           "kind": "photo",
           "q": "Burt Reynolds Hobe Sound mansion exterior",
           "star": false,
-          "at": 14
+          "at": 14,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b24.flac",
+      "vo_dur": 9.845,
+      "words": [
+        0.08,
+        0.32,
+        0.56,
+        0.72,
+        1.68,
+        1.84,
+        2.08,
+        2.32,
+        2.48,
+        2.88,
+        3.12,
+        3.28,
+        3.36,
+        3.76,
+        4.88,
+        5.04,
+        5.28,
+        5.52,
+        6.08,
+        6.16,
+        6.48,
+        6.72,
+        7.04,
+        7.28,
+        7.44,
+        7.6,
+        8,
+        8.64
       ]
     },
     {
@@ -412,13 +1185,23 @@
         {
           "kind": "photo",
           "q": "Burt Reynolds Hobe Sound house living room",
-          "star": false
+          "star": false,
+          "src": "assets/b25-0.jpg",
+          "credit": "Fox Business",
+          "source": "https://www.foxbusiness.com/entertainment/burt-reynolds-former-north-carolina-home-sale-2-9-million",
+          "w": 931,
+          "h": 523
         },
         {
           "kind": "photo",
           "q": "Burt Reynolds Hobe Sound guest house",
           "star": false,
-          "at": 16
+          "at": 16,
+          "src": "assets/b25-1.jpg",
+          "credit": "Virtual Globetrotting",
+          "source": "https://virtualglobetrotting.com/map/burt-reynolds-house-deceased/view/google/",
+          "w": 500,
+          "h": 500
         }
       ],
       "figure": {
@@ -426,7 +1209,36 @@
         "suffix": " sq ft",
         "label": "Valhalla",
         "at": 4
-      }
+      },
+      "vo": "vo/b25.flac",
+      "vo_dur": 11.945,
+      "words": [
+        0.08,
+        0.4,
+        0.64,
+        1.04,
+        1.52,
+        1.84,
+        2.08,
+        2.96,
+        3.68,
+        4,
+        4.8,
+        5.2,
+        5.52,
+        6.16,
+        6.48,
+        7.04,
+        7.2,
+        7.36,
+        8.28,
+        8.88,
+        9.44,
+        9.68,
+        10.08,
+        10.4,
+        10.64
+      ]
     },
     {
       "seg": "line",
@@ -435,13 +1247,52 @@
         {
           "kind": "photo",
           "q": "Burt Reynolds Florida estate interior",
-          "star": false
+          "star": false,
+          "src": "assets/b26-0.jpg",
+          "credit": "Architectural Digest",
+          "source": "https://www.architecturaldigest.com/story/burt-reynolds-los-angeles-home",
+          "w": 2800,
+          "h": 1575
         },
         {
           "kind": "photo",
           "q": "Burt Reynolds at home 1980s",
-          "at": 11
+          "at": 11,
+          "src": "assets/b26-1.jpg",
+          "credit": "Daily News",
+          "source": "https://www.dailynews.com/2018/09/06/burt-reynolds-set-an-example-for-how-to-be-and-how-not-to-be-a-movie-star/",
+          "w": 2800,
+          "h": 1582,
+          "focus": {
+            "x": 0.629,
+            "y": 0.53
+          },
+          "face": 0.64
         }
+      ],
+      "vo": "vo/b26.flac",
+      "vo_dur": 6.96,
+      "words": [
+        0.08,
+        0.48,
+        0.72,
+        1.28,
+        1.44,
+        1.68,
+        2.08,
+        2.32,
+        2.48,
+        2.96,
+        3.28,
+        3.44,
+        3.84,
+        4.48,
+        4.96,
+        5.12,
+        5.28,
+        5.52,
+        5.68,
+        5.76
       ]
     },
     {
@@ -451,14 +1302,51 @@
         {
           "kind": "photo",
           "q": "Burt Reynolds home theater Hobe Sound",
-          "star": false
+          "star": false,
+          "src": "assets/b27-0.jpg",
+          "credit": "YouTube",
+          "source": "https://www.youtube.com/watch?v=Nv2Fuzwsim8",
+          "w": 1280,
+          "h": 720
         },
         {
           "kind": "photo",
           "q": "Burt Reynolds house billiard room",
           "star": false,
-          "at": 13
+          "at": 13,
+          "src": "assets/b27-1.jpg",
+          "credit": "Architectural Digest",
+          "source": "https://www.architecturaldigest.com/gallery/photos-burt-reynolds-los-angeles-home",
+          "w": 1024,
+          "h": 793
         }
+      ],
+      "vo": "vo/b27.flac",
+      "vo_dur": 9.115,
+      "words": [
+        0.08,
+        0.64,
+        0.8,
+        0.88,
+        1.28,
+        1.52,
+        1.84,
+        2.16,
+        2.52,
+        2.64,
+        3.04,
+        3.36,
+        4.32,
+        4.48,
+        4.96,
+        5.6,
+        5.84,
+        6.16,
+        6.96,
+        7.12,
+        7.36,
+        7.52,
+        8
       ]
     },
     {
@@ -468,20 +1356,71 @@
         {
           "kind": "photo",
           "q": "Burt Reynolds Hobe Sound pool dock",
-          "star": false
+          "star": false,
+          "src": "assets/b28-0.jpg",
+          "credit": "Pinterest",
+          "source": "https://uk.pinterest.com/pin/burt-reynolds-florida-mansion-with-helipad-and-waterfront-dock--413134965795824188/",
+          "w": 634,
+          "h": 773
         },
         {
           "kind": "photo",
           "q": "Burt Reynolds helicopter",
           "star": false,
-          "at": 16
+          "at": 16,
+          "src": "assets/b28-1.jpg",
+          "credit": "eBay",
+          "source": "https://www.ebay.com/itm/366356852326",
+          "w": 1200,
+          "h": 949
         },
         {
           "kind": "photo",
           "q": "Burt Reynolds ranch Jupiter Florida",
           "star": false,
-          "at": 27
+          "at": 27,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b28.flac",
+      "vo_dur": 13.485,
+      "words": [
+        0.08,
+        0.72,
+        0.88,
+        1.2,
+        1.52,
+        1.76,
+        2.08,
+        2.48,
+        2.64,
+        2.96,
+        3.36,
+        3.6,
+        4.08,
+        4.32,
+        4.48,
+        5.2,
+        5.28,
+        5.44,
+        6.08,
+        6.64,
+        6.96,
+        7.28,
+        7.68,
+        8,
+        8.32,
+        8.8,
+        9.04,
+        9.28,
+        9.6,
+        9.92,
+        10.64,
+        10.88,
+        11.12,
+        11.6,
+        11.92,
+        12.16
       ]
     },
     {
@@ -490,14 +1429,52 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Burt Reynolds Loni Anderson party 1980s"
+          "q": "Burt Reynolds Loni Anderson party 1980s",
+          "src": "assets/b29-0.jpg",
+          "credit": "People.com",
+          "source": "https://people.com/inside-loni-anderson-and-burt-reynolds-toxic-marriage-and-divorce-infidelity-drug-abuse-and-maxed-out-credit-cards-11784146",
+          "w": 1500,
+          "h": 1000,
+          "focus": {
+            "x": 0.387,
+            "y": 0.216
+          },
+          "face": 0.62
         },
         {
           "kind": "photo",
           "q": "Burt Reynolds Jupiter Florida 1980s",
           "star": false,
-          "at": 10
+          "at": 10,
+          "src": "assets/b29-1.jpg",
+          "credit": "Reddit",
+          "source": "https://www.reddit.com/r/OldSchoolCool/comments/16c246y/burt_reynoldss_at_his_ranch_in_jupiter_fl_1972/",
+          "w": 673,
+          "h": 980
         }
+      ],
+      "vo": "vo/b29.flac",
+      "vo_dur": 7.2,
+      "words": [
+        0.08,
+        0.32,
+        0.72,
+        0.8,
+        0.96,
+        1.12,
+        1.68,
+        1.76,
+        2,
+        2.48,
+        3.12,
+        3.2,
+        3.36,
+        3.6,
+        4.16,
+        4.72,
+        5.2,
+        5.44,
+        5.92
       ]
     },
     {
@@ -506,10 +1483,43 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Burt Reynolds 1979 portrait"
+          "q": "Burt Reynolds 1979 portrait",
+          "src": "assets/b30-0.jpg",
+          "credit": "Reddit",
+          "source": "https://www.reddit.com/r/OldSchoolCool/comments/1q0n4p0/i_meet_burt_reynolds_in_1979_at_the_at_the_burt/",
+          "w": 1836,
+          "h": 2448,
+          "focus": {
+            "x": 0.382,
+            "y": 0.285
+          },
+          "face": 0.74
         }
       ],
-      "mode": "onair"
+      "mode": "onair",
+      "vo": "vo/b30.flac",
+      "vo_dur": 7.855,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        1.04,
+        1.52,
+        1.76,
+        2.16,
+        2.4,
+        2.92,
+        3.28,
+        4.4,
+        4.64,
+        4.96,
+        5.2,
+        5.52,
+        5.68,
+        5.92,
+        6.16,
+        6.64
+      ]
     },
     {
       "seg": "line",
@@ -517,8 +1527,35 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Burt Reynolds laughing 1970s"
+          "q": "Burt Reynolds laughing 1970s",
+          "src": "assets/b31-0.jpg",
+          "credit": "YouTube",
+          "source": "https://www.youtube.com/watch?v=WrZ2V2gefoQ",
+          "w": 1280,
+          "h": 720,
+          "focus": {
+            "x": 0.433,
+            "y": 0.463
+          },
+          "face": 0.65
         }
+      ],
+      "vo": "vo/b31.flac",
+      "vo_dur": 5.12,
+      "words": [
+        0.08,
+        0.4,
+        0.8,
+        1.04,
+        1.52,
+        2,
+        2.24,
+        2.4,
+        2.64,
+        3.04,
+        3.52,
+        3.76,
+        3.92
       ]
     },
     {
@@ -528,14 +1565,59 @@
         {
           "kind": "photo",
           "q": "Burt Reynolds restaurant Florida",
-          "star": false
+          "star": false,
+          "src": "assets/b32-0.jpg",
+          "credit": "Sun Sentinel",
+          "source": "https://www.sun-sentinel.com/2018/09/07/remembering-burt-reynolds-and-burt-jacks-restaurant-in-fort-lauderdale/",
+          "w": 2048,
+          "h": 1363
         },
         {
           "kind": "photo",
           "q": "Burt Reynolds Loni Anderson divorce 1993",
           "star": false,
-          "at": 19
+          "at": 19,
+          "src": "assets/b32-1.jpg",
+          "credit": "The Wow Factor",
+          "source": "https://951thewowfactor.com/wowfactor/burt-lonnie-22-years-later-hes-paid-in-full/",
+          "w": 1338,
+          "h": 1200
         }
+      ],
+      "vo": "vo/b32.flac",
+      "vo_dur": 14.095,
+      "words": [
+        0.08,
+        0.32,
+        0.56,
+        0.8,
+        1.04,
+        1.6,
+        2.4,
+        2.8,
+        3.2,
+        3.52,
+        4.56,
+        5.04,
+        6.08,
+        6.24,
+        6.4,
+        6.72,
+        7.12,
+        7.6,
+        7.92,
+        8.24,
+        8.72,
+        9.36,
+        10.168,
+        9.855,
+        10.895,
+        11.375,
+        11.935,
+        12.175,
+        12.335,
+        12.655,
+        12.815
       ]
     },
     {
@@ -546,12 +1628,43 @@
           "kind": "photo",
           "q": "Burt Reynolds bankruptcy 1996 newspaper",
           "star": false,
-          "year": 1996
+          "year": 1996,
+          "src": "assets/b33-0.jpg",
+          "credit": "Vanity Fair",
+          "source": "https://www.vanityfair.com/hollywood/2015/11/burt-reynolds-on-career-bankruptcy-regrets?srsltid=AY6E960cbZMcqltmgJnQcjh1kQZWz0aSnWOexxPk0jqOLQHv_aLv9__N",
+          "w": 1440,
+          "h": 978,
+          "unchecked": true
         }
       ],
       "mode": "offair",
       "truth": "Chapter 11 bankruptcy: / mid-1990s.",
-      "year": 1996
+      "year": 1996,
+      "vo": "vo/b33.flac",
+      "vo_dur": 10.835,
+      "words": [
+        0.08,
+        0.4,
+        1.6,
+        2.72,
+        2.8,
+        3.04,
+        3.44,
+        3.6,
+        4.16,
+        4.32,
+        5.68,
+        5.84,
+        6,
+        6.24,
+        6.56,
+        7.52,
+        7.76,
+        8.32,
+        8.72,
+        9.12,
+        9.52
+      ]
     },
     {
       "seg": "line",
@@ -561,7 +1674,8 @@
           "kind": "photo",
           "q": "Burt Reynolds Hobe Sound house for sale",
           "star": false,
-          "year": 2006
+          "year": 2006,
+          "tries": 1
         }
       ],
       "figure": {
@@ -570,7 +1684,24 @@
         "label": "asking price, 2006",
         "at": 4
       },
-      "year": 2006
+      "year": 2006,
+      "vo": "vo/b34.flac",
+      "vo_dur": 5.68,
+      "words": [
+        0.08,
+        0.84,
+        1.36,
+        1.84,
+        2.08,
+        2.16,
+        2.32,
+        2.56,
+        2.72,
+        2.96,
+        3.8,
+        4.08,
+        4.4
+      ]
     },
     {
       "seg": "line",
@@ -579,8 +1710,34 @@
         {
           "kind": "photo",
           "q": "Burt Reynolds Hobe Sound mansion",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b35.flac",
+      "vo_dur": 7.035,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.64,
+        0.8,
+        1.12,
+        1.44,
+        1.84,
+        2,
+        2.4,
+        2.64,
+        3.68,
+        3.92,
+        4.16,
+        4.48,
+        4.64,
+        4.96,
+        5.2,
+        5.36,
+        5.6,
+        5.92
       ]
     },
     {
@@ -591,7 +1748,12 @@
           "kind": "photo",
           "q": "Burt Reynolds foreclosure Hobe Sound 2011",
           "star": false,
-          "year": 2011
+          "year": 2011,
+          "src": "assets/b36-0.jpg",
+          "credit": "WTSP",
+          "source": "https://www.wtsp.com/article/entertainment/judge-rules-against-burt-reynolds-on-foreclosure/67-300379244",
+          "w": 1484,
+          "h": 1932
         }
       ],
       "file": {
@@ -604,7 +1766,37 @@
         ],
         "stamp": "FORECLOSURE"
       },
-      "year": 2011
+      "year": 2011,
+      "vo": "vo/b36.flac",
+      "vo_dur": 10.64,
+      "words": [
+        0.08,
+        0.84,
+        1.28,
+        1.6,
+        1.92,
+        2.24,
+        2.4,
+        3.04,
+        3.44,
+        3.84,
+        4.52,
+        4.96,
+        5.92,
+        6.32,
+        6.48,
+        6.72,
+        6.96,
+        7.36,
+        7.76,
+        8.16,
+        8.32,
+        8.4,
+        8.96,
+        9.28,
+        9.52,
+        9.68
+      ]
     },
     {
       "seg": "line",
@@ -613,14 +1805,51 @@
         {
           "kind": "photo",
           "q": "Martin County courthouse Stuart Florida",
-          "star": false
+          "star": false,
+          "src": "assets/b37-0.jpg",
+          "credit": "Martin County Florida",
+          "source": "https://www.martin.fl.us/old-martin-county-courthouse",
+          "w": 1920,
+          "h": 768
         },
         {
           "kind": "photo",
           "q": "Burt Reynolds Hobe Sound estate gate",
           "star": false,
-          "at": 14
+          "at": 14,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b37.flac",
+      "vo_dur": 10.135,
+      "words": [
+        0.08,
+        0.32,
+        0.64,
+        0.96,
+        1.12,
+        1.36,
+        1.6,
+        2.112,
+        2.463,
+        2.815,
+        3.055,
+        3.455,
+        3.855,
+        4.015,
+        4.175,
+        4.575,
+        5.455,
+        5.855,
+        6.255,
+        6.495,
+        6.815,
+        7.335,
+        7.535,
+        8.015,
+        8.175,
+        8.495,
+        8.815
       ]
     },
     {
@@ -631,10 +1860,25 @@
           "kind": "photo",
           "q": "Burt Reynolds Hobe Sound house sold 2015",
           "star": false,
-          "year": 2015
+          "year": 2015,
+          "tries": 1
         }
       ],
-      "year": 2015
+      "year": 2015,
+      "vo": "vo/b38.flac",
+      "vo_dur": 4.36,
+      "words": [
+        0.08,
+        0.38,
+        0.68,
+        1.08,
+        1.32,
+        1.64,
+        2.24,
+        2.6,
+        3.08,
+        3.32
+      ]
     },
     {
       "seg": "line",
@@ -643,13 +1887,15 @@
         {
           "kind": "photo",
           "q": "Burt Reynolds Hobe Sound house for sale listing",
-          "star": false
+          "star": false,
+          "tries": 1
         },
         {
           "kind": "photo",
           "q": "Burt Reynolds Hobe Sound house aerial",
           "star": false,
-          "at": 8
+          "at": 8,
+          "tries": 1
         }
       ],
       "split": {
@@ -658,7 +1904,26 @@
         "left_text": "$15 million",
         "right_text": "$3.3 million",
         "diagonal": true
-      }
+      },
+      "vo": "vo/b39.flac",
+      "vo_dur": 4.415,
+      "words": [
+        0.08,
+        0.32,
+        0.64,
+        0.96,
+        1.2,
+        1.6,
+        1.76,
+        2,
+        2.24,
+        2.56,
+        2.72,
+        2.96,
+        3.12,
+        3.36,
+        3.6
+      ]
     },
     {
       "seg": "line",
@@ -666,8 +1931,46 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Burt Reynolds 2015"
+          "q": "Burt Reynolds 2015",
+          "src": "assets/b40-0.jpg",
+          "credit": "ABC News",
+          "source": "https://abcnews.com/video/35249997/",
+          "w": 992,
+          "h": 558,
+          "focus": {
+            "x": 0.333,
+            "y": 0.475
+          },
+          "face": 0.59
         }
+      ],
+      "vo": "vo/b40.flac",
+      "vo_dur": 7.92,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.56,
+        0.72,
+        0.88,
+        1.2,
+        1.6,
+        2.16,
+        2.48,
+        2.56,
+        3.04,
+        3.44,
+        4.64,
+        5.04,
+        5.2,
+        5.28,
+        5.44,
+        5.6,
+        5.76,
+        6.08,
+        6.24,
+        6.4,
+        6.72
       ]
     },
     {
@@ -677,12 +1980,26 @@
         {
           "kind": "photo",
           "q": "Burt Reynolds Hobe Sound waterfront",
-          "star": false
+          "star": false,
+          "src": "assets/b41-0.jpg",
+          "credit": "This is Money",
+          "source": "https://www.thisismoney.co.uk/money/celebritymoney/article-2026997/Burt-Reynolds-lose-mansion-falling-700k-mortgage.html",
+          "w": 1024,
+          "h": 615
         }
       ],
       "kinetic": {
         "text": "Something quietly remarkable happened."
-      }
+      },
+      "vo": "vo/b41.flac",
+      "vo_dur": 3.2,
+      "words": [
+        0.08,
+        0.64,
+        0.96,
+        1.44,
+        2
+      ]
     },
     {
       "seg": "line",
@@ -691,13 +2008,31 @@
         {
           "kind": "photo",
           "q": "Charles Modica St. George's University",
-          "star": false
+          "star": false,
+          "tries": 1
         }
       ],
       "lower": {
         "name": "Charles Modica",
         "role": "Neighbor, co-founder of St. George's University"
-      }
+      },
+      "vo": "vo/b42.flac",
+      "vo_dur": 5.995,
+      "words": [
+        0.08,
+        0.32,
+        0.72,
+        0.88,
+        1.36,
+        2.08,
+        2.24,
+        2.56,
+        2.8,
+        3.435,
+        3.835,
+        3.995,
+        4.555
+      ]
     },
     {
       "seg": "line",
@@ -705,14 +2040,60 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Burt Reynolds Jupiter Florida 2010s"
+          "q": "Burt Reynolds Jupiter Florida 2010s",
+          "src": "assets/b43-0.jpg",
+          "credit": "Jupiter, FL",
+          "source": "https://www.jupiter.fl.us/1584/Remembering-Burt",
+          "w": 928,
+          "h": 523,
+          "focus": {
+            "x": 0.45,
+            "y": 0.564
+          },
+          "face": 0.76
         },
         {
           "kind": "photo",
           "q": "Burt Reynolds home Florida waterway",
           "star": false,
-          "at": 14
+          "at": 14,
+          "src": "assets/b43-1.jpg",
+          "credit": "ActiveRain",
+          "source": "https://activerain.com/blogsview/1877713/burt-reynolds-16m-jupiter-estate-dropped-to-asking-price-of-8-995m",
+          "w": 500,
+          "h": 800
         }
+      ],
+      "vo": "vo/b43.flac",
+      "vo_dur": 8.74,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.8,
+        1.12,
+        1.28,
+        1.76,
+        2.32,
+        2.8,
+        3.12,
+        3.52,
+        3.76,
+        4,
+        4.16,
+        4.48,
+        5.2,
+        5.52,
+        5.68,
+        5.92,
+        6.16,
+        6.32,
+        6.48,
+        6.72,
+        6.88,
+        7.12,
+        7.44,
+        7.68
       ]
     },
     {
@@ -722,16 +2103,58 @@
         {
           "kind": "photo",
           "q": "Burt Reynolds 2017",
-          "year": 2018
+          "year": 2018,
+          "src": "assets/b44-0.jpg",
+          "credit": "IMDb",
+          "source": "https://www.imdb.com/name/nm0000608/",
+          "w": 1000,
+          "h": 1544,
+          "focus": {
+            "x": 0.544,
+            "y": 0.33
+          },
+          "face": 0.64
         },
         {
           "kind": "photo",
           "q": "Burt Reynolds Hobe Sound house",
           "star": false,
-          "at": 12
+          "at": 12,
+          "src": "assets/b44-1.jpg",
+          "credit": "Realtor.com",
+          "source": "https://www.realtor.com/news/celebrity-real-estate/north-carolina-mountain-retreat-burt-reynolds-once-called-home/",
+          "w": 1280,
+          "h": 720,
+          "unchecked": true
         }
       ],
-      "year": 2018
+      "year": 2018,
+      "vo": "vo/b44.flac",
+      "vo_dur": 6.435,
+      "words": [
+        0.08,
+        0.38,
+        0.7,
+        1.02,
+        1.18,
+        1.34,
+        1.5,
+        1.58,
+        1.74,
+        1.98,
+        2.46,
+        2.78,
+        3.02,
+        3.26,
+        3.5,
+        3.9,
+        4.287,
+        4.515,
+        4.835,
+        4.915,
+        5.075,
+        5.535
+      ]
     },
     {
       "seg": "line",
@@ -739,14 +2162,56 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Burt Reynolds Smokey and the Bandit Trans Am"
+          "q": "Burt Reynolds Smokey and the Bandit Trans Am",
+          "src": "assets/b45-0.jpg",
+          "credit": "FOX 13 Memphis",
+          "source": "https://www.fox13memphis.com/trending_archives/burt-reynolds-smokey-and-the-bandit-firebird-trans-am-sells-for-nearly-500k/article_d6441dd8-ef58-51ef-a3e2-392a05e47a81.html",
+          "w": 1280,
+          "h": 720,
+          "focus": {
+            "x": 0.627,
+            "y": 0.317
+          },
+          "face": 0.69
         },
         {
           "kind": "photo",
           "q": "Burt Reynolds Florida sunset waterway",
           "star": false,
-          "at": 14
+          "at": 14,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b45.flac",
+      "vo_dur": 8.19,
+      "words": [
+        0.08,
+        0.32,
+        0.64,
+        1.04,
+        1.2,
+        1.52,
+        1.76,
+        2,
+        2.16,
+        2.56,
+        2.8,
+        3.44,
+        3.6,
+        3.92,
+        4.08,
+        4.16,
+        4.84,
+        5.04,
+        5.2,
+        5.6,
+        5.84,
+        6,
+        6.32,
+        6.56,
+        6.88,
+        7.04,
+        7.36
       ]
     },
     {
@@ -761,14 +2226,40 @@
         {
           "kind": "photo",
           "q": "Mulholland Drive sign Los Angeles",
-          "star": false
+          "star": false,
+          "tries": 1
         },
         {
           "kind": "photo",
           "q": "Mulholland Drive view Los Angeles",
           "star": false,
-          "at": 8
+          "at": 8,
+          "src": "assets/b47-1.jpg",
+          "credit": "Jason Daniel Shaw",
+          "source": "https://jasondanielshaw.com/blog/mulholland-drive-overlook",
+          "w": 2000,
+          "h": 1333
         }
+      ],
+      "vo": "vo/b47.flac",
+      "vo_dur": 7.265,
+      "words": [
+        0.08,
+        0.4,
+        0.72,
+        1.04,
+        1.68,
+        2.08,
+        2.4,
+        2.56,
+        2.88,
+        3.04,
+        3.2,
+        3.52,
+        3.92,
+        4.865,
+        5.345,
+        6.065
       ]
     },
     {
@@ -778,14 +2269,48 @@
         {
           "kind": "photo",
           "q": "Mulholland Drive 1970s",
-          "star": false
+          "star": false,
+          "src": "assets/b48-0.jpg",
+          "credit": "Harvard Film Archive",
+          "source": "https://harvardfilmarchive.org/calendar/mulholland-drive-2015-09",
+          "w": 969,
+          "h": 546
         },
         {
           "kind": "photo",
           "q": "Jack Nicholson Mulholland Drive home",
           "star": false,
-          "at": 10
+          "at": 10,
+          "src": "assets/b48-1.jpg",
+          "credit": "HELLO! Magazine",
+          "source": "https://www.hellomagazine.com/homes/814979/jack-nicholson-secluded-10m-estate-is-his-private-haven/",
+          "w": 960,
+          "h": 761
         }
+      ],
+      "vo": "vo/b48.flac",
+      "vo_dur": 7.68,
+      "words": [
+        0.08,
+        0.32,
+        0.88,
+        1.36,
+        1.6,
+        2.24,
+        2.48,
+        2.88,
+        3.2,
+        3.36,
+        3.52,
+        3.92,
+        4.24,
+        4.56,
+        4.72,
+        5.2,
+        5.6,
+        5.92,
+        6.16,
+        6.48
       ]
     },
     {
@@ -795,25 +2320,82 @@
         {
           "kind": "photo",
           "q": "Warren Beatty 1970s portrait",
-          "star": false
+          "star": false,
+          "src": "assets/b49-0.jpg",
+          "credit": "eBay",
+          "source": "https://www.ebay.com/itm/355280103041",
+          "w": 931,
+          "h": 1140
         },
         {
           "kind": "photo",
           "q": "Jack Nicholson 1970s portrait",
           "star": false,
-          "at": 14
+          "at": 14,
+          "src": "assets/b49-1.jpg",
+          "credit": "Morrison Hotel Gallery",
+          "source": "https://morrisonhotelgallery.com/products/jack-nicholson-1975?srsltid=AY6E9639tMPkknC9gN-meVWpkH2O00og2PvE8N0HOIB_WYIxvz2qbbFO",
+          "w": 750,
+          "h": 955
         },
         {
           "kind": "photo",
           "q": "Marlon Brando 1970s portrait",
           "star": false,
-          "at": 28
+          "at": 28,
+          "src": "assets/b49-2.jpg",
+          "credit": "Wikipedia",
+          "source": "https://en.wikipedia.org/wiki/Marlon_Brando",
+          "w": 1028,
+          "h": 1320
         }
       ],
       "lower": {
         "name": "Jack Nicholson",
         "role": "Mulholland Drive neighbor"
-      }
+      },
+      "vo": "vo/b49.flac",
+      "vo_dur": 14.855,
+      "words": [
+        0.08,
+        0.48,
+        0.8,
+        1.04,
+        1.36,
+        1.6,
+        1.92,
+        2.24,
+        2.8,
+        2.88,
+        3.2,
+        3.44,
+        3.76,
+        3.92,
+        4.08,
+        4.16,
+        4.4,
+        4.96,
+        5.68,
+        5.815,
+        6.375,
+        6.615,
+        7.095,
+        7.255,
+        8.455,
+        8.535,
+        9.455,
+        10.135,
+        10.695,
+        11.175,
+        11.255,
+        11.655,
+        11.975,
+        12.295,
+        12.455,
+        12.615,
+        13.335,
+        13.735
+      ]
     },
     {
       "seg": "line",
@@ -823,31 +2405,93 @@
           "kind": "photo",
           "q": "Marlon Brando Mulholland Drive house",
           "star": false,
-          "year": 1960
+          "year": 1960,
+          "src": "assets/b50-0.jpg",
+          "credit": "Reddit",
+          "source": "https://www.reddit.com/r/Snorkblot/comments/1bn3lpn/the_strange_case_of_marlon_brandos_mansion/",
+          "w": 1091,
+          "h": 1105
         },
         {
           "kind": "photo",
           "film": "The Godfather",
           "year": 1972,
           "star": false,
-          "at": 17
+          "at": 17,
+          "src": "assets/b50-1.jpg",
+          "credit": "The Godfather (1972) / TMDB",
+          "source": "https://www.themoviedb.org/movie/238",
+          "w": 1920,
+          "h": 1080
         },
         {
           "kind": "photo",
           "film": "Last Tango in Paris",
           "year": 1972,
           "star": false,
-          "at": 21
+          "at": 21,
+          "src": "assets/b50-2.jpg",
+          "credit": "Last Tango in Paris (1972) / TMDB",
+          "source": "https://www.themoviedb.org/movie/1643",
+          "w": 2000,
+          "h": 1125
         },
         {
           "kind": "photo",
           "film": "Apocalypse Now",
           "year": 1979,
           "star": false,
-          "at": 26
+          "at": 26,
+          "src": "assets/b50-3.jpg",
+          "credit": "Apocalypse Now (1979) / TMDB",
+          "source": "https://www.themoviedb.org/movie/28",
+          "w": 2800,
+          "h": 1575
         }
       ],
-      "year": 1960
+      "year": 1960,
+      "vo": "vo/b50.flac",
+      "vo_dur": 16.89,
+      "words": [
+        0.08,
+        0.64,
+        0.8,
+        1.04,
+        1.28,
+        1.44,
+        2.44,
+        2.8,
+        3.44,
+        4.462,
+        5.165,
+        5.405,
+        5.565,
+        5.965,
+        6.205,
+        6.845,
+        7.085,
+        7.245,
+        8.445,
+        9.005,
+        9.245,
+        9.645,
+        9.805,
+        9.965,
+        10.605,
+        10.925,
+        11.405,
+        11.645,
+        11.965,
+        12.205,
+        12.925,
+        13.965,
+        14.205,
+        14.365,
+        14.605,
+        14.845,
+        15.085,
+        15.625
+      ]
     },
     {
       "seg": "line",
@@ -856,8 +2500,33 @@
         {
           "kind": "photo",
           "q": "Marlon Brando house Mulholland",
-          "star": false
+          "star": false,
+          "src": "assets/b51-0.jpg",
+          "credit": "Gentleman's Journal",
+          "source": "https://www.thegentlemansjournal.com/article/step-inside-marlon-brandos-hollywood-hills-home/",
+          "w": 1200,
+          "h": 627
         }
+      ],
+      "vo": "vo/b51.flac",
+      "vo_dur": 7.44,
+      "words": [
+        0.08,
+        0.48,
+        0.64,
+        1.04,
+        1.36,
+        1.76,
+        1.92,
+        2.24,
+        2.64,
+        3.12,
+        3.28,
+        3.52,
+        4.48,
+        5.68,
+        5.76,
+        6.24
       ]
     },
     {
@@ -867,14 +2536,53 @@
         {
           "kind": "photo",
           "q": "Marlon Brando at home 1970s",
-          "star": false
+          "star": false,
+          "src": "assets/b52-0.jpg",
+          "credit": "The Telegraph",
+          "source": "https://s.telegraph.co.uk/graphics/projects/marlon-brando/index.html",
+          "w": 1400,
+          "h": 787,
+          "unchecked": true
         },
         {
           "kind": "photo",
           "q": "Benedict Canyon trees view Los Angeles",
           "star": false,
-          "at": 13
+          "at": 13,
+          "src": "assets/b52-1.jpg",
+          "credit": "Vanity Fair",
+          "source": "https://www.vanityfair.com/style/2011/10/benedict-canyon-201110?srsltid=AY6E963COVHxMw3uOOq_ZGuJBuw2shJsGiZg5YEccVQ7q7QI6q9f3css",
+          "w": 1300,
+          "h": 867
         }
+      ],
+      "vo": "vo/b52.flac",
+      "vo_dur": 10.015,
+      "words": [
+        0.08,
+        0.24,
+        0.4,
+        0.84,
+        1.12,
+        1.52,
+        2.08,
+        2.24,
+        2.64,
+        2.88,
+        3.92,
+        4.32,
+        5.04,
+        5.2,
+        5.36,
+        5.52,
+        6.415,
+        6.735,
+        7.135,
+        7.695,
+        8.015,
+        8.095,
+        8.415,
+        8.575
       ]
     },
     {
@@ -884,8 +2592,32 @@
         {
           "kind": "photo",
           "q": "Marlon Brando Jack Nicholson",
-          "star": false
+          "star": false,
+          "src": "assets/b53-0.jpg",
+          "credit": "ArtPhotoLimited",
+          "source": "https://www.artphotolimited.com/us-en/fine-art-photography/movie/actor/american-actors/marlon-brando/photo/collection-christophel/marlon-brando-and-jack-nicholson",
+          "w": 835,
+          "h": 1000
         }
+      ],
+      "vo": "vo/b53.flac",
+      "vo_dur": 5.2,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.72,
+        0.96,
+        1.36,
+        1.76,
+        1.92,
+        2.16,
+        2.64,
+        2.88,
+        3.36,
+        3.68,
+        3.92,
+        4.16
       ]
     },
     {
@@ -896,14 +2628,50 @@
           "kind": "photo",
           "film": "The Missouri Breaks",
           "year": 1976,
-          "star": false
+          "star": false,
+          "src": "assets/b54-0.jpg",
+          "credit": "The Missouri Breaks (1976) / TMDB",
+          "source": "https://www.themoviedb.org/movie/42252",
+          "w": 1920,
+          "h": 1080
         },
         {
           "kind": "photo",
           "q": "Marlon Brando Jack Nicholson Missouri Breaks set",
           "star": false,
-          "at": 12
+          "at": 12,
+          "src": "assets/b54-1.jpg",
+          "credit": "Reddit",
+          "source": "https://www.reddit.com/r/Westerns/comments/1d3juys/marlon_brando_jack_nicholson_the_missouri_breaks/",
+          "w": 640,
+          "h": 964
         }
+      ],
+      "vo": "vo/b54.flac",
+      "vo_dur": 8.375,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        0.72,
+        1.04,
+        1.2,
+        1.84,
+        2.32,
+        2.72,
+        2.96,
+        3.28,
+        3.76,
+        3.84,
+        4.08,
+        4.24,
+        4.72,
+        4.88,
+        5.12,
+        5.28,
+        6.295,
+        6.855,
+        7.255
       ]
     },
     {
@@ -913,14 +2681,52 @@
         {
           "kind": "photo",
           "q": "Jack Nicholson Rolling Stone",
-          "star": false
+          "star": false,
+          "src": "assets/b55-0.jpg",
+          "credit": "Rolling Stone",
+          "source": "https://www.rollingstone.com/culture/culture-features/jack-nicholson-the-rolling-stone-interview-69393/",
+          "w": 1695,
+          "h": 1130
         },
         {
           "kind": "photo",
           "q": "Jack Nicholson laughing 1970s",
           "star": false,
-          "at": 14
+          "at": 14,
+          "src": "assets/b55-1.jpg",
+          "credit": "WBUR",
+          "source": "https://www.wbur.org/news/2019/04/17/somerville-theatre-jack-nicholson",
+          "w": 1000,
+          "h": 531
         }
+      ],
+      "vo": "vo/b55.flac",
+      "vo_dur": 8.42,
+      "words": [
+        0.08,
+        0.56,
+        0.96,
+        1.44,
+        1.6,
+        1.92,
+        2.24,
+        2.48,
+        2.72,
+        3.04,
+        3.28,
+        3.52,
+        3.84,
+        4.08,
+        4.32,
+        4.56,
+        4.72,
+        5.12,
+        5.28,
+        5.6,
+        5.76,
+        5.92,
+        6.24,
+        7.18
       ]
     },
     {
@@ -930,14 +2736,65 @@
         {
           "kind": "photo",
           "q": "Marlon Brando laughing",
-          "star": false
+          "star": false,
+          "src": "assets/b56-0.jpg",
+          "credit": "Album",
+          "source": "https://prints.album-online.com/featured/2-marlon-brando-in-one-eyed-jacks-1961--album.html",
+          "w": 714,
+          "h": 900
         },
         {
           "kind": "photo",
           "q": "Jack Nicholson 1980s",
           "star": false,
-          "at": 18
+          "at": 18,
+          "src": "assets/b56-1.jpg",
+          "credit": "GQ",
+          "source": "https://www.gq.com/story/jack-nicholson-los-angeles-lakers-games-fashion",
+          "w": 2399,
+          "h": 1349,
+          "unchecked": true
         }
+      ],
+      "vo": "vo/b56.flac",
+      "vo_dur": 11.425,
+      "words": [
+        0.08,
+        0.38,
+        0.7,
+        0.94,
+        1.18,
+        1.42,
+        1.66,
+        1.9,
+        2.22,
+        2.7,
+        2.94,
+        3.18,
+        3.42,
+        3.82,
+        3.98,
+        4.22,
+        4.46,
+        4.62,
+        4.865,
+        5.105,
+        5.265,
+        6.065,
+        6.465,
+        6.625,
+        6.865,
+        7.265,
+        7.665,
+        7.985,
+        8.145,
+        8.545,
+        9.025,
+        9.345,
+        9.825,
+        10.065,
+        10.225,
+        10.385
       ]
     },
     {
@@ -947,8 +2804,30 @@
         {
           "kind": "photo",
           "q": "Marlon Brando 1980s",
-          "star": false
+          "star": false,
+          "src": "assets/b57-0.jpg",
+          "credit": "Far Out Magazine",
+          "source": "https://faroutmagazine.co.uk/the-terrible-1989-movie-marlon-brando-made-for-free/",
+          "w": 1200,
+          "h": 900
         }
+      ],
+      "vo": "vo/b57.flac",
+      "vo_dur": 4.8,
+      "words": [
+        0.08,
+        0.32,
+        0.56,
+        0.72,
+        1.04,
+        1.6,
+        1.92,
+        2.4,
+        2.8,
+        2.96,
+        3.28,
+        3.52,
+        3.6
       ]
     },
     {
@@ -958,8 +2837,28 @@
         {
           "kind": "photo",
           "q": "Marlon Brando 1990s",
-          "star": false
+          "star": false,
+          "src": "assets/b58-0.jpg",
+          "credit": "Film Stories",
+          "source": "https://filmstories.co.uk/features/the-40m-marlon-brando-movie-of-the-90s-that-fell-apart-with-just-25-minutes-filmed/",
+          "w": 1000,
+          "h": 652
         }
+      ],
+      "vo": "vo/b58.flac",
+      "vo_dur": 5.625,
+      "words": [
+        0.08,
+        0.56,
+        1.36,
+        1.76,
+        2.745,
+        3.065,
+        3.545,
+        3.865,
+        4.105,
+        4.265,
+        4.585
       ]
     },
     {
@@ -969,8 +2868,28 @@
         {
           "kind": "photo",
           "q": "Marlon Brando house Mulholland Drive aerial",
-          "star": false
+          "star": false,
+          "src": "assets/b59-0.jpg",
+          "credit": "Virtual Globetrotting",
+          "source": "https://virtualglobetrotting.com/map/jack-nicholsons-house-7/view/google/",
+          "w": 500,
+          "h": 500
         }
+      ],
+      "vo": "vo/b59.flac",
+      "vo_dur": 5.36,
+      "words": [
+        0.08,
+        0.24,
+        0.96,
+        1.68,
+        2,
+        2.32,
+        2.72,
+        2.96,
+        3.2,
+        3.52,
+        4
       ]
     },
     {
@@ -980,8 +2899,20 @@
         {
           "kind": "photo",
           "q": "old house water damage ceiling",
-          "star": false
+          "star": false,
+          "src": "assets/b60-0.jpg",
+          "credit": "U&S Companies",
+          "source": "https://www.uandscompanies.com/water-stain-on-ceiling/",
+          "w": 1024,
+          "h": 678
         }
+      ],
+      "vo": "vo/b60.flac",
+      "vo_dur": 2,
+      "words": [
+        0.08,
+        0.56,
+        0.88
       ]
     },
     {
@@ -991,8 +2922,20 @@
         {
           "kind": "photo",
           "q": "mold on wall old house",
-          "star": false
+          "star": false,
+          "src": "assets/b61-0.jpg",
+          "credit": "Certified Mold Assessments",
+          "source": "https://certifiedmoldassessments.com/older-buildings-susceptible-mold/",
+          "w": 750,
+          "h": 563
         }
+      ],
+      "vo": "vo/b61.flac",
+      "vo_dur": 2.055,
+      "words": [
+        0.08,
+        0.56,
+        0.72
       ]
     },
     {
@@ -1002,8 +2945,30 @@
         {
           "kind": "photo",
           "q": "abandoned house overgrown",
-          "star": false
+          "star": false,
+          "src": "assets/b62-0.jpg",
+          "credit": "Reddit",
+          "source": "https://www.reddit.com/r/AbandonedPorn/comments/v5eajy/abandoned_and_overgrown_house/",
+          "w": 1024,
+          "h": 683
         }
+      ],
+      "vo": "vo/b62.flac",
+      "vo_dur": 4.54,
+      "words": [
+        0.08,
+        0.38,
+        0.7,
+        0.94,
+        1.02,
+        1.42,
+        1.42,
+        1.58,
+        1.82,
+        2.22,
+        2.54,
+        2.86,
+        3.26
       ]
     },
     {
@@ -1014,18 +2979,57 @@
           "kind": "photo",
           "q": "Marlon Brando 2004 death newspaper",
           "star": false,
-          "year": 2004
+          "year": 2004,
+          "tries": 1
         },
         {
           "kind": "photo",
           "q": "Marlon Brando older",
           "star": false,
-          "at": 16
+          "at": 16,
+          "src": "assets/b63-1.jpg",
+          "credit": "The Hollywood Reporter",
+          "source": "https://www.hollywoodreporter.com/news/general-news/marlon-brandos-real-last-tango-801232/",
+          "w": 1296,
+          "h": 730
         }
       ],
       "mode": "offair",
       "truth": "Nicholson paid $5 million. / Then tore it down.",
-      "year": 2004
+      "year": 2004,
+      "vo": "vo/b63.flac",
+      "vo_dur": 11.055,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        0.72,
+        1.12,
+        1.68,
+        2,
+        2.32,
+        2.64,
+        3.04,
+        3.64,
+        4.08,
+        4.32,
+        4.4,
+        4.64,
+        4.96,
+        5.2,
+        5.36,
+        5.68,
+        5.92,
+        6.08,
+        6.4,
+        7.12,
+        7.28,
+        7.6,
+        8.16,
+        8.64,
+        9.12,
+        9.68
+      ]
     },
     {
       "seg": "line",
@@ -1035,13 +3039,19 @@
           "kind": "photo",
           "q": "Jack Nicholson buys Marlon Brando house 2005",
           "star": false,
-          "year": 2005
+          "year": 2005,
+          "src": "assets/b64-0.jpg",
+          "credit": "HELLO! Magazine",
+          "source": "https://www.hellomagazine.com/homes/895136/jack-nicholsons-secluded-10m-estate-he-bought-from-hollywood-legend-is-his-private-haven/",
+          "w": 1920,
+          "h": 1080
         },
         {
           "kind": "photo",
           "q": "Jack Nicholson 2005",
           "star": false,
-          "at": 12
+          "at": 12,
+          "tries": 1
         }
       ],
       "figure": {
@@ -1050,7 +3060,34 @@
         "label": "Nicholson buys, 2005",
         "at": 12
       },
-      "year": 2005
+      "year": 2005,
+      "vo": "vo/b64.flac",
+      "vo_dur": 7.92,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        0.88,
+        1.12,
+        1.28,
+        1.44,
+        1.68,
+        2.44,
+        2.96,
+        3.2,
+        3.76,
+        4.16,
+        4.4,
+        4.56,
+        4.8,
+        4.96,
+        5.2,
+        5.6,
+        5.84,
+        6.24,
+        6.4,
+        6.72
+      ]
     },
     {
       "seg": "line",
@@ -1059,8 +3096,33 @@
         {
           "kind": "photo",
           "q": "Marlon Brando portrait black and white",
-          "star": false
+          "star": false,
+          "src": "assets/b65-0.jpg",
+          "credit": "LIFE",
+          "source": "https://www.life.com/people/marlon-brando-rare-photos-by-margaret-bourke-white-1952/",
+          "w": 787,
+          "h": 1000
         }
+      ],
+      "vo": "vo/b65.flac",
+      "vo_dur": 5.585,
+      "words": [
+        0.08,
+        0.48,
+        0.72,
+        1.12,
+        1.68,
+        1.84,
+        2.16,
+        2.32,
+        2.48,
+        2.8,
+        2.96,
+        3.12,
+        3.28,
+        3.52,
+        3.76,
+        4.24
       ]
     },
     {
@@ -1070,12 +3132,27 @@
         {
           "kind": "photo",
           "q": "Marlon Brando house demolished",
-          "star": false
+          "star": false,
+          "src": "assets/b66-0.jpg",
+          "credit": "Virtual Globetrotting",
+          "source": "https://virtualglobetrotting.com/map/marlon-brandos-house-former-1/view/google/",
+          "w": 500,
+          "h": 500,
+          "unchecked": true
         }
       ],
       "kinetic": {
         "text": "He had it demolished."
-      }
+      },
+      "vo": "vo/b66.flac",
+      "vo_dur": 2.96,
+      "words": [
+        0.08,
+        0.64,
+        1.12,
+        1.36,
+        1.52
+      ]
     },
     {
       "seg": "line",
@@ -1084,8 +3161,21 @@
         {
           "kind": "photo",
           "q": "Jack Nicholson 2000s portrait",
-          "star": false
+          "star": false,
+          "src": "assets/b67-0.jpg",
+          "credit": "Wikipedia",
+          "source": "https://en.wikipedia.org/wiki/Jack_Nicholson",
+          "w": 670,
+          "h": 909
         }
+      ],
+      "vo": "vo/b67.flac",
+      "vo_dur": 2.08,
+      "words": [
+        0.08,
+        0.24,
+        0.48,
+        0.72
       ]
     },
     {
@@ -1095,8 +3185,30 @@
         {
           "kind": "photo",
           "q": "Marlon Brando house Mulholland mold",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b68.flac",
+      "vo_dur": 7.435,
+      "words": [
+        0.08,
+        0.24,
+        0.48,
+        0.72,
+        1.12,
+        1.44,
+        2,
+        2.32,
+        2.72,
+        2.96,
+        3.44,
+        4.24,
+        4.56,
+        5.12,
+        5.28,
+        5.52,
+        5.92
       ]
     },
     {
@@ -1106,14 +3218,62 @@
         {
           "kind": "photo",
           "q": "Jack Nicholson home Mulholland Drive aerial",
-          "star": false
+          "star": false,
+          "src": "assets/b69-0.jpg",
+          "credit": "Pinterest",
+          "source": "https://www.pinterest.com/pin/jack-nicholsons-beverly-hills-mansion--997195542481116527/",
+          "w": 735,
+          "h": 512
         },
         {
           "kind": "photo",
           "q": "private garden trees Los Angeles hills",
           "star": false,
-          "at": 20
+          "at": 20,
+          "src": "assets/b69-1.jpg",
+          "credit": "LA Times",
+          "source": "https://www.latimes.com/lifestyle/story/2022-04-06/best-garden-tours-los-angeles",
+          "w": 1486,
+          "h": 991
         }
+      ],
+      "vo": "vo/b69.flac",
+      "vo_dur": 12.755,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        0.8,
+        0.96,
+        1.52,
+        1.84,
+        2,
+        2.24,
+        2.48,
+        2.8,
+        3.04,
+        3.44,
+        3.84,
+        4.24,
+        4.56,
+        4.8,
+        4.96,
+        5.12,
+        5.36,
+        6.16,
+        6.64,
+        7.12,
+        7.28,
+        7.84,
+        8.88,
+        9.12,
+        9.44,
+        9.6,
+        9.84,
+        10.16,
+        10.4,
+        11.12,
+        11.68
       ]
     },
     {
@@ -1123,21 +3283,74 @@
         {
           "kind": "photo",
           "q": "12900 Mulholland Drive",
-          "star": false
+          "star": false,
+          "tries": 1
         },
         {
           "kind": "photo",
           "film": "The Godfather",
           "year": 1972,
           "star": false,
-          "at": 10
+          "at": 10,
+          "src": "assets/b70-1.jpg",
+          "credit": "BourbonAndVinyl",
+          "source": "https://bourbonandvinyl.net/2022/01/22/playlist-1972-a-celebration-we-look-back-50-years/",
+          "w": 840,
+          "h": 560,
+          "unchecked": true
         },
         {
           "kind": "photo",
           "q": "Marlon Brando Jack Nicholson friends",
           "star": false,
-          "at": 25
+          "at": 25,
+          "src": "assets/b70-2.jpg",
+          "credit": "Reddit",
+          "source": "https://www.reddit.com/r/OldSchoolCool/comments/fflymm/marlon_brando_and_jack_nicholson_in_1976/",
+          "w": 500,
+          "h": 700
         }
+      ],
+      "vo": "vo/b70.flac",
+      "vo_dur": 12.99,
+      "words": [
+        0.08,
+        0.64,
+        0.8,
+        0.96,
+        1.84,
+        2.56,
+        3.2,
+        3.6,
+        3.68,
+        3.92,
+        4.08,
+        4.24,
+        4.48,
+        4.64,
+        4.88,
+        5.52,
+        5.76,
+        6.08,
+        6.24,
+        6.72,
+        6.96,
+        7.2,
+        7.68,
+        8.56,
+        8.96,
+        9.2,
+        9.52,
+        10.12,
+        10.24,
+        10.4,
+        10.72,
+        10.8,
+        10.96,
+        11.36,
+        11.6,
+        12.16,
+        12.32
       ]
     },
     {
@@ -1152,14 +3365,46 @@
         {
           "kind": "photo",
           "q": "Mojave desert landscape",
-          "star": false
+          "star": false,
+          "src": "assets/b72-0.jpg",
+          "credit": "Alta Journal",
+          "source": "https://www.altaonline.com/dispatches/a5695/our-magnificent-mojave/",
+          "w": 1200,
+          "h": 602
         },
         {
           "kind": "photo",
           "q": "Steve McQueen desert motorcycle",
           "star": false,
-          "at": 10
+          "at": 10,
+          "src": "assets/b72-1.jpg",
+          "credit": "Metisse Motorcycles",
+          "source": "https://www.metisse-motorcycles.com/motorcycle/steve-mcqueen-desert-racer/",
+          "w": 1022,
+          "h": 707
         }
+      ],
+      "vo": "vo/b72.flac",
+      "vo_dur": 8,
+      "words": [
+        0.08,
+        0.32,
+        1,
+        1.28,
+        1.6,
+        1.76,
+        2.32,
+        2.64,
+        2.8,
+        3.12,
+        3.52,
+        3.84,
+        4.96,
+        5.28,
+        5.76,
+        6.08,
+        6.24,
+        6.8
       ]
     },
     {
@@ -1170,30 +3415,99 @@
           "kind": "photo",
           "q": "Steve McQueen 1969 portrait",
           "star": false,
-          "year": 1969
+          "year": 1969,
+          "src": "assets/b73-0.jpg",
+          "credit": "The Selects Gallery",
+          "source": "https://theselectsgallery.com/products/steve-mcqueen-1969?srsltid=AY6E963aEYPPeUZ6zZn99W6sW-TKelkw2clVLymAEtXWTFyvlw7KJivq",
+          "w": 500,
+          "h": 750
         },
         {
           "kind": "photo",
           "film": "The Great Escape",
           "year": 1963,
           "star": false,
-          "at": 13
+          "at": 13,
+          "src": "assets/b73-1.jpg",
+          "credit": "The Great Escape (1963) / TMDB",
+          "source": "https://www.themoviedb.org/movie/5925",
+          "w": 2800,
+          "h": 1575
         },
         {
           "kind": "photo",
           "film": "Bullitt",
           "year": 1968,
           "star": false,
-          "at": 24
+          "at": 24,
+          "src": "assets/b73-2.jpg",
+          "credit": "Bullitt (1968) / TMDB",
+          "source": "https://www.themoviedb.org/movie/916",
+          "w": 2800,
+          "h": 1575
         },
         {
           "kind": "photo",
           "q": "Steve McQueen 1970s",
           "star": false,
-          "at": 38
+          "at": 38,
+          "src": "assets/b73-3.jpg",
+          "credit": "New York Daily News",
+          "source": "https://www.nydailynews.com/2022/11/06/remembering-the-life-and-career-of-steve-mcqueen/",
+          "w": 1707,
+          "h": 2500
         }
       ],
-      "year": 1969
+      "year": 1969,
+      "vo": "vo/b73.flac",
+      "vo_dur": 16.62,
+      "words": [
+        0.08,
+        0.92,
+        1.44,
+        1.84,
+        2.08,
+        2.32,
+        3.2,
+        3.52,
+        3.68,
+        4.605,
+        4.845,
+        5.085,
+        5.325,
+        5.485,
+        5.805,
+        5.965,
+        6.605,
+        6.845,
+        7.325,
+        7.565,
+        7.805,
+        7.965,
+        8.205,
+        9.005,
+        9.325,
+        9.485,
+        9.725,
+        10.285,
+        10.525,
+        10.605,
+        10.925,
+        11.085,
+        11.325,
+        11.805,
+        12.045,
+        12.925,
+        13.085,
+        13.245,
+        13.565,
+        13.645,
+        13.965,
+        14.125,
+        14.845,
+        15.165,
+        15.405
+      ]
     },
     {
       "seg": "line",
@@ -1202,8 +3516,26 @@
         {
           "kind": "photo",
           "q": "Steve McQueen candid 1970",
-          "star": false
+          "star": false,
+          "src": "assets/b74-0.jpg",
+          "credit": "Movie Market",
+          "source": "https://www.moviemarket.com/o083019-30/steve-mcqueen-candid-1970-pose-wearing-heuer-monaco-watch-4x6-inch-real-photo/",
+          "w": 600,
+          "h": 900
         }
+      ],
+      "vo": "vo/b74.flac",
+      "vo_dur": 4.56,
+      "words": [
+        0.08,
+        0.4,
+        0.8,
+        0.96,
+        1.6,
+        1.84,
+        2.24,
+        2.64,
+        3.36
       ]
     },
     {
@@ -1213,14 +3545,44 @@
         {
           "kind": "photo",
           "q": "Steve McQueen motorcycle desert 1970s",
-          "star": false
+          "star": false,
+          "src": "assets/b75-0.jpg",
+          "credit": "webBikeWorld",
+          "source": "https://www.webbikeworld.com/steve-mcqueens-top-5-motorcycles/",
+          "w": 1000,
+          "h": 1498
         },
         {
           "kind": "photo",
           "q": "Steve McQueen Porsche",
           "star": false,
-          "at": 10
+          "at": 10,
+          "src": "assets/b75-1.jpg",
+          "credit": "RM Sotheby's",
+          "source": "https://rmsothebys.com/auctions/mo11/lots/r105-1970-porsche-911s-steve-mcqueen-le-mans-movie-car/",
+          "w": 640,
+          "h": 640
         }
+      ],
+      "vo": "vo/b75.flac",
+      "vo_dur": 6.24,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.8,
+        1.12,
+        2.08,
+        2.4,
+        2.96,
+        3.04,
+        3.2,
+        3.68,
+        3.92,
+        4.24,
+        4.4,
+        4.56,
+        5.04
       ]
     },
     {
@@ -1231,16 +3593,47 @@
           "kind": "photo",
           "q": "Steve McQueen Palm Springs house",
           "star": false,
-          "year": 1969
+          "year": 1969,
+          "src": "assets/b76-0.jpg",
+          "credit": "Open Space Series",
+          "source": "https://openspaceseries.com/blog/open-space-the-steve-mcqueen-residence-hugh-m-kaptur-1964",
+          "w": 2500,
+          "h": 1667
         },
         {
           "kind": "photo",
           "q": "Southridge Palm Springs aerial",
           "star": false,
-          "at": 10
+          "at": 10,
+          "src": "assets/b76-1.jpg",
+          "credit": "Palm Springs Life",
+          "source": "https://www.palmspringslife.com/history/southridge-palm-springs/",
+          "w": 775,
+          "h": 525
         }
       ],
-      "year": 1969
+      "year": 1969,
+      "vo": "vo/b76.flac",
+      "vo_dur": 8.215,
+      "words": [
+        0.08,
+        0.92,
+        1.44,
+        1.84,
+        2.24,
+        2.48,
+        3.28,
+        3.6,
+        4.08,
+        4.32,
+        4.56,
+        4.855,
+        5.335,
+        5.895,
+        6.375,
+        6.615,
+        7.015
+      ]
     },
     {
       "seg": "line",
@@ -1249,19 +3642,61 @@
         {
           "kind": "photo",
           "q": "Steve McQueen house Palm Springs Kaptur",
-          "star": false
+          "star": false,
+          "src": "assets/b77-0.jpg",
+          "credit": "mcqueen-residence.org",
+          "source": "https://mcqueen-residence.org/",
+          "w": 750,
+          "h": 500
         },
         {
           "kind": "photo",
           "q": "Hugh Kaptur architect",
           "star": false,
-          "at": 16
+          "at": 16,
+          "src": "assets/b77-1.jpg",
+          "credit": "USModernist",
+          "source": "https://www.usmodernist.org/kaptur.htm",
+          "w": 778,
+          "h": 516
         }
       ],
       "lower": {
         "name": "Hugh Kaptur",
         "role": "Architect"
-      }
+      },
+      "vo": "vo/b77.flac",
+      "vo_dur": 12.215,
+      "words": [
+        0.08,
+        0.56,
+        0.88,
+        0.96,
+        1.12,
+        1.52,
+        2,
+        2.64,
+        2.8,
+        3.36,
+        4.24,
+        4.4,
+        4.64,
+        4.8,
+        5.04,
+        5.28,
+        5.96,
+        6.48,
+        6.8,
+        7.12,
+        7.68,
+        8.48,
+        8.88,
+        9.2,
+        9.6,
+        10.24,
+        10.72,
+        11.12
+      ]
     },
     {
       "seg": "line",
@@ -1270,14 +3705,59 @@
         {
           "kind": "photo",
           "q": "Steve McQueen house Palm Springs steel glass",
-          "star": false
+          "star": false,
+          "src": "assets/b78-0.jpg",
+          "credit": "Reddit",
+          "source": "https://www.reddit.com/r/ModernistArchitecture/comments/1ls9xme/steve_mcqueen_residence_palm_springs_usa_1964_by/",
+          "w": 1500,
+          "h": 1000,
+          "unchecked": true
         },
         {
           "kind": "photo",
           "q": "San Jacinto Mountains Palm Springs view",
           "star": false,
-          "at": 20
+          "at": 20,
+          "src": "assets/b78-1.jpg",
+          "credit": "Tripadvisor",
+          "source": "https://www.tripadvisor.com/Attraction_Review-g32847-d219562-Reviews-San_Jacinto_Mountain-Palm_Springs_Greater_Palm_Springs_California.html",
+          "w": 1200,
+          "h": 802
         }
+      ],
+      "vo": "vo/b78.flac",
+      "vo_dur": 12.455,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        0.72,
+        1.44,
+        1.6,
+        2.32,
+        3.12,
+        3.68,
+        3.92,
+        4.24,
+        4.8,
+        5.28,
+        5.84,
+        6.24,
+        6.48,
+        6.8,
+        7.04,
+        7.28,
+        7.44,
+        7.84,
+        8.16,
+        8.56,
+        8.96,
+        9.68,
+        10,
+        10.16,
+        10.32,
+        10.64,
+        11.2
       ]
     },
     {
@@ -1287,8 +3767,31 @@
         {
           "kind": "photo",
           "q": "Steve McQueen Palm Springs house exterior",
-          "star": false
+          "star": false,
+          "src": "assets/b79-0.jpg",
+          "credit": "Architectural Digest",
+          "source": "https://www.architecturaldigest.com/gallery/steve-mcqueen-former-midcentury-modern-house",
+          "w": 1024,
+          "h": 681
         }
+      ],
+      "vo": "vo/b79.flac",
+      "vo_dur": 7.44,
+      "words": [
+        0.08,
+        0.32,
+        0.64,
+        1.12,
+        1.72,
+        2.24,
+        3.16,
+        3.76,
+        4,
+        4.24,
+        4.56,
+        4.88,
+        5.84,
+        6.24
       ]
     },
     {
@@ -1298,14 +3801,52 @@
         {
           "kind": "photo",
           "q": "Steve McQueen son Chad motorcycle",
-          "star": false
+          "star": false,
+          "src": "assets/b80-0.jpg",
+          "credit": "KAKE",
+          "source": "https://www.kake.com/news/entertainment/chad-mcqueen-karate-kid-star-and-son-of-steve-mcqueen-dead-at-63/article_5573e2a8-6345-5eb8-bbba-f5eddb719038.html",
+          "w": 750,
+          "h": 500
         },
         {
           "kind": "photo",
           "q": "Steve McQueen Chad McQueen 1970s",
           "star": false,
-          "at": 14
+          "at": 14,
+          "src": "assets/b80-1.jpg",
+          "credit": "ArtPhotoLimited",
+          "source": "https://www.artphotolimited.com/us-en/fine-art-photography/movie/actor/american-actors/steve-mcqueen/photo/imago-images/steve-mcqueen-in-france-1971",
+          "w": 833,
+          "h": 1000
         }
+      ],
+      "vo": "vo/b80.flac",
+      "vo_dur": 9.015,
+      "words": [
+        0.08,
+        0.32,
+        0.56,
+        0.72,
+        1.36,
+        1.6,
+        1.84,
+        1.92,
+        2.72,
+        3.04,
+        3.36,
+        3.52,
+        3.68,
+        3.92,
+        4.32,
+        4.56,
+        4.88,
+        5.815,
+        6.135,
+        6.535,
+        6.695,
+        7.255,
+        7.575,
+        7.815
       ]
     },
     {
@@ -1315,14 +3856,54 @@
         {
           "kind": "photo",
           "q": "Steve McQueen house Palm Springs interior bar",
-          "star": false
+          "star": false,
+          "src": "assets/b81-0.jpg",
+          "credit": "Pinterest",
+          "source": "https://www.pinterest.com/pin/506866133080969554/",
+          "w": 736,
+          "h": 981
         },
         {
           "kind": "photo",
           "q": "Steve McQueen residence rumpus room",
           "star": false,
-          "at": 15
+          "at": 15,
+          "src": "assets/b81-1.jpg",
+          "credit": "www.mcmrescue.org",
+          "source": "https://www.mcmrescue.org/projects/mcqueen",
+          "w": 750,
+          "h": 690
         }
+      ],
+      "vo": "vo/b81.flac",
+      "vo_dur": 12.645,
+      "words": [
+        0.08,
+        0.56,
+        0.8,
+        1.04,
+        1.44,
+        1.68,
+        2.4,
+        2.88,
+        3.12,
+        3.36,
+        3.92,
+        4.16,
+        4.56,
+        4.88,
+        5.52,
+        6.56,
+        6.8,
+        7.68,
+        8.84,
+        9.28,
+        9.76,
+        10,
+        10.48,
+        10.72,
+        11.12,
+        11.36
       ]
     },
     {
@@ -1333,16 +3914,59 @@
           "kind": "photo",
           "q": "Steve McQueen Palm Springs house 1976",
           "star": false,
-          "year": 1976
+          "year": 1976,
+          "src": "assets/b82-0.jpg",
+          "credit": "Vrbo",
+          "source": "https://www.vrbo.com/2971321",
+          "w": 866,
+          "h": 575
         },
         {
           "kind": "photo",
           "q": "Palm Springs Southridge houses",
           "star": false,
-          "at": 15
+          "at": 15,
+          "src": "assets/b82-1.jpg",
+          "credit": "Palm Springs Life",
+          "source": "https://www.palmspringslife.com/home-design/real-estate/southridge-estates-palm-springs/",
+          "w": 775,
+          "h": 525
         }
       ],
-      "year": 1976
+      "year": 1976,
+      "vo": "vo/b82.flac",
+      "vo_dur": 10.88,
+      "words": [
+        0.08,
+        0.4,
+        0.88,
+        1.2,
+        1.36,
+        1.76,
+        3,
+        3.92,
+        4.16,
+        4.4,
+        4.8,
+        5.04,
+        5.28,
+        6.16,
+        6.32,
+        6.48,
+        6.64,
+        6.88,
+        7.04,
+        7.36,
+        7.76,
+        7.92,
+        8.08,
+        8.32,
+        8.48,
+        8.8,
+        9.2,
+        9.44,
+        9.84
+      ]
     },
     {
       "seg": "line",
@@ -1351,8 +3975,42 @@
         {
           "kind": "photo",
           "q": "Palm Springs mid century house exterior",
-          "star": false
+          "star": false,
+          "src": "assets/b83-0.jpg",
+          "credit": "Sunset Magazine",
+          "source": "https://sunset.com/home-garden/home-tours/mid-century-decorating-ideas",
+          "w": 1024,
+          "h": 768
         }
+      ],
+      "vo": "vo/b83.flac",
+      "vo_dur": 8.525,
+      "words": [
+        0.08,
+        0.48,
+        0.8,
+        1.2,
+        1.52,
+        2,
+        2.16,
+        2.4,
+        2.96,
+        3.12,
+        3.28,
+        3.68,
+        3.84,
+        4.125,
+        4.525,
+        4.845,
+        5.485,
+        5.645,
+        5.805,
+        6.045,
+        6.205,
+        6.605,
+        6.765,
+        7.245,
+        7.485
       ]
     },
     {
@@ -1363,12 +4021,46 @@
           "kind": "photo",
           "q": "Steve McQueen house Palm Springs before restoration",
           "star": false,
-          "year": 2017
+          "year": 2017,
+          "src": "assets/b84-0.jpg",
+          "credit": "ELLE Decor",
+          "source": "https://www.elledecor.com/celebrity-style/luxury-real-estate/a8496/steve-mcqueen-palm-springs-home/",
+          "w": 2800,
+          "h": 2100
         }
       ],
       "mode": "offair",
       "truth": "By 2017: / serious disrepair.",
-      "year": 2017
+      "year": 2017,
+      "vo": "vo/b84.flac",
+      "vo_dur": 10.515,
+      "words": [
+        0.08,
+        0.76,
+        1.2,
+        1.44,
+        1.6,
+        1.92,
+        2.08,
+        2.4,
+        2.72,
+        3.24,
+        3.44,
+        3.68,
+        4,
+        4.24,
+        4.72,
+        5.04,
+        6,
+        6.16,
+        6.64,
+        7.44,
+        7.92,
+        8.16,
+        8.48,
+        8.8,
+        9.2
+      ]
     },
     {
       "seg": "line",
@@ -1377,14 +4069,58 @@
         {
           "kind": "photo",
           "q": "Steve McQueen residence disrepair",
-          "star": false
+          "star": false,
+          "src": "assets/b85-0.jpg",
+          "credit": "Palm Springs Life",
+          "source": "https://www.palmspringslife.com/home-design/modernism/20-places-that-shaped-the-desert-modernism-movement/",
+          "w": 1280,
+          "h": 1927
         },
         {
           "kind": "photo",
           "q": "weathered wood mid century house",
           "star": false,
-          "at": 16
+          "at": 16,
+          "src": "assets/b85-1.jpg",
+          "credit": "Tracy A. Stone Architect",
+          "source": "https://tracystonearchitect.com/2021/06/16/renovating-a-midcentury-gem-3-tips-for-success/",
+          "w": 800,
+          "h": 533
         }
+      ],
+      "vo": "vo/b85.flac",
+      "vo_dur": 11.6,
+      "words": [
+        0.08,
+        0.32,
+        0.72,
+        1.04,
+        1.28,
+        1.76,
+        2,
+        2.4,
+        2.64,
+        3.04,
+        3.28,
+        4.08,
+        4.48,
+        4.72,
+        5.36,
+        5.44,
+        5.68,
+        5.92,
+        6,
+        6.16,
+        6.4,
+        6.96,
+        7.52,
+        7.92,
+        8.16,
+        8.72,
+        9.12,
+        9.52,
+        10,
+        10.16
       ]
     },
     {
@@ -1394,8 +4130,23 @@
         {
           "kind": "photo",
           "q": "Steve McQueen residence Palm Springs restored",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b86.flac",
+      "vo_dur": 3.655,
+      "words": [
+        0.08,
+        0.48,
+        0.8,
+        0.96,
+        1.2,
+        1.52,
+        1.76,
+        1.84,
+        2.16,
+        2.48
       ]
     },
     {
@@ -1405,8 +4156,34 @@
         {
           "kind": "photo",
           "q": "Palm Springs Southridge hillside",
-          "star": false
+          "star": false,
+          "src": "assets/b87-0.jpg",
+          "credit": "Modtraveler.net",
+          "source": "https://modtraveler.net/places/southridgearaby-trail-2/",
+          "w": 1024,
+          "h": 576
         }
+      ],
+      "vo": "vo/b87.flac",
+      "vo_dur": 6.8,
+      "words": [
+        0.08,
+        0.88,
+        1.12,
+        1.68,
+        2.08,
+        2.72,
+        2.96,
+        3.12,
+        3.36,
+        3.6,
+        3.84,
+        4.4,
+        4.88,
+        5.2,
+        5.36,
+        5.52,
+        5.76
       ]
     },
     {
@@ -1416,20 +4193,65 @@
         {
           "kind": "photo",
           "q": "Steve McQueen residence restoration",
-          "star": false
+          "star": false,
+          "tries": 1
         },
         {
           "kind": "photo",
           "q": "Steve McQueen residence pecky cypress",
           "star": false,
-          "at": 18
+          "at": 18,
+          "tries": 1
         },
         {
           "kind": "photo",
           "q": "Steve McQueen residence restored interior",
           "star": false,
-          "at": 30
+          "at": 30,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b88.flac",
+      "vo_dur": 16.525,
+      "words": [
+        0.08,
+        0.76,
+        1.2,
+        1.36,
+        1.6,
+        2.08,
+        2.64,
+        2.96,
+        3.28,
+        3.44,
+        4.24,
+        4.96,
+        5.2,
+        5.44,
+        5.68,
+        5.84,
+        6.32,
+        6.8,
+        7.28,
+        8.285,
+        8.605,
+        9.085,
+        9.645,
+        9.965,
+        10.445,
+        10.525,
+        10.605,
+        11.365,
+        11.725,
+        12.605,
+        12.925,
+        13.405,
+        13.645,
+        13.965,
+        14.125,
+        14.365,
+        14.525,
+        14.985
       ]
     },
     {
@@ -1440,7 +4262,8 @@
           "kind": "photo",
           "q": "Steve McQueen residence Class 1 historic site Palm Springs",
           "star": false,
-          "year": 2019
+          "year": 2019,
+          "tries": 1
         }
       ],
       "file": {
@@ -1453,7 +4276,25 @@
         ],
         "stamp": "CLASS 1 HISTORIC"
       },
-      "year": 2019
+      "year": 2019,
+      "vo": "vo/b89.flac",
+      "vo_dur": 5.215,
+      "words": [
+        0.08,
+        0.68,
+        1.04,
+        1.12,
+        1.36,
+        1.68,
+        2,
+        2.32,
+        2.64,
+        2.8,
+        2.96,
+        3.36,
+        3.52,
+        4.08
+      ]
     },
     {
       "seg": "line",
@@ -1462,14 +4303,59 @@
         {
           "kind": "photo",
           "q": "Steve McQueen residence Palm Springs night",
-          "star": false
+          "star": false,
+          "src": "assets/b90-0.jpg",
+          "credit": "1stDibs",
+          "source": "https://www.1stdibs.com/art/photography/color-photography/tom-blachford-mid-century-steve-mcqueen-pool-midnight-modern-architecture-palm-springs/id-a_12908802/",
+          "w": 768,
+          "h": 512,
+          "unchecked": true
         },
         {
           "kind": "photo",
           "q": "Steve McQueen portrait smiling",
           "star": false,
-          "at": 16
+          "at": 16,
+          "src": "assets/b90-1.jpg",
+          "credit": "eBay",
+          "source": "https://www.ebay.com/itm/186944220525",
+          "w": 806,
+          "h": 1200,
+          "unchecked": true
         }
+      ],
+      "vo": "vo/b90.flac",
+      "vo_dur": 10.27,
+      "words": [
+        0.08,
+        0.32,
+        0.56,
+        1.2,
+        1.6,
+        2.16,
+        2.48,
+        2.8,
+        3.04,
+        3.6,
+        3.84,
+        4.32,
+        4.64,
+        5.28,
+        5.6,
+        5.84,
+        6,
+        6.32,
+        6.64,
+        6.88,
+        7.04,
+        7.2,
+        7.36,
+        7.68,
+        8,
+        8.32,
+        8.64,
+        9.04,
+        9.2
       ]
     },
     {
@@ -1484,10 +4370,37 @@
         {
           "kind": "clip",
           "q": "Sonny and Cher Comedy Hour 1971 opening",
-          "star": false
+          "star": false,
+          "src": "assets/b92-0.mp4",
+          "credit": "Bing Crosby / ArchiveOrg",
+          "source": "https://archive.org/details/bing-crosbys-christmas-specials-1970s-etc",
+          "src_t": 1363.1,
+          "w": 1620,
+          "h": 1080,
+          "dur": 5,
+          "unchecked": true
         }
       ],
-      "mode": "onair"
+      "mode": "onair",
+      "vo": "vo/b92.flac",
+      "vo_dur": 5.515,
+      "words": [
+        0.08,
+        0.4,
+        0.88,
+        1.2,
+        1.36,
+        1.76,
+        1.92,
+        2.24,
+        2.76,
+        3.12,
+        3.595,
+        3.915,
+        4.075,
+        4.475,
+        4.635
+      ]
     },
     {
       "seg": "line",
@@ -1496,22 +4409,81 @@
         {
           "kind": "photo",
           "q": "Sonny and Cher Comedy Hour 1972",
-          "star": false
+          "star": false,
+          "src": "assets/b93-0.jpg",
+          "credit": "IMDb",
+          "source": "https://www.imdb.com/title/tt0066717/",
+          "w": 1000,
+          "h": 1481,
+          "unchecked": true
         },
         {
           "kind": "photo",
           "q": "Cher Bob Mackie gown 1970s",
           "star": false,
-          "at": 18
+          "at": 18,
+          "src": "assets/b93-1.jpg",
+          "credit": "kr.pinterest.com",
+          "source": "https://kr.pinterest.com/pin/677439968982556331/",
+          "w": 617,
+          "h": 900,
+          "unchecked": true
         },
         {
           "kind": "photo",
           "q": "Sonny and Cher 1973",
           "star": false,
-          "at": 30
+          "at": 30,
+          "src": "assets/b93-2.jpg",
+          "credit": "Morrison Hotel Gallery",
+          "source": "https://morrisonhotelgallery.com/products/sonny-cher-nyc-1973-zww6mn?srsltid=AY6E960HFLpg4J7AdwDLj-Ugi_if1edi0tFz6z8hlu7IMz_nCJLzL_SK",
+          "w": 617,
+          "h": 980,
+          "unchecked": true
         }
       ],
-      "mode": "onair"
+      "mode": "onair",
+      "vo": "vo/b93.flac",
+      "vo_dur": 14.275,
+      "words": [
+        0.08,
+        0.48,
+        0.88,
+        1.12,
+        1.28,
+        1.68,
+        1.92,
+        2.48,
+        2.987,
+        3.093,
+        3.2,
+        3.36,
+        3.84,
+        4.16,
+        4.56,
+        5.52,
+        5.84,
+        6.08,
+        6.32,
+        6.8,
+        7.68,
+        8.16,
+        8.72,
+        9.12,
+        9.6,
+        10.56,
+        10.64,
+        10.8,
+        11.12,
+        11.36,
+        11.52,
+        11.68,
+        12.04,
+        12.24,
+        12.48,
+        12.72,
+        13.04
+      ]
     },
     {
       "seg": "line",
@@ -1521,16 +4493,61 @@
           "kind": "photo",
           "q": "Owlwood estate Holmby Hills",
           "star": false,
-          "year": 1974
+          "year": 1974,
+          "src": "assets/b94-0.jpg",
+          "credit": "The Hollywood Reporter",
+          "source": "https://www.hollywoodreporter.com/lifestyle/lifestyle-news/legendary-owlwood-estate-once-owned-929466/",
+          "w": 1296,
+          "h": 730,
+          "unchecked": true
         },
         {
           "kind": "photo",
           "q": "Sonny and Cher 1974",
           "star": false,
-          "at": 12
+          "at": 12,
+          "src": "assets/b94-1.jpg",
+          "credit": "Britannica",
+          "source": "https://www.britannica.com/topic/The-Sonny-and-Cher-Comedy-Hour",
+          "w": 1600,
+          "h": 1600,
+          "unchecked": true
         }
       ],
-      "year": 1974
+      "year": 1974,
+      "vo": "vo/b94.flac",
+      "vo_dur": 10.4,
+      "words": [
+        0.08,
+        0.4,
+        0.48,
+        0.72,
+        0.88,
+        1.04,
+        1.2,
+        1.52,
+        2.16,
+        2.64,
+        2.8,
+        3.04,
+        3.2,
+        3.36,
+        3.44,
+        4.56,
+        4.88,
+        5.36,
+        5.76,
+        6,
+        6.24,
+        6.4,
+        6.64,
+        7.28,
+        7.44,
+        8.08,
+        8.48,
+        8.8,
+        9.28
+      ]
     },
     {
       "seg": "line",
@@ -1539,8 +4556,29 @@
         {
           "kind": "photo",
           "q": "Owlwood estate mansion exterior",
-          "star": false
+          "star": false,
+          "src": "assets/b95-0.jpg",
+          "credit": "Architectural Digest",
+          "source": "https://www.architecturaldigest.com/story/sonny-and-chers-former-estate-priced-at-dollar180-million-is-back-on-the-market-for-twice-as-much-as-it-was-purchased-for-last-year",
+          "w": 2560,
+          "h": 1440,
+          "unchecked": true
         }
+      ],
+      "vo": "vo/b95.flac",
+      "vo_dur": 4.345,
+      "words": [
+        0.08,
+        0.56,
+        0.72,
+        0.96,
+        1.44,
+        1.84,
+        2.16,
+        2.4,
+        2.8,
+        2.88,
+        3.12
       ]
     },
     {
@@ -1550,14 +4588,66 @@
         {
           "kind": "photo",
           "q": "Owlwood estate 141 South Carolwood Drive",
-          "star": false
+          "star": false,
+          "src": "assets/b96-0.jpg",
+          "credit": "Carolwood Estates",
+          "source": "https://carolwoodre.com/properties/141-s-carolwood-dr",
+          "w": 960,
+          "h": 651,
+          "unchecked": true
         },
         {
           "kind": "photo",
           "q": "Owlwood estate aerial",
           "star": false,
-          "at": 22
+          "at": 22,
+          "src": "assets/b96-1.jpg",
+          "credit": "Diversity Networth Zone",
+          "source": "https://pocketguides.animaldiversity.org/article/owlwood-estate-holmby-hills-the-hidden-powerhouse-of-la-s-elite",
+          "w": 1200,
+          "h": 800,
+          "unchecked": true
         }
+      ],
+      "vo": "vo/b96.flac",
+      "vo_dur": 17.725,
+      "words": [
+        0.08,
+        0.4,
+        1.12,
+        1.68,
+        1.92,
+        2.4,
+        2.64,
+        3.04,
+        3.6,
+        4.08,
+        4.48,
+        5.68,
+        5.92,
+        6.4,
+        7.52,
+        8.16,
+        8.56,
+        8.8,
+        9.52,
+        10.16,
+        10.64,
+        10.88,
+        10.96,
+        11.28,
+        11.44,
+        11.92,
+        12.685,
+        13.005,
+        13.885,
+        14.605,
+        15.245,
+        15.565,
+        16.045,
+        16.365,
+        16.605,
+        16.845
       ]
     },
     {
@@ -1567,19 +4657,55 @@
         {
           "kind": "photo",
           "q": "Joseph Schenck portrait",
-          "star": false
+          "star": false,
+          "src": "assets/b97-0.jpg",
+          "credit": "Wikipedia",
+          "source": "https://en.wikipedia.org/wiki/Joseph_M._Schenck",
+          "w": 866,
+          "h": 1229,
+          "unchecked": true
         },
         {
           "kind": "photo",
           "q": "Tony Curtis 1966",
           "star": false,
-          "at": 13
+          "at": 13,
+          "src": "assets/b97-1.jpg",
+          "credit": "eBay",
+          "source": "https://www.ebay.com/itm/366138565528",
+          "w": 983,
+          "h": 1200
         }
       ],
       "lower": {
         "name": "Tony Curtis",
         "role": "Actor"
-      }
+      },
+      "vo": "vo/b97.flac",
+      "vo_dur": 8.595,
+      "words": [
+        0.08,
+        0.48,
+        0.64,
+        1.2,
+        1.28,
+        1.44,
+        1.76,
+        1.92,
+        2.08,
+        2.4,
+        2.8,
+        3.76,
+        4.24,
+        4.4,
+        5.24,
+        5.84,
+        6.24,
+        6.64,
+        7.04,
+        7.28,
+        7.68
+      ]
     },
     {
       "seg": "line",
@@ -1588,14 +4714,54 @@
         {
           "kind": "photo",
           "q": "Sonny and Cher at home 1970s",
-          "star": false
+          "star": false,
+          "src": "assets/b98-0.jpg",
+          "credit": "Canvas Prints",
+          "source": "https://everettondemand.com/featured/the-tonight-show-sonny-cher-1975-everett.html",
+          "w": 900,
+          "h": 524,
+          "unchecked": true
         },
         {
           "kind": "photo",
           "q": "Owlwood estate front",
           "star": false,
-          "at": 14
+          "at": 14,
+          "src": "assets/b98-1.jpg",
+          "credit": "Pinterest",
+          "source": "https://www.pinterest.com/pin/great-view-of-the-front-of-owlwood-estates-back-in-the-day--5488830774398112/",
+          "w": 736,
+          "h": 581
         }
+      ],
+      "vo": "vo/b98.flac",
+      "vo_dur": 12.935,
+      "words": [
+        0.08,
+        0.4,
+        0.8,
+        0.96,
+        1.2,
+        1.52,
+        2.08,
+        2.92,
+        3.52,
+        3.68,
+        4.76,
+        5.52,
+        6.64,
+        6.88,
+        7.2,
+        7.44,
+        7.68,
+        8.56,
+        8.72,
+        8.88,
+        9.28,
+        9.76,
+        10.88,
+        11.2,
+        11.6
       ]
     },
     {
@@ -1605,7 +4771,12 @@
         {
           "kind": "photo",
           "q": "Owlwood estate interior",
-          "star": false
+          "star": false,
+          "src": "assets/b99-0.jpg",
+          "credit": "Mansion Global",
+          "source": "https://www.mansionglobal.com/articles/inside-the-historic-owlwood-estate-in-los-angeles-that-sold-for-90m-43079",
+          "w": 900,
+          "h": 600
         }
       ],
       "figure": {
@@ -1613,7 +4784,16 @@
         "prefix": "$",
         "label": "Sonny & Cher, 1974",
         "at": 8
-      }
+      },
+      "vo": "vo/b99.flac",
+      "vo_dur": 2.72,
+      "words": [
+        0.08,
+        0.64,
+        0.8,
+        1.2,
+        1.36
+      ]
     },
     {
       "seg": "line",
@@ -1622,14 +4802,53 @@
         {
           "kind": "photo",
           "q": "Owlwood estate living room",
-          "star": false
+          "star": false,
+          "src": "assets/b100-0.jpg",
+          "credit": "Plus Real Estate",
+          "source": "https://plusrealestategroup.com/project/owlwood-estate/",
+          "w": 1920,
+          "h": 1280,
+          "unchecked": true
         },
         {
           "kind": "photo",
           "q": "Owlwood estate pool tennis court",
           "star": false,
-          "at": 14
+          "at": 14,
+          "src": "assets/b100-1.jpg",
+          "credit": "PLUS Real Estate",
+          "source": "https://plusrealestate.com/properties/owlwood-estate",
+          "w": 1280,
+          "h": 720,
+          "unchecked": true
         }
+      ],
+      "vo": "vo/b100.flac",
+      "vo_dur": 8.985,
+      "words": [
+        0.08,
+        0.4,
+        1.04,
+        1.28,
+        2.08,
+        2.48,
+        2.8,
+        3.12,
+        3.28,
+        3.92,
+        4.32,
+        4.64,
+        4.8,
+        5.04,
+        5.52,
+        6,
+        6.56,
+        6.64,
+        7.04,
+        7.36,
+        7.52,
+        7.68,
+        8
       ]
     },
     {
@@ -1639,8 +4858,31 @@
         {
           "kind": "photo",
           "q": "Owlwood estate grand staircase",
-          "star": false
+          "star": false,
+          "src": "assets/b101-0.jpg",
+          "credit": "Pinterest",
+          "source": "https://www.pinterest.com/pin/owlwood-estate--5488830774398109/",
+          "w": 1712,
+          "h": 1184
         }
+      ],
+      "vo": "vo/b101.flac",
+      "vo_dur": 5.36,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.64,
+        0.88,
+        1.32,
+        1.6,
+        2.16,
+        2.64,
+        2.88,
+        3.2,
+        3.44,
+        3.68,
+        4.08
       ]
     },
     {
@@ -1650,8 +4892,24 @@
         {
           "kind": "photo",
           "q": "Sonny and Cher 1974 photo",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b102.flac",
+      "vo_dur": 5.04,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.64,
+        0.72,
+        1.28,
+        1.84,
+        2.16,
+        2.4,
+        3.36,
+        3.76
       ]
     },
     {
@@ -1661,17 +4919,45 @@
         {
           "kind": "photo",
           "q": "Cher 1974 divorce news",
-          "star": false
+          "star": false,
+          "tries": 1
         },
         {
           "kind": "photo",
           "q": "Cher 1974 portrait",
           "star": false,
-          "at": 10
+          "at": 10,
+          "src": "assets/b103-1.jpg",
+          "credit": "Reddit",
+          "source": "https://www.reddit.com/r/vintagecats/comments/1urrlie/cher_and_her_cat_midnight_posing_for_the_cover_of/",
+          "w": 640,
+          "h": 800
         }
       ],
       "mode": "offair",
-      "truth": "1974: the year they bought it. / 1974: the year she filed."
+      "truth": "1974: the year they bought it. / 1974: the year she filed.",
+      "vo": "vo/b103.flac",
+      "vo_dur": 7.435,
+      "words": [
+        0.08,
+        0.32,
+        0.56,
+        0.88,
+        1.04,
+        1.28,
+        1.68,
+        1.92,
+        3.08,
+        3.76,
+        3.92,
+        4.16,
+        4.4,
+        4.8,
+        5.2,
+        5.515,
+        5.835,
+        6.155
+      ]
     },
     {
       "seg": "line",
@@ -1680,10 +4966,34 @@
         {
           "kind": "photo",
           "q": "Sonny and Cher television 1974",
-          "star": false
+          "star": false,
+          "src": "assets/b104-0.jpg",
+          "credit": "Royal Books",
+          "source": "https://www.royalbooks.com/pages/books/167748/sonny-bono-cher-starring-subjects/the-sonny-and-cher-comedy-hour-original-color-photograph-from-the-1971-1974-television-series",
+          "w": 2000,
+          "h": 1593,
+          "unchecked": true
         }
       ],
-      "mode": "onair"
+      "mode": "onair",
+      "vo": "vo/b104.flac",
+      "vo_dur": 6.56,
+      "words": [
+        0.08,
+        0.4,
+        0.64,
+        1.2,
+        1.84,
+        2.44,
+        2.56,
+        2.72,
+        3.04,
+        3.52,
+        4.24,
+        4.4,
+        4.8,
+        5.04
+      ]
     },
     {
       "seg": "line",
@@ -1692,14 +5002,58 @@
         {
           "kind": "photo",
           "q": "Sonny and Cher 1975",
-          "star": false
+          "star": false,
+          "src": "assets/b105-0.jpg",
+          "credit": "IMDb",
+          "source": "https://www.imdb.com/title/tt0074058/",
+          "w": 1773,
+          "h": 2626,
+          "unchecked": true
         },
         {
           "kind": "photo",
           "q": "Owlwood estate gardens",
           "star": false,
-          "at": 18
+          "at": 18,
+          "src": "assets/b105-1.jpg",
+          "credit": "Francis York",
+          "source": "https://www.francisyork.com/blog/owlwood-estate-a-holmby-hills-home-circa-1936",
+          "w": 1170,
+          "h": 600
         }
+      ],
+      "vo": "vo/b105.flac",
+      "vo_dur": 12.365,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        0.8,
+        1.28,
+        1.6,
+        1.84,
+        2.08,
+        2.32,
+        3.52,
+        4.08,
+        4.48,
+        4.72,
+        5.04,
+        5.2,
+        5.44,
+        6.4,
+        6.88,
+        7.405,
+        7.645,
+        7.965,
+        8.365,
+        8.525,
+        9.005,
+        9.405,
+        9.965,
+        10.125,
+        10.445,
+        10.925
       ]
     },
     {
@@ -1709,21 +5063,72 @@
         {
           "kind": "photo",
           "q": "Cher Malibu house",
-          "star": false
+          "star": false,
+          "src": "assets/b106-0.jpg",
+          "credit": "Carolwood Estates",
+          "source": "https://carolwoodre.com/blog/step-inside-chers-malibu-home",
+          "w": 1280,
+          "h": 1023
         },
         {
           "kind": "photo",
           "q": "Sonny Bono Palm Springs mayor",
           "star": false,
           "at": 16,
-          "year": 1988
+          "year": 1988,
+          "tries": 1
         },
         {
           "kind": "photo",
           "q": "Sonny Bono Congressman",
           "star": false,
-          "at": 28
+          "at": 28,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b106.flac",
+      "vo_dur": 14.415,
+      "words": [
+        0.08,
+        0.4,
+        0.8,
+        1.04,
+        1.28,
+        1.44,
+        1.6,
+        1.84,
+        2.24,
+        2.96,
+        3.44,
+        3.68,
+        4.56,
+        4.88,
+        5.04,
+        5.36,
+        5.68,
+        5.84,
+        6,
+        6.24,
+        6.4,
+        6.8,
+        7.615,
+        8.175,
+        8.575,
+        8.735,
+        9.135,
+        9.295,
+        9.562,
+        9.668,
+        9.775,
+        10.335,
+        10.655,
+        10.895,
+        11.295,
+        11.535,
+        11.775,
+        12.335,
+        12.735,
+        13.215
       ]
     },
     {
@@ -1733,14 +5138,56 @@
         {
           "kind": "photo",
           "q": "Owlwood estate aerial view",
-          "star": false
+          "star": false,
+          "src": "assets/b107-0.jpg",
+          "credit": "Pinterest",
+          "source": "https://www.pinterest.com/geoffhagins/owlwood-estates-holmby-hills-california/",
+          "w": 2800,
+          "h": 2109
         },
         {
           "kind": "photo",
           "q": "Owlwood mansion Holmby Hills today",
           "star": false,
-          "at": 18
+          "at": 18,
+          "src": "assets/b107-1.jpg",
+          "credit": "DIGS Magazine",
+          "source": "https://digs.net/deja-vu-value/",
+          "w": 1000,
+          "h": 683,
+          "unchecked": true
         }
+      ],
+      "vo": "vo/b107.flac",
+      "vo_dur": 10.095,
+      "words": [
+        0.08,
+        0.32,
+        0.56,
+        1.12,
+        1.2,
+        1.6,
+        1.76,
+        2,
+        2.64,
+        2.88,
+        3.12,
+        3.52,
+        3.84,
+        4.88,
+        5.12,
+        5.28,
+        5.6,
+        6.095,
+        6.415,
+        6.575,
+        7.055,
+        7.295,
+        7.455,
+        8.015,
+        8.255,
+        8.735,
+        8.975
       ]
     },
     {
@@ -1751,13 +5198,24 @@
           "kind": "photo",
           "q": "Owlwood estate sold 90 million",
           "star": false,
-          "year": 2016
+          "year": 2016,
+          "src": "assets/b108-0.jpg",
+          "credit": "WSJ",
+          "source": "https://www.wsj.com/articles/onetime-sonny-cher-mansion-sells-for-90-million-1473987601",
+          "w": 1242,
+          "h": 810,
+          "unchecked": true
         },
         {
           "kind": "photo",
           "q": "Owlwood estate pool",
           "star": false,
-          "at": 22
+          "at": 22,
+          "src": "assets/b108-1.jpg",
+          "credit": "Pinterest",
+          "source": "https://www.pinterest.com/pin/owlwood-estates-sunset-house-pool-once-owned-by-esther-williams-c-1990s--5418462046505179/",
+          "w": 736,
+          "h": 534
         }
       ],
       "split": {
@@ -1767,7 +5225,52 @@
         "right_text": "Sold for $90 million",
         "diagonal": true
       },
-      "year": 2016
+      "year": 2016,
+      "vo": "vo/b108.flac",
+      "vo_dur": 16.295,
+      "words": [
+        0.08,
+        0.48,
+        0.72,
+        1.2,
+        1.44,
+        1.52,
+        2.08,
+        2.16,
+        2.48,
+        2.72,
+        3.04,
+        3.2,
+        3.52,
+        4.4,
+        5.44,
+        6.16,
+        6.48,
+        7.16,
+        7.6,
+        8.08,
+        8.6,
+        8.96,
+        9.2,
+        9.36,
+        10.04,
+        10.24,
+        10.56,
+        11.655,
+        11.895,
+        12.055,
+        12.375,
+        12.455,
+        12.615,
+        12.695,
+        13.015,
+        13.575,
+        13.895,
+        14.135,
+        14.375,
+        14.775,
+        15.095
+      ]
     },
     {
       "seg": "line",
@@ -1777,10 +5280,30 @@
           "kind": "photo",
           "q": "Owlwood estate listing 2017",
           "star": false,
-          "year": 2017
+          "year": 2017,
+          "src": "assets/b109-0.jpg",
+          "credit": "Robb Report",
+          "source": "https://robbreport.com/shelter/homes-for-sale/slideshow/11-of-the-most-expensive-real-estate-listings-on-the-market-in-2017/owlwood-estate-180-million/",
+          "w": 900,
+          "h": 600
         }
       ],
-      "year": 2017
+      "year": 2017,
+      "vo": "vo/b109.flac",
+      "vo_dur": 3.92,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.64,
+        1.04,
+        1.12,
+        1.2,
+        1.68,
+        2.16,
+        2.48,
+        2.8
+      ]
     },
     {
       "seg": "line",
@@ -1789,8 +5312,30 @@
         {
           "kind": "photo",
           "q": "Holmby Hills mansions aerial",
-          "star": false
+          "star": false,
+          "src": "assets/b110-0.jpg",
+          "credit": "Nourmand & Associates",
+          "source": "https://nourmand.com/neighborhoods/holmby-hills",
+          "w": 1280,
+          "h": 800
         }
+      ],
+      "vo": "vo/b110.flac",
+      "vo_dur": 5.445,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.88,
+        1.28,
+        1.76,
+        2,
+        2.08,
+        2.48,
+        2.88,
+        3.04,
+        3.92,
+        4.16
       ]
     },
     {
@@ -1800,14 +5345,61 @@
         {
           "kind": "photo",
           "q": "Owlwood estate gate Carolwood Drive",
-          "star": false
+          "star": false,
+          "src": "assets/b111-0.jpg",
+          "credit": "Cinema Scholars",
+          "source": "https://cinemascholars.com/the-owlwood-estate/",
+          "w": 852,
+          "h": 1400
         },
         {
           "kind": "photo",
           "q": "Sonny and Cher smiling 1970s",
           "star": false,
-          "at": 17
+          "at": 17,
+          "src": "assets/b111-1.jpg",
+          "credit": "Billboard",
+          "source": "https://www.billboard.com/music/music-news/cher-sonny-bono-first-meeting-wasnt-love-at-first-sight-1235829299/",
+          "w": 942,
+          "h": 628
         }
+      ],
+      "vo": "vo/b111.flac",
+      "vo_dur": 11.31,
+      "words": [
+        0.08,
+        0.56,
+        0.88,
+        1.12,
+        1.36,
+        1.6,
+        2.2,
+        2.32,
+        2.64,
+        2.96,
+        3.36,
+        3.6,
+        3.76,
+        4,
+        4.32,
+        4.56,
+        4.8,
+        5.28,
+        5.68,
+        6,
+        6.88,
+        7.44,
+        7.84,
+        8.08,
+        8.24,
+        8.56,
+        8.8,
+        9.28,
+        9.84,
+        10.08,
+        10.4,
+        10.56,
+        10.72
       ]
     },
     {
@@ -1822,8 +5414,33 @@
         {
           "kind": "photo",
           "q": "Rock Hudson 1970s portrait",
-          "star": false
+          "star": false,
+          "src": "assets/b113-0.jpg",
+          "credit": "The Rock Hudson Project - WordPress.com",
+          "source": "https://therockhudsonproject.wordpress.com/2011/02/09/rock-hudson-in-the-seventies/",
+          "w": 575,
+          "h": 778
         }
+      ],
+      "vo": "vo/b113.flac",
+      "vo_dur": 6.48,
+      "words": [
+        0.08,
+        0.32,
+        0.96,
+        1.44,
+        1.76,
+        2.08,
+        2.4,
+        2.64,
+        2.88,
+        2.96,
+        3.12,
+        3.28,
+        3.76,
+        4.16,
+        4.96,
+        5.28
       ]
     },
     {
@@ -1834,30 +5451,97 @@
           "kind": "photo",
           "film": "Giant",
           "year": 1956,
-          "star": false
+          "star": false,
+          "src": "assets/b114-0.jpg",
+          "credit": "Giant (1956) / TMDB",
+          "source": "https://www.themoviedb.org/movie/1712",
+          "w": 1920,
+          "h": 1080
         },
         {
           "kind": "photo",
           "film": "Pillow Talk",
           "year": 1959,
           "star": false,
-          "at": 10
+          "at": 10,
+          "src": "assets/b114-1.jpg",
+          "credit": "Pillow Talk (1959) / TMDB",
+          "source": "https://www.themoviedb.org/movie/4952",
+          "w": 1280,
+          "h": 720
         },
         {
           "kind": "clip",
           "q": "McMillan and Wife opening credits",
           "star": false,
           "at": 20,
-          "year": 1971
+          "year": 1971,
+          "src": "assets/b114-2.mp4",
+          "credit": "JustWatch / Dailymotion",
+          "source": "https://www.dailymotion.com/video/x8i0bb5",
+          "src_t": 57.5,
+          "w": 1440,
+          "h": 1080,
+          "dur": 5
         },
         {
           "kind": "photo",
           "q": "Rock Hudson Susan Saint James McMillan",
           "star": false,
-          "at": 33
+          "at": 33,
+          "src": "assets/b114-3.jpg",
+          "credit": "Pinterest",
+          "source": "https://www.pinterest.com/pin/rock-hudson-susan-saint-james-in-mcmillan-wife-197177-nbc--2885187235522056/",
+          "w": 725,
+          "h": 840
         }
       ],
-      "mode": "onair"
+      "mode": "onair",
+      "vo": "vo/b114.flac",
+      "vo_dur": 19.605,
+      "words": [
+        0.08,
+        0.48,
+        0.8,
+        1.04,
+        1.28,
+        1.68,
+        1.84,
+        2.36,
+        2.72,
+        3.44,
+        3.84,
+        4.16,
+        4.64,
+        4.88,
+        5.28,
+        5.52,
+        5.92,
+        6.585,
+        6.825,
+        7.065,
+        7.705,
+        8.425,
+        8.585,
+        9.865,
+        10.265,
+        10.425,
+        10.825,
+        11.585,
+        11.785,
+        12.825,
+        13.065,
+        13.225,
+        13.465,
+        13.945,
+        14.505,
+        15.465,
+        16.265,
+        16.505,
+        17.345,
+        17.865,
+        18.405
+      ]
     },
     {
       "seg": "line",
@@ -1866,8 +5550,31 @@
         {
           "kind": "photo",
           "q": "Rock Hudson smiling portrait",
-          "star": false
+          "star": false,
+          "src": "assets/b115-0.jpg",
+          "credit": "eBay",
+          "source": "https://www.ebay.com/itm/365294420060",
+          "w": 960,
+          "h": 1200
         }
+      ],
+      "vo": "vo/b115.flac",
+      "vo_dur": 6.08,
+      "words": [
+        0.08,
+        0.32,
+        0.72,
+        0.88,
+        1.36,
+        1.44,
+        1.6,
+        1.76,
+        2.32,
+        2.72,
+        3.2,
+        4.08,
+        4.4,
+        4.96
       ]
     },
     {
@@ -1877,14 +5584,58 @@
         {
           "kind": "photo",
           "q": "Rock Hudson house Beverly Crest Drive",
-          "star": false
+          "star": false,
+          "src": "assets/b116-0.jpg",
+          "credit": "Architectural Digest",
+          "source": "https://www.architecturaldigest.com/story/rock-hudson-former-home-for-sale",
+          "w": 1919,
+          "h": 1079
         },
         {
           "kind": "photo",
           "q": "Rock Hudson The Castle Beverly Hills",
           "star": false,
-          "at": 17
+          "at": 17,
+          "src": "assets/b116-1.jpg",
+          "credit": "Galerie Magazine",
+          "source": "https://galeriemagazine.com/rock-hudson-real-estate/",
+          "w": 1920,
+          "h": 1200
         }
+      ],
+      "vo": "vo/b116.flac",
+      "vo_dur": 13.095,
+      "words": [
+        0.08,
+        0.32,
+        0.56,
+        1.04,
+        1.36,
+        1.52,
+        1.84,
+        2.16,
+        2.32,
+        2.64,
+        3.64,
+        4.4,
+        4.88,
+        5.28,
+        6.215,
+        6.535,
+        7.255,
+        7.735,
+        8.215,
+        8.375,
+        8.455,
+        8.855,
+        9.415,
+        9.895,
+        10.215,
+        10.455,
+        10.855,
+        11.095,
+        11.495,
+        11.655
       ]
     },
     {
@@ -1895,16 +5646,46 @@
           "kind": "photo",
           "q": "Rock Hudson 1962",
           "star": false,
-          "year": 1962
+          "year": 1962,
+          "src": "assets/b117-0.jpg",
+          "credit": "eBay",
+          "source": "https://www.ebay.com/itm/294982420208",
+          "w": 964,
+          "h": 1200
         },
         {
           "kind": "photo",
           "q": "Universal Studios 1960s",
           "star": false,
-          "at": 8
+          "at": 8,
+          "src": "assets/b117-1.jpg",
+          "credit": "Pinterest",
+          "source": "https://www.pinterest.com/pin/1965-universal-city-studios-california-advertising-souvenir-tour-booklet-tpnc--478718635369591571/",
+          "w": 610,
+          "h": 502,
+          "unchecked": true
         }
       ],
-      "year": 1962
+      "year": 1962,
+      "vo": "vo/b117.flac",
+      "vo_dur": 5.875,
+      "words": [
+        0.08,
+        0.48,
+        0.8,
+        1.04,
+        1.44,
+        1.92,
+        2.08,
+        2.32,
+        2.96,
+        3.44,
+        3.68,
+        3.92,
+        4,
+        4.24,
+        4.64
+      ]
     },
     {
       "seg": "line",
@@ -1913,14 +5694,56 @@
         {
           "kind": "photo",
           "q": "Rock Hudson The Castle gate",
-          "star": false
+          "star": false,
+          "src": "assets/b118-0.jpg",
+          "credit": "Yahoo",
+          "source": "https://www.yahoo.com/entertainment/celebrity/articles/rock-hudson-home-10-photos-000313205.html",
+          "w": 1200,
+          "h": 1851,
+          "unchecked": true
         },
         {
           "kind": "photo",
           "q": "Beverly Crest ridge Beverly Hills aerial",
           "star": false,
-          "at": 14
+          "at": 14,
+          "src": "assets/b118-1.jpg",
+          "credit": "Daily News",
+          "source": "https://www.dailynews.com/2020/09/15/brush-fire-burns-nearly-2-acres-in-beverly-crest-area-of-la/",
+          "w": 1508,
+          "h": 762,
+          "unchecked": true
         }
+      ],
+      "vo": "vo/b118.flac",
+      "vo_dur": 9.92,
+      "words": [
+        0.08,
+        0.56,
+        0.72,
+        0.96,
+        1.36,
+        1.6,
+        1.84,
+        2.16,
+        2.4,
+        2.8,
+        2.96,
+        3.12,
+        3.52,
+        3.76,
+        3.92,
+        4.08,
+        4.64,
+        4.8,
+        5.76,
+        6.16,
+        6.56,
+        6.8,
+        7.2,
+        7.44,
+        7.92,
+        8.64
       ]
     },
     {
@@ -1930,14 +5753,48 @@
         {
           "kind": "photo",
           "q": "Rock Hudson at home with friends",
-          "star": false
+          "star": false,
+          "src": "assets/b119-0.jpg",
+          "credit": "Barbary Lane Dispatches - Substack",
+          "source": "https://armisteadmaupin.substack.com/p/my-relationship-with-rock-hudson",
+          "w": 1600,
+          "h": 1581
         },
         {
           "kind": "photo",
           "q": "Rock Hudson front door",
           "star": false,
-          "at": 14
+          "at": 14,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b119.flac",
+      "vo_dur": 8.535,
+      "words": [
+        0.08,
+        0.32,
+        0.56,
+        0.96,
+        1.12,
+        1.44,
+        1.76,
+        2,
+        2.16,
+        2.96,
+        3.36,
+        3.52,
+        3.92,
+        4.535,
+        4.855,
+        5.175,
+        5.415,
+        5.735,
+        6.135,
+        6.375,
+        6.775,
+        7.095,
+        7.255,
+        7.575
       ]
     },
     {
@@ -1947,8 +5804,33 @@
         {
           "kind": "photo",
           "q": "Rock Hudson home interior 1970s",
-          "star": false
+          "star": false,
+          "src": "assets/b120-0.jpg",
+          "credit": "Architectural Digest",
+          "source": "https://www.architecturaldigest.com/story/rock-hudson-studio-city-california-bungalow",
+          "w": 1600,
+          "h": 1067
         }
+      ],
+      "vo": "vo/b120.flac",
+      "vo_dur": 5.92,
+      "words": [
+        0.08,
+        0.32,
+        0.64,
+        1.04,
+        1.44,
+        1.68,
+        1.84,
+        2,
+        2.24,
+        2.4,
+        2.64,
+        2.88,
+        3.04,
+        3.28,
+        3.68,
+        4.64
       ]
     },
     {
@@ -1958,8 +5840,26 @@
         {
           "kind": "photo",
           "q": "Rock Hudson The Castle interior",
-          "star": false
+          "star": false,
+          "src": "assets/b121-0.jpg",
+          "credit": "The Rock Hudson Project - WordPress.com",
+          "source": "https://therockhudsonproject.wordpress.com/2011/02/20/rock-hudson-house/",
+          "w": 1126,
+          "h": 852,
+          "unchecked": true
         }
+      ],
+      "vo": "vo/b121.flac",
+      "vo_dur": 3.545,
+      "words": [
+        0.08,
+        0.32,
+        0.72,
+        0.96,
+        1.36,
+        1.84,
+        2,
+        2.32
       ]
     },
     {
@@ -1969,20 +5869,81 @@
         {
           "kind": "photo",
           "q": "Rock Hudson living room fireplace",
-          "star": false
+          "star": false,
+          "src": "assets/b122-0.jpg",
+          "credit": "Stephanie Drenka",
+          "source": "https://stephaniedrenka.com/rock-hudson-suite-hotel-paisano/",
+          "w": 1024,
+          "h": 683
         },
         {
           "kind": "photo",
           "q": "Rock Hudson home theater stage",
           "star": false,
-          "at": 20
+          "at": 20,
+          "src": "assets/b122-1.jpg",
+          "credit": "Man in Chair",
+          "source": "https://simonparrismaninchair.com/2013/11/23/playing-rock-hudson-review/",
+          "w": 1821,
+          "h": 1167,
+          "unchecked": true
         },
         {
           "kind": "photo",
           "q": "vintage records wall collection",
           "star": false,
-          "at": 33
+          "at": 33,
+          "src": "assets/b122-2.jpg",
+          "credit": "Reddit",
+          "source": "https://www.reddit.com/r/vinyl/comments/1fm16eb/collection_wall/",
+          "w": 1536,
+          "h": 2048,
+          "unchecked": true
         }
+      ],
+      "vo": "vo/b122.flac",
+      "vo_dur": 17.685,
+      "words": [
+        0.08,
+        0.56,
+        0.72,
+        1.04,
+        1.36,
+        1.68,
+        2.8,
+        3.12,
+        4.16,
+        4.32,
+        4.64,
+        4.8,
+        5.04,
+        6,
+        6.16,
+        6.4,
+        6.88,
+        7.2,
+        7.44,
+        7.92,
+        8.16,
+        8.4,
+        8.72,
+        8.96,
+        9.28,
+        10.4,
+        10.72,
+        10.88,
+        11.04,
+        11.36,
+        12.4,
+        13.445,
+        14.085,
+        14.965,
+        15.125,
+        15.285,
+        15.525,
+        15.925,
+        16.165,
+        16.485
       ]
     },
     {
@@ -1992,8 +5953,33 @@
         {
           "kind": "photo",
           "q": "Rock Hudson bedroom",
-          "star": false
+          "star": false,
+          "src": "assets/b123-0.jpg",
+          "credit": "Vintage Paparazzi",
+          "source": "https://vintagepaparazzi.com/bachelors-bedlam-rock-hudson/",
+          "w": 1200,
+          "h": 1523
         }
+      ],
+      "vo": "vo/b123.flac",
+      "vo_dur": 6,
+      "words": [
+        0.08,
+        0.32,
+        0.56,
+        0.8,
+        1.04,
+        1.36,
+        1.92,
+        2.16,
+        2.56,
+        2.88,
+        3.12,
+        3.44,
+        3.68,
+        3.92,
+        4.16,
+        4.88
       ]
     },
     {
@@ -2003,20 +5989,74 @@
         {
           "kind": "photo",
           "q": "Rock Hudson pool Beverly Hills",
-          "star": false
+          "star": false,
+          "src": "assets/b124-0.jpg",
+          "credit": "Gayety",
+          "source": "https://gayety.com/rock-hudson",
+          "w": 1000,
+          "h": 600
         },
         {
           "kind": "photo",
           "q": "lion head fountain pool",
           "star": false,
-          "at": 12
+          "at": 12,
+          "src": "assets/b124-1.jpg",
+          "credit": "Majestic Fountains",
+          "source": "https://www.majesticfountains.com/products/lion-head-wall-fountain-sculpture-in-bronze?srsltid=AY6E9600omWKmPpX-Wc-ARU_bQMGpQNp0J9zgmsLOD8TFDPMQLib4rze",
+          "w": 1080,
+          "h": 1080
         },
         {
           "kind": "photo",
           "q": "Rock Hudson orchids greenhouse",
           "star": false,
-          "at": 26
+          "at": 26,
+          "src": "assets/b124-2.jpg",
+          "credit": "Enchanted Gardens",
+          "source": "https://www.enchantedgardensdesign.com/blog?offset=1674163800142",
+          "w": 1200,
+          "h": 900,
+          "unchecked": true
         }
+      ],
+      "vo": "vo/b124.flac",
+      "vo_dur": 15.655,
+      "words": [
+        0.08,
+        0.8,
+        1.16,
+        1.44,
+        2,
+        2.4,
+        2.56,
+        3,
+        3.28,
+        3.76,
+        4,
+        4.32,
+        4.48,
+        5.2,
+        6.215,
+        6.815,
+        7.095,
+        7.655,
+        8.135,
+        8.295,
+        8.535,
+        8.695,
+        9.015,
+        10.055,
+        10.215,
+        10.855,
+        11.175,
+        11.335,
+        12.135,
+        12.295,
+        12.695,
+        13.335,
+        14.135,
+        14.375
       ]
     },
     {
@@ -2026,14 +6066,46 @@
         {
           "kind": "photo",
           "q": "Rock Hudson dogs at home",
-          "star": false
+          "star": false,
+          "src": "assets/b125-0.jpg",
+          "credit": "Pinterest",
+          "source": "https://in.pinterest.com/pin/famous-people-rock-hudson-dogs--803470389740812258/",
+          "w": 736,
+          "h": 591
         },
         {
           "kind": "photo",
           "q": "Rock Hudson party friends 1970s",
           "star": false,
-          "at": 12
+          "at": 12,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b125.flac",
+      "vo_dur": 7.415,
+      "words": [
+        0.08,
+        0.4,
+        0.72,
+        0.88,
+        1.04,
+        1.2,
+        1.44,
+        1.6,
+        2.08,
+        2.32,
+        2.64,
+        2.96,
+        3.52,
+        4,
+        4.32,
+        4.88,
+        5.28,
+        5.44,
+        5.6,
+        5.84,
+        5.975,
+        6.135
       ]
     },
     {
@@ -2044,18 +6116,63 @@
           "kind": "photo",
           "q": "Rock Hudson 1985",
           "star": false,
-          "year": 1985
+          "year": 1985,
+          "src": "assets/b126-0.jpg",
+          "credit": "The Hollywood Reporter",
+          "source": "https://www.hollywoodreporter.com/movies/movie-news/hollywood-facing-aids-crisis-80s-694482/",
+          "w": 1047,
+          "h": 1572
         },
         {
           "kind": "photo",
           "q": "Rock Hudson news 1985",
           "star": false,
-          "at": 18
+          "at": 18,
+          "tries": 1
         }
       ],
       "mode": "offair",
       "truth": "Hundreds came. / Chili, margaritas, / a mariachi band.",
-      "year": 1985
+      "year": 1985,
+      "vo": "vo/b126.flac",
+      "vo_dur": 13.795,
+      "words": [
+        0.08,
+        0.32,
+        0.64,
+        1.12,
+        1.52,
+        1.76,
+        1.92,
+        2.48,
+        3.08,
+        3.52,
+        3.84,
+        4.48,
+        4.8,
+        5.84,
+        6,
+        6.24,
+        6.48,
+        6.96,
+        7.36,
+        7.84,
+        8.24,
+        8.56,
+        8.72,
+        9.04,
+        9.28,
+        10.16,
+        10.4,
+        10.88,
+        11.36,
+        11.52,
+        11.84,
+        12.08,
+        12.24,
+        12.48,
+        12.56
+      ]
     },
     {
       "seg": "line",
@@ -2064,14 +6181,49 @@
         {
           "kind": "photo",
           "q": "Rock Hudson memorial 1985",
-          "star": false
+          "star": false,
+          "tries": 1
         },
         {
           "kind": "photo",
           "q": "mariachi band 1980s",
           "star": false,
-          "at": 16
+          "at": 16,
+          "src": "assets/b127-1.jpg",
+          "credit": "Texas Archive of the Moving Image",
+          "source": "https://texasarchive.org/2020_02310",
+          "w": 1440,
+          "h": 1080
         }
+      ],
+      "vo": "vo/b127.flac",
+      "vo_dur": 8.72,
+      "words": [
+        0.08,
+        0.56,
+        0.72,
+        1.04,
+        1.44,
+        1.6,
+        1.76,
+        2,
+        2.32,
+        3.12,
+        3.44,
+        4.08,
+        4.8,
+        4.88,
+        5.04,
+        5.28,
+        5.44,
+        5.6,
+        6.16,
+        6.64,
+        6.96,
+        7.12,
+        7.28,
+        7.44,
+        7.6
       ]
     },
     {
@@ -2081,19 +6233,59 @@
         {
           "kind": "photo",
           "q": "Rock Hudson house aerial",
-          "star": false
+          "star": false,
+          "src": "assets/b128-0.jpg",
+          "credit": "OddStops",
+          "source": "https://oddstops.com/rock-hudson-house",
+          "w": 866,
+          "h": 683,
+          "unchecked": true
         },
         {
           "kind": "photo",
           "q": "Paul Allen",
           "star": false,
-          "at": 10
+          "at": 10,
+          "src": "assets/b128-1.jpg",
+          "credit": "The New Yorker",
+          "source": "https://www.newyorker.com/culture/culture-desk/the-rare-humanism-behind-paul-allens-technological-vision",
+          "w": 1869,
+          "h": 2800
         }
       ],
       "lower": {
         "name": "Paul Allen",
         "role": "Microsoft co-founder"
-      }
+      },
+      "vo": "vo/b128.flac",
+      "vo_dur": 10.535,
+      "words": [
+        0.08,
+        0.4,
+        0.64,
+        1.36,
+        1.6,
+        2,
+        2.32,
+        2.56,
+        2.8,
+        3.815,
+        4.135,
+        4.695,
+        5.335,
+        5.895,
+        6.295,
+        7.175,
+        7.335,
+        7.495,
+        7.735,
+        8.055,
+        8.375,
+        8.615,
+        8.775,
+        9.015,
+        9.415
+      ]
     },
     {
       "seg": "line",
@@ -2103,7 +6295,12 @@
           "kind": "photo",
           "q": "Rock Hudson estate 9402 Beverly Crest listing",
           "star": false,
-          "year": 2022
+          "year": 2022,
+          "src": "assets/b129-0.jpg",
+          "credit": "The Rock Hudson Project - WordPress.com",
+          "source": "https://therockhudsonproject.wordpress.com/tag/9402-beverly-crest-drive/",
+          "w": 1600,
+          "h": 1437
         }
       ],
       "figure": {
@@ -2112,7 +6309,19 @@
         "label": "sold, 2022",
         "at": 2
       },
-      "year": 2022
+      "year": 2022,
+      "vo": "vo/b129.flac",
+      "vo_dur": 3.84,
+      "words": [
+        0.08,
+        0.72,
+        1.12,
+        1.2,
+        1.44,
+        1.96,
+        2.24,
+        2.56
+      ]
     },
     {
       "seg": "line",
@@ -2121,8 +6330,33 @@
         {
           "kind": "photo",
           "q": "Beverly Hills view from ridge",
-          "star": false
+          "star": false,
+          "src": "assets/b130-0.jpg",
+          "credit": "Mansion Global",
+          "source": "https://www.mansionglobal.com/articles/a-beverly-hills-home-with-a-view-6267",
+          "w": 900,
+          "h": 600,
+          "unchecked": true
         }
+      ],
+      "vo": "vo/b130.flac",
+      "vo_dur": 5.255,
+      "words": [
+        0.08,
+        0.24,
+        0.56,
+        0.8,
+        1.04,
+        1.2,
+        1.44,
+        1.84,
+        2.4,
+        2.8,
+        2.96,
+        3.12,
+        3.28,
+        3.44,
+        3.9
       ]
     },
     {
@@ -2132,14 +6366,65 @@
         {
           "kind": "photo",
           "q": "Rock Hudson at home candid",
-          "star": false
+          "star": false,
+          "tries": 1
         },
         {
           "kind": "photo",
           "q": "Rock Hudson portrait black and white",
           "star": false,
-          "at": 24
+          "at": 24,
+          "src": "assets/b131-1.jpg",
+          "credit": "Posterlounge",
+          "source": "https://www.posterlounge.com/p/365062.html?srsltid=AY6E963bHUAnccioXZJ7jcGkDE8rYZ7I5P0pby-Rj0Jzpr1TnTGZhYj1",
+          "w": 1500,
+          "h": 2000,
+          "unchecked": true
         }
+      ],
+      "vo": "vo/b131.flac",
+      "vo_dur": 14.59,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.72,
+        1.2,
+        1.6,
+        2.56,
+        2.72,
+        3.2,
+        3.92,
+        4.08,
+        4.32,
+        4.72,
+        4.88,
+        5.12,
+        5.44,
+        5.68,
+        5.84,
+        6.32,
+        6.48,
+        7.44,
+        7.76,
+        8,
+        8.8,
+        9.04,
+        9.44,
+        10.48,
+        10.72,
+        10.96,
+        11.04,
+        11.36,
+        11.6,
+        11.84,
+        12.08,
+        12.32,
+        12.64,
+        12.96,
+        13.2,
+        13.36,
+        13.84
       ]
     },
     {
@@ -2154,14 +6439,47 @@
         {
           "kind": "photo",
           "q": "Graceland Memphis mansion",
-          "star": false
+          "star": false,
+          "src": "assets/b133-0.jpg",
+          "credit": "Wikipedia",
+          "source": "https://en.wikipedia.org/wiki/Graceland",
+          "w": 2800,
+          "h": 2100
         },
         {
           "kind": "photo",
           "q": "Elvis Presley Graceland 1970s",
           "star": false,
-          "at": 10
+          "at": 10,
+          "src": "assets/b133-1.jpg",
+          "credit": "Architectural Digest",
+          "source": "https://www.architecturaldigest.com/gallery/where-is-graceland-elvis-home-photos",
+          "w": 2800,
+          "h": 1575
         }
+      ],
+      "vo": "vo/b133.flac",
+      "vo_dur": 6.08,
+      "words": [
+        0.08,
+        0.32,
+        0.56,
+        0.8,
+        0.96,
+        1.28,
+        1.84,
+        2.24,
+        2.84,
+        2.96,
+        3.28,
+        3.52,
+        3.76,
+        3.92,
+        4.16,
+        4.4,
+        4.56,
+        4.8,
+        4.96
       ]
     },
     {
@@ -2171,14 +6489,58 @@
         {
           "kind": "photo",
           "q": "Elvis Presley 1970 portrait",
-          "star": false
+          "star": false,
+          "src": "assets/b134-0.jpg",
+          "credit": "Wikimedia Commons - Wikimedia.org",
+          "source": "https://commons.wikimedia.org/wiki/File:Elvis_Presley_1970.jpg",
+          "w": 987,
+          "h": 1521
         },
         {
           "kind": "photo",
           "q": "Elvis Presley Beverly Hills home 1970",
           "star": false,
-          "at": 16
+          "at": 16,
+          "src": "assets/b134-1.jpg",
+          "credit": "Business Insider",
+          "source": "https://www.businessinsider.com/elvis-former-home-photos-holmby-hills-90210-los-angeles-california-2020-9",
+          "w": 800,
+          "h": 600
         }
+      ],
+      "vo": "vo/b134.flac",
+      "vo_dur": 10.105,
+      "words": [
+        0.08,
+        0.32,
+        0.64,
+        0.8,
+        0.88,
+        1.04,
+        1.2,
+        1.6,
+        2,
+        2.16,
+        2.32,
+        2.64,
+        2.72,
+        3.32,
+        3.68,
+        3.92,
+        4.64,
+        5.12,
+        5.36,
+        5.6,
+        5.68,
+        6.08,
+        6.64,
+        7.12,
+        7.36,
+        7.68,
+        7.945,
+        8.265,
+        8.425,
+        8.745
       ]
     },
     {
@@ -2188,24 +6550,90 @@
         {
           "kind": "photo",
           "q": "Elvis Presley Hillcrest Road house",
-          "star": false
+          "star": false,
+          "src": "assets/b135-0.jpg",
+          "credit": "Robb Report",
+          "source": "https://robbreport.com/shelter/homes-for-sale/elviss-former-home-hits-market-30-million-265583/",
+          "w": 1400,
+          "h": 795
         },
         {
           "kind": "clip",
           "q": "Elvis 1968 Comeback Special",
           "star": false,
           "at": 28,
-          "year": 1968
+          "year": 1968,
+          "src": "assets/b135-1.mp4",
+          "credit": "thebraveandtheawesome@gmail.com / ArchiveOrg",
+          "source": "https://archive.org/details/titansandelvis",
+          "src_t": 6005.7,
+          "w": 1584,
+          "h": 1080,
+          "dur": 4.93
         },
         {
           "kind": "photo",
           "q": "Elvis Las Vegas 1969 International Hotel",
           "star": false,
           "at": 38,
-          "year": 1969
+          "year": 1969,
+          "src": "assets/b135-2.jpg",
+          "credit": "Elvis Presley Music",
+          "source": "https://www.elvispresleymusic.com.au/pictures/1969-july-31.html",
+          "w": 508,
+          "h": 689
         }
       ],
-      "mode": "onair"
+      "mode": "onair",
+      "vo": "vo/b135.flac",
+      "vo_dur": 18.805,
+      "words": [
+        0.08,
+        0.48,
+        1.32,
+        1.84,
+        2.24,
+        2.8,
+        3.04,
+        3.2,
+        3.36,
+        3.96,
+        4.24,
+        4.72,
+        5.12,
+        5.36,
+        5.76,
+        6.16,
+        6.32,
+        6.64,
+        7.52,
+        7.84,
+        8.08,
+        8.24,
+        8.72,
+        8.96,
+        9.36,
+        9.92,
+        10.24,
+        10.56,
+        10.72,
+        10.96,
+        11.12,
+        11.36,
+        12.483,
+        13.045,
+        13.525,
+        14.405,
+        14.725,
+        14.805,
+        15.445,
+        15.845,
+        16.005,
+        16.405,
+        16.965,
+        17.125,
+        17.445
+      ]
     },
     {
       "seg": "line",
@@ -2215,13 +6643,24 @@
           "kind": "photo",
           "q": "Elvis Priscilla Presley 1967 wedding",
           "star": false,
-          "year": 1967
+          "year": 1967,
+          "src": "assets/b136-0.jpg",
+          "credit": "Wikimedia Commons - Wikimedia.org",
+          "source": "https://commons.wikimedia.org/wiki/File:Elvis_%26_Priscilla_Presley_wedding_1967.jpg",
+          "w": 960,
+          "h": 1523
         },
         {
           "kind": "photo",
           "q": "Elvis Hillcrest Road Trousdale",
           "star": false,
-          "at": 11
+          "at": 11,
+          "src": "assets/b136-1.jpg",
+          "credit": "Top L.A. Condos",
+          "source": "https://toplacondos.com/blog/1174-n-hillcrest-rd-trousdale-estates/",
+          "w": 2000,
+          "h": 1333,
+          "unchecked": true
         }
       ],
       "figure": {
@@ -2230,7 +6669,30 @@
         "label": "Elvis & Priscilla, 1967",
         "at": 12
       },
-      "year": 1967
+      "year": 1967,
+      "vo": "vo/b136.flac",
+      "vo_dur": 9.385,
+      "words": [
+        0.08,
+        0.48,
+        0.88,
+        1.64,
+        2.16,
+        2.24,
+        2.48,
+        2.72,
+        3.2,
+        3.68,
+        3.92,
+        4.08,
+        5.04,
+        5.36,
+        5.84,
+        6.6,
+        7.12,
+        7.84,
+        8.24
+      ]
     },
     {
       "seg": "line",
@@ -2239,14 +6701,58 @@
         {
           "kind": "photo",
           "q": "Elvis house 1174 Hillcrest Road view",
-          "star": false
+          "star": false,
+          "tries": 1
         },
         {
           "kind": "photo",
           "q": "Trousdale Estates Beverly Hills aerial",
           "star": false,
-          "at": 20
+          "at": 20,
+          "src": "assets/b137-1.jpg",
+          "credit": "Wikipedia",
+          "source": "https://en.wikipedia.org/wiki/Trousdale_Estates",
+          "w": 2800,
+          "h": 2100
         }
+      ],
+      "vo": "vo/b137.flac",
+      "vo_dur": 12.225,
+      "words": [
+        0.08,
+        0.56,
+        0.72,
+        0.88,
+        1.12,
+        1.76,
+        1.92,
+        2.24,
+        2.56,
+        2.72,
+        2.96,
+        3.36,
+        3.6,
+        3.68,
+        3.84,
+        3.92,
+        4.08,
+        4.56,
+        5.36,
+        5.52,
+        5.76,
+        6.48,
+        7.04,
+        7.2,
+        8.16,
+        8.4,
+        8.8,
+        9.28,
+        9.52,
+        9.68,
+        9.92,
+        10.4,
+        10.8,
+        10.96
       ]
     },
     {
@@ -2256,20 +6762,76 @@
         {
           "kind": "photo",
           "q": "Elvis Priscilla Lisa Marie 1970",
-          "star": false
+          "star": false,
+          "src": "assets/b138-0.jpg",
+          "credit": "Pinterest",
+          "source": "https://www.pinterest.com/pin/elvis-priscilla-and-lisa-marie-presley-in-december-1970--24980972926405718/",
+          "w": 720,
+          "h": 625
         },
         {
           "kind": "photo",
           "q": "Elvis Memphis Mafia 1970s",
           "star": false,
-          "at": 17
+          "at": 17,
+          "src": "assets/b138-1.jpg",
+          "credit": "Pinterest",
+          "source": "https://www.pinterest.com/pin/member-of-elvis-presleys-memphis-mafia-wears-a-1975-led-zeppelin-tour-shirt--5488830775869246/",
+          "w": 580,
+          "h": 744
         },
         {
           "kind": "photo",
           "q": "Elvis signing autographs gate fans",
           "star": false,
-          "at": 27
+          "at": 27,
+          "src": "assets/b138-2.jpg",
+          "credit": "Reddit",
+          "source": "https://www.reddit.com/r/Elvis/comments/1lu7t55/photo_of_elvis_signing_autographs_at_the/",
+          "w": 2011,
+          "h": 2142
         }
+      ],
+      "vo": "vo/b138.flac",
+      "vo_dur": 12.955,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        0.72,
+        1.12,
+        1.36,
+        1.68,
+        1.84,
+        2.08,
+        2.24,
+        2.48,
+        2.96,
+        3.2,
+        4.24,
+        4.64,
+        5.12,
+        5.28,
+        5.44,
+        5.84,
+        6.88,
+        7.04,
+        7.36,
+        7.68,
+        7.92,
+        8.08,
+        8.24,
+        8.32,
+        8.56,
+        8.96,
+        9.12,
+        9.44,
+        10.04,
+        10.16,
+        10.8,
+        10.96,
+        11.28,
+        11.44
       ]
     },
     {
@@ -2279,14 +6841,45 @@
         {
           "kind": "photo",
           "q": "Elvis Presley gate fans Beverly Hills 1970",
-          "star": false
+          "star": false,
+          "tries": 1
         },
         {
           "kind": "photo",
           "q": "Elvis Presley candid sunglasses 1970s",
           "star": false,
-          "at": 12
+          "at": 12,
+          "src": "assets/b139-1.jpg",
+          "credit": "eBay",
+          "source": "https://www.ebay.com/itm/117557078023",
+          "w": 1140,
+          "h": 1533
         }
+      ],
+      "vo": "vo/b139.flac",
+      "vo_dur": 8.64,
+      "words": [
+        0.08,
+        0.32,
+        0.4,
+        0.56,
+        0.8,
+        1.36,
+        1.76,
+        2.16,
+        2.4,
+        3.36,
+        3.6,
+        3.76,
+        4.48,
+        4.88,
+        5.2,
+        5.52,
+        5.76,
+        6.24,
+        6.48,
+        7.12,
+        7.44
       ]
     },
     {
@@ -2297,17 +6890,49 @@
           "kind": "photo",
           "q": "Elvis Priscilla 1972",
           "star": false,
-          "year": 1972
+          "year": 1972,
+          "src": "assets/b140-0.jpg",
+          "credit": "PresLaw",
+          "source": "https://preslaw.info/divorce-papers-elvis-presley-and-priscilla-presley",
+          "w": 970,
+          "h": 615
         },
         {
           "kind": "photo",
           "q": "Elvis Priscilla divorce 1973",
           "star": false,
           "at": 11,
-          "year": 1973
+          "year": 1973,
+          "src": "assets/b140-1.jpg",
+          "credit": "Pinterest",
+          "source": "https://www.pinterest.com/pin/elvis-and-priscilla-on-october-9-1973-leaving-divorce-court-in-santa-monica-ca--744782857125391227/",
+          "w": 500,
+          "h": 718
         }
       ],
-      "year": 1972
+      "year": 1972,
+      "vo": "vo/b140.flac",
+      "vo_dur": 6.535,
+      "words": [
+        0.08,
+        0.56,
+        0.72,
+        1.12,
+        1.36,
+        1.52,
+        1.68,
+        1.92,
+        2.24,
+        2.4,
+        2.72,
+        3.56,
+        4.16,
+        4.32,
+        4.56,
+        4.8,
+        5.12,
+        5.36
+      ]
     },
     {
       "seg": "line",
@@ -2316,14 +6941,65 @@
         {
           "kind": "photo",
           "q": "1174 Hillcrest Road Beverly Hills",
-          "star": false
+          "star": false,
+          "src": "assets/b141-0.jpg",
+          "credit": "Zillow",
+          "source": "https://www.zillow.com/homedetails/1174-N-Hillcrest-Rd-Beverly-Hills-CA-90210/20534655_zpid/",
+          "w": 960,
+          "h": 720
         },
         {
           "kind": "photo",
           "q": "Elvis fans Beverly Hills",
           "star": false,
-          "at": 20
+          "at": 20,
+          "src": "assets/b141-1.jpg",
+          "credit": "Reddit",
+          "source": "https://www.reddit.com/r/Elvis/comments/yzflle/elvis_with_fans_in_beverly_hills_1969/",
+          "w": 621,
+          "h": 642
         }
+      ],
+      "vo": "vo/b141.flac",
+      "vo_dur": 14.025,
+      "words": [
+        0.08,
+        0.4,
+        1.04,
+        1.12,
+        1.44,
+        1.76,
+        2.24,
+        2.72,
+        3.04,
+        4.24,
+        4.4,
+        4.72,
+        5.44,
+        5.76,
+        5.92,
+        6.4,
+        6.72,
+        6.96,
+        7.12,
+        7.44,
+        7.6,
+        8.16,
+        8.88,
+        9.2,
+        9.44,
+        9.68,
+        9.92,
+        10.24,
+        10.4,
+        10.56,
+        10.88,
+        11.12,
+        11.36,
+        11.68,
+        12.08,
+        12.32,
+        12.56
       ]
     },
     {
@@ -2334,14 +7010,43 @@
           "kind": "photo",
           "q": "Peter Morton Hard Rock Cafe",
           "star": false,
-          "year": 2012
+          "year": 2012,
+          "src": "assets/b142-0.jpg",
+          "credit": "ARTnews.com",
+          "source": "https://www.artnews.com/art-news/news/l-a-moca-elects-hard-rock-cafe-founder-peter-morton-as-trustee-6562/",
+          "w": 589,
+          "h": 640
         }
       ],
       "lower": {
         "name": "Peter Morton",
         "role": "Hard Rock Cafe co-founder"
       },
-      "year": 2012
+      "year": 2012,
+      "vo": "vo/b142.flac",
+      "vo_dur": 7.04,
+      "words": [
+        0.08,
+        0.4,
+        0.84,
+        1.12,
+        1.28,
+        1.52,
+        1.68,
+        1.92,
+        2.16,
+        2.4,
+        2.64,
+        3.04,
+        3.6,
+        4,
+        4.64,
+        4.88,
+        5.2,
+        5.44,
+        5.68,
+        6
+      ]
     },
     {
       "seg": "line",
@@ -2350,13 +7055,24 @@
         {
           "kind": "photo",
           "q": "Elvis Beverly Hills house demolition plan 2012",
-          "star": false
+          "star": false,
+          "src": "assets/b143-0.jpg",
+          "credit": "Elite Agent",
+          "source": "https://eliteagent.com/check-out-elvis-presleys-former-beverly-hills-retreat-with-million-dollar-views/",
+          "w": 1280,
+          "h": 720
         },
         {
           "kind": "photo",
           "q": "Elvis fans protest",
           "star": false,
-          "at": 14
+          "at": 14,
+          "src": "assets/b143-1.jpg",
+          "credit": "Flashback Miami",
+          "source": "https://flashbackmiami.com/2014/03/26/elvis-in-miami-2/",
+          "w": 1216,
+          "h": 818,
+          "unchecked": true
         }
       ],
       "split": {
@@ -2365,7 +7081,32 @@
         "left_text": "Tear it down. Build bigger.",
         "right_text": "The fans saved it.",
         "diagonal": false
-      }
+      },
+      "vo": "vo/b143.flac",
+      "vo_dur": 7.595,
+      "words": [
+        0.08,
+        0.48,
+        0.88,
+        1.04,
+        1.2,
+        1.44,
+        1.6,
+        1.84,
+        1.92,
+        2.56,
+        2.8,
+        3.12,
+        3.52,
+        3.84,
+        4.8,
+        4.96,
+        5.36,
+        5.76,
+        6.08,
+        6.16,
+        6.4
+      ]
     },
     {
       "seg": "line",
@@ -2374,14 +7115,50 @@
         {
           "kind": "photo",
           "q": "Beverly Hills City Hall",
-          "star": false
+          "star": false,
+          "src": "assets/b144-0.jpg",
+          "credit": "Love Beverly Hills",
+          "source": "https://lovebeverlyhills.com/things-to-do/view/beverly-hills-city-hall-and-civic-center",
+          "w": 900,
+          "h": 600,
+          "unchecked": true
         },
         {
           "kind": "photo",
           "q": "Elvis house historic preservation",
           "star": false,
-          "at": 12
+          "at": 12,
+          "src": "assets/b144-1.jpg",
+          "credit": "Wikipedia",
+          "source": "https://en.wikipedia.org/wiki/Elvis_Presley_Birthplace",
+          "w": 2800,
+          "h": 1869
         }
+      ],
+      "vo": "vo/b144.flac",
+      "vo_dur": 7.84,
+      "words": [
+        0.08,
+        0.4,
+        0.64,
+        1.04,
+        1.28,
+        1.84,
+        2,
+        2.24,
+        2.4,
+        2.88,
+        3.36,
+        3.52,
+        3.68,
+        4,
+        4.4,
+        4.64,
+        4.88,
+        5.2,
+        5.44,
+        5.92,
+        6.64
       ]
     },
     {
@@ -2391,12 +7168,26 @@
         {
           "kind": "photo",
           "q": "Elvis Presley smiling 1970",
-          "star": false
+          "star": false,
+          "src": "assets/b145-0.jpg",
+          "credit": "The Guardian",
+          "source": "https://www.theguardian.com/film/2020/aug/12/elvis-thats-the-way-it-is-review",
+          "w": 1200,
+          "h": 1200
         }
       ],
       "kinetic": {
         "text": "This time, the fans won."
-      }
+      },
+      "vo": "vo/b145.flac",
+      "vo_dur": 2.24,
+      "words": [
+        0.08,
+        0.4,
+        0.8,
+        0.88,
+        1.2
+      ]
     },
     {
       "seg": "line",
@@ -2406,12 +7197,38 @@
           "kind": "photo",
           "q": "Elvis house Hillcrest Road renovated",
           "star": false,
-          "year": 2014
+          "year": 2014,
+          "src": "assets/b146-0.jpg",
+          "credit": "cococozy",
+          "source": "https://cococozy.com/elvis-presley-home-30-million-dollars/",
+          "w": 940,
+          "h": 600
         }
       ],
       "mode": "offair",
       "truth": "Sold in 2014. / Renovated, not demolished.",
-      "year": 2014
+      "year": 2014,
+      "vo": "vo/b146.flac",
+      "vo_dur": 7.415,
+      "words": [
+        0.08,
+        0.56,
+        0.88,
+        1.04,
+        1.28,
+        1.52,
+        1.76,
+        2,
+        2.24,
+        3.067,
+        3.655,
+        3.975,
+        4.135,
+        4.375,
+        4.695,
+        5.255,
+        5.975
+      ]
     },
     {
       "seg": "line",
@@ -2420,8 +7237,29 @@
         {
           "kind": "photo",
           "q": "Elvis Beverly Hills house for sale 30 million",
-          "star": false
+          "star": false,
+          "src": "assets/b147-0.jpg",
+          "credit": "Home Stratosphere",
+          "source": "https://www.homestratosphere.com/elvis-presleys-home-in-beverly-hills-ca-listed-for-30-million/",
+          "w": 940,
+          "h": 600
         }
+      ],
+      "vo": "vo/b147.flac",
+      "vo_dur": 4.32,
+      "words": [
+        0.08,
+        0.4,
+        0.8,
+        0.96,
+        1.28,
+        1.52,
+        1.68,
+        1.84,
+        2.24,
+        2.6,
+        2.8,
+        3.12
       ]
     },
     {
@@ -2431,14 +7269,56 @@
         {
           "kind": "photo",
           "q": "Elvis Presley sunglasses 1970s fans",
-          "star": false
+          "star": false,
+          "src": "assets/b148-0.jpg",
+          "credit": "eBay",
+          "source": "https://www.ebay.com/itm/117451818824",
+          "w": 900,
+          "h": 1200
         },
         {
           "kind": "photo",
           "q": "Elvis Presley signing autographs 1970",
           "star": false,
-          "at": 16
+          "at": 16,
+          "src": "assets/b148-1.jpg",
+          "credit": "Pinterest",
+          "source": "https://www.pinterest.com/pin/elvis-signing-autographs-sometime-in-1970--424816177321142817/",
+          "w": 736,
+          "h": 1033
         }
+      ],
+      "vo": "vo/b148.flac",
+      "vo_dur": 9.695,
+      "words": [
+        0.08,
+        0.24,
+        0.56,
+        0.8,
+        1.04,
+        1.2,
+        1.44,
+        1.92,
+        2.4,
+        2.56,
+        2.72,
+        3.12,
+        3.28,
+        3.44,
+        3.68,
+        4,
+        4.32,
+        4.92,
+        5.04,
+        5.28,
+        6.432,
+        6.945,
+        7.585,
+        7.825,
+        8.145,
+        8.305,
+        8.545,
+        8.785
       ]
     },
     {
@@ -2453,14 +7333,51 @@
         {
           "kind": "photo",
           "q": "Mountain Drive Beverly Hills street",
-          "star": false
+          "star": false,
+          "src": "assets/b150-0.jpg",
+          "credit": "Carolwood Estates",
+          "source": "https://carolwoodre.com/properties/601-mountain-dr-1",
+          "w": 1280,
+          "h": 852,
+          "unchecked": true
         },
         {
           "kind": "photo",
           "q": "Beverly Hills street palm trees 1970s",
           "star": false,
-          "at": 12
+          "at": 12,
+          "src": "assets/b150-1.jpg",
+          "credit": "RIOS",
+          "source": "https://www.rios.com/news/one-beverly-hills-palm-gardens/",
+          "w": 1500,
+          "h": 1142,
+          "unchecked": true
         }
+      ],
+      "vo": "vo/b150.flac",
+      "vo_dur": 7.84,
+      "words": [
+        0.08,
+        0.4,
+        0.72,
+        0.96,
+        1.28,
+        1.44,
+        1.6,
+        1.84,
+        1.92,
+        2.08,
+        2.32,
+        3.12,
+        3.52,
+        3.76,
+        4.08,
+        4.24,
+        4.72,
+        5.56,
+        5.92,
+        6.32,
+        6.72
       ]
     },
     {
@@ -2471,16 +7388,50 @@
           "kind": "photo",
           "q": "Dean Martin family 1960s home",
           "star": false,
-          "year": 1955
+          "year": 1955,
+          "src": "assets/b151-0.jpg",
+          "credit": "Pinterest",
+          "source": "https://www.pinterest.com/pin/dean-martin-at-home-with-his-family-c-late-1960s--321796335848567645/",
+          "w": 500,
+          "h": 687
         },
         {
           "kind": "photo",
           "q": "Dean Martin Jeanne Martin",
           "star": false,
-          "at": 12
+          "at": 12,
+          "src": "assets/b151-1.jpg",
+          "credit": "The Hollywood Reporter",
+          "source": "https://www.hollywoodreporter.com/music/music-news/jeanne-martin-dead-wife-dean-922701/",
+          "w": 1296,
+          "h": 730
         }
       ],
-      "year": 1955
+      "year": 1955,
+      "vo": "vo/b151.flac",
+      "vo_dur": 7.565,
+      "words": [
+        0.08,
+        0.32,
+        0.72,
+        0.96,
+        1.68,
+        2,
+        2.24,
+        2.76,
+        3.12,
+        3.44,
+        3.76,
+        4.822,
+        4.925,
+        5.085,
+        5.245,
+        5.405,
+        5.725,
+        5.965,
+        6.125,
+        6.445
+      ]
     },
     {
       "seg": "line",
@@ -2490,23 +7441,81 @@
           "kind": "clip",
           "q": "The Dean Martin Show opening",
           "star": false,
-          "year": 1965
+          "year": 1965,
+          "src": "assets/b152-0.mp4",
+          "credit": "bobomonkey@dlm-movies.com / ArchiveOrg",
+          "source": "https://archive.org/details/Colgate-Comedy-Hour-S6E1",
+          "src_t": 1159.9,
+          "w": 1620,
+          "h": 1080,
+          "dur": 4.87
         },
         {
           "kind": "photo",
           "q": "Dean Martin tuxedo scotch",
           "star": false,
-          "at": 14
+          "at": 14,
+          "src": "assets/b152-1.jpg",
+          "credit": "BAMF Style",
+          "source": "https://bamfstyle.com/2017/06/07/dean-martin-tuxedo/",
+          "w": 1000,
+          "h": 1460
         },
         {
           "kind": "photo",
           "q": "Dean Martin at home 1960s",
           "star": false,
-          "at": 27
+          "at": 27,
+          "src": "assets/b152-2.jpg",
+          "credit": "Architectural Digest",
+          "source": "https://www.architecturaldigest.com/story/dean-martin-at-home-photos",
+          "w": 2560,
+          "h": 1440
         }
       ],
       "mode": "onair",
-      "year": 1965
+      "year": 1965,
+      "vo": "vo/b152.flac",
+      "vo_dur": 14.775,
+      "words": [
+        0.08,
+        0.4,
+        0.8,
+        1.04,
+        1.36,
+        1.52,
+        1.68,
+        2.8,
+        3.6,
+        4.08,
+        4.4,
+        4.56,
+        4.88,
+        5.12,
+        5.52,
+        5.68,
+        5.76,
+        6.08,
+        6.48,
+        7.44,
+        7.6,
+        7.92,
+        8.08,
+        8.4,
+        8.72,
+        8.88,
+        9.2,
+        9.72,
+        10.08,
+        10.48,
+        10.88,
+        11.2,
+        12,
+        12.455,
+        12.695,
+        12.935,
+        13.255
+      ]
     },
     {
       "seg": "line",
@@ -2515,19 +7524,52 @@
         {
           "kind": "photo",
           "q": "Dean Martin Jeanne Martin 1950s",
-          "star": false
+          "star": false,
+          "src": "assets/b153-0.jpg",
+          "credit": "Reddit",
+          "source": "https://www.reddit.com/r/OldSchoolCool/comments/ajzdcq/dean_martin_and_jeanne_soontobe_martin_at_their/",
+          "w": 500,
+          "h": 651
         },
         {
           "kind": "photo",
           "q": "Dean Martin house Beverly Hills",
           "star": false,
-          "at": 11
+          "at": 11,
+          "src": "assets/b153-1.jpg",
+          "credit": "YouTube",
+          "source": "https://www.youtube.com/watch?v=CDA2SqAsZgg",
+          "w": 1280,
+          "h": 720,
+          "unchecked": true
         }
       ],
       "lower": {
         "name": "Jeanne Martin",
         "role": "Dean's second wife"
-      }
+      },
+      "vo": "vo/b153.flac",
+      "vo_dur": 7.44,
+      "words": [
+        0.08,
+        0.48,
+        0.64,
+        0.88,
+        1.12,
+        1.72,
+        1.92,
+        2.08,
+        2.32,
+        3.28,
+        3.68,
+        3.84,
+        4.16,
+        4.32,
+        4.48,
+        5.2,
+        5.52,
+        5.98
+      ]
     },
     {
       "seg": "line",
@@ -2536,14 +7578,60 @@
         {
           "kind": "photo",
           "q": "Dean Martin home pool 1960s",
-          "star": false
+          "star": false,
+          "src": "assets/b154-0.jpg",
+          "credit": "Dwell",
+          "source": "https://www.dwell.com/article/tea-dance-house-dean-martin-palm-springs-real-estate-8da629b2",
+          "w": 2800,
+          "h": 2800,
+          "unchecked": true
         },
         {
           "kind": "photo",
           "q": "Dean Martin children family",
           "star": false,
-          "at": 20
+          "at": 20,
+          "src": "assets/b154-1.jpg",
+          "credit": "InStyle",
+          "source": "https://www.instyle.com/dean-martin-kids-12075607",
+          "w": 1500,
+          "h": 1200
         }
+      ],
+      "vo": "vo/b154.flac",
+      "vo_dur": 13.755,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.64,
+        1.48,
+        2,
+        2.4,
+        2.72,
+        3.2,
+        3.36,
+        3.52,
+        3.92,
+        4.72,
+        4.88,
+        5.28,
+        5.995,
+        6.315,
+        6.715,
+        7.115,
+        7.435,
+        7.755,
+        8.395,
+        9.595,
+        9.755,
+        10.075,
+        10.235,
+        10.395,
+        10.875,
+        11.755,
+        12.075,
+        12.475
       ]
     },
     {
@@ -2553,20 +7641,62 @@
         {
           "kind": "photo",
           "q": "Jeanne Martin party 1960s",
-          "star": false
+          "star": false,
+          "tries": 1
         },
         {
           "kind": "photo",
           "q": "Frank Sinatra Dean Martin 1960s",
           "star": false,
-          "at": 15
+          "at": 15,
+          "src": "assets/b155-1.jpg",
+          "credit": "LIFE",
+          "source": "https://www.life.com/people/frank-sinatra-dean-martin-sammy-davis-jr-rare-photos-of-the-rat-pack/",
+          "w": 667,
+          "h": 1000
         },
         {
           "kind": "photo",
           "q": "Tony Curtis Janet Leigh 1960s",
           "star": false,
-          "at": 21
+          "at": 21,
+          "src": "assets/b155-2.jpg",
+          "credit": "People.com",
+          "source": "https://people.com/jamie-lee-curtis-remembers-late-parents-janet-leigh-tony-curtis-8346926",
+          "w": 1500,
+          "h": 1000
         }
+      ],
+      "vo": "vo/b155.flac",
+      "vo_dur": 10.595,
+      "words": [
+        0.08,
+        0.4,
+        0.72,
+        1.04,
+        1.44,
+        1.92,
+        2.48,
+        3.04,
+        3.12,
+        3.36,
+        3.68,
+        4,
+        4.56,
+        4.88,
+        5.12,
+        5.44,
+        6.16,
+        6.4,
+        6.96,
+        7.12,
+        7.44,
+        8.035,
+        8.435,
+        8.675,
+        8.915,
+        9.315,
+        9.475
       ]
     },
     {
@@ -2576,8 +7706,23 @@
         {
           "kind": "photo",
           "q": "Dean Martin relaxed candid",
-          "star": false
+          "star": false,
+          "src": "assets/b156-0.jpg",
+          "credit": "Morrison Hotel Gallery",
+          "source": "https://morrisonhotelgallery.com/products/dean-martin-beverly-hills-ca-1966-3rqsq0?srsltid=AY6E960Gik7Q1tS24tnqEo-6TNp4mmT3dFvau37Sc56iOJVTd1M3xd7o",
+          "w": 1310,
+          "h": 980
         }
+      ],
+      "vo": "vo/b156.flac",
+      "vo_dur": 3.84,
+      "words": [
+        0.08,
+        0.56,
+        1.44,
+        2,
+        2.4,
+        2.64
       ]
     },
     {
@@ -2587,19 +7732,68 @@
         {
           "kind": "photo",
           "q": "Ricci Martin That's Amore book",
-          "star": false
+          "star": false,
+          "src": "assets/b157-0.jpg",
+          "credit": "eBay",
+          "source": "https://www.ebay.com/itm/177348193356",
+          "w": 1200,
+          "h": 1600
         },
         {
           "kind": "photo",
           "q": "Dean Martin family Christmas",
           "star": false,
-          "at": 20
+          "at": 20,
+          "src": "assets/b157-1.jpg",
+          "credit": "Frank Sinatra",
+          "source": "https://www.sinatra.com/legendary-dean-martin-and-frank-sinatra-family-christmas-show-premieres-on-pbs-stations-beginning-october-29/",
+          "w": 960,
+          "h": 720,
+          "unchecked": true
         }
       ],
       "lower": {
         "name": "Ricci Martin",
         "role": "Dean's son"
-      }
+      },
+      "vo": "vo/b157.flac",
+      "vo_dur": 13.635,
+      "words": [
+        0.08,
+        0.4,
+        0.88,
+        1.04,
+        1.44,
+        1.68,
+        1.92,
+        2.4,
+        2.64,
+        2.8,
+        3.84,
+        4.16,
+        5.12,
+        5.44,
+        6,
+        6.16,
+        6.72,
+        7.2,
+        7.84,
+        8.16,
+        8.915,
+        9.235,
+        9.475,
+        9.715,
+        10.035,
+        10.195,
+        10.355,
+        10.675,
+        10.995,
+        11.475,
+        11.635,
+        11.795,
+        12.115,
+        12.275
+      ]
     },
     {
       "seg": "line",
@@ -2608,14 +7802,65 @@
         {
           "kind": "photo",
           "q": "Dean Martin golf",
-          "star": false
+          "star": false,
+          "src": "assets/b158-0.jpg",
+          "credit": "eBay",
+          "source": "https://www.ebay.com/itm/352725901422",
+          "w": 792,
+          "h": 1008
         },
         {
           "kind": "photo",
           "q": "Dean Martin watching television",
           "star": false,
-          "at": 20
+          "at": 20,
+          "src": "assets/b158-1.jpg",
+          "credit": "Rock and Roll Photo Gallery",
+          "source": "https://rockandrollphotogallery.com/images/10-bob-dylan-watching-dean-martin_1964-jpg/",
+          "w": 778,
+          "h": 500,
+          "unchecked": true
         }
+      ],
+      "vo": "vo/b158.flac",
+      "vo_dur": 14.495,
+      "words": [
+        0.08,
+        0.4,
+        0.64,
+        1.04,
+        1.44,
+        1.6,
+        1.76,
+        1.92,
+        2.48,
+        2.8,
+        3.04,
+        3.2,
+        3.36,
+        3.76,
+        4.08,
+        5.2,
+        5.6,
+        6.16,
+        6.4,
+        7.295,
+        7.535,
+        7.855,
+        8.015,
+        8.255,
+        8.815,
+        9.215,
+        9.615,
+        10.255,
+        10.575,
+        10.815,
+        11.055,
+        11.375,
+        11.695,
+        12.095,
+        12.255,
+        12.895
       ]
     },
     {
@@ -2625,14 +7870,61 @@
         {
           "kind": "photo",
           "q": "Dean Martin kids home 1960s",
-          "star": false
+          "star": false,
+          "tries": 1
         },
         {
           "kind": "photo",
           "q": "Dean Martin family portrait",
           "star": false,
-          "at": 20
+          "at": 20,
+          "src": "assets/b159-1.jpg",
+          "credit": "People.com",
+          "source": "https://people.com/parents/all-about-dean-martin-8-kids/",
+          "w": 1500,
+          "h": 1125,
+          "unchecked": true
         }
+      ],
+      "vo": "vo/b159.flac",
+      "vo_dur": 13.035,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.64,
+        0.88,
+        1.52,
+        2,
+        2.24,
+        2.64,
+        2.8,
+        3.44,
+        3.76,
+        4.24,
+        4.64,
+        4.88,
+        5.835,
+        6.075,
+        6.235,
+        6.635,
+        6.795,
+        6.955,
+        7.355,
+        7.595,
+        7.915,
+        8.155,
+        8.555,
+        9.035,
+        9.195,
+        9.355,
+        9.675,
+        10.262,
+        10.448,
+        10.635,
+        11.035,
+        11.515,
+        11.915
       ]
     },
     {
@@ -2642,14 +7934,54 @@
         {
           "kind": "photo",
           "q": "601 Mountain Drive Beverly Hills",
-          "star": false
+          "star": false,
+          "src": "assets/b160-0.jpg",
+          "credit": "WSJ",
+          "source": "https://www.wsj.com/articles/beverly-hills-mansion-with-dean-martin-ties-hits-the-market-for-75-million-11564154428",
+          "w": 2000,
+          "h": 1026
         },
         {
           "kind": "photo",
           "q": "Dean Martin portrait smiling",
           "star": false,
-          "at": 16
+          "at": 16,
+          "src": "assets/b160-1.jpg",
+          "credit": "Amazon.com",
+          "source": "https://www.amazon.com/Dean-Martin-smiling-Photo-Print/dp/B07C4LN5GS",
+          "w": 780,
+          "h": 1000
         }
+      ],
+      "vo": "vo/b160.flac",
+      "vo_dur": 10.095,
+      "words": [
+        0.08,
+        0.64,
+        0.8,
+        0.96,
+        1.28,
+        1.52,
+        1.92,
+        2.32,
+        2.64,
+        2.96,
+        3.12,
+        4.127,
+        4.815,
+        5.135,
+        5.295,
+        5.535,
+        5.855,
+        6.015,
+        6.335,
+        7.055,
+        7.375,
+        7.695,
+        8.015,
+        8.255,
+        8.575,
+        9.135
       ]
     },
     {
@@ -2660,13 +7992,23 @@
           "kind": "photo",
           "q": "Glazer Estate 601 Mountain Drive",
           "star": false,
-          "year": 1995
+          "year": 1995,
+          "src": "assets/b161-0.jpg",
+          "credit": "Pricey Pads",
+          "source": "https://www.priceypads.com/beverly-hills-27000-sq-ft-glazer-estate-hits-market-for-75m-photos/",
+          "w": 1597,
+          "h": 672
         },
         {
           "kind": "photo",
           "q": "Guilford Glazer",
           "star": false,
-          "at": 18
+          "at": 18,
+          "src": "assets/b161-1.jpg",
+          "credit": "The Diane and Guilford Glazer Foundation",
+          "source": "https://theglazerfoundation.org/our-founders",
+          "w": 838,
+          "h": 639
         }
       ],
       "figure": {
@@ -2679,7 +8021,38 @@
         "name": "Guilford Glazer",
         "role": "Developer"
       },
-      "year": 1995
+      "year": 1995,
+      "vo": "vo/b161.flac",
+      "vo_dur": 12.845,
+      "words": [
+        0.08,
+        0.32,
+        0.64,
+        1.04,
+        1.28,
+        1.6,
+        2.32,
+        2.64,
+        3.24,
+        3.68,
+        3.84,
+        4,
+        4.4,
+        4.56,
+        4.72,
+        6.223,
+        7.325,
+        7.725,
+        8.205,
+        8.605,
+        8.925,
+        9.165,
+        9.565,
+        9.805,
+        10.125,
+        11.285,
+        11.645
+      ]
     },
     {
       "seg": "line",
@@ -2688,17 +8061,58 @@
         {
           "kind": "photo",
           "q": "Glazer Estate Beverly Hills atrium",
-          "star": false
+          "star": false,
+          "src": "assets/b162-0.jpg",
+          "credit": "Francis York",
+          "source": "https://www.francisyork.com/blog/the-glazer-estate-a-beverly-hills-icon",
+          "w": 1440,
+          "h": 1440
         },
         {
           "kind": "photo",
           "q": "Glazer Estate ballroom",
           "star": false,
-          "at": 16
+          "at": 16,
+          "src": "assets/b162-1.jpg",
+          "credit": "Zola",
+          "source": "https://www.zola.com/wedding-vendors/wedding-venues/bryan-glazer-family-jcc-venue",
+          "w": 1200,
+          "h": 675
         }
       ],
       "mode": "offair",
-      "truth": "Listed at / $75 million."
+      "truth": "Listed at / $75 million.",
+      "vo": "vo/b162.flac",
+      "vo_dur": 11.935,
+      "words": [
+        0.08,
+        0.32,
+        0.56,
+        1.36,
+        2.12,
+        2.32,
+        3.28,
+        3.52,
+        4,
+        4.4,
+        4.64,
+        5.2,
+        5.6,
+        5.84,
+        6.24,
+        6.4,
+        6.8,
+        7.615,
+        7.855,
+        8.095,
+        8.415,
+        8.655,
+        8.975,
+        9.295,
+        9.975,
+        10.335,
+        10.655
+      ]
     },
     {
       "seg": "line",
@@ -2707,14 +8121,60 @@
         {
           "kind": "photo",
           "q": "Glazer Estate exterior concrete",
-          "star": false
+          "star": false,
+          "src": "assets/b163-0.jpg",
+          "credit": "THE AMERICAN MAN$ION",
+          "source": "https://www.theamericanmansion.com/2019/08/27000-square-foot-modern-mega-mansion.html",
+          "w": 1080,
+          "h": 630
         },
         {
           "kind": "photo",
           "q": "Dean Martin family dinner",
           "star": false,
-          "at": 20
+          "at": 20,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b163.flac",
+      "vo_dur": 10.91,
+      "words": [
+        0.08,
+        0.24,
+        0.4,
+        0.64,
+        1.12,
+        1.36,
+        1.52,
+        1.84,
+        2.8,
+        2.88,
+        3.04,
+        3.36,
+        3.52,
+        3.76,
+        4.08,
+        4.32,
+        4.72,
+        4.96,
+        5.12,
+        6,
+        6.48,
+        6.8,
+        7.12,
+        7.44,
+        7.76,
+        8.08,
+        8.4,
+        8.48,
+        8.72,
+        9.04,
+        9.2,
+        9.36,
+        9.6,
+        9.84,
+        10.08,
+        10.24
       ]
     },
     {
@@ -2728,8 +8188,36 @@
         {
           "kind": "photo",
           "q": "Beverly Hills sunset hills",
-          "star": false
+          "star": false,
+          "src": "assets/b165-0.jpg",
+          "credit": "Fine Art America",
+          "source": "https://fineartamerica.com/featured/sunset-in-beverly-hills-serge-ramelli.html",
+          "w": 720,
+          "h": 900,
+          "unchecked": true
         }
+      ],
+      "vo": "vo/b165.flac",
+      "vo_dur": 5.44,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.8,
+        0.96,
+        1.12,
+        1.36,
+        1.44,
+        1.68,
+        2,
+        2.16,
+        2.32,
+        2.88,
+        3.04,
+        3.36,
+        3.68,
+        4,
+        4.24
       ]
     },
     {
@@ -2739,8 +8227,33 @@
         {
           "kind": "photo",
           "q": "1970s Hollywood home interior vintage",
-          "star": false
+          "star": false,
+          "src": "assets/b166-0.jpg",
+          "credit": "Country Living Magazine",
+          "source": "https://www.countryliving.com/life/g30246378/decorating-trends-70s/",
+          "w": 978,
+          "h": 1465
         }
+      ],
+      "vo": "vo/b166.flac",
+      "vo_dur": 5.7,
+      "words": [
+        0.08,
+        0.68,
+        1.04,
+        1.36,
+        1.52,
+        1.6,
+        1.76,
+        2,
+        2.32,
+        2.56,
+        2.96,
+        3.44,
+        3.68,
+        4,
+        4.16,
+        4.56
       ]
     },
     {
@@ -2750,8 +8263,23 @@
         {
           "kind": "photo",
           "q": "vintage 1970s living room",
-          "star": false
+          "star": false,
+          "src": "assets/b167-0.jpg",
+          "credit": "Pinterest",
+          "source": "https://es.pinterest.com/pin/668714244648521286/",
+          "w": 736,
+          "h": 539
         }
+      ],
+      "vo": "vo/b167.flac",
+      "vo_dur": 2.985,
+      "words": [
+        0.08,
+        0.38,
+        0.62,
+        1.34,
+        1.74,
+        1.82
       ]
     },
     {
@@ -2761,20 +8289,62 @@
         {
           "kind": "photo",
           "q": "Rock Hudson orchids",
-          "star": false
+          "star": false,
+          "src": "assets/b168-0.jpg",
+          "credit": "The Rock Hudson Project - WordPress.com",
+          "source": "https://therockhudsonproject.wordpress.com/tag/rock-hudson/page/5/",
+          "w": 500,
+          "h": 503,
+          "unchecked": true
         },
         {
           "kind": "photo",
           "q": "vintage backyard barbecue 1970s",
           "star": false,
-          "at": 6
+          "at": 6,
+          "src": "assets/b168-1.jpg",
+          "credit": "Cheapism",
+          "source": "https://www.cheapism.com/1970s-summer-cookouts/",
+          "w": 1200,
+          "h": 808,
+          "unchecked": true
         },
         {
           "kind": "photo",
           "q": "Elvis gate fans 1970",
           "star": false,
-          "at": 15
+          "at": 15,
+          "src": "assets/b168-2.jpg",
+          "credit": "Pinterest",
+          "source": "https://se.pinterest.com/pin/718113103054292779/",
+          "w": 640,
+          "h": 629
         }
+      ],
+      "vo": "vo/b168.flac",
+      "vo_dur": 8.48,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.88,
+        2.08,
+        2.56,
+        3.76,
+        4.16,
+        4.48,
+        4.88,
+        4.96,
+        5.36,
+        5.6,
+        5.84,
+        6.08,
+        6.4,
+        6.64,
+        6.88,
+        6.96,
+        7.12,
+        7.36
       ]
     },
     {
@@ -2784,8 +8354,24 @@
         {
           "kind": "photo",
           "q": "1970s family home Los Angeles",
-          "star": false
+          "star": false,
+          "src": "assets/b169-0.jpg",
+          "credit": "Click Americana",
+          "source": "https://clickamericana.com/topics/home-garden/tour-a-1970s-california-home",
+          "w": 1600,
+          "h": 1068
         }
+      ],
+      "vo": "vo/b169.flac",
+      "vo_dur": 2.16,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.72,
+        0.88,
+        1.04,
+        1.44
       ]
     },
     {
@@ -2795,18 +8381,48 @@
         {
           "kind": "photo",
           "q": "bulldozer demolition house",
-          "star": false
+          "star": false,
+          "src": "assets/b170-0.jpg",
+          "credit": "Supreme Court Observer",
+          "source": "https://www.scobserver.in/journal/sc-hearings-on-bulldozer-justice-what-has-happened-so-far/",
+          "w": 1268,
+          "h": 664
         },
         {
           "kind": "photo",
           "q": "mega mansion construction Los Angeles",
           "star": false,
-          "at": 8
+          "at": 8,
+          "src": "assets/b170-1.jpg",
+          "credit": "LA Times",
+          "source": "https://www.latimes.com/business/story/2026-11-16/billionaire-exodus-gentrification-la-megamansion",
+          "w": 2000,
+          "h": 1333,
+          "unchecked": true
         }
       ],
       "kinetic": {
         "text": "They were built to be lived in."
-      }
+      },
+      "vo": "vo/b170.flac",
+      "vo_dur": 9.105,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        1.52,
+        3.04,
+        3.825,
+        5.425,
+        5.585,
+        6.145,
+        6.545,
+        6.785,
+        7.185,
+        7.425,
+        7.585,
+        7.825
+      ]
     },
     {
       "seg": "line",
@@ -2815,8 +8431,26 @@
         {
           "kind": "photo",
           "q": "Los Angeles hills sunset aerial",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b171.flac",
+      "vo_dur": 4.96,
+      "words": [
+        0.08,
+        0.24,
+        0.48,
+        0.72,
+        0.96,
+        1.28,
+        2.16,
+        2.32,
+        2.64,
+        2.88,
+        3.2,
+        3.52,
+        3.84
       ]
     },
     {
@@ -2826,8 +8460,37 @@
         {
           "kind": "photo",
           "q": "Hollywood sign sunset",
-          "star": false
+          "star": false,
+          "src": "assets/b172-0.jpg",
+          "credit": "Griffith Observatory - City of Los Angeles",
+          "source": "https://griffithobservatory.lacity.gov/explore/hollywood-sign/",
+          "w": 2560,
+          "h": 1499,
+          "unchecked": true
         }
+      ],
+      "vo": "vo/b172.flac",
+      "vo_dur": 6.875,
+      "words": [
+        0.08,
+        0.32,
+        0.56,
+        0.72,
+        0.88,
+        1.12,
+        1.36,
+        1.68,
+        1.92,
+        2.08,
+        2.64,
+        3.04,
+        3.84,
+        4,
+        4.32,
+        4.56,
+        4.8,
+        5.195,
+        5.595
       ]
     },
     {
@@ -2838,27 +8501,75 @@
           "kind": "photo",
           "film": "Smokey and the Bandit",
           "year": 1977,
-          "star": false
+          "star": false,
+          "src": "assets/b173-0.jpg",
+          "credit": "The Atlantic",
+          "source": "https://www.theatlantic.com/photo/2017/10/40-years-ago-a-look-back-at-1977/542997/",
+          "w": 900,
+          "h": 600
         },
         {
           "kind": "photo",
           "film": "The Godfather",
           "year": 1972,
           "star": false,
-          "at": 8
+          "at": 8,
+          "src": "assets/b173-1.jpg",
+          "credit": "Collider",
+          "source": "https://collider.com/best-movies-1972-ranked/",
+          "w": 2000,
+          "h": 1000,
+          "unchecked": true
         },
         {
           "kind": "photo",
           "q": "Elvis Presley 1970 concert",
           "star": false,
-          "at": 16
+          "at": 16,
+          "tries": 1
         },
         {
           "kind": "photo",
           "q": "Sonny and Cher singing 1970s",
           "star": false,
-          "at": 24
+          "at": 24,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b173.flac",
+      "vo_dur": 9.84,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        0.8,
+        0.96,
+        1.12,
+        1.36,
+        1.6,
+        1.92,
+        2.8,
+        2.96,
+        3.36,
+        3.6,
+        3.84,
+        4.16,
+        4.32,
+        4.56,
+        4.72,
+        5.76,
+        5.92,
+        6,
+        6.4,
+        6.88,
+        7.04,
+        7.2,
+        7.52,
+        7.76,
+        7.92,
+        8.24,
+        8.56,
+        8.72
       ]
     },
     {
@@ -2868,14 +8579,51 @@
         {
           "kind": "photo",
           "q": "Burt Reynolds Steve McQueen Elvis Dean Martin 1970s",
-          "star": false
+          "star": false,
+          "src": "assets/b174-0.jpg",
+          "credit": "Mike's Take On the Movies",
+          "source": "https://mikestakeonthemovies.com/2018/09/07/remembering-the-burt-at-mikes-take/",
+          "w": 816,
+          "h": 579
         },
         {
           "kind": "photo",
           "q": "vintage photos table nostalgia",
           "star": false,
-          "at": 14
+          "at": 14,
+          "src": "assets/b174-1.jpg",
+          "credit": "Pinterest",
+          "source": "https://www.pinterest.com/pin/vintage-painting-of-people-sitting-around-a-table--457748749631245636/",
+          "w": 736,
+          "h": 783
         }
+      ],
+      "vo": "vo/b174.flac",
+      "vo_dur": 7.565,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        1.2,
+        1.68,
+        2.16,
+        2.64,
+        2.88,
+        3.12,
+        3.645,
+        3.965,
+        4.125,
+        4.285,
+        4.445,
+        4.765,
+        5.005,
+        5.165,
+        5.325,
+        5.565,
+        5.725,
+        5.965,
+        6.205,
+        6.365
       ]
     },
     {
@@ -2885,8 +8633,24 @@
         {
           "kind": "photo",
           "q": "Dean Martin smiling",
-          "star": false
+          "star": false,
+          "src": "assets/b175-0.jpg",
+          "credit": "Pinterest",
+          "source": "https://www.pinterest.com/pin/dean-martin-on-the-dean-martin-show-1967--914862402438383/",
+          "w": 500,
+          "h": 745
         }
+      ],
+      "vo": "vo/b175.flac",
+      "vo_dur": 2.64,
+      "words": [
+        0.08,
+        0.32,
+        0.56,
+        0.88,
+        1.04,
+        1.12,
+        1.44
       ]
     },
     {
@@ -2896,14 +8660,49 @@
         {
           "kind": "photo",
           "q": "Beverly Hills mansion night lights",
-          "star": false
+          "star": false,
+          "src": "assets/b176-0.jpg",
+          "credit": "Ferrugio Design",
+          "source": "https://www.ferrugio.com/beverlyhills",
+          "w": 1600,
+          "h": 1199,
+          "unchecked": true
         },
         {
           "kind": "photo",
           "q": "Hollywood hills night",
           "star": false,
-          "at": 12
+          "at": 12,
+          "src": "assets/b176-1.jpg",
+          "credit": "Civitatis",
+          "source": "https://alltrippers.civitatis.com/en/los-angeles/hollywood-night-tour/",
+          "w": 780,
+          "h": 521
         }
+      ],
+      "vo": "vo/b176.flac",
+      "vo_dur": 4.51,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.64,
+        0.88,
+        1.04,
+        1.28,
+        1.52,
+        1.92,
+        2.16,
+        2.32,
+        2.56,
+        2.64,
+        2.8,
+        2.96,
+        3.12,
+        3.28,
+        3.44,
+        3.6,
+        3.76
       ]
     }
   ],
@@ -2926,5 +8725,6 @@
       "At Rest Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/",
       "Heartwarming Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/"
     ]
-  }
+  },
+  "rejected": []
 }
