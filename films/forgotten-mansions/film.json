@@ -471,16 +471,27 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Beverly Hills real estate for sale sign mansion",
+          "q": "Beverly Hills mansion night lights",
           "star": false,
-          "tries": 2
+          "src": "assets/b176-0.jpg",
+          "credit": "Ferrugio Design",
+          "source": "https://www.ferrugio.com/beverlyhills",
+          "w": 1600,
+          "h": 1199,
+          "unchecked": true,
+          "reused": "b176-0"
         },
         {
           "kind": "photo",
-          "q": "Los Angeles hills aerial houses",
+          "q": "Hollywood hills night",
           "star": false,
+          "src": "assets/b176-1.jpg",
+          "credit": "Civitatis",
+          "source": "https://alltrippers.civitatis.com/en/los-angeles/hollywood-night-tour/",
+          "w": 780,
+          "h": 521,
           "at": 13,
-          "tries": 2
+          "reused": "b176-1"
         }
       ],
       "vo": "vo/b11.flac",
@@ -1035,9 +1046,18 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Palm Beach County Florida 1970s",
-          "star": false,
-          "tries": 2
+          "q": "Burt Reynolds 2017",
+          "src": "assets/b44-0.jpg",
+          "credit": "IMDb",
+          "source": "https://www.imdb.com/name/nm0000608/",
+          "w": 1000,
+          "h": 1544,
+          "focus": {
+            "x": 0.544,
+            "y": 0.33
+          },
+          "face": 0.64,
+          "reused": "b44-0"
         },
         {
           "kind": "photo",
@@ -1149,10 +1169,19 @@
         },
         {
           "kind": "photo",
-          "q": "Burt Reynolds Hobe Sound mansion exterior",
-          "star": false,
+          "q": "Burt Reynolds Jupiter Florida 2010s",
+          "src": "assets/b43-0.jpg",
+          "credit": "Jupiter, FL",
+          "source": "https://www.jupiter.fl.us/1584/Remembering-Burt",
+          "w": 928,
+          "h": 523,
+          "focus": {
+            "x": 0.45,
+            "y": 0.564
+          },
+          "face": 0.76,
           "at": 14,
-          "tries": 2
+          "reused": "b43-0"
         }
       ],
       "vo": "vo/b24.flac",
@@ -1386,10 +1415,15 @@
         },
         {
           "kind": "photo",
-          "q": "Burt Reynolds ranch Jupiter Florida",
+          "q": "Burt Reynolds home Florida waterway",
           "star": false,
+          "src": "assets/b43-1.jpg",
+          "credit": "ActiveRain",
+          "source": "https://activerain.com/blogsview/1877713/burt-reynolds-16m-jupiter-estate-dropped-to-asking-price-of-8-995m",
+          "w": 500,
+          "h": 800,
           "at": 27,
-          "tries": 2
+          "reused": "b43-1"
         }
       ],
       "vo": "vo/b28.flac",
@@ -1682,15 +1716,14 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Burt Reynolds Hobe Sound house for sale",
+          "q": "Burt Reynolds Hobe Sound estate aerial",
           "star": false,
-          "year": 2006,
-          "tries": 1,
-          "src": "assets/b34-0.jpg",
-          "credit": "Zillow",
-          "source": "https://www.zillow.com/homedetails/1210-King-Gap-Rd-Highlands-NC-28741/65650467_zpid/",
-          "w": 1366,
-          "h": 768
+          "src": "assets/b23-1.jpg",
+          "credit": "The Christian Science Monitor",
+          "source": "https://www.csmonitor.com/Business/new-economy/2011/0818/Burt-Reynolds-sees-his-Florida-mansion-go-into-foreclosure",
+          "w": 900,
+          "h": 600,
+          "reused": "b23-1"
         }
       ],
       "figure": {
@@ -1835,10 +1868,15 @@
         },
         {
           "kind": "photo",
-          "q": "Burt Reynolds Hobe Sound estate gate",
+          "q": "Burt Reynolds home theater Hobe Sound",
           "star": false,
+          "src": "assets/b27-0.jpg",
+          "credit": "YouTube",
+          "source": "https://www.youtube.com/watch?v=Nv2Fuzwsim8",
+          "w": 1280,
+          "h": 720,
           "at": 14,
-          "tries": 2
+          "reused": "b27-0"
         }
       ],
       "vo": "vo/b37.flac",
@@ -1879,15 +1917,14 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Burt Reynolds Hobe Sound house sold 2015",
+          "q": "Burt Reynolds Hobe Sound pool dock",
           "star": false,
-          "year": 2015,
-          "tries": 1,
-          "src": "assets/b38-0.jpg",
-          "credit": "This is Money",
-          "source": "https://www.thisismoney.co.uk/money/celebritymoney/article-2026997/Burt-Reynolds-lose-mansion-falling-700k-mortgage.html",
-          "w": 1024,
-          "h": 615
+          "src": "assets/b28-0.jpg",
+          "credit": "Pinterest",
+          "source": "https://uk.pinterest.com/pin/burt-reynolds-florida-mansion-with-helipad-and-waterfront-dock--413134965795824188/",
+          "w": 634,
+          "h": 773,
+          "reused": "b28-0"
         }
       ],
       "year": 2015,
@@ -1912,22 +1949,27 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Burt Reynolds Hobe Sound house for sale listing",
+          "q": "Burt Reynolds Valhalla Hobe Sound house",
           "star": false,
-          "tries": 2
+          "src": "assets/b24-0.jpg",
+          "credit": "Daily Mail",
+          "source": "https://www.dailymail.com/news/article-3233225/Burt-Reynolds-Florida-mansion-sells-3-3million-nine-years-sale-Hollywood-star-allowed-LIVE-longtime-home.html",
+          "w": 634,
+          "h": 773,
+          "reused": "b24-0"
         },
         {
           "kind": "photo",
-          "q": "Burt Reynolds Hobe Sound house aerial",
+          "q": "Burt Reynolds Hobe Sound mansion",
           "star": false,
+          "src": "assets/b35-0.jpg",
+          "credit": "Pinterest",
+          "source": "https://mx.pinterest.com/pin/413134965795824188/",
+          "w": 634,
+          "h": 773,
+          "unchecked": true,
           "at": 8,
-          "tries": 1,
-          "src": "assets/b39-1.jpg",
-          "credit": "Tampa Bay Times",
-          "source": "https://www.tampabay.com/archive/2011/08/17/burt-reynolds-house-in-hobe-sound-being-foreclosed-on/",
-          "w": 2800,
-          "h": 2098,
-          "unchecked": true
+          "reused": "b35-0"
         }
       ],
       "split": {
@@ -2011,9 +2053,18 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Burt Reynolds Hobe Sound estate aerial view",
-          "star": false,
-          "tries": 1
+          "q": "Burt Reynolds Jupiter Florida",
+          "src": "assets/b22-1.jpg",
+          "credit": "YouTube",
+          "source": "https://www.youtube.com/watch?v=lLbUw4G1WCc",
+          "w": 1280,
+          "h": 720,
+          "focus": {
+            "x": 0.836,
+            "y": 0.474
+          },
+          "face": 0.68,
+          "reused": "b22-1"
         }
       ],
       "kinetic": {
@@ -2035,9 +2086,14 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Charles Modica St. George's University",
+          "q": "Hobe Sound Florida intracoastal waterway",
           "star": false,
-          "tries": 2
+          "src": "assets/b23-0.jpg",
+          "credit": "Florida Hikes",
+          "source": "https://floridahikes.com/hobe-sound/",
+          "w": 2560,
+          "h": 1440,
+          "reused": "b23-0"
         }
       ],
       "lower": {
@@ -2204,10 +2260,15 @@
         },
         {
           "kind": "photo",
-          "q": "Burt Reynolds Florida sunset waterway",
+          "q": "Burt Reynolds Valhalla Hobe Sound house",
           "star": false,
+          "src": "assets/b24-0.jpg",
+          "credit": "Daily Mail",
+          "source": "https://www.dailymail.com/news/article-3233225/Burt-Reynolds-Florida-mansion-sells-3-3million-nine-years-sale-Hollywood-star-allowed-LIVE-longtime-home.html",
+          "w": 634,
+          "h": 773,
           "at": 14,
-          "tries": 2
+          "reused": "b24-0"
         }
       ],
       "vo": "vo/b45.flac",
@@ -2253,9 +2314,14 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Mulholland Drive sign Los Angeles",
+          "q": "Marlon Brando Jack Nicholson friends",
           "star": false,
-          "tries": 2
+          "src": "assets/b70-2.jpg",
+          "credit": "Reddit",
+          "source": "https://www.reddit.com/r/OldSchoolCool/comments/fflymm/marlon_brando_and_jack_nicholson_in_1976/",
+          "w": 500,
+          "h": 700,
+          "reused": "b70-2"
         },
         {
           "kind": "photo",
@@ -2296,13 +2362,14 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Mulholland Drive Los Angeles 1970s photo",
+          "q": "Jack Nicholson home Mulholland Drive aerial",
           "star": false,
-          "src": "assets/b48-0.jpg",
-          "credit": "Curbside Classic -",
-          "source": "https://www.curbsideclassic.com/blog/racing-memories-from-mulholland-drive-1970s-l-a-car-culture-remembered/",
-          "w": 2560,
-          "h": 1779
+          "src": "assets/b69-0.jpg",
+          "credit": "Pinterest",
+          "source": "https://www.pinterest.com/pin/jack-nicholsons-beverly-hills-mansion--997195542481116527/",
+          "w": 735,
+          "h": 512,
+          "reused": "b69-0"
         },
         {
           "kind": "photo",
@@ -3005,10 +3072,14 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Marlon Brando 2004 death newspaper",
+          "q": "Marlon Brando 1970s portrait",
           "star": false,
-          "year": 2004,
-          "tries": 2
+          "src": "assets/b49-2.jpg",
+          "credit": "Wikipedia",
+          "source": "https://en.wikipedia.org/wiki/Marlon_Brando",
+          "w": 1028,
+          "h": 1320,
+          "reused": "b49-2"
         },
         {
           "kind": "photo",
@@ -3076,10 +3147,15 @@
         },
         {
           "kind": "photo",
-          "q": "Jack Nicholson 2005",
+          "q": "Jack Nicholson Mulholland Drive home",
           "star": false,
+          "src": "assets/b48-1.jpg",
+          "credit": "HELLO! Magazine",
+          "source": "https://www.hellomagazine.com/homes/814979/jack-nicholson-secluded-10m-estate-is-his-private-haven/",
+          "w": 960,
+          "h": 761,
           "at": 12,
-          "tries": 2
+          "reused": "b48-1"
         }
       ],
       "figure": {
@@ -3212,9 +3288,14 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Marlon Brando house Mulholland mold",
+          "q": "Marlon Brando house Mulholland Drive aerial",
           "star": false,
-          "tries": 2
+          "src": "assets/b59-0.jpg",
+          "credit": "Virtual Globetrotting",
+          "source": "https://virtualglobetrotting.com/map/jack-nicholsons-house-7/view/google/",
+          "w": 500,
+          "h": 500,
+          "reused": "b59-0"
         }
       ],
       "vo": "vo/b68.flac",
@@ -3310,9 +3391,14 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "12900 Mulholland Drive",
+          "q": "Marlon Brando house Mulholland",
           "star": false,
-          "tries": 2
+          "src": "assets/b51-0.jpg",
+          "credit": "Gentleman's Journal",
+          "source": "https://www.thegentlemansjournal.com/article/step-inside-marlon-brandos-hollywood-hills-home/",
+          "w": 1200,
+          "h": 627,
+          "reused": "b51-0"
         },
         {
           "kind": "photo",
@@ -4156,9 +4242,14 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Steve McQueen residence Palm Springs restored",
+          "q": "Mojave desert landscape",
           "star": false,
-          "tries": 2
+          "src": "assets/b72-0.jpg",
+          "credit": "Alta Journal",
+          "source": "https://www.altaonline.com/dispatches/a5695/our-magnificent-mojave/",
+          "w": 1200,
+          "h": 602,
+          "reused": "b72-0"
         }
       ],
       "vo": "vo/b86.flac",
@@ -4219,23 +4310,38 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Steve McQueen residence restoration",
+          "q": "Steve McQueen house Palm Springs Kaptur",
           "star": false,
-          "tries": 2
+          "src": "assets/b77-0.jpg",
+          "credit": "mcqueen-residence.org",
+          "source": "https://mcqueen-residence.org/",
+          "w": 750,
+          "h": 500,
+          "reused": "b77-0"
         },
         {
           "kind": "photo",
-          "q": "Steve McQueen residence pecky cypress",
+          "q": "Steve McQueen residence rumpus room",
           "star": false,
+          "src": "assets/b81-1.jpg",
+          "credit": "www.mcmrescue.org",
+          "source": "https://www.mcmrescue.org/projects/mcqueen",
+          "w": 750,
+          "h": 690,
           "at": 18,
-          "tries": 2
+          "reused": "b81-1"
         },
         {
           "kind": "photo",
-          "q": "Steve McQueen residence restored interior",
+          "q": "Steve McQueen Palm Springs house exterior",
           "star": false,
+          "src": "assets/b79-0.jpg",
+          "credit": "Architectural Digest",
+          "source": "https://www.architecturaldigest.com/gallery/steve-mcqueen-former-midcentury-modern-house",
+          "w": 1024,
+          "h": 681,
           "at": 30,
-          "tries": 2
+          "reused": "b79-0"
         }
       ],
       "vo": "vo/b88.flac",
@@ -4287,10 +4393,14 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Steve McQueen residence Class 1 historic site Palm Springs",
+          "q": "Steve McQueen Palm Springs house",
           "star": false,
-          "year": 2019,
-          "tries": 2
+          "src": "assets/b76-0.jpg",
+          "credit": "Open Space Series",
+          "source": "https://openspaceseries.com/blog/open-space-the-steve-mcqueen-residence-hugh-m-kaptur-1964",
+          "w": 2500,
+          "h": 1667,
+          "reused": "b76-0"
         }
       ],
       "file": {
@@ -5109,18 +5219,29 @@
         },
         {
           "kind": "photo",
-          "q": "Sonny Bono Palm Springs mayor",
+          "q": "Sonny and Cher Comedy Hour 1972",
           "star": false,
+          "src": "assets/b93-0.jpg",
+          "credit": "IMDb",
+          "source": "https://www.imdb.com/title/tt0066717/",
+          "w": 1000,
+          "h": 1481,
+          "unchecked": true,
           "at": 16,
-          "year": 1988,
-          "tries": 2
+          "reused": "b93-0"
         },
         {
           "kind": "photo",
-          "q": "Sonny Bono Congressman",
+          "q": "Cher Bob Mackie gown 1970s",
           "star": false,
+          "src": "assets/b93-1.jpg",
+          "credit": "kr.pinterest.com",
+          "source": "https://kr.pinterest.com/pin/677439968982556331/",
+          "w": 617,
+          "h": 900,
+          "unchecked": true,
           "at": 28,
-          "tries": 2
+          "reused": "b93-1"
         }
       ],
       "vo": "vo/b106.flac",
@@ -5789,20 +5910,28 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Rock Hudson friends party 1970s Beverly Hills",
+          "q": "Rock Hudson portrait black and white",
           "star": false,
-          "src": "assets/b119-0.jpg",
-          "credit": "Fine Art Storehouse",
-          "source": "https://www.fineartstorehouse.com/bettmann-archive/actors-rock-hudson-friends-attending-party-38993329.html?srsltid=AY6E960qkGg5Ze1iv_Sk1tkwFmwQME99mQghUReKwBpwp8CaWA3BMuTC",
-          "w": 700,
-          "h": 621
+          "src": "assets/b131-1.jpg",
+          "credit": "Posterlounge",
+          "source": "https://www.posterlounge.com/p/365062.html?srsltid=AY6E963bHUAnccioXZJ7jcGkDE8rYZ7I5P0pby-Rj0Jzpr1TnTGZhYj1",
+          "w": 1500,
+          "h": 2000,
+          "unchecked": true,
+          "reused": "b131-1"
         },
         {
           "kind": "photo",
-          "q": "Rock Hudson front door",
+          "q": "Beverly Hills view from ridge",
           "star": false,
+          "src": "assets/b130-0.jpg",
+          "credit": "Mansion Global",
+          "source": "https://www.mansionglobal.com/articles/a-beverly-hills-home-with-a-view-6267",
+          "w": 900,
+          "h": 600,
+          "unchecked": true,
           "at": 14,
-          "tries": 2
+          "reused": "b130-0"
         }
       ],
       "vo": "vo/b119.flac",
@@ -5840,9 +5969,14 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Rock Hudson at home 1960s candid",
+          "q": "Rock Hudson pool Beverly Hills",
           "star": false,
-          "tries": 1
+          "src": "assets/b124-0.jpg",
+          "credit": "Gayety",
+          "source": "https://gayety.com/rock-hudson",
+          "w": 1000,
+          "h": 600,
+          "reused": "b124-0"
         }
       ],
       "vo": "vo/b120.flac",
@@ -5911,10 +6045,15 @@
         },
         {
           "kind": "photo",
-          "q": "Rock Hudson reading script at home",
-          "at": 20,
+          "q": "Rock Hudson 1970s portrait",
           "star": false,
-          "tries": 1
+          "src": "assets/b113-0.jpg",
+          "credit": "The Rock Hudson Project - WordPress.com",
+          "source": "https://therockhudsonproject.wordpress.com/2011/02/09/rock-hudson-in-the-seventies/",
+          "w": 575,
+          "h": 778,
+          "at": 20,
+          "reused": "b113-0"
         },
         {
           "kind": "photo",
@@ -6103,10 +6242,16 @@
         },
         {
           "kind": "photo",
-          "q": "Rock Hudson party friends 1970s",
+          "q": "Rock Hudson 1970s relaxing at home",
           "star": false,
+          "src": "assets/b122-2.jpg",
+          "credit": "LA Times",
+          "source": "https://www.latimes.com/business/real-estate/story/2020-05-05/onetime-rock-hudson-home-lists-above-the-sunset-strip",
+          "w": 1200,
+          "h": 675,
+          "unchecked": true,
           "at": 12,
-          "tries": 2
+          "reused": "b122-2"
         }
       ],
       "vo": "vo/b125.flac",
@@ -6142,17 +6287,26 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Rock Hudson 1980 portrait",
+          "film": "Pillow Talk",
           "star": false,
-          "year": 1985,
-          "tries": 1
+          "src": "assets/b114-1.jpg",
+          "credit": "Pillow Talk (1959) / TMDB",
+          "source": "https://www.themoviedb.org/movie/4952",
+          "w": 1280,
+          "h": 720,
+          "reused": "b114-1"
         },
         {
           "kind": "photo",
-          "q": "Rock Hudson news 1985",
+          "q": "Rock Hudson Susan Saint James McMillan",
           "star": false,
+          "src": "assets/b114-3.jpg",
+          "credit": "Pinterest",
+          "source": "https://www.pinterest.com/pin/rock-hudson-susan-saint-james-in-mcmillan-wife-197177-nbc--2885187235522056/",
+          "w": 725,
+          "h": 840,
           "at": 18,
-          "tries": 2
+          "reused": "b114-3"
         }
       ],
       "mode": "offair",
@@ -6204,9 +6358,14 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Rock Hudson memorial 1985",
+          "q": "Rock Hudson smiling portrait",
           "star": false,
-          "tries": 2
+          "src": "assets/b115-0.jpg",
+          "credit": "eBay",
+          "source": "https://www.ebay.com/itm/365294420060",
+          "w": 960,
+          "h": 1200,
+          "reused": "b115-0"
         },
         {
           "kind": "photo",
@@ -6389,9 +6548,14 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Rock Hudson at home candid",
+          "q": "Rock Hudson house Beverly Crest Drive",
           "star": false,
-          "tries": 2
+          "src": "assets/b116-0.jpg",
+          "credit": "Architectural Digest",
+          "source": "https://www.architecturaldigest.com/story/rock-hudson-former-home-for-sale",
+          "w": 1919,
+          "h": 1079,
+          "reused": "b116-0"
         },
         {
           "kind": "photo",
@@ -6722,9 +6886,14 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Elvis house 1174 Hillcrest Road view",
+          "q": "1174 Hillcrest Road Beverly Hills",
           "star": false,
-          "tries": 2
+          "src": "assets/b141-0.jpg",
+          "credit": "Zillow",
+          "source": "https://www.zillow.com/homedetails/1174-N-Hillcrest-Rd-Beverly-Hills-CA-90210/20534655_zpid/",
+          "w": 960,
+          "h": 720,
+          "reused": "b141-0"
         },
         {
           "kind": "photo",
@@ -6862,9 +7031,14 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Elvis Presley gate fans Beverly Hills 1970",
+          "q": "Elvis Presley signing autographs 1970",
           "star": false,
-          "tries": 2
+          "src": "assets/b148-1.jpg",
+          "credit": "Pinterest",
+          "source": "https://www.pinterest.com/pin/elvis-signing-autographs-sometime-in-1970--424816177321142817/",
+          "w": 736,
+          "h": 1033,
+          "reused": "b148-1"
         },
         {
           "kind": "photo",
@@ -7420,10 +7594,15 @@
         },
         {
           "kind": "photo",
-          "q": "Dean Martin Jeanne Martin 1960s photo",
-          "at": 12,
+          "q": "Dean Martin Jeanne Martin 1950s",
           "star": false,
-          "tries": 1
+          "src": "assets/b153-0.jpg",
+          "credit": "Reddit",
+          "source": "https://www.reddit.com/r/OldSchoolCool/comments/ajzdcq/dean_martin_and_jeanne_soontobe_martin_at_their/",
+          "w": 500,
+          "h": 651,
+          "at": 12,
+          "reused": "b153-0"
         }
       ],
       "year": 1955,
@@ -7593,9 +7772,15 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Dean Martin family pool 1960s",
+          "q": "Dean Martin family Christmas",
           "star": false,
-          "tries": 1
+          "src": "assets/b157-1.jpg",
+          "credit": "Frank Sinatra",
+          "source": "https://www.sinatra.com/legendary-dean-martin-and-frank-sinatra-family-christmas-show-premieres-on-pbs-stations-beginning-october-29/",
+          "w": 960,
+          "h": 720,
+          "unchecked": true,
+          "reused": "b157-1"
         },
         {
           "kind": "photo",
@@ -7651,9 +7836,14 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Jeanne Martin party 1960s",
+          "q": "Dean Martin family dinner 1960s",
           "star": false,
-          "tries": 2
+          "src": "assets/b13-1.jpg",
+          "credit": "LIFE",
+          "source": "https://www.life.com/people/dean-martin-photos-of-a-laid-back-legend/",
+          "w": 1024,
+          "h": 842,
+          "reused": "b13-1"
         },
         {
           "kind": "photo",
@@ -7822,14 +8012,15 @@
         },
         {
           "kind": "photo",
-          "q": "Dean Martin relaxing at home",
-          "at": 20,
+          "q": "Dean Martin smiling",
           "star": false,
-          "src": "assets/b158-1.jpg",
-          "credit": "TIME",
-          "source": "https://time.com/3879954/dean-martin-photos-of-a-laid-back-legend/",
-          "w": 1500,
-          "h": 998
+          "src": "assets/b175-0.jpg",
+          "credit": "Pinterest",
+          "source": "https://www.pinterest.com/pin/dean-martin-on-the-dean-martin-show-1967--914862402438383/",
+          "w": 500,
+          "h": 745,
+          "at": 20,
+          "reused": "b175-0"
         }
       ],
       "vo": "vo/b158.flac",
@@ -7879,9 +8070,14 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Dean Martin kids home 1960s",
+          "q": "Dean Martin children family",
           "star": false,
-          "tries": 2
+          "src": "assets/b154-1.jpg",
+          "credit": "InStyle",
+          "source": "https://www.instyle.com/dean-martin-kids-12075607",
+          "w": 1500,
+          "h": 1200,
+          "reused": "b154-1"
         },
         {
           "kind": "photo",
@@ -8140,10 +8336,15 @@
         },
         {
           "kind": "photo",
-          "q": "Dean Martin family dinner",
+          "q": "Dean Martin family 1960s home",
           "star": false,
+          "src": "assets/b151-0.jpg",
+          "credit": "Pinterest",
+          "source": "https://www.pinterest.com/pin/dean-martin-at-home-with-his-family-c-late-1960s--321796335848567645/",
+          "w": 500,
+          "h": 687,
           "at": 20,
-          "tries": 2
+          "reused": "b151-0"
         }
       ],
       "vo": "vo/b163.flac",
@@ -8441,9 +8642,14 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Los Angeles hills sunset aerial",
+          "q": "1970s Hollywood pool party photo",
           "star": false,
-          "tries": 2
+          "src": "assets/b00-0.jpg",
+          "credit": "Reddit",
+          "source": "https://www.reddit.com/r/OldSchoolCool/comments/12hkas6/poolside_party_in_1970/",
+          "w": 2800,
+          "h": 1881,
+          "reused": "b00-0"
         }
       ],
       "vo": "vo/b171.flac",
@@ -8538,10 +8744,15 @@
         },
         {
           "kind": "photo",
-          "q": "Elvis Presley 1970 concert",
+          "q": "Elvis Las Vegas 1969 International Hotel",
           "star": false,
+          "src": "assets/b135-2.jpg",
+          "credit": "Elvis Presley Music",
+          "source": "https://www.elvispresleymusic.com.au/pictures/1969-july-31.html",
+          "w": 508,
+          "h": 689,
           "at": 16,
-          "tries": 2
+          "reused": "b135-2"
         },
         {
           "kind": "photo",
