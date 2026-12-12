@@ -30,10 +30,7 @@
 | b32-1 | photo | eBay | https://www.ebay.com/itm/303798422821 |  |
 | b33-0 | photo | IMDb | https://www.imdb.com/title/tt3715074/ |  |
 | b35-0 | photo | American Jewelry and Loan | https://pawndetroit.com/lincoln-park/ |  |
-| b37-0 | photo | Burrell Printing | https://www.burrellprinting.com/product/kentucky-laser-pawn-ticket-10-1709/ |  |
-| b38-0 | photo | Behance | https://www.behance.net/gallery/199189087/Pawn-Shop-Environment |  |
 | b39-0 | photo | wepaymorepawn.com | https://wepaymorepawn.com/ |  |
-| b51-0 | photo | IMDb | https://www.imdb.com/name/nm0231587/ |  |
 | b52-0 | photo | CTPost | https://www.ctpost.com/opinion/article/opinion-the-legacy-the-jerry-springer-show-18073819.php |  |
 | b53-0 | photo | YouTube | https://www.youtube.com/watch?v=d-42lYc12N8 |  |
 | b53-1 | photo | Penrose Pawn Shop | https://www.penrosepawnshop.com/tools |  |
@@ -46,7 +43,6 @@
 | b65-0 | photo | Christie's | https://www.christies.com/en/stories/how-is-an-artwork-appraised-600df3356eb4490499f84f6e5003ce55 |  |
 | b66-0 | photo | Tripadvisor | https://www.tripadvisor.com/Attraction_Review-g45963-d1717873-Reviews-Gold_Silver_Pawn_Shop-Las_Vegas_Nevada.html |  |
 | b67-0 | photo | Diversity Networth Zone | https://pocketguides.animaldiversity.org/article/how-rick-harrison-s-pawn-stars-empire-shaped-his-pawn-stars-rick-harrison-net-worth-2020 |  |
-| b68-0 | photo | Wikimedia Commons - Wikimedia.org | https://commons.wikimedia.org/wiki/File:Pawn_Stars_bouncer.JPG |  |
 | b68-1 | photo | Reddit | https://www.reddit.com/r/weddingplanning/comments/16keilo/is_it_bad_luck_to_use_wedding_bands_from_the_pawn/ |  |
 | b71-0 | photo | Global Filmz Studios | https://globalfilmzstudios.com/best-reality-tv-film-crew/ |  |
 | b72-0 | photo | iwmbuzz.de | https://iwmbuzz.de/les-gold/ |  |
@@ -58,7 +54,6 @@
 | b81-0 | photo | IMDb | https://www.imdb.com/title/tt1674417/fullcredits/ |  |
 | b81-1 | photo | YouTube | https://www.youtube.com/watch?v=AMMoDPxFf1g |  |
 | b82-0 | photo | YouTube | https://www.youtube.com/watch?v=W2-6kJ9HEbY |  |
-| b83-0 | photo | Burrell Printing | https://www.burrellprinting.com/product/florida-laser-sheet-pawn-ticket-10-0909-01/?queryID=883e4493649b33c14df15fa715858862 |  |
 | b84-0 | photo | WLRN | https://www.wlrn.org/news/2022-08-23/tampa-area-pawn-shops-are-doing-more-business-as-people-struggle-with-gas-prices-inflation |  |
 | b86-0 | photo | Now TV | https://www.nowtv.com/watch/hardcore-pawn/iYEQZ3xb9BJJndauHy1t5L/seasons/12/episodes/meet-the-new-girl-episode-1/A5EK7bA76USp44D28U3Yq |  |
 | b88-0 | photo | Vistamax Productions | https://vistamax.com/reality-tv-production-bringing-your-vision-to-life/ |  |
@@ -67,11 +62,9 @@
 | b95-0 | photo | Dr. Kit | https://www.drkit.org/camera-operator-television-and-video/ |  |
 | b96-1 | photo | Payment Nerds | https://paymentnerds.com/blog/pawn-shop-merchant-account-guide-2026-best-payment-processing-solutions-for-pawn-and-resale-retailers/ |  |
 | b99-0 | photo | X | https://x.com/BobbyJaniec |  |
-| b102-0 | photo | YouTube | https://www.youtube.com/watch?v=mtEn6ngeKOI |  |
 | b104-1 | photo | Palmdale Pawn Shop | https://www.palmdalepawn.com/departments/electronics/ |  |
 | b105-0 | photo | Acuform Architecture | https://acuform.com/portfolio/cash-america-pawn/ |  |
 | b106-0 | photo | YouTube | https://www.youtube.com/watch?v=E8ldrzSI1NY |  |
-| b107-0 | photo | American Jewelry and Loan | https://pawndetroit.com/jobs/ |  |
 | b108-0 | photo | Dixie Pawn & Jewelry | https://dixiepawnfl.com/hollywood-quality-used-tools/ |  |
 | b109-1 | photo | Reddit | https://www.reddit.com/r/jewelers/comments/1iypmjm/my_mother_gave_me_the_rings_my_father_used_for/ |  |
 | b110-0 | photo | Macomb Daily | https://www.macombdaily.com/2023/09/11/pawn-stars-do-america-is-shooting-in-detroit-for-six-days/ |  |
@@ -86,13 +79,10 @@
 | b127-0 | photo | Yelp | https://m.yelp.com/search?find_desc=Pawn+Shop+Electronics&find_loc=Minneapolis%2C+MN |  |
 | b131-0 | photo | Yelp | https://m.yelp.com/search?find_desc=Pawn+Shops&find_loc=Auburn%2C+WA |  |
 | b134-0 | photo | Visual Impact Blog | https://blog.visuals.tv/day-in-the-life-reality-tv-cameraman |  |
-| b135-0 | photo | Etsy | https://www.etsy.com/il-en/listing/4338241085/autographed-les-gold-hardcore-pawn-8x10 |  |
-| b140-0 | photo | YouTube | https://www.youtube.com/watch?v=x4UjKodSiZw |  |
 | b142-0 | photo | Moody College of Communication - The University of Texas at Austin | https://moody.utexas.edu/about/facilities/room/cmb-4112a-rtf-edit-suite |  |
 | b143-0 | photo | American Jewelry and Loan | https://pawndetroit.com/seth/ |  |
 | b143-1 | photo | Storyline Studios | https://www.storylinestudios.com/facilities/editing-suite |  |
 | b145-0 | photo | Videomaker | https://www.videomaker.com/article/c03/17058-organizing-the-timeline/ |  |
-| b146-0 | photo | StockCake | https://stockcake.com/i/vintage-film-studio_1910826_1287297 |  |
 | b147-0 | photo | Studio Lab | https://studiolab.one/edit-suite/ |  |
 | b148-0 | photo | Careers in Film | https://www.careersinfilm.com/camera-operator/ |  |
 | b150-0 | photo | Podcast Addict | https://podcastaddict.com/heroes-in-business/episode/120163203 |  |
@@ -106,14 +96,10 @@
 | b165-0 | photo | YouTube | https://www.youtube.com/watch?v=cUXeRta6Ayk |  |
 | b168-0 | photo | The Movie Database | https://www.themoviedb.org/person/4749351-karen-mitchel |  |
 | b169-0 | photo | Twister Display | https://twisterdisplay.com/spacesaver-dunker/?srsltid=AY6E963gVHulrRw6vgEq6lKJBpnKsUYjuruD4gl2FZOdcUUMnOyLmwF4 |  |
-| b171-0 | photo | GoSports | https://www.playgosports.com/products/gosports-splashtower-dunk-tank-game?srsltid=AY6E963FRBdnnym7SaP6eVEshrzlT7QqSy_3l1YRm2W5jsdhIneI1sql |  |
 | b174-0 | photo | Society of Camera Operators | https://soc.org/project/survivor-part-i/ |  |
 | b178-0 | photo | wimpeyspawn.net | https://wimpeyspawn.net/ |  |
 | b179-0 | photo | Blue Apple Productions | https://blueappleproductions.com/products/dunk-tank |  |
-| b182-0 | photo | X | https://x.com/KarenMitchel_ |  |
 | b187-0 | photo | Fun Play Inflatables | https://www.funplay.biz/all-categories/dunk-tank/dunk-tank/ |  |
 | b194-0 | photo | Slide N Bounce Party Rentals | https://www.slidenbouncepartyrentals.com/items/dunk_tank/ |  |
-| b195-0 | photo | Wikipedia | https://en.wikipedia.org/wiki/Dunk_tank |  |
-| b201-0 | photo | StockCake | https://stockcake.com/i/film-editing-process_1238653_952510 |  |
 | b219-0 | photo | JOHNGY'S BEAT | http://www.johngysbeat.com/2012/10/hardcore-pawn-with-seth-and-ashley-and.html |  |
 | b251-0 | photo | Wikipedia | https://en.wikipedia.org/wiki/Downtown_Detroit |  |
