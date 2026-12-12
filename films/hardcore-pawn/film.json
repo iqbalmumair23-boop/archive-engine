@@ -19,9 +19,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Hardcore Pawn dunk tank",
-          "star": false,
-          "tries": 1
+          "q": "dunk tank event",
+          "star": false
         },
         {
           "kind": "photo",
@@ -240,9 +239,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Hardcore Pawn",
-          "star": false,
-          "tries": 1
+          "q": "pawn shop sign neon",
+          "star": false
         }
       ],
       "mode": "onair",
@@ -312,12 +310,6 @@
             "y": 0.434
           },
           "face": 0.61
-        },
-        {
-          "kind": "photo",
-          "q": "Les Gold Hardcore Pawn",
-          "at": 12,
-          "tries": 1
         }
       ],
       "vo": "vo/b07.flac",
@@ -383,9 +375,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Hardcore Pawn cast",
-          "star": false,
-          "tries": 1
+          "q": "Les Seth Ashley Gold truTV press photo",
+          "star": false
         }
       ],
       "vo": "vo/b09.flac",
@@ -542,8 +533,7 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Les Gold white sweater",
-          "tries": 1
+          "q": "Les Gold book signing"
         }
       ],
       "vo": "vo/b14.flac",
@@ -614,8 +604,7 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Les Gold pawnbroker",
-          "tries": 1
+          "q": "Les Gold For the Love of Gold book"
         }
       ],
       "vo": "vo/b17.flac",
@@ -644,9 +633,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "American Jewelry and Loan sign",
-          "star": false,
-          "tries": 1
+          "q": "American Jewelry and Loan Detroit exterior",
+          "star": false
         }
       ],
       "year": 1978,
@@ -724,9 +712,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Hardcore Pawn customer argument",
-          "star": false,
-          "tries": 1
+          "q": "customer arguing at counter",
+          "star": false
         }
       ],
       "vo": "vo/b21.flac",
@@ -756,9 +743,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "American Jewelry and Loan showroom",
-          "star": false,
-          "tries": 1
+          "q": "American Jewelry and Loan 20450 Greenfield",
+          "star": false
         }
       ],
       "vo": "vo/b22.flac",
@@ -989,8 +975,7 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Les Gold counting money",
-          "tries": 1
+          "q": "Les Gold Detroit Free Press"
         }
       ],
       "vo": "vo/b29.flac",
@@ -1010,9 +995,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "electric bill past due notice",
-          "star": false,
-          "tries": 1
+          "q": "pawn shop guitars wall",
+          "star": false
         }
       ],
       "vo": "vo/b30.flac",
@@ -1155,9 +1139,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "pawn shop counter",
-          "star": false,
-          "tries": 1
+          "q": "pawn shop gold jewelry case",
+          "star": false
         }
       ],
       "vo": "vo/b34.flac",
@@ -1221,8 +1204,7 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Les Gold commercial",
-          "tries": 1
+          "q": "Les Gold red carpet"
         }
       ],
       "vo": "vo/b36.flac",
@@ -1242,13 +1224,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "pawn ticket",
-          "star": false,
-          "src": "assets/b37-0.jpg",
-          "credit": "Burrell Printing",
-          "source": "https://www.burrellprinting.com/product/kentucky-laser-pawn-ticket-10-1709/",
-          "w": 1000,
-          "h": 1000
+          "q": "pawn shop watches display",
+          "star": false
         }
       ],
       "vo": "vo/b37.flac",
@@ -1275,13 +1252,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "pawn shop interior",
-          "star": false,
-          "src": "assets/b38-0.jpg",
-          "credit": "Behance",
-          "source": "https://www.behance.net/gallery/199189087/Pawn-Shop-Environment",
-          "w": 1400,
-          "h": 933
+          "q": "pawn shop TVs for sale",
+          "star": false
         }
       ],
       "vo": "vo/b38.flac",
@@ -1333,8 +1305,7 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Les Gold portrait",
-          "tries": 1
+          "q": "Les Gold 2011"
         }
       ],
       "vo": "vo/b40.flac",
@@ -1359,8 +1330,7 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Les Gold counting money",
-          "tries": 1
+          "q": "Les Gold 2012"
         }
       ],
       "vo": "vo/b41.flac",
@@ -1391,9 +1361,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Hardcore Pawn camera crew",
-          "star": false,
-          "tries": 1
+          "q": "reality show film crew store",
+          "star": false
         }
       ],
       "vo": "vo/b42.flac",
@@ -1418,9 +1387,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Hardcore Pawn customer thrown out",
-          "star": false,
-          "tries": 1
+          "q": "frustrated man at store counter",
+          "star": false
         }
       ],
       "vo": "vo/b43.flac",
@@ -1449,8 +1417,7 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Les Gold pawnbroker",
-          "tries": 1
+          "q": "Les Gold 2013"
         }
       ],
       "vo": "vo/b44.flac",
@@ -1473,9 +1440,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "pawn shop counter",
-          "star": false,
-          "tries": 1
+          "q": "pawnbroker loupe jewelry",
+          "star": false
         }
       ],
       "vo": "vo/b45.flac",
@@ -1497,9 +1463,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "American Jewelry and Loan showroom",
-          "star": false,
-          "tries": 1
+          "q": "American Jewelry and Loan sign",
+          "star": false
         }
       ],
       "vo": "vo/b46.flac",
@@ -1534,8 +1499,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Les Gold American Jewelry and Loan ad",
-          "tries": 1
+          "q": "American Jewelry and Loan parking lot",
+          "star": false
         }
       ],
       "vo": "vo/b48.flac",
@@ -1567,8 +1532,7 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Les Gold commercial",
-          "tries": 1
+          "q": "Les Gold 2016"
         }
       ],
       "vo": "vo/b49.flac",
@@ -1590,14 +1554,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Les Gold American Jewelry and Loan ad",
-          "tries": 1
-        },
-        {
-          "kind": "photo",
-          "q": "Les Gold 2010",
-          "at": 12,
-          "tries": 1
+          "q": "American Jewelry and Loan interior",
+          "star": false
         }
       ],
       "vo": "vo/b50.flac",
@@ -1634,19 +1592,10 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Richard Dominick producer",
-          "star": false,
-          "src": "assets/b51-0.jpg",
-          "credit": "IMDb",
-          "source": "https://www.imdb.com/name/nm0231587/",
-          "w": 1522,
-          "h": 1415
+          "q": "The Jerry Springer Show 1998",
+          "star": false
         }
       ],
-      "lower": {
-        "name": "Richard Dominick",
-        "role": "Producer"
-      },
       "vo": "vo/b51.flac",
       "vo_dur": 4.695,
       "words": [
@@ -1824,13 +1773,6 @@
           "source": "https://www.forbes.com/sites/davidparnell/2014/12/22/trutv-hardcore-pawn-on-people-and-pawning/",
           "w": 890,
           "h": 720
-        },
-        {
-          "kind": "photo",
-          "q": "American Jewelry and Loan storefront",
-          "star": false,
-          "at": 18,
-          "tries": 1
         }
       ],
       "vo": "vo/b56.flac",
@@ -1880,9 +1822,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Hardcore Pawn title card",
-          "star": false,
-          "tries": 1
+          "q": "truTV logo 2014",
+          "star": false
         }
       ],
       "vo": "vo/b57.flac",
@@ -1907,8 +1848,7 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Les Gold 2010",
-          "tries": 1
+          "q": "Les Gold 2018"
         }
       ],
       "vo": "vo/b58.flac",
@@ -1929,9 +1869,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "truTV logo",
-          "star": false,
-          "tries": 1
+          "q": "truTV Way More Fun",
+          "star": false
         }
       ],
       "year": 2010,
@@ -1965,9 +1904,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Hardcore Pawn truTV promo",
-          "star": false,
-          "tries": 1
+          "q": "Impractical Jokers 2014",
+          "star": false
         }
       ],
       "mode": "onair",
@@ -2018,9 +1956,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Hardcore Pawn cast truTV",
-          "star": false,
-          "tries": 1
+          "q": "Turner Broadcasting building Atlanta",
+          "star": false
         }
       ],
       "vo": "vo/b62.flac",
@@ -2163,10 +2100,9 @@
         },
         {
           "kind": "photo",
-          "q": "Hardcore Pawn customer argument",
+          "q": "angry woman shouting",
           "star": false,
-          "at": 5,
-          "tries": 1
+          "at": 5
         }
       ],
       "split": {
@@ -2197,13 +2133,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Hardcore Pawn security guard",
-          "star": false,
-          "src": "assets/b68-0.jpg",
-          "credit": "Wikimedia Commons - Wikimedia.org",
-          "source": "https://commons.wikimedia.org/wiki/File:Pawn_Stars_bouncer.JPG",
-          "w": 2800,
-          "h": 2100
+          "q": "security guard store entrance",
+          "star": false
         },
         {
           "kind": "photo",
@@ -2254,9 +2185,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Hardcore Pawn title card",
-          "star": false,
-          "tries": 1
+          "q": "truTV studio",
+          "star": false
         }
       ],
       "vo": "vo/b69.flac",
@@ -2278,9 +2208,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Hardcore Pawn poster",
-          "star": false,
-          "tries": 1
+          "q": "we buy gold sign",
+          "star": false
         }
       ],
       "year": 2013,
@@ -2410,9 +2339,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Hardcore Pawn cast truTV",
-          "star": false,
-          "tries": 1
+          "q": "cable TV channel guide",
+          "star": false
         }
       ],
       "vo": "vo/b74.flac",
@@ -2552,8 +2480,7 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Les Gold behind counter",
-          "tries": 1
+          "q": "Les Gold speaking event"
         }
       ],
       "vo": "vo/b79.flac",
@@ -2572,9 +2499,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Hardcore Pawn episode",
-          "star": false,
-          "tries": 1
+          "q": "cash loans sign",
+          "star": false
         }
       ],
       "vo": "vo/b80.flac",
@@ -2685,13 +2611,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "pawn ticket",
-          "star": false,
-          "src": "assets/b83-0.jpg",
-          "credit": "Burrell Printing",
-          "source": "https://www.burrellprinting.com/product/florida-laser-sheet-pawn-ticket-10-0909-01/?queryID=883e4493649b33c14df15fa715858862",
-          "w": 1000,
-          "h": 1000
+          "q": "pawn shop exterior night",
+          "star": false
         }
       ],
       "vo": "vo/b83.flac",
@@ -2733,8 +2654,7 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Les Gold behind counter",
-          "tries": 1
+          "q": "Les Gold Crain's Detroit"
         }
       ],
       "vo": "vo/b85.flac",
@@ -2764,10 +2684,9 @@
         },
         {
           "kind": "photo",
-          "q": "Hardcore Pawn angry customer",
+          "q": "store security officer",
           "star": false,
-          "at": 4,
-          "tries": 1
+          "at": 4
         }
       ],
       "split": {
@@ -2796,9 +2715,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Hardcore Pawn customer",
-          "star": false,
-          "tries": 1
+          "q": "man shouting angry",
+          "star": false
         }
       ],
       "vo": "vo/b87.flac",
@@ -2896,8 +2814,7 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Les Gold behind counter",
-          "tries": 1
+          "q": "Les Gold jewelry counter"
         }
       ],
       "vo": "vo/b90.flac",
@@ -2959,9 +2876,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Hardcore Pawn fight",
-          "star": false,
-          "tries": 1
+          "q": "heated argument two men",
+          "star": false
         }
       ],
       "mode": "onair",
@@ -2988,9 +2904,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Hardcore Pawn episode",
-          "star": false,
-          "tries": 1
+          "q": "gold scale jewelry weighing",
+          "star": false
         }
       ],
       "vo": "vo/b93.flac",
@@ -3020,9 +2935,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Hardcore Pawn customer",
-          "star": false,
-          "tries": 1
+          "q": "upset customer store",
+          "star": false
         }
       ],
       "vo": "vo/b94.flac",
@@ -3073,9 +2987,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Hardcore Pawn angry customer",
-          "star": false,
-          "tries": 1
+          "q": "customer arguing at counter",
+          "star": false
         },
         {
           "kind": "photo",
@@ -3123,8 +3036,7 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Les Gold behind counter",
-          "tries": 1
+          "q": "Les Gold gold chain"
         }
       ],
       "vo": "vo/b97.flac",
@@ -3145,9 +3057,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Hardcore Pawn episode",
-          "star": false,
-          "tries": 1
+          "q": "jeweler loupe diamond ring",
+          "star": false
         }
       ],
       "vo": "vo/b98.flac",
@@ -3205,9 +3116,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Hardcore Pawn customer",
-          "star": false,
-          "tries": 1
+          "q": "frustrated man at store counter",
+          "star": false
         }
       ],
       "vo": "vo/b100.flac",
@@ -3244,13 +3154,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Bobby Janiec",
-          "star": false,
-          "src": "assets/b102-0.jpg",
-          "credit": "YouTube",
-          "source": "https://www.youtube.com/watch?v=mtEn6ngeKOI",
-          "w": 1280,
-          "h": 720
+          "q": "Bobby Janiec 2023",
+          "star": false
         }
       ],
       "vo": "vo/b102.flac",
@@ -3274,9 +3179,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Bobby Janiec Hardcore Pawn",
-          "star": false,
-          "tries": 1
+          "q": "Bobby J pawn Detroit",
+          "star": false
         }
       ],
       "vo": "vo/b103.flac",
@@ -3294,9 +3198,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Hardcore Pawn behind the scenes",
-          "star": false,
-          "tries": 1
+          "q": "boom microphone operator",
+          "star": false
         },
         {
           "kind": "photo",
@@ -3405,13 +3308,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "American Jewelry and Loan employees",
-          "star": false,
-          "src": "assets/b107-0.jpg",
-          "credit": "American Jewelry and Loan",
-          "source": "https://pawndetroit.com/jobs/",
-          "w": 1000,
-          "h": 1000
+          "q": "American Jewelry and Loan jewelry counter",
+          "star": false
         }
       ],
       "vo": "vo/b107.flac",
@@ -3459,9 +3357,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Bobby Janiec Hardcore Pawn",
-          "star": false,
-          "tries": 1
+          "q": "Bobby Janiec interview",
+          "star": false
         },
         {
           "kind": "photo",
@@ -3536,9 +3433,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Hardcore Pawn staff",
-          "star": false,
-          "tries": 1
+          "q": "money counting machine",
+          "star": false
         }
       ],
       "vo": "vo/b111.flac",
@@ -3564,9 +3460,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Bobby J Hardcore Pawn",
-          "star": false,
-          "tries": 1
+          "q": "Bobby J Hardcore Pawn employee",
+          "star": false
         }
       ],
       "year": 2023,
@@ -3636,9 +3531,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Bobby Janiec Hardcore Pawn",
-          "star": false,
-          "tries": 1
+          "q": "Hardcore Pawn employees counter",
+          "star": false
         }
       ],
       "vo": "vo/b114.flac",
@@ -3662,9 +3556,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "American Jewelry and Loan employees",
-          "star": false,
-          "tries": 1
+          "q": "American Jewelry and Loan guitars",
+          "star": false
         }
       ],
       "vo": "vo/b115.flac",
@@ -3695,13 +3588,6 @@
           "source": "https://globalfilmzstudios.com/how-to-hire-a-reality-tv-production-company/",
           "w": 2560,
           "h": 1920
-        },
-        {
-          "kind": "photo",
-          "q": "Hardcore Pawn customer argument",
-          "star": false,
-          "at": 11,
-          "tries": 1
         }
       ],
       "vo": "vo/b116.flac",
@@ -3771,9 +3657,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Bobby Janiec",
-          "star": false,
-          "tries": 1
+          "q": "American Jewelry and Loan staff",
+          "star": false
         },
         {
           "kind": "photo",
@@ -3879,9 +3764,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Hardcore Pawn behind the scenes",
-          "star": false,
-          "tries": 1
+          "q": "camera operator shoulder rig",
+          "star": false
         }
       ],
       "vo": "vo/b121.flac",
@@ -3945,9 +3829,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Hardcore Pawn camera crew",
-          "star": false,
-          "tries": 1
+          "q": "director monitor on set",
+          "star": false
         }
       ],
       "vo": "vo/b123.flac",
@@ -3973,9 +3856,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Bobby Janiec Hardcore Pawn",
-          "star": false,
-          "tries": 1
+          "q": "Bobby Janiec 2023",
+          "star": false
         }
       ],
       "vo": "vo/b124.flac",
@@ -4030,9 +3912,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Bobby J American Jewelry and Loan",
-          "star": false,
-          "tries": 1
+          "q": "Bobby J pawn Detroit",
+          "star": false
         }
       ],
       "vo": "vo/b126.flac",
@@ -4064,12 +3945,6 @@
           "source": "https://m.yelp.com/search?find_desc=Pawn+Shop+Electronics&find_loc=Minneapolis%2C+MN",
           "w": 1000,
           "h": 1000
-        },
-        {
-          "kind": "photo",
-          "q": "Les Gold counting money",
-          "at": 10,
-          "tries": 1
         }
       ],
       "vo": "vo/b127.flac",
@@ -4102,9 +3977,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Bobby Janiec Hardcore Pawn",
-          "star": false,
-          "tries": 1
+          "q": "Bobby Janiec interview",
+          "star": false
         }
       ],
       "vo": "vo/b128.flac",
@@ -4133,9 +4007,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Hardcore Pawn staff",
-          "star": false,
-          "tries": 1
+          "q": "counting hundred dollar bills hands",
+          "star": false
         }
       ],
       "vo": "vo/b129.flac",
@@ -4165,9 +4038,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Bobby J Hardcore Pawn",
-          "star": false,
-          "tries": 1
+          "q": "Bobby J Hardcore Pawn employee",
+          "star": false
         }
       ],
       "vo": "vo/b130.flac",
@@ -4236,9 +4108,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Hardcore Pawn customer thrown out",
-          "star": false,
-          "tries": 1
+          "q": "angry woman shouting",
+          "star": false
         }
       ],
       "vo": "vo/b132.flac",
@@ -4265,9 +4136,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Bobby Janiec Hardcore Pawn",
-          "star": false,
-          "tries": 1
+          "q": "Hardcore Pawn employees counter",
+          "star": false
         }
       ],
       "vo": "vo/b133.flac",
@@ -4329,17 +4199,7 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Les Gold leather jacket",
-          "src": "assets/b135-0.jpg",
-          "credit": "Etsy",
-          "source": "https://www.etsy.com/il-en/listing/4338241085/autographed-les-gold-hardcore-pawn-8x10",
-          "w": 1080,
-          "h": 1435,
-          "focus": {
-            "x": 0.391,
-            "y": 0.336
-          },
-          "face": 0.63
+          "q": "Les Gold with customer"
         }
       ],
       "vo": "vo/b135.flac",
@@ -4367,8 +4227,7 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Les Gold Hardcore Pawn sweater",
-          "tries": 1
+          "q": "Les Gold Hardcore Pawn season 3"
         }
       ],
       "vo": "vo/b137.flac",
@@ -4398,14 +4257,7 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Les Gold white sweater",
-          "tries": 1
-        },
-        {
-          "kind": "photo",
-          "q": "Les Gold white sweater",
-          "at": 14,
-          "tries": 1
+          "q": "Les Gold Hardcore Pawn season 5"
         }
       ],
       "vo": "vo/b138.flac",
@@ -4446,8 +4298,7 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Les Gold Hardcore Pawn",
-          "tries": 1
+          "q": "Les Gold Hardcore Pawn season 8"
         }
       ],
       "vo": "vo/b139.flac",
@@ -4465,17 +4316,7 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Les Gold leather jacket",
-          "src": "assets/b140-0.jpg",
-          "credit": "YouTube",
-          "source": "https://www.youtube.com/watch?v=x4UjKodSiZw",
-          "w": 1280,
-          "h": 720,
-          "focus": {
-            "x": 0.478,
-            "y": 0.484
-          },
-          "face": 0.58
+          "q": "Les Gold Hardcore Pawn Chicago"
         }
       ],
       "year": 2014,
@@ -4508,8 +4349,7 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Les Gold Hardcore Pawn sweater",
-          "tries": 1
+          "q": "Les Gold pawn king Detroit"
         }
       ],
       "vo": "vo/b141.flac",
@@ -4619,14 +4459,7 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Les Gold white sweater",
-          "tries": 1
-        },
-        {
-          "kind": "photo",
-          "q": "Les Gold leather jacket",
-          "at": 10,
-          "tries": 1
+          "q": "Les Gold Michigan"
         }
       ],
       "vo": "vo/b144.flac",
@@ -4696,13 +4529,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "film reels editing room",
-          "star": false,
-          "src": "assets/b146-0.jpg",
-          "credit": "StockCake",
-          "source": "https://stockcake.com/i/vintage-film-studio_1910826_1287297",
-          "w": 512,
-          "h": 512
+          "q": "avid editing suite",
+          "star": false
         }
       ],
       "vo": "vo/b146.flac",
@@ -4797,8 +4625,7 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Les Gold white sweater",
-          "tries": 1
+          "q": "Les Gold smiling"
         }
       ],
       "vo": "vo/b149.flac",
@@ -4960,8 +4787,7 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Les Gold Hardcore Pawn",
-          "tries": 1
+          "q": "Les Gold close up"
         }
       ],
       "figure": {
@@ -5019,8 +4845,7 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Les Gold leather jacket",
-          "tries": 1
+          "q": "Les Gold Oakland Press"
         }
       ],
       "vo": "vo/b156.flac",
@@ -5106,15 +4931,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "video editor timeline monitor",
-          "star": false,
-          "tries": 1
-        },
-        {
-          "kind": "photo",
-          "q": "Les Gold white sweater",
-          "at": 10,
-          "tries": 1
+          "q": "video editing timeline screen",
+          "star": false
         }
       ],
       "vo": "vo/b159.flac",
@@ -5147,8 +4965,7 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Les Gold Hardcore Pawn",
-          "tries": 1
+          "q": "Les Gold photo shoot"
         }
       ],
       "vo": "vo/b160.flac",
@@ -5199,8 +5016,7 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Les Gold leather jacket",
-          "tries": 1
+          "q": "Les Gold TV appearance"
         }
       ],
       "vo": "vo/b162.flac",
@@ -5221,9 +5037,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Hardcore Pawn camera crew",
-          "star": false,
-          "tries": 1
+          "q": "clapperboard film set",
+          "star": false
         }
       ],
       "vo": "vo/b163.flac",
@@ -5255,9 +5070,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Bobby Janiec",
-          "star": false,
-          "tries": 1
+          "q": "American Jewelry and Loan staff",
+          "star": false
         }
       ],
       "vo": "vo/b164.flac",
@@ -5306,9 +5120,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Hardcore Pawn Karen dunk tank",
-          "star": false,
-          "tries": 1
+          "q": "dunk tank throw ball",
+          "star": false
         }
       ],
       "mode": "onair",
@@ -5416,9 +5229,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Karen Mitchell Hardcore Pawn",
-          "star": false,
-          "tries": 1
+          "q": "Karen Hardcore Pawn employee",
+          "star": false
         }
       ],
       "vo": "vo/b170.flac",
@@ -5434,20 +5246,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "dunk tank splash",
-          "star": false,
-          "src": "assets/b171-0.jpg",
-          "credit": "GoSports",
-          "source": "https://www.playgosports.com/products/gosports-splashtower-dunk-tank-game?srsltid=AY6E963FRBdnnym7SaP6eVEshrzlT7QqSy_3l1YRm2W5jsdhIneI1sql",
-          "w": 2100,
-          "h": 2800
-        },
-        {
-          "kind": "photo",
-          "q": "Karen Hardcore Pawn truTV",
-          "star": false,
-          "at": 10,
-          "tries": 1
+          "q": "dunk tank target",
+          "star": false
         }
       ],
       "vo": "vo/b171.flac",
@@ -5482,9 +5282,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Bobby Janiec Hardcore Pawn",
-          "star": false,
-          "tries": 1
+          "q": "Bobby Janiec 2023",
+          "star": false
         }
       ],
       "vo": "vo/b172.flac",
@@ -5506,8 +5305,7 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Les Gold outside store",
-          "tries": 1
+          "q": "Les Gold Detroit News"
         }
       ],
       "vo": "vo/b173.flac",
@@ -5553,16 +5351,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Karen Mitchell Hardcore Pawn",
-          "star": false,
-          "tries": 1
-        },
-        {
-          "kind": "photo",
-          "q": "Bobby J American Jewelry and Loan",
-          "star": false,
-          "at": 14,
-          "tries": 1
+          "q": "Hardcore Pawn Karen Mitchell counter",
+          "star": false
         }
       ],
       "vo": "vo/b175.flac",
@@ -5605,9 +5395,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Bobby Janiec Hardcore Pawn",
-          "star": false,
-          "tries": 1
+          "q": "Bobby J pawn Detroit",
+          "star": false
         }
       ],
       "vo": "vo/b176.flac",
@@ -5628,9 +5417,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Karen Hardcore Pawn truTV",
-          "star": false,
-          "tries": 1
+          "q": "Karen Hardcore Pawn employee",
+          "star": false
         }
       ],
       "vo": "vo/b177.flac",
@@ -5699,13 +5487,6 @@
           "source": "https://blueappleproductions.com/products/dunk-tank",
           "w": 750,
           "h": 750
-        },
-        {
-          "kind": "photo",
-          "q": "Bobby J Hardcore Pawn",
-          "star": false,
-          "at": 10,
-          "tries": 1
         }
       ],
       "vo": "vo/b179.flac",
@@ -5740,9 +5521,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Bobby Janiec",
-          "star": false,
-          "tries": 1
+          "q": "Bobby Janiec interview",
+          "star": false
         }
       ],
       "vo": "vo/b180.flac",
@@ -5764,9 +5544,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Hardcore Pawn dunk tank",
-          "star": false,
-          "tries": 1
+          "q": "dunk tank charity event",
+          "star": false
         }
       ],
       "vo": "vo/b181.flac",
@@ -5784,13 +5563,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Karen Mitchell Hardcore Pawn",
-          "star": false,
-          "src": "assets/b182-0.jpg",
-          "credit": "X",
-          "source": "https://x.com/KarenMitchel_",
-          "w": 1056,
-          "h": 1430
+          "q": "Hardcore Pawn Karen Mitchell counter",
+          "star": false
         }
       ],
       "vo": "vo/b182.flac",
@@ -5811,9 +5585,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Bobby Janiec Hardcore Pawn",
-          "star": false,
-          "tries": 1
+          "q": "Bobby J Hardcore Pawn employee",
+          "star": false
         }
       ],
       "vo": "vo/b183.flac",
@@ -5833,8 +5606,7 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Les Gold outside store",
-          "tries": 1
+          "q": "Les Gold pawnbroker Detroit portrait"
         }
       ],
       "kinetic": {
@@ -5859,9 +5631,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Karen Mitchell Hardcore Pawn",
-          "star": false,
-          "tries": 1
+          "q": "Karen Hardcore Pawn employee",
+          "star": false
         }
       ],
       "vo": "vo/b185.flac",
@@ -5880,9 +5651,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Bobby J American Jewelry and Loan",
-          "star": false,
-          "tries": 1
+          "q": "Hardcore Pawn employees counter",
+          "star": false
         }
       ],
       "vo": "vo/b186.flac",
@@ -5945,9 +5715,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Bobby Janiec Hardcore Pawn",
-          "star": false,
-          "tries": 1
+          "q": "American Jewelry and Loan staff",
+          "star": false
         }
       ],
       "vo": "vo/b188.flac",
@@ -5975,9 +5744,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Karen Mitchell Hardcore Pawn",
-          "star": false,
-          "tries": 1
+          "q": "Hardcore Pawn Karen Mitchell counter",
+          "star": false
         }
       ],
       "vo": "vo/b189.flac",
@@ -6000,9 +5768,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Bobby J Hardcore Pawn",
-          "star": false,
-          "tries": 1
+          "q": "Bobby Janiec 2023",
+          "star": false
         }
       ],
       "vo": "vo/b190.flac",
@@ -6026,9 +5793,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Bobby Janiec Hardcore Pawn",
-          "star": false,
-          "tries": 1
+          "q": "Bobby J pawn Detroit",
+          "star": false
         }
       ],
       "vo": "vo/b191.flac",
@@ -6053,8 +5819,7 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Les Gold outside store",
-          "tries": 1
+          "q": "Les Gold entrepreneur"
         }
       ],
       "mode": "onair",
@@ -6080,9 +5845,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "television camera operator",
-          "star": false,
-          "tries": 1
+          "q": "television control room",
+          "star": false
         }
       ],
       "file": {
@@ -6149,13 +5913,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "dunk tank carnival",
-          "star": false,
-          "src": "assets/b195-0.jpg",
-          "credit": "Wikipedia",
-          "source": "https://en.wikipedia.org/wiki/Dunk_tank",
-          "w": 775,
-          "h": 591
+          "q": "dunk tank splash water",
+          "star": false
         }
       ],
       "vo": "vo/b195.flac",
@@ -6175,9 +5934,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Karen Mitchell Hardcore Pawn",
-          "star": false,
-          "tries": 1
+          "q": "Karen Hardcore Pawn employee",
+          "star": false
         }
       ],
       "vo": "vo/b196.flac",
@@ -6199,9 +5957,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Hardcore Pawn behind the scenes",
-          "star": false,
-          "tries": 1
+          "q": "film set lights",
+          "star": false
         }
       ],
       "vo": "vo/b197.flac",
@@ -6223,9 +5980,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Bobby Janiec",
-          "star": false,
-          "tries": 1
+          "q": "Bobby Janiec interview",
+          "star": false
         }
       ],
       "vo": "vo/b198.flac",
@@ -6243,9 +5999,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Bobby Janiec Hardcore Pawn",
-          "star": false,
-          "tries": 1
+          "q": "Bobby J Hardcore Pawn employee",
+          "star": false
         }
       ],
       "vo": "vo/b199.flac",
@@ -6264,9 +6019,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Hardcore Pawn camera crew",
-          "star": false,
-          "tries": 1
+          "q": "studio broadcast camera",
+          "star": false
         }
       ],
       "vo": "vo/b200.flac",
@@ -6293,13 +6047,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "film reels editing room",
-          "star": false,
-          "src": "assets/b201-0.jpg",
-          "credit": "StockCake",
-          "source": "https://stockcake.com/i/film-editing-process_1238653_952510",
-          "w": 1456,
-          "h": 816
+          "q": "film editor at desk",
+          "star": false
         }
       ],
       "vo": "vo/b201.flac",
@@ -6325,8 +6074,7 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Les Gold outside store",
-          "tries": 1
+          "q": "Les Gold 2019"
         }
       ],
       "vo": "vo/b202.flac",
@@ -6345,9 +6093,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Hardcore Pawn dunk tank",
-          "star": false,
-          "tries": 1
+          "q": "dunk tank event",
+          "star": false
         }
       ],
       "vo": "vo/b203.flac",
@@ -6378,16 +6125,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Hardcore Pawn Karen dunk tank",
-          "star": false,
-          "tries": 1
-        },
-        {
-          "kind": "photo",
-          "q": "pawned wedding rings",
-          "star": false,
-          "at": 11,
-          "tries": 1
+          "q": "dunk tank throw ball",
+          "star": false
         }
       ],
       "vo": "vo/b204.flac",
@@ -6423,9 +6162,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Karen Mitchell Hardcore Pawn",
-          "star": false,
-          "tries": 1
+          "q": "Hardcore Pawn Karen Mitchell counter",
+          "star": false
         }
       ],
       "vo": "vo/b205.flac",
@@ -6447,9 +6185,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Seth Gold Ashley Gold Hardcore Pawn",
-          "star": false,
-          "tries": 1
+          "q": "Hardcore Pawn season 2 cast",
+          "star": false
         }
       ],
       "vo": "vo/b207.flac",
@@ -6477,9 +6214,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Seth and Ashley Gold argue",
-          "star": false,
-          "tries": 1
+          "q": "Hardcore Pawn season 6 cast",
+          "star": false
         }
       ],
       "lower": {
@@ -6511,9 +6247,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Gold family Hardcore Pawn",
-          "star": false,
-          "tries": 1
+          "q": "Hardcore Pawn cast photo 2012",
+          "star": false
         }
       ],
       "mode": "onair",
@@ -6534,9 +6269,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Les Gold Seth Gold",
-          "star": false,
-          "tries": 1
+          "q": "Gold family Detroit pawn",
+          "star": false
         }
       ],
       "vo": "vo/b210.flac",
@@ -6561,9 +6295,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Ashley Gold Hardcore Pawn",
-          "star": false,
-          "tries": 1
+          "q": "Ashley Gold 2012",
+          "star": false
         }
       ],
       "vo": "vo/b211.flac",
@@ -6583,9 +6316,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Gold family Hardcore Pawn",
-          "star": false,
-          "tries": 1
+          "q": "Hardcore Pawn cast 2011",
+          "star": false
         }
       ],
       "vo": "vo/b212.flac",
@@ -6614,9 +6346,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Seth Gold Ashley Gold Hardcore Pawn",
-          "star": false,
-          "tries": 1
+          "q": "Hardcore Pawn cast 2013",
+          "star": false
         }
       ],
       "vo": "vo/b213.flac",
@@ -6641,9 +6372,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Gold family Hardcore Pawn",
-          "star": false,
-          "tries": 1
+          "q": "Hardcore Pawn promotional photo",
+          "star": false
         }
       ],
       "vo": "vo/b214.flac",
@@ -6661,9 +6391,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Seth Gold Ashley Gold Hardcore Pawn",
-          "star": false,
-          "tries": 1
+          "q": "Les Gold and Seth Gold store",
+          "star": false
         }
       ],
       "vo": "vo/b215.flac",
@@ -6694,9 +6423,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Les Gold Seth Ashley Hardcore Pawn",
-          "star": false,
-          "tries": 1
+          "q": "Les Gold and Ashley Gold",
+          "star": false
         }
       ],
       "vo": "vo/b216.flac",
@@ -6721,9 +6449,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Les Gold Seth Gold",
-          "star": false,
-          "tries": 1
+          "q": "Les Seth Ashley Gold truTV press photo",
+          "star": false
         }
       ],
       "vo": "vo/b217.flac",
@@ -6744,9 +6471,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Ashley Gold Hardcore Pawn",
-          "star": false,
-          "tries": 1
+          "q": "Ashley Gold 2014",
+          "star": false
         }
       ],
       "vo": "vo/b218.flac",
@@ -6790,16 +6516,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Seth and Ashley Gold argue",
-          "star": false,
-          "tries": 1
-        },
-        {
-          "kind": "photo",
-          "q": "Gold family Hardcore Pawn",
-          "star": false,
-          "at": 10,
-          "tries": 1
+          "q": "Hardcore Pawn season 2 cast",
+          "star": false
         }
       ],
       "vo": "vo/b220.flac",
@@ -6832,9 +6550,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Les Gold Seth Gold",
-          "star": false,
-          "tries": 1
+          "q": "Hardcore Pawn season 6 cast",
+          "star": false
         }
       ],
       "vo": "vo/b221.flac",
@@ -6855,9 +6572,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Ashley Gold Hardcore Pawn",
-          "star": false,
-          "tries": 1
+          "q": "Ashley Gold Hardcore Pawn season 2",
+          "star": false
         }
       ],
       "vo": "vo/b222.flac",
@@ -6885,9 +6601,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Seth Gold Ashley Gold Hardcore Pawn",
-          "star": false,
-          "tries": 1
+          "q": "Hardcore Pawn cast photo 2012",
+          "star": false
         }
       ],
       "vo": "vo/b223.flac",
@@ -6909,9 +6624,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Gold family Hardcore Pawn",
-          "star": false,
-          "tries": 1
+          "q": "Gold family Detroit pawn",
+          "star": false
         }
       ],
       "vo": "vo/b224.flac",
@@ -6937,9 +6651,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Gold family Hardcore Pawn",
-          "star": false,
-          "tries": 1
+          "q": "Hardcore Pawn cast 2011",
+          "star": false
         }
       ],
       "vo": "vo/b225.flac",
@@ -6962,9 +6675,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Seth Gold Ashley Gold Hardcore Pawn",
-          "star": false,
-          "tries": 1
+          "q": "Hardcore Pawn cast 2013",
+          "star": false
         }
       ],
       "vo": "vo/b226.flac",
@@ -6985,9 +6697,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Les Gold Seth Gold",
-          "star": false,
-          "tries": 1
+          "q": "Hardcore Pawn promotional photo",
+          "star": false
         }
       ],
       "vo": "vo/b227.flac",
@@ -7011,9 +6722,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Ashley Gold Hardcore Pawn",
-          "star": false,
-          "tries": 1
+          "q": "Ashley Gold red carpet",
+          "star": false
         }
       ],
       "vo": "vo/b228.flac",
@@ -7040,9 +6750,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "television editing suite",
-          "star": false,
-          "tries": 1
+          "q": "editing room monitors",
+          "star": false
         }
       ],
       "vo": "vo/b229.flac",
@@ -7071,9 +6780,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Seth Gold Ashley Gold Hardcore Pawn",
-          "star": false,
-          "tries": 1
+          "q": "Les Gold and Seth Gold store",
+          "star": false
         }
       ],
       "vo": "vo/b230.flac",
@@ -7092,16 +6800,14 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Seth Gold Ashley Gold smiling",
-          "star": false,
-          "tries": 1
+          "q": "Les Gold and Ashley Gold",
+          "star": false
         },
         {
           "kind": "photo",
-          "q": "Seth and Ashley Gold argue",
+          "q": "Les Seth Ashley Gold truTV press photo",
           "star": false,
-          "at": 13,
-          "tries": 1
+          "at": 13
         }
       ],
       "split": {
@@ -7149,9 +6855,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Gold family Hardcore Pawn",
-          "star": false,
-          "tries": 1
+          "q": "Hardcore Pawn season 2 cast",
+          "star": false
         }
       ],
       "vo": "vo/b232.flac",
@@ -7174,9 +6879,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Les Gold Seth Gold",
-          "star": false,
-          "tries": 1
+          "q": "Hardcore Pawn season 6 cast",
+          "star": false
         }
       ],
       "vo": "vo/b233.flac",
@@ -7206,9 +6910,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Hardcore Pawn fight",
-          "star": false,
-          "tries": 1
+          "q": "security guard store entrance",
+          "star": false
         }
       ],
       "vo": "vo/b234.flac",
@@ -7229,9 +6932,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Hardcore Pawn angry customer",
-          "star": false,
-          "tries": 1
+          "q": "store security officer",
+          "star": false
         }
       ],
       "vo": "vo/b235.flac",
@@ -7258,9 +6960,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Ashley Gold Hardcore Pawn",
-          "star": false,
-          "tries": 1
+          "q": "Ashley Broad jewelry designer",
+          "star": false
         }
       ],
       "vo": "vo/b236.flac",
@@ -7288,9 +6989,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Ashley Gold Broad",
-          "star": false,
-          "tries": 1
+          "q": "Ashley Gold Detroit",
+          "star": false
         }
       ],
       "year": 2015,
@@ -7310,16 +7010,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Seth and Ashley Gold argue",
-          "star": false,
-          "tries": 1
-        },
-        {
-          "kind": "photo",
-          "q": "Ashley Gold Pawn Chick",
-          "star": false,
-          "at": 16,
-          "tries": 1
+          "q": "Hardcore Pawn cast photo 2012",
+          "star": false
         }
       ],
       "mode": "offair",
@@ -7367,9 +7059,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Ashley Gold jewelry",
-          "star": false,
-          "tries": 1
+          "q": "Ashley Gold portrait",
+          "star": false
         }
       ],
       "vo": "vo/b239.flac",
@@ -7392,9 +7083,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "video editor timeline monitor",
-          "star": false,
-          "tries": 1
+          "q": "video editing keyboard",
+          "star": false
         }
       ],
       "vo": "vo/b240.flac",
@@ -7419,9 +7109,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Gold family Hardcore Pawn",
-          "star": false,
-          "tries": 1
+          "q": "Gold family Detroit pawn",
+          "star": false
         }
       ],
       "vo": "vo/b241.flac",
@@ -7447,9 +7136,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Hardcore Pawn customer argument",
-          "star": false,
-          "tries": 1
+          "q": "man shouting angry",
+          "star": false
         }
       ],
       "vo": "vo/b242.flac",
@@ -7473,16 +7161,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Seth Gold Ashley Gold Hardcore Pawn",
-          "star": false,
-          "tries": 1
-        },
-        {
-          "kind": "photo",
-          "q": "Gold family Hardcore Pawn",
-          "star": false,
-          "at": 11,
-          "tries": 1
+          "q": "Hardcore Pawn cast 2011",
+          "star": false
         }
       ],
       "vo": "vo/b243.flac",
@@ -7518,9 +7198,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Les Gold Seth Gold",
-          "star": false,
-          "tries": 1
+          "q": "Hardcore Pawn cast 2013",
+          "star": false
         }
       ],
       "vo": "vo/b244.flac",
@@ -7544,9 +7223,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "reality TV camera crew",
-          "star": false,
-          "tries": 1
+          "q": "sound mixer on location",
+          "star": false
         }
       ],
       "vo": "vo/b245.flac",
@@ -7577,9 +7255,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "hundred dollar bills cash",
-          "star": false,
-          "tries": 1
+          "q": "pawn shop power tools",
+          "star": false
         }
       ],
       "vo": "vo/b247.flac",
@@ -7611,16 +7288,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "pawn shop jewelry display case",
-          "star": false,
-          "tries": 1
-        },
-        {
-          "kind": "photo",
-          "q": "pawn shop cash counter",
-          "star": false,
-          "at": 14,
-          "tries": 1
+          "q": "pawn shop electronics counter",
+          "star": false
         }
       ],
       "vo": "vo/b248.flac",
@@ -7661,9 +7330,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "television camera operator",
-          "star": false,
-          "tries": 1
+          "q": "documentary crew filming interview",
+          "star": false
         }
       ],
       "vo": "vo/b249.flac",
@@ -7686,9 +7354,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "strange items pawn shop",
-          "star": false,
-          "tries": 1
+          "q": "pawn shop jewelry tray",
+          "star": false
         }
       ],
       "vo": "vo/b250.flac",
@@ -7717,12 +7384,6 @@
           "source": "https://en.wikipedia.org/wiki/Downtown_Detroit",
           "w": 2800,
           "h": 1635
-        },
-        {
-          "kind": "photo",
-          "q": "Les Gold appraising item",
-          "at": 13,
-          "tries": 1
         }
       ],
       "vo": "vo/b251.flac",
@@ -7762,9 +7423,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Hardcore Pawn unusual item",
-          "star": false,
-          "tries": 1
+          "q": "gold chains display",
+          "star": false
         }
       ],
       "vo": "vo/b252.flac",
@@ -7794,9 +7454,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "pawn shop cash counter",
-          "star": false,
-          "tries": 1
+          "q": "used guitars for sale",
+          "star": false
         }
       ],
       "vo": "vo/b253.flac",
@@ -7814,15 +7473,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Hardcore Pawn behind the scenes",
-          "star": false,
-          "tries": 1
-        },
-        {
-          "kind": "photo",
-          "q": "Les Gold negotiating Hardcore Pawn",
-          "at": 11,
-          "tries": 1
+          "q": "camera crew filming in shop",
+          "star": false
         }
       ],
       "mode": "offair",
@@ -7860,9 +7512,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "pawn shop electronics shelf",
-          "star": false,
-          "tries": 1
+          "q": "pawn shop bicycles",
+          "star": false
         }
       ],
       "vo": "vo/b255.flac",
@@ -7893,9 +7544,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Bobby J American Jewelry and Loan",
-          "star": false,
-          "tries": 1
+          "q": "Hardcore Pawn employees counter",
+          "star": false
         }
       ],
       "vo": "vo/b256.flac",
@@ -7918,8 +7568,7 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Les Gold commercial",
-          "tries": 1
+          "q": "Les Gold 2014 portrait"
         }
       ],
       "vo": "vo/b257.flac",
@@ -7944,9 +7593,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "pawn shop back room inventory",
-          "star": false,
-          "tries": 1
+          "q": "luxury watches display case",
+          "star": false
         }
       ],
       "vo": "vo/b258.flac",
@@ -7977,9 +7625,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Hardcore Pawn camera crew",
-          "star": false,
-          "tries": 1
+          "q": "cameraman filming close up",
+          "star": false
         }
       ],
       "vo": "vo/b259.flac",
@@ -8005,9 +7652,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "American Jewelry and Loan warehouse",
-          "star": false,
-          "tries": 1
+          "q": "American Jewelry and Loan gold buying",
+          "star": false
         }
       ],
       "vo": "vo/b260.flac",
@@ -8033,16 +7679,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "reality TV camera crew",
-          "star": false,
-          "tries": 1
-        },
-        {
-          "kind": "photo",
-          "q": "pawn ticket",
-          "star": false,
-          "at": 15,
-          "tries": 1
+          "q": "reality show film crew store",
+          "star": false
         }
       ],
       "vo": "vo/b261.flac",
@@ -8086,9 +7724,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "strange items pawn shop",
-          "star": false,
-          "tries": 1
+          "q": "cash register drawer money",
+          "star": false
         }
       ],
       "vo": "vo/b262.flac",
@@ -8113,9 +7750,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Bobby Janiec Hardcore Pawn",
-          "star": false,
-          "tries": 1
+          "q": "American Jewelry and Loan staff",
+          "star": false
         }
       ],
       "vo": "vo/b263.flac",
@@ -8145,9 +7781,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "pawn shop cash counter",
-          "star": false,
-          "tries": 1
+          "q": "pawn shop sign neon",
+          "star": false
         }
       ],
       "vo": "vo/b264.flac",
@@ -8176,8 +7811,7 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Les Gold counting money",
-          "tries": 1
+          "q": "Les Gold book signing"
         }
       ],
       "vo": "vo/b265.flac",
@@ -8204,8 +7838,7 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Les Gold appraising item",
-          "tries": 1
+          "q": "Les Gold For the Love of Gold book"
         }
       ],
       "vo": "vo/b266.flac",
@@ -8234,9 +7867,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "film reels editing room",
-          "star": false,
-          "tries": 1
+          "q": "post production studio",
+          "star": false
         }
       ],
       "vo": "vo/b267.flac",
@@ -8268,16 +7900,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Bobby J Hardcore Pawn",
-          "star": false,
-          "tries": 1
-        },
-        {
-          "kind": "photo",
-          "q": "television editing suite",
-          "star": false,
-          "at": 10,
-          "tries": 1
+          "q": "Bobby Janiec 2023",
+          "star": false
         }
       ],
       "vo": "vo/b268.flac",
@@ -8316,9 +7940,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "police car Detroit",
-          "star": false,
-          "tries": 1
+          "q": "Detroit Eight Mile road",
+          "star": false
         }
       ],
       "vo": "vo/b270.flac",
@@ -8345,16 +7968,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Hardcore Pawn theft",
-          "star": false,
-          "tries": 1
-        },
-        {
-          "kind": "photo",
-          "q": "pawn shop tools wall",
-          "star": false,
-          "at": 10,
-          "tries": 1
+          "q": "pawn shop guitars wall",
+          "star": false
         }
       ],
       "vo": "vo/b271.flac",
@@ -8387,16 +8002,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Hardcore Pawn security guard",
-          "star": false,
-          "tries": 1
-        },
-        {
-          "kind": "photo",
-          "q": "security camera CCTV",
-          "star": false,
-          "at": 10,
-          "tries": 1
+          "q": "heated argument two men",
+          "star": false
         }
       ],
       "vo": "vo/b272.flac",
@@ -8430,9 +8037,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Bobby Janiec",
-          "star": false,
-          "tries": 1
+          "q": "Bobby J pawn Detroit",
+          "star": false
         }
       ],
       "vo": "vo/b273.flac",
@@ -8461,16 +8067,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "video editor timeline monitor",
-          "star": false,
-          "tries": 1
-        },
-        {
-          "kind": "photo",
-          "q": "Hardcore Pawn customer thrown out",
-          "star": false,
-          "at": 12,
-          "tries": 1
+          "q": "avid editing suite",
+          "star": false
         }
       ],
       "vo": "vo/b274.flac",
@@ -8507,9 +8105,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Hardcore Pawn security guard",
-          "star": false,
-          "tries": 1
+          "q": "upset customer store",
+          "star": false
         }
       ],
       "vo": "vo/b275.flac",
@@ -8538,9 +8135,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "security camera CCTV",
-          "star": false,
-          "tries": 1
+          "q": "security camera ceiling store",
+          "star": false
         }
       ],
       "vo": "vo/b276.flac",
@@ -8559,9 +8155,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "film reels editing room",
-          "star": false,
-          "tries": 1
+          "q": "video editing timeline screen",
+          "star": false
         }
       ],
       "vo": "vo/b277.flac",
@@ -8585,9 +8180,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "television camera operator",
-          "star": false,
-          "tries": 1
+          "q": "boom microphone operator",
+          "star": false
         }
       ],
       "vo": "vo/b278.flac",
@@ -8613,15 +8207,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Les Gold American Jewelry and Loan ad",
-          "tries": 1
-        },
-        {
-          "kind": "photo",
-          "q": "Hardcore Pawn fight",
-          "star": false,
-          "at": 12,
-          "tries": 1
+          "q": "American Jewelry and Loan entrance",
+          "star": false
         }
       ],
       "vo": "vo/b279.flac",
@@ -8658,9 +8245,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "reality TV camera crew",
-          "star": false,
-          "tries": 1
+          "q": "camera operator shoulder rig",
+          "star": false
         }
       ],
       "vo": "vo/b280.flac",
@@ -8683,9 +8269,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Hardcore Pawn episode still",
-          "star": false,
-          "tries": 1
+          "q": "pawn shop gold jewelry case",
+          "star": false
         }
       ],
       "vo": "vo/b281.flac",
@@ -8712,9 +8297,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "security camera CCTV",
-          "star": false,
-          "tries": 1
+          "q": "CCTV monitors security room",
+          "star": false
         }
       ],
       "vo": "vo/b282.flac",
@@ -8733,9 +8317,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Hardcore Pawn behind the scenes",
-          "star": false,
-          "tries": 1
+          "q": "director monitor on set",
+          "star": false
         }
       ],
       "vo": "vo/b283.flac",
@@ -8765,9 +8348,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Hardcore Pawn security guard",
-          "star": false,
-          "tries": 1
+          "q": "customer arguing at counter",
+          "star": false
         }
       ],
       "vo": "vo/b284.flac",
@@ -8797,16 +8379,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "reality TV camera crew",
-          "star": false,
-          "tries": 1
-        },
-        {
-          "kind": "photo",
-          "q": "Hardcore Pawn episode still",
-          "star": false,
-          "at": 10,
-          "tries": 1
+          "q": "clapperboard film set",
+          "star": false
         }
       ],
       "vo": "vo/b285.flac",
@@ -8841,16 +8415,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "security camera CCTV",
-          "star": false,
-          "tries": 1
-        },
-        {
-          "kind": "photo",
-          "q": "Hardcore Pawn security guard",
-          "star": false,
-          "at": 12,
-          "tries": 1
+          "q": "security camera footage screen",
+          "star": false
         }
       ],
       "vo": "vo/b286.flac",
@@ -8888,9 +8454,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "reality TV camera crew",
-          "star": false,
-          "tries": 1
+          "q": "television control room",
+          "star": false
         }
       ],
       "vo": "vo/b287.flac",
@@ -8913,9 +8478,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Hardcore Pawn episode still",
-          "star": false,
-          "tries": 1
+          "q": "pawn shop watches display",
+          "star": false
         }
       ],
       "vo": "vo/b288.flac",
@@ -8943,9 +8507,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "truTV logo",
-          "star": false,
-          "tries": 1
+          "q": "truTV logo 2014",
+          "star": false
         }
       ],
       "vo": "vo/b290.flac",
@@ -8975,9 +8538,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Hardcore Pawn final season",
-          "star": false,
-          "tries": 1
+          "q": "truTV Way More Fun",
+          "star": false
         }
       ],
       "vo": "vo/b291.flac",
@@ -8996,9 +8558,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Hardcore Pawn camera crew",
-          "star": false,
-          "tries": 1
+          "q": "film set lights",
+          "star": false
         }
       ],
       "vo": "vo/b292.flac",
@@ -9017,9 +8578,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "American Jewelry and Loan storefront",
-          "star": false,
-          "tries": 1
+          "q": "American Jewelry and Loan store floor",
+          "star": false
         }
       ],
       "vo": "vo/b293.flac",
@@ -9042,8 +8602,7 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Les Gold 2015",
-          "tries": 1
+          "q": "Les Gold Detroit Free Press"
         }
       ],
       "vo": "vo/b294.flac",
@@ -9071,9 +8630,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "truTV logo",
-          "star": false,
-          "tries": 1
+          "q": "Impractical Jokers 2014",
+          "star": false
         }
       ],
       "year": 2014,
@@ -9096,16 +8654,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Hardcore Pawn truTV promo",
-          "star": false,
-          "tries": 1
-        },
-        {
-          "kind": "photo",
-          "q": "Hardcore Pawn angry customer",
-          "star": false,
-          "at": 13,
-          "tries": 1
+          "q": "Turner Broadcasting building Atlanta",
+          "star": false
         }
       ],
       "vo": "vo/b296.flac",
@@ -9145,9 +8695,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Impractical Jokers cast",
-          "star": false,
-          "tries": 1
+          "q": "truTV studio",
+          "star": false
         }
       ],
       "vo": "vo/b297.flac",
@@ -9174,9 +8723,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Chris Linn truTV",
-          "star": false,
-          "tries": 1
+          "q": "cable TV channel guide",
+          "star": false
         }
       ],
       "lower": {
@@ -9214,16 +8762,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "pawned wedding rings",
-          "star": false,
-          "tries": 1
-        },
-        {
-          "kind": "photo",
-          "q": "truTV logo",
-          "star": false,
-          "at": 11,
-          "tries": 1
+          "q": "pawn shop TVs for sale",
+          "star": false
         }
       ],
       "vo": "vo/b299.flac",
@@ -9259,9 +8799,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Bobby J American Jewelry and Loan",
-          "star": false,
-          "tries": 1
+          "q": "Bobby Janiec interview",
+          "star": false
         }
       ],
       "vo": "vo/b300.flac",
@@ -9289,9 +8828,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "reality TV camera crew",
-          "star": false,
-          "tries": 1
+          "q": "studio broadcast camera",
+          "star": false
         }
       ],
       "vo": "vo/b301.flac",
@@ -9314,9 +8852,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Hardcore Pawn final season",
-          "star": false,
-          "tries": 1
+          "q": "truTV logo 2014",
+          "star": false
         }
       ],
       "kinetic": {
@@ -9338,9 +8875,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Hardcore Pawn customer argument",
-          "star": false,
-          "tries": 1
+          "q": "frustrated man at store counter",
+          "star": false
         }
       ],
       "vo": "vo/b303.flac",
@@ -9364,9 +8900,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "American Jewelry and Loan storefront",
-          "star": false,
-          "tries": 1
+          "q": "American Jewelry and Loan Detroit exterior",
+          "star": false
         }
       ],
       "vo": "vo/b304.flac",
@@ -9397,9 +8932,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Bobby Janiec Hardcore Pawn",
-          "star": false,
-          "tries": 1
+          "q": "Bobby J Hardcore Pawn employee",
+          "star": false
         }
       ],
       "vo": "vo/b305.flac",
@@ -9421,8 +8955,7 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Les Gold 2015",
-          "tries": 1
+          "q": "Les Gold red carpet"
         }
       ],
       "vo": "vo/b306.flac",
@@ -9441,9 +8974,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "hundred dollar bills cash",
-          "star": false,
-          "tries": 1
+          "q": "pawnbroker loupe jewelry",
+          "star": false
         }
       ],
       "vo": "vo/b307.flac",
@@ -9461,9 +8993,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "pawn shop storage shelves",
-          "star": false,
-          "tries": 1
+          "q": "pawn shop window bars",
+          "star": false
         }
       ],
       "vo": "vo/b308.flac",
@@ -9482,9 +9013,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "truTV logo",
-          "star": false,
-          "tries": 1
+          "q": "truTV Way More Fun",
+          "star": false
         }
       ],
       "vo": "vo/b309.flac",
@@ -9512,9 +9042,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Hardcore Pawn final season",
-          "star": false,
-          "tries": 1
+          "q": "Impractical Jokers 2014",
+          "star": false
         }
       ],
       "vo": "vo/b310.flac",
@@ -9540,9 +9069,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "American Jewelry and Loan storefront",
-          "star": false,
-          "tries": 1
+          "q": "American Jewelry and Loan 20450 Greenfield",
+          "star": false
         }
       ],
       "vo": "vo/b311.flac",
@@ -9567,9 +9095,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Les Gold Seth Ashley Hardcore Pawn",
-          "star": false,
-          "tries": 1
+          "q": "Hardcore Pawn promotional photo",
+          "star": false
         }
       ],
       "vo": "vo/b313.flac",
@@ -9595,9 +9122,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "American Jewelry and Loan",
-          "star": false,
-          "tries": 1
+          "q": "American Jewelry and Loan sign",
+          "star": false
         }
       ],
       "vo": "vo/b314.flac",
@@ -9615,15 +9141,7 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Les Gold portrait",
-          "tries": 1
-        },
-        {
-          "kind": "photo",
-          "q": "Hardcore Pawn cast",
-          "star": false,
-          "at": 12,
-          "tries": 1
+          "q": "Les Gold 2011"
         }
       ],
       "vo": "vo/b315.flac",
@@ -9660,9 +9178,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Les Gold Seth Ashley Hardcore Pawn",
-          "star": false,
-          "tries": 1
+          "q": "Les Gold and Seth Gold store",
+          "star": false
         }
       ],
       "vo": "vo/b316.flac",
@@ -9681,9 +9198,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Bobby J Hardcore Pawn",
-          "star": false,
-          "tries": 1
+          "q": "Hardcore Pawn employees counter",
+          "star": false
         }
       ],
       "vo": "vo/b317.flac",
@@ -9713,9 +9229,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "American Jewelry and Loan",
-          "star": false,
-          "tries": 1
+          "q": "American Jewelry and Loan parking lot",
+          "star": false
         }
       ],
       "vo": "vo/b318.flac",
@@ -9739,16 +9254,14 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "American Jewelry and Loan storefront",
-          "star": false,
-          "tries": 1
+          "q": "American Jewelry and Loan interior",
+          "star": false
         },
         {
           "kind": "photo",
-          "q": "Hardcore Pawn camera crew",
+          "q": "sound mixer on location",
           "star": false,
-          "at": 5,
-          "tries": 1
+          "at": 5
         }
       ],
       "split": {
@@ -9779,8 +9292,7 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Les Gold portrait",
-          "tries": 1
+          "q": "Les Gold 2012"
         }
       ],
       "vo": "vo/b320.flac",
@@ -9799,9 +9311,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Hardcore Pawn cast",
-          "star": false,
-          "tries": 1
+          "q": "Les Gold and Ashley Gold",
+          "star": false
         }
       ],
       "vo": "vo/b321.flac",
@@ -9825,9 +9336,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Les Gold Seth Ashley Hardcore Pawn",
-          "star": false,
-          "tries": 1
+          "q": "Les Seth Ashley Gold truTV press photo",
+          "star": false
         }
       ],
       "vo": "vo/b322.flac",
@@ -9849,9 +9359,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "American Jewelry and Loan",
-          "star": false,
-          "tries": 1
+          "q": "American Jewelry and Loan jewelry counter",
+          "star": false
         }
       ],
       "vo": "vo/b323.flac",
@@ -9870,9 +9379,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "television editing suite",
-          "star": false,
-          "tries": 1
+          "q": "film editor at desk",
+          "star": false
         }
       ],
       "vo": "vo/b324.flac",
@@ -9895,8 +9403,7 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Les Gold portrait",
-          "tries": 1
+          "q": "Les Gold 2013"
         }
       ],
       "vo": "vo/b325.flac",
@@ -9927,9 +9434,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Hardcore Pawn cast",
-          "star": false,
-          "tries": 1
+          "q": "Hardcore Pawn season 2 cast",
+          "star": false
         }
       ],
       "vo": "vo/b326.flac",
@@ -9948,9 +9454,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Les Gold Seth Ashley Hardcore Pawn",
-          "star": false,
-          "tries": 1
+          "q": "Hardcore Pawn season 6 cast",
+          "star": false
         }
       ],
       "kinetic": {
@@ -9981,9 +9486,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "American Jewelry and Loan",
-          "star": false,
-          "tries": 1
+          "q": "American Jewelry and Loan guitars",
+          "star": false
         }
       ],
       "vo": "vo/b328.flac",
@@ -10006,9 +9510,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Hardcore Pawn customer thrown out",
-          "star": false,
-          "tries": 1
+          "q": "angry woman shouting",
+          "star": false
         }
       ],
       "vo": "vo/b329.flac",
@@ -10039,16 +9542,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Seth Gold Ashley Gold Hardcore Pawn",
-          "star": false,
-          "tries": 1
-        },
-        {
-          "kind": "photo",
-          "q": "Ashley Gold Hardcore Pawn",
-          "star": false,
-          "at": 10,
-          "tries": 1
+          "q": "Hardcore Pawn cast photo 2012",
+          "star": false
         }
       ],
       "mode": "onair",
@@ -10082,9 +9577,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Hardcore Pawn behind the scenes",
-          "star": false,
-          "tries": 1
+          "q": "documentary crew filming interview",
+          "star": false
         }
       ],
       "vo": "vo/b331.flac",
@@ -10108,8 +9602,7 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Les Gold portrait",
-          "tries": 1
+          "q": "Les Gold 2016"
         }
       ],
       "vo": "vo/b332.flac",
@@ -10131,9 +9624,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Hardcore Pawn cast",
-          "star": false,
-          "tries": 1
+          "q": "Gold family Detroit pawn",
+          "star": false
         }
       ],
       "vo": "vo/b333.flac",
@@ -10155,9 +9647,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Les Gold Seth Ashley Hardcore Pawn",
-          "star": false,
-          "tries": 1
+          "q": "Hardcore Pawn cast 2011",
+          "star": false
         }
       ],
       "vo": "vo/b334.flac",
@@ -10180,9 +9671,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "American Jewelry and Loan",
-          "star": false,
-          "tries": 1
+          "q": "American Jewelry and Loan gold buying",
+          "star": false
         }
       ],
       "vo": "vo/b335.flac",
@@ -10207,15 +9697,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Hardcore Pawn camera crew",
-          "star": false,
-          "tries": 1
-        },
-        {
-          "kind": "photo",
-          "q": "Les Gold portrait",
-          "at": 10,
-          "tries": 1
+          "q": "camera crew filming in shop",
+          "star": false
         }
       ],
       "vo": "vo/b336.flac",
@@ -10250,16 +9733,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "dunk tank splash",
-          "star": false,
-          "tries": 1
-        },
-        {
-          "kind": "photo",
-          "q": "Bobby Janiec",
-          "star": false,
-          "at": 12,
-          "tries": 1
+          "q": "dunk tank target",
+          "star": false
         }
       ],
       "vo": "vo/b337.flac",
@@ -10298,9 +9773,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Hardcore Pawn cast",
-          "star": false,
-          "tries": 1
+          "q": "Hardcore Pawn cast 2013",
+          "star": false
         }
       ],
       "vo": "vo/b338.flac",
@@ -10330,16 +9804,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Hardcore Pawn fight",
-          "star": false,
-          "tries": 1
-        },
-        {
-          "kind": "photo",
-          "q": "Les Gold Seth Ashley Hardcore Pawn",
-          "star": false,
-          "at": 12,
-          "tries": 1
+          "q": "security guard store entrance",
+          "star": false
         }
       ],
       "vo": "vo/b339.flac",
@@ -10376,9 +9842,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "American Jewelry and Loan",
-          "star": false,
-          "tries": 1
+          "q": "American Jewelry and Loan entrance",
+          "star": false
         }
       ],
       "vo": "vo/b340.flac",
@@ -10396,15 +9861,7 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Les Gold portrait",
-          "tries": 1
-        },
-        {
-          "kind": "photo",
-          "q": "Hardcore Pawn cast",
-          "star": false,
-          "at": 12,
-          "tries": 1
+          "q": "Les Gold 2018"
         }
       ],
       "vo": "vo/b341.flac",
