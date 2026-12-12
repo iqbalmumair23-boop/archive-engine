@@ -1,0 +1,4118 @@
+{
+  "title": "How Much of Hardcore Pawn Was Actually Real?",
+  "star": {
+    "name": "Les Gold",
+    "era": [
+      2009,
+      2016
+    ]
+  },
+  "look": {
+    "grain": 0.06,
+    "vignette": 0.45
+  },
+  "beats": [
+    {
+      "seg": "hook",
+      "text": "There was an episode of Hardcore Pawn involving a dunk tank, a few employees, and what should have been a harmless bit of entertainment outside the store.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Hardcore Pawn dunk tank",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "Hardcore Pawn",
+          "star": false,
+          "at": 14
+        }
+      ],
+      "mode": "onair"
+    },
+    {
+      "seg": "hook",
+      "text": "But according to one of the employees who appeared in that scene, the television crew had privately told him how it was supposed to end.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Hardcore Pawn camera crew",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "Les Gold Hardcore Pawn",
+          "at": 12
+        }
+      ]
+    },
+    {
+      "seg": "hook",
+      "text": "He wasn't supposed to hit the target.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "American Jewelry and Loan",
+          "star": false
+        }
+      ],
+      "kinetic": {
+        "text": "He wasn't supposed to hit the target."
+      }
+    },
+    {
+      "seg": "hook",
+      "text": "Then Les Gold walked out of the building, looked directly at him, and gave him an entirely different instruction.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Les Gold Hardcore Pawn"
+        }
+      ],
+      "lower": {
+        "name": "Les Gold",
+        "role": "Owner, American Jewelry and Loan"
+      }
+    },
+    {
+      "seg": "hook",
+      "text": "What happened next reportedly left the production crew furious.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "reality TV camera crew",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "hook",
+      "text": "And when the episode aired, viewers had no idea that any of this had happened.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Hardcore Pawn",
+          "star": false
+        }
+      ],
+      "mode": "onair"
+    },
+    {
+      "seg": "hook",
+      "text": "That employee was Bobby Janiec.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Bobby Janiec Hardcore Pawn",
+          "star": false
+        }
+      ],
+      "lower": {
+        "name": "Bobby Janiec",
+        "role": "Former employee"
+      }
+    },
+    {
+      "seg": "hook",
+      "text": "Years after Hardcore Pawn ended, he sat down for an interview and explained what working at American Jewelry and Loan was actually like.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Les Gold interview"
+        },
+        {
+          "kind": "photo",
+          "q": "Les Gold Hardcore Pawn",
+          "at": 12
+        }
+      ]
+    },
+    {
+      "seg": "hook",
+      "text": "Some of what he revealed might confirm your suspicions.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "American Jewelry and Loan",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "hook",
+      "text": "Other parts might surprise you.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Hardcore Pawn cast",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "hook",
+      "text": "Because while certain situations were deliberately arranged for television, some of the most unbelievable moments inside that pawnshop apparently needed no help from producers whatsoever.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "television camera operator",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "pawn shop jewelry display case",
+          "star": false,
+          "at": 12
+        }
+      ]
+    },
+    {
+      "seg": "hook",
+      "text": "So were those screaming customers hired actors?",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Hardcore Pawn angry customer",
+          "star": false
+        }
+      ],
+      "mode": "onair"
+    },
+    {
+      "seg": "hook",
+      "text": "Were Les and his children really fighting?",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Seth Gold Ashley Gold Hardcore Pawn",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "hook",
+      "text": "Was the money changing hands even real?",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "pawn shop cash counter",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "hook",
+      "text": "And why did Les seem to own an endless supply of identical white sweaters?",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Les Gold white sweater"
+        }
+      ]
+    },
+    {
+      "seg": "hook",
+      "text": "That last question tells us more about Hardcore Pawn than you might expect.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Hardcore Pawn",
+          "star": false
+        }
+      ],
+      "kinetic": {
+        "text": "How Much of Hardcore Pawn Was Actually Real?",
+        "kind": "title",
+        "dur": 4.5
+      }
+    },
+    {
+      "seg": "chapter",
+      "title": "The Pawnshop Came First",
+      "year": "1978"
+    },
+    {
+      "seg": "line",
+      "text": "If you want to understand Hardcore Pawn, forget about the television show for a moment.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Les Gold pawnbroker"
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "American Jewelry and Loan opened in 1978.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "American Jewelry and Loan sign",
+          "star": false
+        }
+      ],
+      "year": 1978,
+      "figure": {
+        "value": 1978,
+        "label": "American Jewelry and Loan opens",
+        "at": 1
+      }
+    },
+    {
+      "seg": "line",
+      "text": "There were no television contracts.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "pawn shop counter",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "No camera operators following Les around.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Hardcore Pawn behind the scenes",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Nobody waiting for a customer to get angry enough to make it into next week's episode.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Hardcore Pawn customer argument",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "It was simply a pawnshop.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "American Jewelry and Loan showroom",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Les came from a family of pawnbrokers and had been learning the business since childhood.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "pawn shop interior",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "By the early 1990s, the company had moved into its enormous Detroit location near Eight Mile Road.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "8 Mile Road Detroit sign",
+          "star": false
+        }
+      ],
+      "year": 1992
+    },
+    {
+      "seg": "line",
+      "text": "The building itself had previously been a bowling alley.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "American Jewelry and Loan Greenfield Road",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Behind the showroom was a storage operation filled with the possessions customers had left as collateral.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "American Jewelry and Loan warehouse",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "And this is something the television show occasionally made easy to forget.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Les Gold portrait"
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Most people who visit a pawnshop aren't there to sell some bizarre historical artifact.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Les Gold pawnbroker"
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "They're there because they need money.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Les Gold counting money"
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Someone might need enough to keep their electricity connected until payday.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "electric bill past due notice",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Someone else might have a car repair they can't afford.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "car repair garage mechanic",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "A television, a wedding ring, or a set of tools might be the only thing they have that can turn into cash that afternoon.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "pawn shop electronics shelf",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "hundred dollar bills cash",
+          "star": false,
+          "at": 12
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "The pawnbroker evaluates the item and makes an offer.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Les Gold negotiating Hardcore Pawn"
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "If it's a pawn loan, the customer can return later, repay the loan and reclaim their property.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "pawn shop counter",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "But when someone can't repay that loan, the item may eventually become merchandise.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "American Jewelry and Loan showroom",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "That's where things can get uncomfortable.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Les Gold commercial"
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Imagine walking into a store carrying something that cost you five hundred dollars.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "pawn ticket",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "You need two hundred by the end of the day.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "pawn shop interior",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "The person behind the counter offers you sixty.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "pawn shop cash counter",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "To the pawnbroker, it's a calculation involving resale value and risk.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Les Gold portrait"
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "To you, it's sixty dollars standing between you and a problem you don't know how to solve.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Les Gold counting money"
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Now imagine having that conversation in front of a television camera.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Hardcore Pawn camera crew",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Suddenly, some of those arguments on Hardcore Pawn don't seem quite so difficult to believe.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Hardcore Pawn customer thrown out",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "The circumstances that made the show entertaining already existed.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Les Gold pawnbroker"
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Television simply found a way to package them.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "pawn shop counter",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "And the man who recognized that opportunity had experience with a very particular kind of entertainment.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "American Jewelry and Loan showroom",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "chapter",
+      "title": "From Jerry Springer to Eight Mile",
+      "year": "2010"
+    },
+    {
+      "seg": "line",
+      "text": "Before Hardcore Pawn became a national television show, Detroit residents already knew Les Gold from his local commercials.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Les Gold American Jewelry and Loan ad"
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "He was comfortable in front of a camera.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Les Gold commercial"
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "He had a memorable appearance, a distinctive voice, and the kind of personality that made an advertisement for a pawnshop difficult to forget.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Les Gold American Jewelry and Loan ad"
+        },
+        {
+          "kind": "photo",
+          "q": "Les Gold 2010",
+          "at": 12
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "One of the people who noticed him was television producer Richard Dominick.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Richard Dominick producer",
+          "star": false
+        }
+      ],
+      "lower": {
+        "name": "Richard Dominick",
+        "role": "Producer"
+      }
+    },
+    {
+      "seg": "line",
+      "text": "Dominick had previously worked on The Jerry Springer Show.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "The Jerry Springer Show set",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "If you remember what daytime television was like during that period, you'll understand why a pawnshop full of emotional customers and argumentative family members caught his attention.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Jerry Springer 1990s",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "pawn shop tools wall",
+          "star": false,
+          "at": 14
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "The unusual items were only part of the appeal.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Hardcore Pawn cast truTV",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "The real draw was the people themselves.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Les Gold Hardcore Pawn premiere"
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Inside one building, you had a father trying to maintain control of his business, two adult children with different ideas about how to run it, and hundreds of customers arriving with problems that needed immediate solutions.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Les Gold Seth Ashley Hardcore Pawn",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "American Jewelry and Loan storefront",
+          "star": false,
+          "at": 18
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "A television writer could spend weeks inventing a setting like that.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Hardcore Pawn title card",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "American Jewelry and Loan already had one.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Les Gold 2010"
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "When Hardcore Pawn officially premiered in August 2010, about two million people tuned in.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "truTV logo",
+          "star": false
+        }
+      ],
+      "year": 2010,
+      "figure": {
+        "value": 2000000,
+        "label": "viewers, premiere night",
+        "at": 8
+      }
+    },
+    {
+      "seg": "line",
+      "text": "At the time, it was truTV's biggest series launch.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Hardcore Pawn truTV promo",
+          "star": false
+        }
+      ],
+      "mode": "onair"
+    },
+    {
+      "seg": "line",
+      "text": "The comparison with Pawn Stars was inevitable.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Pawn Stars Rick Harrison",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "But watch an episode of each show and you'll notice something interesting.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Hardcore Pawn cast truTV",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "On Pawn Stars, the central question was usually about an object.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Pawn Stars cast History Channel",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Was that old sword authentic?",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "antique sword",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "How much was the painting worth?",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "old oil painting appraisal",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Would Rick make the deal?",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Gold and Silver Pawn Shop Las Vegas",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "On Hardcore Pawn, the object was often just the beginning.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Pawn Stars Rick Harrison",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "Hardcore Pawn customer argument",
+          "star": false,
+          "at": 5
+        }
+      ],
+      "split": {
+        "left": "PAWN STARS",
+        "right": "HARDCORE PAWN",
+        "left_text": "The story was the object.",
+        "right_text": "The story was the people.",
+        "diagonal": true
+      }
+    },
+    {
+      "seg": "line",
+      "text": "A customer could bring in a perfectly ordinary television, and five minutes later you'd be watching an argument involving three employees and a security guard.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Hardcore Pawn security guard",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "pawned wedding rings",
+          "star": false,
+          "at": 12
+        }
+      ],
+      "mode": "onair"
+    },
+    {
+      "seg": "line",
+      "text": "On Hardcore Pawn, the interaction was the show.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Hardcore Pawn title card",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "By 2013, some episodes were drawing more than three million viewers.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Hardcore Pawn poster",
+          "star": false
+        }
+      ],
+      "year": 2013,
+      "figure": {
+        "value": 3000000,
+        "suffix": "+",
+        "label": "viewers, 2013",
+        "at": 4
+      }
+    },
+    {
+      "seg": "line",
+      "text": "For a television producer, that was proof that the formula worked.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "reality TV camera crew",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "For the employees, however, there was now another complication.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Les Gold 2010"
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "People weren't just coming to American Jewelry and Loan because they needed money anymore.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "hundred dollar bills cash",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Some were coming because they wanted to be on Hardcore Pawn.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Hardcore Pawn cast truTV",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "chapter",
+      "title": "Were the Customers Actors?"
+    },
+    {
+      "seg": "line",
+      "text": "Early in the show's run, Les Gold was asked whether people deliberately behaved differently when they noticed the television cameras.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "television camera operator",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "Hardcore Pawn customer",
+          "star": false,
+          "at": 10
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "His answer was revealing.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "pawn shop customer counter",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "He acknowledged that certain customers became more worked up because they knew they were being filmed.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Hardcore Pawn behind the scenes",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Think about what that means.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Les Gold behind counter"
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "A person could walk into the store genuinely wanting to sell something.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Hardcore Pawn episode",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "They could receive a genuine offer, genuinely dislike that offer, and then deliberately make their reaction bigger because there was a camera pointed at them.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Hardcore Pawn camera crew",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "Les Gold negotiating Hardcore Pawn",
+          "at": 12
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Would you call that fake?",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Hardcore Pawn customer",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "The transaction was real.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "pawn ticket",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "The customer was real.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "pawn shop customer counter",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Their disappointment might have been real.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Les Gold behind counter"
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "But their reaction could still be a performance.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Hardcore Pawn customer counter",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "Hardcore Pawn angry customer",
+          "star": false,
+          "at": 4
+        }
+      ],
+      "split": {
+        "left": "THE TRANSACTION",
+        "right": "THE REACTION",
+        "left_text": "Real.",
+        "right_text": "Could still be a performance.",
+        "diagonal": true
+      }
+    },
+    {
+      "seg": "line",
+      "text": "And that distinction matters because a lot of discussions about Hardcore Pawn assume there were only two possibilities.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Hardcore Pawn customer",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Either everything happened naturally, exactly as we saw it, or producers hired actors and handed everyone a script.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "reality TV camera crew",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Reality television doesn't have to work that way.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "pawn shop customer counter",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Imagine two customers arriving at American Jewelry and Loan on the same morning.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Les Gold behind counter"
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "The first customer accepts an offer for a laptop, fills out the paperwork and leaves.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "pawn shop jewelry display case",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "The second customer receives a similar offer, becomes offended and starts arguing.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Hardcore Pawn fight",
+          "star": false
+        }
+      ],
+      "mode": "onair"
+    },
+    {
+      "seg": "line",
+      "text": "If you're producing a television show, which interaction are you going to put in the episode?",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Hardcore Pawn episode",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Obviously, the second one.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Hardcore Pawn customer",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Now repeat that process across hundreds of interactions, over several days of filming.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "television camera operator",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "The finished program could contain twenty minutes of almost nonstop conflict, even though the overwhelming majority of customers were simply conducting ordinary business.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Hardcore Pawn angry customer",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "pawn shop customer counter",
+          "star": false,
+          "at": 12
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "That doesn't require a single hired actor.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Les Gold behind counter"
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "It requires someone deciding what makes good television.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Hardcore Pawn episode",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "However, Bobby Janiec's account suggests the production sometimes went further than just selecting interesting encounters.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Bobby J Hardcore Pawn",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "And that's where the distinction between an ordinary customer and a television character becomes much harder to establish.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Hardcore Pawn customer",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "chapter",
+      "title": "Behind the Counter",
+      "year": "2023"
+    },
+    {
+      "seg": "line",
+      "text": "Bobby wasn't originally hired to become a reality television personality.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Bobby Janiec",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "He needed a job.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Bobby Janiec Hardcore Pawn",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "When he joined American Jewelry and Loan, the first season had already been filmed and was preparing to air.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Hardcore Pawn behind the scenes",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "pawn shop electronics shelf",
+          "star": false,
+          "at": 10
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "He started out working in the warehouse, handling merchandise and bringing items onto the sales floor.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "pawn shop storage shelves",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "According to Bobby, Les made the employees' priorities clear.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Bobby J American Jewelry and Loan",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "They had been hired to work in a pawnshop.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "American Jewelry and Loan employees",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Appearing on television was secondary.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "pawn shop tools wall",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "As Bobby moved into positions that brought him closer to the customers, he began appearing in the background of scenes.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Bobby Janiec Hardcore Pawn",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "pawned wedding rings",
+          "star": false,
+          "at": 10
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Eventually, the production crew approached him about becoming more involved.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Hardcore Pawn camera crew",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "That was how an ordinary employee gradually became part of the entertainment.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Hardcore Pawn staff",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "But in 2023, speaking on a podcast, Bobby addressed the question he'd been hearing from fans for years.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Bobby J Hardcore Pawn",
+          "star": false
+        }
+      ],
+      "year": 2023,
+      "file": {
+        "title": "Former employee",
+        "lines": [
+          "NAME:  Bobby Janiec",
+          "JOINED:  after season one",
+          "STARTED:  in the warehouse",
+          "SPOKE OUT:  2023"
+        ],
+        "stamp": "ON THE RECORD"
+      }
+    },
+    {
+      "seg": "line",
+      "text": "How much of Hardcore Pawn was scripted?",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "pawn shop sales floor",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "His explanation was considerably more interesting than a simple denial.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Bobby Janiec Hardcore Pawn",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "He said that certain storylines were created for the program.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "American Jewelry and Loan employees",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "He also suggested that members of the production crew sometimes encouraged customers to become more animated than they otherwise might have been.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "reality TV camera crew",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "Hardcore Pawn customer argument",
+          "star": false,
+          "at": 11
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Yet he was equally clear that confrontations could happen without any television cameras present.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "television camera operator",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "In another account, reported in March 2023, Bobby explained that employees generally didn't know in advance which items customers would bring in.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Bobby Janiec",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "pawn shop jewelry display case",
+          "star": false,
+          "at": 11
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "According to him, the negotiations they conducted over those items were genuine.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "pawn shop cash counter",
+          "star": false
+        }
+      ],
+      "mode": "offair",
+      "truth": "Bobby, 2023: / the negotiations / were real."
+    },
+    {
+      "seg": "line",
+      "text": "Those two statements aren't contradictory.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Hardcore Pawn staff",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "A production crew could arrange the circumstances surrounding a negotiation without determining its financial outcome.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Hardcore Pawn behind the scenes",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "They could encourage a customer to explain why an item meant so much to them.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "pawn shop sales floor",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "They could ask an employee to demonstrate a product for the cameras.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Hardcore Pawn camera crew",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "They could focus attention on two employees who didn't particularly get along.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Bobby Janiec Hardcore Pawn",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "And then something could happen that nobody had planned.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "American Jewelry and Loan employees",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Bobby also described a customer who reminded him of his grandfather.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Bobby J American Jewelry and Loan",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "He recalled becoming personally invested in the man's circumstances and offering him more money than he ordinarily would have.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "pawn shop electronics shelf",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "Les Gold counting money",
+          "at": 10
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Afterward, Bobby learned information that led him to believe the man's story had been dishonest.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Bobby Janiec Hardcore Pawn",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "He was so upset that he followed the customer outside to tell him how he felt.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Hardcore Pawn staff",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "What makes that story stick is that Bobby described it as a lesson about his actual profession.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Bobby J Hardcore Pawn",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "He had allowed his emotions to influence a business decision, and he remembered how badly it affected him.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "pawn shop sales floor",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "A customer doesn't need to be an actor to create a dramatic situation.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Hardcore Pawn customer thrown out",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Sometimes, real people are quite capable of doing that themselves.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Bobby Janiec Hardcore Pawn",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "But if producers could influence situations, how could they make several separate encounters look like one continuous day?",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "reality TV camera crew",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "For that, we need to look at Les Gold's wardrobe.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Les Gold leather jacket"
+        }
+      ]
+    },
+    {
+      "seg": "chapter",
+      "title": "The White Sweater"
+    },
+    {
+      "seg": "line",
+      "text": "Watch almost any period of Hardcore Pawn and you'll see Les dressed in remarkably familiar clothing.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Les Gold Hardcore Pawn sweater"
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "For a man who ran a business full of valuable jewelry, expensive merchandise and luxury watches, he certainly didn't appear to spend much time changing his outfits.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Les Gold white sweater"
+        },
+        {
+          "kind": "photo",
+          "q": "Les Gold white sweater",
+          "at": 14
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "There was a reason.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Les Gold Hardcore Pawn"
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "In a 2014 interview with Workforce, Les explained that his wardrobe served a television continuity purpose.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Les Gold leather jacket"
+        }
+      ],
+      "year": 2014,
+      "mode": "offair",
+      "truth": "Workforce, 2014: / the outfit was / for TV continuity."
+    },
+    {
+      "seg": "line",
+      "text": "The same basic outfit allowed footage recorded at different times to be visually compatible.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Les Gold Hardcore Pawn sweater"
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Think about how useful that is to an editor.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "television editing suite",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Suppose a customer interaction is recorded on Monday, a conversation with Seth on Tuesday, and a funny reaction from Les on Wednesday.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Seth Gold Hardcore Pawn",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "television editing suite",
+          "star": false,
+          "at": 11
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "If everyone wears noticeably different clothing, those scenes are difficult to combine without drawing attention to the passage of time.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Les Gold white sweater"
+        },
+        {
+          "kind": "photo",
+          "q": "Les Gold leather jacket",
+          "at": 10
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "But if the people involved look essentially identical every day, the editor has considerably more flexibility.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "video editor timeline monitor",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "An audience might not notice that two pieces of footage were recorded hours, or even days, apart.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "film reels editing room",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Now, that doesn't prove Hardcore Pawn routinely manufactured conversations using footage from different days.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "television editing suite",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "We don't have the original production records to establish that.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "television camera operator",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "But it does explain why the program maintained such a consistent appearance.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Les Gold white sweater"
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "The clothes were part of making reality easier to edit.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Les Gold leather jacket"
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "And the scale of that editing operation is worth considering.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "video editor timeline monitor",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Les described the cameras rolling from around the time the shop opened until it closed.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "vintage pawn shop 1970s",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "That's potentially dozens of hours of activity in a single working week, before accounting for multiple cameras.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Hardcore Pawn behind the scenes",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "A typical Hardcore Pawn episode contained roughly twenty minutes of actual programming.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Les Gold Hardcore Pawn"
+        }
+      ],
+      "figure": {
+        "value": 20,
+        "suffix": " min",
+        "label": "of TV per episode",
+        "at": 6
+      }
+    },
+    {
+      "seg": "line",
+      "text": "Something had to be left out.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "television editing suite",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "A lot of somethings.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Les Gold leather jacket"
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "An editor could take a ten-minute conversation and reduce it to ninety seconds.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "film reels editing room",
+          "star": false
+        }
+      ],
+      "figure": {
+        "value": 90,
+        "suffix": " sec",
+        "label": "from a ten-minute talk",
+        "at": 10
+      }
+    },
+    {
+      "seg": "line",
+      "text": "They could remove the awkward silence between two remarks.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "television editing suite",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "They could cut away to someone's face at exactly the moment when a reaction would have the most impact.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "video editor timeline monitor",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "Les Gold white sweater",
+          "at": 10
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Everything in that sequence might have genuinely happened.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Les Gold Hardcore Pawn"
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "But the television version would still be a construction.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "television editing suite",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "And that raises an even bigger question.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Les Gold leather jacket"
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "What happens when the people being filmed refuse to follow the version of events the production crew wants?",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Hardcore Pawn camera crew",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Bobby remembered a particularly funny example.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Bobby Janiec",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "It involved a dunk tank.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "dunk tank carnival",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "chapter",
+      "title": "The Dunk Tank"
+    },
+    {
+      "seg": "line",
+      "text": "Late in Hardcore Pawn's run, the show featured a dunk tank as part of a store event.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Hardcore Pawn Karen dunk tank",
+          "star": false
+        }
+      ],
+      "mode": "onair"
+    },
+    {
+      "seg": "line",
+      "text": "For Bobby, it offered a chance to have some fun with his colleague Karen.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Karen Mitchell Hardcore Pawn",
+          "star": false
+        }
+      ],
+      "lower": {
+        "name": "Karen Mitchell",
+        "role": "Employee"
+      }
+    },
+    {
+      "seg": "line",
+      "text": "The understanding between them, as he recalled it, was that each would take a turn in the tank.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Hardcore Pawn dunk tank",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Fair enough.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Karen Mitchell Hardcore Pawn",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "But during a break in filming, Bobby says he was approached and told that he wasn't supposed to actually dunk Karen.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "dunk tank splash",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "Karen Hardcore Pawn truTV",
+          "star": false,
+          "at": 10
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "She still had work to do that day.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Bobby Janiec Hardcore Pawn",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Getting soaked would complicate things.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Les Gold outside store"
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "So the production had a preferred outcome.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "reality TV camera crew",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Bobby would throw the balls, Karen would remain dry, and the scene could end without anyone having to deal with a soaked employee for the rest of the morning.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Karen Mitchell Hardcore Pawn",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "Bobby J American Jewelry and Loan",
+          "star": false,
+          "at": 14
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Bobby wasn't particularly pleased with that arrangement.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Bobby Janiec Hardcore Pawn",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "He'd been looking forward to getting Karen back for their everyday workplace banter.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Karen Hardcore Pawn truTV",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Then, just as he was preparing to resume the scene, Les emerged from the store.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "pawn shop tools wall",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "According to Bobby, Les called out to him, caught his attention and indicated that he should go ahead and dunk her.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Hardcore Pawn dunk tank",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "Bobby J Hardcore Pawn",
+          "star": false,
+          "at": 10
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Bobby knew whose instructions mattered more to him.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Bobby Janiec",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Les was his employer.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Hardcore Pawn dunk tank",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "He took his first throw and missed.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Karen Mitchell Hardcore Pawn",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "His second throw missed as well.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Bobby Janiec Hardcore Pawn",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "On his third attempt, he hit the target.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Les Gold outside store"
+        }
+      ],
+      "kinetic": {
+        "text": "Third throw. Target hit."
+      }
+    },
+    {
+      "seg": "line",
+      "text": "Karen went into the water.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Karen Mitchell Hardcore Pawn",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Bobby remembered members of the production team reacting angrily because the outcome they'd requested hadn't happened.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Bobby J American Jewelry and Loan",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "And the most interesting part was how the finished scene appeared to viewers.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Hardcore Pawn dunk tank",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "According to Bobby, the editing removed the interruption and made the sequence seem continuous.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Bobby Janiec Hardcore Pawn",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "You wouldn't necessarily know someone had stopped the proceedings.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Karen Mitchell Hardcore Pawn",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "You wouldn't know that Bobby had been privately given instructions.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Bobby J Hardcore Pawn",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "And you certainly wouldn't know that Les had apparently overridden them.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Bobby Janiec Hardcore Pawn",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "All you would see was a funny moment at a pawnshop.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Les Gold outside store"
+        }
+      ],
+      "mode": "onair"
+    },
+    {
+      "seg": "line",
+      "text": "This is one person's recollection, not an independently verified production record.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "television camera operator",
+          "star": false
+        }
+      ],
+      "file": {
+        "title": "The dunk tank story",
+        "lines": [
+          "SOURCE:  Bobby Janiec",
+          "TYPE:  personal recollection",
+          "CREW WANTED:  Karen stays dry",
+          "WHAT HAPPENED:  third throw, splash"
+        ],
+        "stamp": "ONE MAN'S ACCOUNT"
+      }
+    },
+    {
+      "seg": "line",
+      "text": "But it provides a useful illustration of how reality television could operate.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Hardcore Pawn dunk tank",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Was the dunk tank scene arranged?",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "dunk tank carnival",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Certainly, it was part of an organized event.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Karen Mitchell Hardcore Pawn",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Was the production attempting to influence the result?",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Hardcore Pawn behind the scenes",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "According to Bobby, yes.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Bobby Janiec",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Was the actual outcome scripted?",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Bobby Janiec Hardcore Pawn",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "By his account, it was the exact opposite of what the crew wanted.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Hardcore Pawn camera crew",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "The scene contained planning, genuine improvisation, an unexpected outcome and television editing.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "film reels editing room",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "All within a few minutes.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Les Gold outside store"
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Calling the entire thing either real or fake would miss most of what actually made it interesting.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Hardcore Pawn dunk tank",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "And if something as harmless as a dunk tank could involve this much behind-the-scenes coordination, what about the show's biggest recurring storyline?",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Hardcore Pawn Karen dunk tank",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "pawned wedding rings",
+          "star": false,
+          "at": 11
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "The Gold family itself.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Karen Mitchell Hardcore Pawn",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "chapter",
+      "title": "Seth vs. Ashley"
+    },
+    {
+      "seg": "line",
+      "text": "For many Hardcore Pawn fans, the customers were only half the reason to watch.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Seth Gold Ashley Gold Hardcore Pawn",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "The other half was waiting to see what would happen between Seth and Ashley.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Seth and Ashley Gold argue",
+          "star": false
+        }
+      ],
+      "lower": {
+        "name": "Seth Gold & Ashley Gold",
+        "role": "Les's son and daughter"
+      }
+    },
+    {
+      "seg": "line",
+      "text": "You could practically predict the pattern.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Gold family Hardcore Pawn",
+          "star": false
+        }
+      ],
+      "mode": "onair"
+    },
+    {
+      "seg": "line",
+      "text": "One of them would introduce an idea or criticize a decision.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Les Gold Seth Gold",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "The other would take it personally.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Ashley Gold Hardcore Pawn",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Before long, Les would find himself attempting to settle another argument between his adult children.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Gold family Hardcore Pawn",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "It became one of the show's most dependable sources of drama.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Seth Gold Ashley Gold Hardcore Pawn",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "But was it genuine?",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Gold family Hardcore Pawn",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "In one interview, Les described the rivalry between his children as something that had existed for decades.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Seth Gold Ashley Gold Hardcore Pawn",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Seth also acknowledged that he and Ashley had different management approaches.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Les Gold Seth Ashley Hardcore Pawn",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "That's hardly unusual in a family business.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Les Gold Seth Gold",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Consider their situation.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Ashley Gold Hardcore Pawn",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Les had spent decades developing the company.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Seth Gold Ashley Gold Hardcore Pawn",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "His children had grown up around it, acquired their own experience and developed their own ideas about its future.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Seth and Ashley Gold argue",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "Gold family Hardcore Pawn",
+          "star": false,
+          "at": 10
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "They weren't just disagreeing about workplace decisions.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Les Gold Seth Gold",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "They were disagreeing about a business that was also part of their family's identity.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Ashley Gold Hardcore Pawn",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "There was plenty of room for genuine tension.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Seth Gold Ashley Gold Hardcore Pawn",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "But a television program benefits from making complicated relationships easy to understand.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Gold family Hardcore Pawn",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Seth became the brother pushing his own business strategies.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Gold family Hardcore Pawn",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Ashley became the sister who challenged him.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Seth Gold Ashley Gold Hardcore Pawn",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Les became the experienced father attempting to keep everyone together.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Les Gold Seth Gold",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Once viewers understood those roles, every disagreement became part of a continuing story.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Ashley Gold Hardcore Pawn",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "And even an authentic disagreement can appear different when it's edited into that familiar pattern.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "television editing suite",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Here's a question worth asking.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Seth Gold Ashley Gold Hardcore Pawn",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "If Seth and Ashley spent three hours cooperating on something, followed by five minutes arguing about it, which part would most likely make it into Hardcore Pawn?",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Seth Gold Ashley Gold smiling",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "Seth and Ashley Gold argue",
+          "star": false,
+          "at": 13
+        }
+      ],
+      "split": {
+        "left": "3 HOURS",
+        "right": "5 MINUTES",
+        "left_text": "Working together",
+        "right_text": "Arguing. Guess which aired.",
+        "diagonal": false
+      }
+    },
+    {
+      "seg": "line",
+      "text": "We might never see the three hours of cooperation.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Gold family Hardcore Pawn",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Over several seasons, the result could leave viewers with a very particular impression of their relationship.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Les Gold Seth Gold",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "That doesn't mean the arguments never happened.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Hardcore Pawn fight",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "It means the arguments were what the audience was repeatedly invited to watch.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Hardcore Pawn angry customer",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Then, in 2015, something happened that could not simply be resolved with another episode.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Ashley Gold Hardcore Pawn",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Ashley left the family pawnshop.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Ashley Gold Broad",
+          "star": false
+        }
+      ],
+      "year": 2015
+    },
+    {
+      "seg": "line",
+      "text": "In a later interview with Detroit's Local 4, she described the toll that her working lifestyle had taken on her health and the time she could spend with her husband and children.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Seth and Ashley Gold argue",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "Ashley Gold Pawn Chick",
+          "star": false,
+          "at": 16
+        }
+      ],
+      "mode": "offair",
+      "truth": "2015: Ashley leaves / to start her own / jewelry business."
+    },
+    {
+      "seg": "line",
+      "text": "She decided to move into her own jewelry business.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Ashley Gold jewelry",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Those were consequences of her life outside the edited television narrative.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "video editor timeline monitor",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Importantly, Ashley's departure doesn't establish that her arguments with Seth were fabricated.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Gold family Hardcore Pawn",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Nor does it prove every conflict we saw was genuine.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Hardcore Pawn customer argument",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "It does remind us that these weren't actors who could finish a season, remove their costumes and return to entirely separate lives.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Seth Gold Ashley Gold Hardcore Pawn",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "Gold family Hardcore Pawn",
+          "star": false,
+          "at": 11
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "They were a real family working in a real business.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Les Gold Seth Gold",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "When the cameras went home, they still had to deal with each other.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "reality TV camera crew",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "chapter",
+      "title": "Was the Money Real?"
+    },
+    {
+      "seg": "line",
+      "text": "One of the most common theories about Hardcore Pawn is that the deals themselves must have been arranged.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "hundred dollar bills cash",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "After all, we occasionally saw people bring in objects so ridiculous that it seemed impossible for anyone to have arrived with the genuine intention of selling them.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "pawn shop jewelry display case",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "pawn shop cash counter",
+          "star": false,
+          "at": 14
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "But the unusual items weren't necessarily invented by producers.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "television camera operator",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Consider what happened when the show became famous.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "strange items pawn shop",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "If you owned something exceptionally strange and knew a nationally televised pawnshop was operating in Detroit, you now had a good reason to take it there.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Detroit skyline",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "Les Gold appraising item",
+          "at": 13
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "The television program could attract precisely the kind of encounters that made the television program successful.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Hardcore Pawn unusual item",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "It became a cycle.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "pawn shop cash counter",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "According to Les, one condition he established with the production company was that the financial transactions should involve the business's own money.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Hardcore Pawn behind the scenes",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "Les Gold negotiating Hardcore Pawn",
+          "at": 11
+        }
+      ],
+      "mode": "offair",
+      "truth": "Les's condition: / real deals, / the shop's own money."
+    },
+    {
+      "seg": "line",
+      "text": "He also explained that he didn't want advance knowledge of what customers were going to bring in.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "pawn shop electronics shelf",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Bobby's later description of conducting negotiations supports that account.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Bobby J American Jewelry and Loan",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "There's also a straightforward commercial reason for keeping the transactions genuine.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Les Gold commercial"
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "American Jewelry and Loan still had to manage its inventory, pay employees and remain a functioning company.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "pawn shop back room inventory",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "An item purchased for a television scene doesn't disappear when filming ends.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Hardcore Pawn camera crew",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Someone has to store it, sell it, or otherwise deal with it.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "American Jewelry and Loan warehouse",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "If producers had regularly forced the shop to make absurdly expensive purchases just because they would look entertaining on screen, that would have created a problem for the underlying business.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "reality TV camera crew",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "pawn ticket",
+          "star": false,
+          "at": 15
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Could certain demonstrations, items or interactions have been arranged for entertainment?",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "strange items pawn shop",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Absolutely. Bobby's account of constructed storylines gives us reason to think some situations were deliberately developed.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Bobby Janiec Hardcore Pawn",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "But the evidence we have doesn't support dismissing every financial transaction as a theatrical performance.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "pawn shop cash counter",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "It also doesn't establish that every deal in every episode was entirely spontaneous.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Les Gold counting money"
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "That's the frustrating part about trying to investigate a reality show years after it ended.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Les Gold appraising item"
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "The footage we need to answer the question definitively is precisely the footage the audience was never shown.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "film reels editing room",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "And some of that missing footage, according to Bobby, contained genuine incidents that didn't make it into the program at all.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Bobby J Hardcore Pawn",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "television editing suite",
+          "star": false,
+          "at": 10
+        }
+      ]
+    },
+    {
+      "seg": "chapter",
+      "title": "Filming Real Life"
+    },
+    {
+      "seg": "line",
+      "text": "One of Hardcore Pawn's most memorable storylines involved suspected theft inside the store.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "police car Detroit",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Viewers watched the program depict Les discovering a problem within his own security operation, with police ultimately becoming involved.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Hardcore Pawn theft",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "pawn shop tools wall",
+          "star": false,
+          "at": 10
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "It was compelling television because the person expected to protect the merchandise was suddenly at the center of the investigation.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Hardcore Pawn security guard",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "security camera CCTV",
+          "star": false,
+          "at": 10
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Bobby subsequently maintained that employee theft incidents during his time at the store were genuine.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Bobby Janiec",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "The show's official footage depicts the confrontation, although that footage alone isn't an independent court record or a complete account of the incident.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "video editor timeline monitor",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "Hardcore Pawn customer thrown out",
+          "star": false,
+          "at": 12
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "What's interesting here is that reality television can sometimes make real events look less believable.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Hardcore Pawn security guard",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Consider a security camera recording.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "security camera CCTV",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Normally, we associate that kind of footage with something authentic.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "film reels editing room",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "The camera happens to capture an event, and we watch it afterward.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "television camera operator",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Now take the same material and add dramatic music, carefully selected reactions, narration and a commercial break just before the most important moment.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Les Gold American Jewelry and Loan ad"
+        },
+        {
+          "kind": "photo",
+          "q": "Hardcore Pawn fight",
+          "star": false,
+          "at": 12
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Suddenly, it starts to resemble something written for television.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "reality TV camera crew",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "The underlying incident may be genuine, but the presentation makes it feel manufactured.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Hardcore Pawn episode still",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "The opposite can happen too.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "security camera CCTV",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "An arranged situation filmed with handheld cameras, natural lighting and imperfect dialogue can look completely spontaneous.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Hardcore Pawn behind the scenes",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "That's why trying to establish authenticity based entirely on whether something looks convincing isn't particularly reliable.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Hardcore Pawn security guard",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "The more useful evidence comes from the people who were present, independent reporting, and records that exist outside the television program.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "reality TV camera crew",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "Hardcore Pawn episode still",
+          "star": false,
+          "at": 10
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "And in the case of Hardcore Pawn, the former employees' accounts point toward a show that combined a functioning business with an entertainment operation.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "security camera CCTV",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "Hardcore Pawn security guard",
+          "star": false,
+          "at": 12
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Those two operations existed side by side for years.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "reality TV camera crew",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Until one of them no longer needed the other.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Hardcore Pawn episode still",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "chapter",
+      "title": "The Cameras Stop Coming",
+      "year": "2014"
+    },
+    {
+      "seg": "line",
+      "text": "There's a popular assumption that when a reality television show disappears, something scandalous must have happened.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "truTV logo",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Perhaps the stars fell out.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Hardcore Pawn final season",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Perhaps the producers were exposed.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Hardcore Pawn camera crew",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Perhaps audiences finally discovered that the program wasn't authentic.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "American Jewelry and Loan storefront",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "But the circumstances surrounding Hardcore Pawn's disappearance suggest a more ordinary television industry explanation.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Les Gold 2015"
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "By 2014, truTV was undergoing a major change.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "truTV logo",
+          "star": false
+        }
+      ],
+      "year": 2014
+    },
+    {
+      "seg": "line",
+      "text": "The network's management wanted to move away from its established lineup of conflict-heavy workplace reality shows and develop a stronger identity around comedy and lighter entertainment.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Hardcore Pawn truTV promo",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "Hardcore Pawn angry customer",
+          "star": false,
+          "at": 13
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Impractical Jokers had demonstrated that there was a substantial audience for that direction.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Impractical Jokers cast",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "In October 2014, truTV president Chris Linn publicly explained the network's new approach in an interview with TheWrap.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Chris Linn truTV",
+          "star": false
+        }
+      ],
+      "lower": {
+        "name": "Chris Linn",
+        "role": "President, truTV"
+      },
+      "mode": "offair",
+      "truth": "October 2014: / truTV turns / to comedy."
+    },
+    {
+      "seg": "line",
+      "text": "Hardcore Pawn still received additional episodes during the transition, but the environment that had made the show such a success was changing.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "pawned wedding rings",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "truTV logo",
+          "star": false,
+          "at": 11
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "In his 2023 interview, Bobby described the end of filming in surprisingly mundane terms.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Bobby J American Jewelry and Loan",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "The production crew completed a filming period and left.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "reality TV camera crew",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Then they simply didn't return.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Hardcore Pawn final season",
+          "star": false
+        }
+      ],
+      "kinetic": {
+        "text": "They simply didn't return."
+      }
+    },
+    {
+      "seg": "line",
+      "text": "There was no dramatic final meeting that he recalled attending.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Hardcore Pawn customer argument",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "For the employees who remained at American Jewelry and Loan, there was still a shop to operate.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "American Jewelry and Loan storefront",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Bobby continued working there after production had stopped.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Bobby Janiec Hardcore Pawn",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Customers still brought in merchandise.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Les Gold 2015"
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Employees still negotiated prices.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "hundred dollar bills cash",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "The warehouse still needed attention.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "pawn shop storage shelves",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "The world that Hardcore Pawn had been built around continued functioning without Hardcore Pawn.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "truTV logo",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "That's perhaps the clearest distinction between the business and the television show.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Hardcore Pawn final season",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "The pawnshop never needed a season finale.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "American Jewelry and Loan storefront",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "chapter",
+      "title": "So, How Much Was Real?"
+    },
+    {
+      "seg": "line",
+      "text": "The answer depends on which part of the program you're talking about.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Les Gold Seth Ashley Hardcore Pawn",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "The pawnshop was real.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "American Jewelry and Loan",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "The Gold family had been operating the business long before television arrived, and American Jewelry and Loan continued operating after the series ended.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Les Gold portrait"
+        },
+        {
+          "kind": "photo",
+          "q": "Hardcore Pawn cast",
+          "star": false,
+          "at": 12
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "The employees held actual jobs.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Les Gold Seth Ashley Hardcore Pawn",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "According to both Les and Bobby, genuine negotiations took place using real money and real merchandise.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Bobby J Hardcore Pawn",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "The emotional circumstances surrounding many of the customers were genuine.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "American Jewelry and Loan",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "But the television program was also shaped by production decisions.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "American Jewelry and Loan storefront",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "Hardcore Pawn camera crew",
+          "star": false,
+          "at": 5
+        }
+      ],
+      "split": {
+        "left": "REAL",
+        "right": "SHAPED FOR TV",
+        "left_text": "The shop, the jobs, the money",
+        "right_text": "Storylines, reactions, the edit",
+        "diagonal": true
+      }
+    },
+    {
+      "seg": "line",
+      "text": "Certain storylines were deliberately developed.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Les Gold portrait"
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Some customers may have been encouraged to exaggerate their reactions.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Hardcore Pawn cast",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Employees sometimes participated in situations arranged for entertainment.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Les Gold Seth Ashley Hardcore Pawn",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Clothing was coordinated for continuity.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "American Jewelry and Loan",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Hours of footage were condensed into carefully constructed episodes.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "television editing suite",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "We cannot calculate an honest percentage of real versus staged material from the evidence that survives publicly.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Les Gold portrait"
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "But we can say this.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Hardcore Pawn cast",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Hardcore Pawn was a real pawnshop that learned how to become a television show.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Les Gold Seth Ashley Hardcore Pawn",
+          "star": false
+        }
+      ],
+      "kinetic": {
+        "text": "A real pawnshop that learned to be a TV show."
+      }
+    },
+    {
+      "seg": "line",
+      "text": "And maybe that's why people still enjoy watching it.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "American Jewelry and Loan",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Years later, viewers continue to rediscover those old arguments, unusual customers and family disagreements through clips online.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Hardcore Pawn customer thrown out",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "They remember Les standing behind the counter, Seth trying to make a deal, and Ashley refusing to back down.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Seth Gold Ashley Gold Hardcore Pawn",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "Ashley Gold Hardcore Pawn",
+          "star": false,
+          "at": 10
+        }
+      ],
+      "mode": "onair"
+    },
+    {
+      "seg": "line",
+      "text": "Some of those moments might have been encouraged by producers.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Hardcore Pawn behind the scenes",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Some might have unfolded exactly as they appeared.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Les Gold portrait"
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "And others probably contained a mixture of both.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Hardcore Pawn cast",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Knowing that doesn't necessarily make the show less entertaining.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Les Gold Seth Ashley Hardcore Pawn",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Personally, I think it makes the people working there more interesting.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "American Jewelry and Loan",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "They had to conduct actual business while participating in a television production that depended on their workplace being anything but ordinary.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Hardcore Pawn camera crew",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "Les Gold portrait",
+          "at": 10
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "And every so often, as Bobby's dunk tank story suggests, the real people involved managed to surprise even the people responsible for making the show.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "dunk tank splash",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "Bobby Janiec",
+          "star": false,
+          "at": 12
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "So if you watched Hardcore Pawn back in the day, there's one thing I'm curious about.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Hardcore Pawn cast",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Was there a particular customer, argument or episode that made you stop and think there was absolutely no way it could be real?",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Hardcore Pawn fight",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "Les Gold Seth Ashley Hardcore Pawn",
+          "star": false,
+          "at": 12
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Tell me which one.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "American Jewelry and Loan",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "outro",
+      "text": "Because somewhere between the scenes we remember and the stories the employees have told afterward, there might still be a few answers worth finding.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Les Gold portrait"
+        },
+        {
+          "kind": "photo",
+          "q": "Hardcore Pawn cast",
+          "star": false,
+          "at": 12
+        }
+      ]
+    }
+  ],
+  "style": "broadcast",
+  "tv": "some",
+  "show_credits": false,
+  "voice": "aura-2-zeus-en",
+  "voice_speed": 0.9,
+  "hunt_minutes": 270,
+  "music": {
+    "level": -26,
+    "lowpass": 9000,
+    "credits": [
+      "Investigations Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/",
+      "Sneaky Snitch Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/",
+      "Backbay Lounge Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/",
+      "Cool Vibes Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/",
+      "Rollin at 5 Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/",
+      "Funk Game Loop Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/",
+      "Fretless Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/",
+      "Ether Vox Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/",
+      "Lobby Time Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/",
+      "Hep Cats Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/",
+      "Local Forecast Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/"
+    ]
+  }
+}
