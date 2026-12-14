@@ -1,0 +1,3239 @@
+{
+  "title": "What Hollywood Legends REALLY Thought of Charles Bronson",
+  "star": {
+    "name": "Charles Bronson",
+    "era": [
+      1951,
+      1990
+    ]
+  },
+  "look": {
+    "grain": 0.06,
+    "vignette": 0.45
+  },
+  "beats": [
+    {
+      "seg": "hook",
+      "text": "More than twenty years after Charles Bronson died, Quentin Tarantino is still talking about him.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Charles Bronson portrait"
+        }
+      ]
+    },
+    {
+      "seg": "hook",
+      "text": "This month, on a podcast called The Flynn Effect, Tarantino said he could throw rocks all day and never hit another Charles Bronson.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Quentin Tarantino",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "podcast microphone studio",
+          "star": false,
+          "at": 9
+        }
+      ],
+      "lower": {
+        "name": "Quentin Tarantino",
+        "role": "Director"
+      },
+      "mode": "onair"
+    },
+    {
+      "seg": "hook",
+      "text": "So what was the man really like?",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Charles Bronson 1970s"
+        }
+      ],
+      "kinetic": {
+        "text": "What Hollywood Legends REALLY Thought of Charles Bronson",
+        "kind": "title",
+        "dur": 4.5
+      }
+    },
+    {
+      "seg": "hook",
+      "text": "Ask James Garner, and you get one answer.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "James Garner 1960s",
+          "star": false
+        }
+      ],
+      "lower": {
+        "name": "James Garner",
+        "role": "Actor, 1928-2014"
+      }
+    },
+    {
+      "seg": "hook",
+      "text": "Ask Kurt Russell, and you get a very different one.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Kurt Russell young",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "James Garner 1960s",
+          "star": false,
+          "at": 5
+        }
+      ],
+      "split": {
+        "left": "JAMES GARNER",
+        "right": "KURT RUSSELL",
+        "left_text": "A pain. Bitter.",
+        "right_text": "Good to me.",
+        "diagonal": true
+      }
+    },
+    {
+      "seg": "hook",
+      "text": "Russell was twelve years old when he worked with Bronson.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Kurt Russell child actor 1960s",
+          "star": false
+        }
+      ],
+      "lower": {
+        "name": "Kurt Russell",
+        "role": "Actor"
+      }
+    },
+    {
+      "seg": "hook",
+      "text": "Bronson bought him a skateboard.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "1960s skateboard boy",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "hook",
+      "text": "They rode around the MGM studio lot together.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "MGM studio lot 1960s",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "hook",
+      "text": "And when a studio boss shut the fun down, Bronson went to bat for the kid.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Death Wish Charles Bronson",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "hook",
+      "text": "The man from Death Wish, on a skateboard, next to a twelve-year-old.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "vintage skateboard 1960s",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "hook",
+      "text": "It really happened.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Charles Bronson portrait"
+        }
+      ],
+      "kinetic": {
+        "text": "It really happened."
+      }
+    },
+    {
+      "seg": "hook",
+      "text": "But first, hear what Garner had to say.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "James Garner Great Escape",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "hook",
+      "text": "He had no interest in protecting anybody's reputation.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Charles Bronson"
+        }
+      ]
+    },
+    {
+      "seg": "chapter",
+      "title": "James Garner Had No Patience For Him",
+      "year": "1963"
+    },
+    {
+      "seg": "line",
+      "text": "The Great Escape is one of those films you can start watching from any scene.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "The Great Escape 1963 cast",
+          "star": false
+        }
+      ],
+      "year": 1963
+    },
+    {
+      "seg": "line",
+      "text": "Steve McQueen. James Garner.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "James Garner Maverick",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Richard Attenborough. James Coburn.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "The Great Escape film still",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "David McCallum. And Charles Bronson, as Danny Velinski, the tunnel king.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Steve McQueen Great Escape",
+          "star": false
+        }
+      ],
+      "mode": "onair"
+    },
+    {
+      "seg": "line",
+      "text": "On screen, they look like friends.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "The Great Escape 1963",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Off screen, not everybody felt that way.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "James Garner 1960s",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "In 2011, James Garner published his memoir, The Garner Files.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "James Garner young",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "He called Bronson a pain, and said Bronson was bitter.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Charles Bronson Great Escape"
+        }
+      ],
+      "file": {
+        "title": "The Garner Files",
+        "lines": [
+          "BOOK:  The Garner Files",
+          "YEAR:  2011",
+          "ABOUT:  Charles Bronson",
+          "VERDICT:  a pain, bitter"
+        ],
+        "stamp": "ON THE RECORD"
+      },
+      "mode": "offair",
+      "truth": "Garner, 2011: / Bronson / used people."
+    },
+    {
+      "seg": "quote",
+      "text": "He used and abused people, and I didn't like it.",
+      "quote": "He used and abused people, and I didn't like it.",
+      "by": "James Garner, The Garner Files"
+    },
+    {
+      "seg": "line",
+      "text": "Garner had no soft spot for McQueen either.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "James Garner 1960s",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "He called him a movie star, not an actor.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Steve McQueen Great Escape",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Now, Garner was no delicate flower.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "James Garner Great Escape",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "He fought in Korea.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "The Great Escape 1963",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "He was wounded.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "James Garner 1960s",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "He sued studios and won.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Charles Bronson Great Escape"
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "So when he said Bronson rubbed him the wrong way, he knew what a hard man looked like.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Steve McQueen Great Escape",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "The Great Escape 1963",
+          "star": false,
+          "at": 9
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "There is another story from that set.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "James Garner 1960s",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "It involves David McCallum, the man millions later knew as Ducky on NCIS.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "David McCallum 1960s",
+          "star": false
+        }
+      ],
+      "lower": {
+        "name": "David McCallum",
+        "role": "Actor, 1933-2023"
+      }
+    },
+    {
+      "seg": "line",
+      "text": "McCallum was married to the British actress Jill Ireland.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "David McCallum Man from U.N.C.L.E.",
+          "star": false
+        }
+      ],
+      "lower": {
+        "name": "Jill Ireland",
+        "role": "Actress, 1936-1990"
+      }
+    },
+    {
+      "seg": "line",
+      "text": "Bronson met her during the filming of The Great Escape.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Great Escape tunnel scene",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Ireland and McCallum divorced in 1967.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "David McCallum Jill Ireland",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "The next year, she married Bronson.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Jill Ireland",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "McCallum never turned it into a lifelong feud.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "David McCallum 1960s",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "He went on to a long marriage with Katherine Carpenter.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Jill Ireland Charles Bronson",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "But it tells you something.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Charles Bronson Great Escape"
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Charm on a movie screen does not make a person easy company in real life.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Steve McQueen Great Escape",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Still, I rank The Great Escape among Bronson's best work.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "The Great Escape poster 1963",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "And there is a reason his performance feels so real.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "The Great Escape 1963",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "He did not have to pretend to be frightened.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "James Garner 1960s",
+          "star": false
+        }
+      ],
+      "kinetic": {
+        "text": "He did not have to pretend to be frightened."
+      }
+    },
+    {
+      "seg": "chapter",
+      "title": "The Boy From The Mines",
+      "year": "1921"
+    },
+    {
+      "seg": "line",
+      "text": "In The Great Escape, Danny Velinski digs the tunnels.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "The Great Escape 1963 cast",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Danny has a problem.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Pennsylvania coal miners 1930s",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "He is claustrophobic.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "coal mine Pennsylvania",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "A man who has to spend his days underground, and he can't stand small spaces.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Pennsylvania coal miners 1930s",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Bronson plays that fear without any show.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Charles Bronson young"
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "He tries to hold it in, and you can see it cost him.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Charles Bronson Great Escape"
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "He knew that fear from the real thing.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Pennsylvania coal miners 1930s",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "He was born Charles Buchinsky in 1921, in a Pennsylvania coal town.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "coal mine entrance Pennsylvania",
+          "star": false
+        }
+      ],
+      "year": 1921,
+      "figure": {
+        "value": 1921,
+        "label": "Charles Buchinsky is born",
+        "at": 1
+      }
+    },
+    {
+      "seg": "line",
+      "text": "He was one of fifteen children in an immigrant family.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "coal mine Pennsylvania",
+          "star": false
+        }
+      ],
+      "figure": {
+        "value": 15,
+        "label": "children in the family",
+        "at": 3
+      }
+    },
+    {
+      "seg": "line",
+      "text": "His father died when he was young.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Charles Bronson 1990s"
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "As a teenager, Charles went down into the mines himself.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "coal miners 1930s",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Think about a boy in a mining town during the Depression.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Ehrenfeld Pennsylvania coal town",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Nobody asked what he wanted to be.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Charles Bronson young"
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "The family needed money.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Charles Bronson Great Escape"
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "The mine needed men.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Great Depression Pennsylvania mining town",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "You went underground.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Pennsylvania coal miners 1930s",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Tarantino made the same point on that podcast.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Quentin Tarantino 2023",
+          "star": false
+        }
+      ],
+      "mode": "onair"
+    },
+    {
+      "seg": "line",
+      "text": "Charles Bronson was a coal miner, he said.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "coal mine entrance Pennsylvania",
+          "star": false
+        }
+      ],
+      "mode": "offair",
+      "truth": "Tarantino, 2026: / a coal miner."
+    },
+    {
+      "seg": "line",
+      "text": "Bronson got out.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Pennsylvania coal miners 1930s",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "He served in the Second World War.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "World War II bomber crew",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Then he found his way into acting.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "coal mine Pennsylvania",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "When people say Bronson couldn't act, I think of Danny Velinski, sweating in a tunnel.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "The Great Escape film still",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Hollywood took a long time to see what he could do.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Charles Bronson young"
+        }
+      ]
+    },
+    {
+      "seg": "chapter",
+      "title": "Jack Klugman Knew Him Before The Money",
+      "year": "1950"
+    },
+    {
+      "seg": "line",
+      "text": "You probably know Jack Klugman from The Odd Couple, or from Quincy, M. E.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Jack Klugman",
+          "star": false
+        }
+      ],
+      "lower": {
+        "name": "Jack Klugman",
+        "role": "Actor, 1922-2012"
+      }
+    },
+    {
+      "seg": "line",
+      "text": "Long before that, he was a broke actor in New York.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "New York 1950s street",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "And so was Charles Bronson.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Jack Klugman",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "They shared a room.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "1950s boarding house room New York",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "It cost seven dollars a week.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Times Square 1950",
+          "star": false
+        }
+      ],
+      "figure": {
+        "value": 7,
+        "prefix": "$",
+        "label": "a week for a shared room",
+        "at": 4
+      }
+    },
+    {
+      "seg": "line",
+      "text": "In a TV interview, Klugman remembered Bronson as very neat.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Jack Klugman Odd Couple",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Bronson taught him how to iron a shirt.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "New York 1950s street",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Bronson also got him into hard exercise.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Charles Bronson 1950s"
+        }
+      ],
+      "file": {
+        "title": "Two roommates",
+        "lines": [
+          "CITY:  New York, late 1940s",
+          "RENT:  $7 a week",
+          "HIS TRADE:  actor, hungry",
+          "TAUGHT:  ironing, exercise"
+        ],
+        "stamp": "BEFORE THE FAME"
+      }
+    },
+    {
+      "seg": "line",
+      "text": "When Klugman went after a part in the play Mister Roberts, that work helped.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Jack Klugman Quincy",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "He took his shirt off in the audition, and he got the job.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Mister Roberts Broadway 1948",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Both men were so short of cash that, by one account, they sold their blood to eat.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "New York 1950s street",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "Charles Bronson Magnificent Seven",
+          "at": 8
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "I like this story, because it does not match the legend.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Jack Klugman",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Here was Bronson, with nothing, helping a friend.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "New York 1950s street",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "No billing. No paycheck.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Charles Bronson 1950s"
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "No audience.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Charles Bronson Magnificent Seven"
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "That does not make him a saint.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Jack Klugman",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Garner's story is still true.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "James Garner Maverick",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "But it shows he was capable of kindness long before anybody was watching.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "New York 1950s street",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "His looks did not help him.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Charles Bronson 1950s"
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Casting directors saw a face for criminals and villains.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Death Wish 1974",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "He even changed his name from Buchinsky to Bronson.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "coal miners 1930s",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "He spent years in supporting parts.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Charles Bronson Magnificent Seven"
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "By 1960, he stood beside Yul Brynner and Steve McQueen in The Magnificent Seven.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Steve McQueen Great Escape",
+          "star": false
+        }
+      ],
+      "year": 1960
+    },
+    {
+      "seg": "line",
+      "text": "Bronson played Bernardo O'Reilly.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "The Magnificent Seven 1960 cast",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "In one scene, the village boys admire him because he is a gunfighter.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Magnificent Seven Bernardo O'Reilly",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "He tells them their fathers are the real heroes.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Jack Klugman",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Men who work every day and feed their families.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "New York 1950s street",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "That gentleness is easy to forget when people talk about Bronson.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Charles Bronson 1950s"
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "And three years later, a boy found it for himself.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Charles Bronson Magnificent Seven"
+        }
+      ]
+    },
+    {
+      "seg": "chapter",
+      "title": "Kurt Russell Got Him A Present",
+      "year": "1963"
+    },
+    {
+      "seg": "line",
+      "text": "In 1963, a twelve-year-old Kurt Russell starred in a TV western called The Travels of Jaimie McPheeters.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Kurt Russell 1960s Disney",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "The Travels of Jaimie McPheeters",
+          "star": false,
+          "at": 8
+        }
+      ],
+      "year": 1963
+    },
+    {
+      "seg": "line",
+      "text": "Charles Bronson joined the series.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Kurt Russell young",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Russell had heard about his reputation.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Kurt Russell young",
+          "star": false
+        }
+      ],
+      "mode": "onair"
+    },
+    {
+      "seg": "line",
+      "text": "Bronson was not the man you walked up to for a friendly chat between takes.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Kurt Russell Jaimie McPheeters",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "But Russell found out Bronson's birthday was coming, and he wanted to buy him a gift.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Kurt Russell Travels of Jaimie McPheeters",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "He chose a remote-control airplane.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "remote control airplane 1960s",
+          "star": false
+        }
+      ],
+      "figure": {
+        "value": 1963,
+        "label": "Jaimie McPheeters",
+        "at": 1
+      }
+    },
+    {
+      "seg": "line",
+      "text": "Years later, he told the story on Jimmy Kimmel Live.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Jimmy Kimmel Live studio",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "He handed Bronson the plane.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "vintage model airplane",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Bronson looked at him.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Charles Bronson 1960s"
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Said very little.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "vintage skateboard 1960s",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Then he walked off to his trailer.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "1960s film studio trailer dressing room",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "The crew told Russell he had made a mistake.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Kurt Russell child actor 1960s",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Poor kid.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Kurt Russell young",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "A little later, Russell was called to the trailer.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Kurt Russell 1960s Disney",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "The door opened.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Kurt Russell Jaimie McPheeters",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Bronson looked at the boy and said, in Russell's words, that nobody had ever given him a present before.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Kurt Russell young",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "Charles Bronson 1960s",
+          "at": 10
+        }
+      ],
+      "file": {
+        "title": "Kurt Russell, on the record",
+        "lines": [
+          "SOURCE:  Jimmy Kimmel Live / VICE 2015",
+          "GIFT:  a remote-control airplane",
+          "REPLY:  nobody ever gave me a present",
+          "LATER:  a skateboard for Kurt"
+        ],
+        "stamp": "HIS OWN WORDS"
+      }
+    },
+    {
+      "seg": "quote",
+      "text": "Nobody's ever given me a present before, so thanks.",
+      "quote": "Nobody's ever given me a present before, so thanks.",
+      "by": "Kurt Russell, recalling Charles Bronson",
+      "mode": "offair",
+      "truth": "Russell, 2015: / Bronson was / good to me."
+    },
+    {
+      "seg": "line",
+      "text": "Then he shut the door.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "vintage skateboard 1960s",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "I find that very sad.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Kurt Russell young",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "I can't say whether Bronson meant it literally.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Kurt Russell Jaimie McPheeters",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Nobody can check every birthday of his life.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Charles Bronson 1960s"
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "But Russell believed it.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Kurt Russell Travels of Jaimie McPheeters",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "And given how Bronson grew up, I can see why a gift might have caught him off guard.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "vintage skateboard 1960s",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "Kurt Russell young",
+          "star": false,
+          "at": 9
+        }
+      ],
+      "kinetic": {
+        "text": "Nobody had ever given him a present."
+      }
+    },
+    {
+      "seg": "line",
+      "text": "Some people find kindness harder to take than cruelty.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Kurt Russell Jaimie McPheeters",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "They have had less practice.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Charles Bronson 1960s"
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Here is the best part.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "vintage skateboard 1960s",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "About two months later, it was Russell's birthday.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Kurt Russell child actor 1960s",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Bronson found out, and bought him a skateboard.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Kurt Russell skateboard",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "He bought one for himself, too.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Kurt Russell young",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "So there they were.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Kurt Russell Jaimie McPheeters",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "A boy actor and a man in his forties, skateboarding around the MGM lot.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "1960s skateboard boy",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "At some point, the studio decided it was a problem.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Charles Bronson 1960s"
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Insurance, most likely.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "vintage skateboard 1960s",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Russell was ready to stop.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Kurt Russell 1960s Disney",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Bronson was not.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Kurt Russell young",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "According to Russell, Bronson stood up to the MGM president, so the boy could keep riding.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "MGM studios Culver City",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "I love that picture.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Kurt Russell Jaimie McPheeters",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Charles Bronson, treating a skateboard dispute like the last scene of a western.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "vintage skateboard 1960s",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "When Russell talked to VICE in 2015, he said plainly that many people disliked Bronson.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Kurt Russell young",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "He did not hide his faults.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Charles Bronson 1960s"
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "He just said Bronson had been good to him.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "vintage skateboard 1960s",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "That is a far better tribute than pretending the man was loved by everyone.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Kurt Russell young",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "chapter",
+      "title": "The Dirty Dozen",
+      "year": "1967"
+    },
+    {
+      "seg": "line",
+      "text": "Four years later, Bronson stood in front of one of the toughest casts ever put on film.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "The Dirty Dozen 1967",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "Lee Marvin Dirty Dozen",
+          "star": false,
+          "at": 8
+        }
+      ],
+      "year": 1967
+    },
+    {
+      "seg": "line",
+      "text": "The Dirty Dozen.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "The Dirty Dozen 1967 cast",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Lee Marvin. Ernest Borgnine.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "The Dirty Dozen film still",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Telly Savalas. Jim Brown.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Lee Marvin Dirty Dozen",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "John Cassavetes. Clint Walker.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "The Dirty Dozen poster",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "George Kennedy. Donald Sutherland.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Robert Aldrich director",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "And Charles Bronson, playing a coal miner, once more.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Ehrenfeld Pennsylvania coal town",
+          "star": false
+        }
+      ],
+      "mode": "onair"
+    },
+    {
+      "seg": "line",
+      "text": "Tarantino picked this cast as his proof.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "podcast microphone studio",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Those men, he said, had lived through the war, and then become actors.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Charles Bronson Dirty Dozen"
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "It was a film full of big egos.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "The Dirty Dozen 1967 cast",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "And the director, Robert Aldrich, liked to play games.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "The Dirty Dozen film still",
+          "star": false
+        }
+      ],
+      "lower": {
+        "name": "Robert Aldrich",
+        "role": "Director, The Dirty Dozen"
+      }
+    },
+    {
+      "seg": "line",
+      "text": "Lee Marvin told a story about the first inspection scene.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Lee Marvin Dirty Dozen",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Bronson was around five foot nine.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Dirty Dozen cast",
+          "star": false
+        }
+      ],
+      "figure": {
+        "value": 5,
+        "suffix": " ft 9",
+        "label": "Bronson's height",
+        "at": 3
+      }
+    },
+    {
+      "seg": "line",
+      "text": "During rehearsal, he wore low boxing shoes.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "The Dirty Dozen 1967",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "When it was time to shoot, Aldrich placed him between Clint Walker, six foot six, and Donald Sutherland, six foot four.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Clint Walker Dirty Dozen",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "Donald Sutherland Dirty Dozen",
+          "star": false,
+          "at": 10
+        }
+      ],
+      "figure": {
+        "value": 6,
+        "suffix": " ft 6",
+        "label": "Clint Walker",
+        "at": 6
+      },
+      "split": {
+        "left": "BRONSON 5'9\"",
+        "right": "WALKER 6'6\"",
+        "left_text": "Low boxing shoes",
+        "right_text": "Aldrich's joke",
+        "diagonal": true
+      }
+    },
+    {
+      "seg": "line",
+      "text": "Marvin said Aldrich laughed for about ten minutes over Bronson's reaction.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Robert Aldrich director",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Bronson was not an easy man to tease.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Charles Bronson Dirty Dozen"
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "But on that set, he was just another actor getting the treatment.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Dirty Dozen cast",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Bronson and Marvin went back a long way.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "The Dirty Dozen 1967 cast",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "They had both appeared in You're in the Navy Now in 1951.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Death Hunt 1981",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Fourteen years after The Dirty Dozen, they teamed up again for Death Hunt, in 1981.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "The Dirty Dozen film still",
+          "star": false
+        }
+      ],
+      "year": 1981,
+      "figure": {
+        "value": 14,
+        "suffix": " years",
+        "label": "Dirty Dozen to Death Hunt",
+        "at": 1
+      }
+    },
+    {
+      "seg": "line",
+      "text": "Marvin played a Canadian lawman.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Lee Marvin Dirty Dozen",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Bronson played the fugitive he chased through the snow.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Lee Marvin Death Hunt",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "By then, neither man had anything left to prove.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "The Dirty Dozen 1967",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "By 1981, Bronson was also a leading man.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Lee Marvin Dirty Dozen",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "That had taken him a long time.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Charles Bronson Dirty Dozen"
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "And it did not start in Hollywood.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Dirty Dozen cast",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "chapter",
+      "title": "Alain Delon And Sergio Leone",
+      "year": "1968"
+    },
+    {
+      "seg": "line",
+      "text": "By the middle of the 1960s, American audiences knew Bronson's face.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Charles Bronson Once Upon a Time in the West"
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "But knowing a face is not the same as buying a ticket for it.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Alain Delon 1968",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "He was always in the cast, never at the top of the poster.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Sergio Leone",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Then Europe noticed him.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Alain Delon 1968",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Alain Delon was already a big French star.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Alain Delon Farewell Friend",
+          "star": false
+        }
+      ],
+      "lower": {
+        "name": "Alain Delon",
+        "role": "French film star"
+      }
+    },
+    {
+      "seg": "line",
+      "text": "In 1968, he made a thriller with Bronson called Farewell, Friend.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Adieu l'ami 1968",
+          "star": false
+        }
+      ],
+      "year": 1968
+    },
+    {
+      "seg": "line",
+      "text": "It was a great pairing.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Charles Bronson 1968"
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Delon had the movie-star looks.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Alain Delon young",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Bronson had a presence that told you he could take care of himself.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Charles Bronson Once Upon a Time in the West"
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Put the two side by side, and neither looks like the second choice.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Alain Delon 1968",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "The film was a big hit in France.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Paris 1960s cinema",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "It made Bronson a star there.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Sergio Leone",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Bronson was in his forties.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Charles Bronson 1968"
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "He had not changed.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Charles Bronson Once Upon a Time in the West"
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "European audiences simply liked what American producers had treated as flaws.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Alain Delon 1968",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Then came Sergio Leone.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Once Upon a Time in the West 1968",
+          "star": false
+        }
+      ],
+      "lower": {
+        "name": "Sergio Leone",
+        "role": "Director"
+      }
+    },
+    {
+      "seg": "line",
+      "text": "Leone had wanted Bronson for his Dollars westerns, the story goes.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "1960s television western set",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Bronson turned him down.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Alain Delon 1968",
+          "star": false
+        }
+      ],
+      "mode": "offair",
+      "truth": "Leone's offers: / turned down, / then Harmonica."
+    },
+    {
+      "seg": "line",
+      "text": "So Leone waited.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Sergio Leone",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "And in 1968, he gave Bronson Once Upon a Time in the West.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Henry Fonda Once Upon a Time in the West",
+          "star": false
+        }
+      ],
+      "year": 1968
+    },
+    {
+      "seg": "line",
+      "text": "Bronson played Harmonica, a man with a harmonica and a secret.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Once Upon a Time in the West poster",
+          "star": false
+        }
+      ],
+      "mode": "onair"
+    },
+    {
+      "seg": "line",
+      "text": "Leone did something clever.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Ennio Morricone",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "He left Bronson alone.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Sergio Leone",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "No pages of speeches.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Charles Bronson 1968"
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "No long explanations.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Charles Bronson Once Upon a Time in the West"
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Ennio Morricone's music, the desert, and Bronson's face did the work.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Monument Valley western",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Leone also did something smart with Henry Fonda.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Once Upon a Time in the West 1968",
+          "star": false
+        }
+      ],
+      "lower": {
+        "name": "Henry Fonda",
+        "role": "Actor"
+      }
+    },
+    {
+      "seg": "line",
+      "text": "For years, Fonda played decent men.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Sergio Leone",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Leone cast him as Frank, a cold-blooded killer.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "1950s boarding house room New York",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "And he made Bronson, the man audiences expected to be a villain, the one who hunts him.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Alain Delon 1968",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "Sergio Leone",
+          "star": false,
+          "at": 8
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Both performances got stronger because of what we thought we knew.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Charles Bronson 1968"
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "I'd call it Bronson's finest film.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Charles Bronson Once Upon a Time in the West"
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "But the movies that made him rich were still ahead.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Alain Delon 1968",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "chapter",
+      "title": "Michael Winner And Death Wish",
+      "year": "1974"
+    },
+    {
+      "seg": "line",
+      "text": "The British director Michael Winner made film after film with Bronson in the 1970s.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Michael Winner director",
+          "star": false
+        }
+      ],
+      "lower": {
+        "name": "Michael Winner",
+        "role": "Director"
+      }
+    },
+    {
+      "seg": "line",
+      "text": "The Mechanic, in 1972.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Death Wish Paul Kersey",
+          "star": false
+        }
+      ],
+      "year": 1972
+    },
+    {
+      "seg": "line",
+      "text": "The Stone Killer, in 1973.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "The Mechanic 1972",
+          "star": false
+        }
+      ],
+      "year": 1973
+    },
+    {
+      "seg": "line",
+      "text": "Then Death Wish, in 1974.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "New York City 1974 street",
+          "star": false
+        }
+      ],
+      "year": 1974
+    },
+    {
+      "seg": "line",
+      "text": "Winner understood something.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Death Wish poster",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Bronson could create tension while doing nothing at all.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Death Wish 1974",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Death Wish arrived when Americans were afraid of crime.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Death Wish 1974",
+          "star": false
+        }
+      ],
+      "mode": "onair"
+    },
+    {
+      "seg": "line",
+      "text": "Bronson played Paul Kersey, an architect.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Michael Winner director",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "After thugs attack his family, he takes the law into his own hands.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Death Wish Paul Kersey",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Audiences made it a huge hit.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Charles Bronson Death Wish"
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Critics split. Some thought it made private revenge look too good.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Michael Winner",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "I understand why it worked.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Charles Bronson 1974"
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "A frightened person could sit in a dark theater and watch a man take control.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Death Wish 1974",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "But Death Wish also narrowed what the public saw in Bronson.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "The Mechanic 1972",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "His quiet work in Once Upon a Time in the West got buried under a much simpler idea.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Once Upon a Time in the West 1968",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "Death Wish 1974",
+          "star": false,
+          "at": 9
+        }
+      ],
+      "split": {
+        "left": "1968",
+        "right": "1974",
+        "left_text": "Harmonica. Quiet.",
+        "right_text": "Paul Kersey. Revenge.",
+        "diagonal": true
+      }
+    },
+    {
+      "seg": "line",
+      "text": "Charles Bronson meets criminals.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "New York City 1974 street",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Charles Bronson punishes criminals.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Death Wish poster",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Make another one.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Michael Winner",
+          "star": false
+        }
+      ],
+      "kinetic": {
+        "text": "Make another one."
+      }
+    },
+    {
+      "seg": "line",
+      "text": "By the time the sequels piled up, it was hard to take the character seriously.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Death Wish 1974",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "But the year after Death Wish, a young director gave him one of the best roles of his life.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Michael Winner director",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "Charles Bronson 1974",
+          "at": 10
+        }
+      ]
+    },
+    {
+      "seg": "chapter",
+      "title": "Hard Times",
+      "year": "1975"
+    },
+    {
+      "seg": "line",
+      "text": "Hard Times came out in 1975.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Hard Times 1975",
+          "star": false
+        }
+      ],
+      "year": 1975
+    },
+    {
+      "seg": "line",
+      "text": "It was Walter Hill's first feature as a director.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Hard Times Charles Bronson James Coburn",
+          "star": false
+        }
+      ],
+      "lower": {
+        "name": "Walter Hill",
+        "role": "Director, Hard Times"
+      }
+    },
+    {
+      "seg": "line",
+      "text": "Bronson plays Chaney, a drifter who fights bare-knuckle for money during the Depression.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Great Depression Pennsylvania mining town",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "James Coburn plays Speed, the fast-talking man who sets up the fights.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Great Escape tunnel scene",
+          "star": false
+        }
+      ],
+      "lower": {
+        "name": "James Coburn",
+        "role": "Actor"
+      }
+    },
+    {
+      "seg": "line",
+      "text": "The two make a great pair.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Hard Times 1975",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Coburn fills a room with words.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "The Great Escape poster 1963",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Bronson barely explains why he's there.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Charles Bronson Hard Times"
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Chaney owns almost nothing.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Walter Hill director",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "He wants nobody's attention.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "James Coburn Hard Times",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Bronson looks like a man who knows what it means to have nothing at all.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Walter Hill",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "And given his childhood in Pennsylvania, that makes sense.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Pennsylvania coal miners 1930s",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Hill went on to direct The Warriors and 48 Hrs.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "bare-knuckle boxing 1930s",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "He started with Bronson.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Hard Times 1975",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "If anyone tells you Bronson could only play a cold killer, show them Hard Times.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "James Coburn 1975",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "I wish he had made more films like it.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Charles Bronson Hard Times"
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Instead, the action pictures kept coming.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "James Coburn Hard Times",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "And then, he faced a fight that no film role could prepare him for.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Walter Hill",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "chapter",
+      "title": "The One Thing He Couldn't Fight",
+      "year": "1990"
+    },
+    {
+      "seg": "line",
+      "text": "Jill Ireland was diagnosed with breast cancer in 1984.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Charles Bronson Jill Ireland wedding",
+          "star": false
+        }
+      ],
+      "year": 1984
+    },
+    {
+      "seg": "line",
+      "text": "She spoke publicly about her illness.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Jill Ireland Life Wish book",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "She wrote books, including Life Wish and Life Lines, to help others facing the same thing.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Jill Ireland 1980s",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "She died on May 18, 1990.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Charles Bronson old age"
+        }
+      ],
+      "year": 1990
+    },
+    {
+      "seg": "line",
+      "text": "She was fifty-four.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Jill Ireland Charles Bronson",
+          "star": false
+        }
+      ],
+      "figure": {
+        "value": 54,
+        "label": "Jill Ireland's age",
+        "at": 2
+      }
+    },
+    {
+      "seg": "line",
+      "text": "She and Bronson had been married for twenty-two years.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Jill Ireland actress 1970s",
+          "star": false
+        }
+      ],
+      "figure": {
+        "value": 22,
+        "suffix": " years",
+        "label": "married",
+        "at": 6
+      }
+    },
+    {
+      "seg": "line",
+      "text": "They made fifteen films together.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Jill Ireland",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "She was an actress long before she met him, and an intelligent, funny woman in her own right.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Charles Bronson Jill Ireland wedding",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "Charles Bronson 1980s",
+          "at": 9
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Bronson remarried in 1998, to Kim Weeks.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Jill Ireland",
+          "star": false
+        }
+      ],
+      "year": 1998
+    },
+    {
+      "seg": "line",
+      "text": "He died in August 2003, at the age of eighty-one.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Charles Bronson 1990s"
+        }
+      ],
+      "year": 2003,
+      "figure": {
+        "value": 81,
+        "label": "Bronson's age at his death",
+        "at": 9
+      }
+    },
+    {
+      "seg": "line",
+      "text": "By then, whole generations of movie fans had grown up on his films.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Jill Ireland Charles Bronson",
+          "star": false
+        }
+      ],
+      "mode": "offair",
+      "truth": "Bronson, 2003: / gone at 81."
+    },
+    {
+      "seg": "line",
+      "text": "But the people who worked with him remembered very different men.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Jill Ireland",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "chapter",
+      "title": "What Hollywood Actually Lost",
+      "year": "2026"
+    },
+    {
+      "seg": "line",
+      "text": "Tarantino believes actors like Bronson brought something to a film that today's Hollywood struggles to copy.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Quentin Tarantino",
+          "star": false
+        }
+      ],
+      "mode": "onair"
+    },
+    {
+      "seg": "line",
+      "text": "I agree with part of that.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Charles Bronson"
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "I don't think talent is rare today.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Once Upon a Time in the West",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "And nobody has to be rude to colleagues to be a convincing star.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Kurt Russell skateboard",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "But Bronson was one of a kind.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Charles Bronson Hard Times"
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Hollywood did not build his face.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Charles Bronson"
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Hollywood did not teach him what it feels like to work underground.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "coal mine entrance Pennsylvania",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "James Garner remembered a difficult man.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "James Garner young",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Kurt Russell remembered a generous one.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Kurt Russell Travels of Jaimie McPheeters",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Jill Ireland knew a man who was both.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Jill Ireland Charles Bronson",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "As for me, I think Bronson was often a better actor than the roles he was handed.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Once Upon a Time in the West",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "Kurt Russell skateboard",
+          "star": false,
+          "at": 8
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "And probably a more complicated man than his fans like to admit.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Charles Bronson Hard Times"
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "When I think about Charles Bronson now, I still see Harmonica, standing in that dusty western town.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "The Travels of Jaimie McPheeters",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "Once Upon a Time in the West poster",
+          "star": false,
+          "at": 8
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "But I also see a man in his forties, skateboarding across the MGM lot with a twelve-year-old boy.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Kurt Russell skateboard",
+          "star": false
+        },
+        {
+          "kind": "photo",
+          "q": "MGM lion logo",
+          "star": false,
+          "at": 9
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "And I like that picture better than the one Hollywood spent years selling us.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Charles Bronson"
+        }
+      ],
+      "kinetic": {
+        "text": "Better than the image Hollywood sold."
+      }
+    },
+    {
+      "seg": "line",
+      "text": "What's your favorite Charles Bronson film?",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Charles Bronson"
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "For me, it's Once Upon a Time in the West, with Hard Times right behind.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Ennio Morricone",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Somebody in the comments will argue for Death Hunt.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "You're in the Navy Now 1951",
+          "star": false
+        }
+      ]
+    },
+    {
+      "seg": "outro",
+      "text": "I'd like to hear it.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Once Upon a Time in the West",
+          "star": false
+        }
+      ]
+    }
+  ],
+  "style": "broadcast",
+  "tv": "some",
+  "show_credits": false,
+  "voice": "aura-2-zeus-en",
+  "voice_speed": 0.9,
+  "hunt_minutes": 270,
+  "music": {
+    "level": -26,
+    "lowpass": 9000,
+    "credits": [
+      "Hitman Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/",
+      "Rynos Theme Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/",
+      "Heart of Nowhere Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/",
+      "Gathering Darkness Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/",
+      "Dark Times Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/",
+      "Unanswered Questions Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/",
+      "Faceoff Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/",
+      "Ossuary 1 - A Beginning Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/",
+      "Impact Moderato Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/",
+      "Hidden Past Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/",
+      "Crossing the Chasm Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/",
+      "Long Road Ahead Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/"
+    ]
+  }
+}
