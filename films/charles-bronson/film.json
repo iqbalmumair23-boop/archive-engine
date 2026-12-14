@@ -5,7 +5,8 @@
     "era": [
       1951,
       1990
-    ]
+    ],
+    "tmdb": 4960
   },
   "look": {
     "grain": 0.06,
@@ -18,8 +19,28 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Charles Bronson portrait"
+          "q": "Charles Bronson portrait",
+          "tries": 1
         }
+      ],
+      "vo": "vo/b00.flac",
+      "vo_dur": 5.72,
+      "words": [
+        0.08,
+        0.38,
+        0.68,
+        0.92,
+        1.16,
+        1.56,
+        1.88,
+        2.36,
+        2.76,
+        3.08,
+        3.72,
+        3.88,
+        4.12,
+        4.36,
+        4.76
       ]
     },
     {
@@ -29,20 +50,49 @@
         {
           "kind": "photo",
           "q": "Quentin Tarantino",
-          "star": false
+          "star": false,
+          "tries": 1
         },
         {
           "kind": "photo",
           "q": "podcast microphone studio",
           "star": false,
-          "at": 9
+          "at": 9,
+          "tries": 1
         }
       ],
       "lower": {
         "name": "Quentin Tarantino",
         "role": "Director"
       },
-      "mode": "onair"
+      "mode": "onair",
+      "vo": "vo/b01.flac",
+      "vo_dur": 8.265,
+      "words": [
+        0.08,
+        0.4,
+        0.72,
+        0.88,
+        0.96,
+        1.36,
+        1.68,
+        1.84,
+        2.16,
+        2.64,
+        3.28,
+        3.52,
+        3.68,
+        3.84,
+        4.08,
+        4.48,
+        4.72,
+        5.28,
+        5.6,
+        5.92,
+        6.16,
+        6.56,
+        6.96
+      ]
     },
     {
       "seg": "hook",
@@ -50,14 +100,26 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Charles Bronson 1970s"
+          "q": "Charles Bronson 1970s",
+          "tries": 1
         }
       ],
       "kinetic": {
         "text": "What Hollywood Legends REALLY Thought of Charles Bronson",
         "kind": "title",
         "dur": 4.5
-      }
+      },
+      "vo": "vo/b02.flac",
+      "vo_dur": 2.27,
+      "words": [
+        0.08,
+        0.4,
+        0.64,
+        0.8,
+        0.88,
+        1.12,
+        1.36
+      ]
     },
     {
       "seg": "hook",
@@ -66,7 +128,8 @@
         {
           "kind": "photo",
           "q": "James Garner 1960s",
-          "star": false
+          "star": false,
+          "tries": 1
         }
       ],
       "lower": {
@@ -81,13 +144,15 @@
         {
           "kind": "photo",
           "q": "Kurt Russell young",
-          "star": false
+          "star": false,
+          "tries": 1
         },
         {
           "kind": "photo",
           "q": "James Garner 1960s",
           "star": false,
-          "at": 5
+          "at": 5,
+          "tries": 1
         }
       ],
       "split": {
@@ -96,7 +161,21 @@
         "left_text": "A pain. Bitter.",
         "right_text": "Good to me.",
         "diagonal": true
-      }
+      },
+      "vo": "vo/b04.flac",
+      "vo_dur": 3.04,
+      "words": [
+        0.08,
+        0.4,
+        0.72,
+        1.12,
+        1.2,
+        1.36,
+        1.52,
+        1.68,
+        1.84,
+        2.16
+      ]
     },
     {
       "seg": "hook",
@@ -105,13 +184,28 @@
         {
           "kind": "photo",
           "q": "Kurt Russell child actor 1960s",
-          "star": false
+          "star": false,
+          "tries": 1
         }
       ],
       "lower": {
         "name": "Kurt Russell",
         "role": "Actor"
-      }
+      },
+      "vo": "vo/b05.flac",
+      "vo_dur": 3.76,
+      "words": [
+        0.08,
+        0.56,
+        0.88,
+        1.2,
+        1.44,
+        1.68,
+        1.84,
+        2,
+        2.24,
+        2.4
+      ]
     },
     {
       "seg": "hook",
@@ -120,8 +214,18 @@
         {
           "kind": "photo",
           "q": "1960s skateboard boy",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b06.flac",
+      "vo_dur": 2.295,
+      "words": [
+        0.08,
+        0.56,
+        0.8,
+        0.88,
+        1.04
       ]
     },
     {
@@ -131,8 +235,21 @@
         {
           "kind": "photo",
           "q": "MGM studio lot 1960s",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b07.flac",
+      "vo_dur": 3.44,
+      "words": [
+        0.08,
+        0.4,
+        0.64,
+        0.88,
+        1.04,
+        1.44,
+        1.92,
+        2.24
       ]
     },
     {
@@ -142,8 +259,29 @@
         {
           "kind": "photo",
           "q": "Death Wish Charles Bronson",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b08.flac",
+      "vo_dur": 4.8,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.64,
+        1.04,
+        1.36,
+        1.6,
+        1.84,
+        2.08,
+        2.48,
+        2.96,
+        3.12,
+        3.28,
+        3.52,
+        3.76,
+        3.92
       ]
     },
     {
@@ -153,8 +291,25 @@
         {
           "kind": "photo",
           "q": "vintage skateboard 1960s",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b09.flac",
+      "vo_dur": 4.325,
+      "words": [
+        0.08,
+        0.32,
+        0.64,
+        0.88,
+        1.2,
+        1.92,
+        2.24,
+        2.4,
+        2.88,
+        3.2,
+        3.28,
+        3.44
       ]
     },
     {
@@ -163,12 +318,20 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Charles Bronson portrait"
+          "q": "Charles Bronson portrait",
+          "tries": 1
         }
       ],
       "kinetic": {
         "text": "It really happened."
-      }
+      },
+      "vo": "vo/b10.flac",
+      "vo_dur": 2.06,
+      "words": [
+        0.08,
+        0.38,
+        0.86
+      ]
     },
     {
       "seg": "hook",
@@ -177,8 +340,21 @@
         {
           "kind": "photo",
           "q": "James Garner Great Escape",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b11.flac",
+      "vo_dur": 2.64,
+      "words": [
+        0.08,
+        0.32,
+        0.72,
+        0.8,
+        1.12,
+        1.28,
+        1.52,
+        1.68
       ]
     },
     {
@@ -187,8 +363,21 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Charles Bronson"
+          "q": "Charles Bronson",
+          "tries": 1
         }
+      ],
+      "vo": "vo/b12.flac",
+      "vo_dur": 3.63,
+      "words": [
+        0.08,
+        0.32,
+        0.56,
+        0.8,
+        1.12,
+        1.28,
+        1.76,
+        2.4
       ]
     },
     {
@@ -203,10 +392,30 @@
         {
           "kind": "photo",
           "q": "The Great Escape 1963 cast",
-          "star": false
+          "star": false,
+          "tries": 1
         }
       ],
-      "year": 1963
+      "year": 1963,
+      "vo": "vo/b14.flac",
+      "vo_dur": 4.875,
+      "words": [
+        0.08,
+        0.32,
+        0.56,
+        0.88,
+        1.12,
+        1.28,
+        1.36,
+        1.52,
+        1.76,
+        2.08,
+        2.16,
+        2.48,
+        2.8,
+        3.04,
+        3.28
+      ]
     },
     {
       "seg": "line",
@@ -215,8 +424,17 @@
         {
           "kind": "photo",
           "q": "James Garner Maverick",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b15.flac",
+      "vo_dur": 3,
+      "words": [
+        0.08,
+        0.38,
+        0.68,
+        0.92
       ]
     },
     {
@@ -226,8 +444,17 @@
         {
           "kind": "photo",
           "q": "The Great Escape film still",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b16.flac",
+      "vo_dur": 4.16,
+      "words": [
+        0.08,
+        1.04,
+        2.32,
+        2.72
       ]
     },
     {
@@ -237,10 +464,26 @@
         {
           "kind": "photo",
           "q": "Steve McQueen Great Escape",
-          "star": false
+          "star": false,
+          "tries": 1
         }
       ],
-      "mode": "onair"
+      "mode": "onair",
+      "vo": "vo/b17.flac",
+      "vo_dur": 4.495,
+      "words": [
+        0.08,
+        0.56,
+        1.12,
+        1.2,
+        1.76,
+        2,
+        2.24,
+        2.88,
+        3.2,
+        3.36,
+        3.44
+      ]
     },
     {
       "seg": "line",
@@ -249,8 +492,19 @@
         {
           "kind": "photo",
           "q": "The Great Escape 1963",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b18.flac",
+      "vo_dur": 2.64,
+      "words": [
+        0.08,
+        0.4,
+        0.8,
+        0.96,
+        1.12,
+        1.36
       ]
     },
     {
@@ -260,8 +514,20 @@
         {
           "kind": "photo",
           "q": "James Garner 1960s",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b19.flac",
+      "vo_dur": 2.88,
+      "words": [
+        0.08,
+        0.4,
+        0.8,
+        0.96,
+        1.28,
+        1.6,
+        1.76
       ]
     },
     {
@@ -271,8 +537,23 @@
         {
           "kind": "photo",
           "q": "James Garner young",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b20.flac",
+      "vo_dur": 4.72,
+      "words": [
+        0.08,
+        0.84,
+        1.28,
+        1.6,
+        1.92,
+        2.4,
+        2.56,
+        3.12,
+        3.2,
+        3.6
       ]
     },
     {
@@ -281,7 +562,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Charles Bronson Great Escape"
+          "q": "Charles Bronson Great Escape",
+          "tries": 1
         }
       ],
       "file": {
@@ -295,13 +577,41 @@
         "stamp": "ON THE RECORD"
       },
       "mode": "offair",
-      "truth": "Garner, 2011: / Bronson / used people."
+      "truth": "Garner, 2011: / Bronson / used people.",
+      "vo": "vo/b21.flac",
+      "vo_dur": 4.685,
+      "words": [
+        0.08,
+        0.32,
+        0.64,
+        1.2,
+        1.44,
+        2.32,
+        2.56,
+        2.8,
+        3.36,
+        3.6
+      ]
     },
     {
       "seg": "quote",
       "text": "He used and abused people, and I didn't like it.",
       "quote": "He used and abused people, and I didn't like it.",
-      "by": "James Garner, The Garner Files"
+      "by": "James Garner, The Garner Files",
+      "vo": "vo/b22.flac",
+      "vo_dur": 3.04,
+      "words": [
+        0.08,
+        0.4,
+        0.64,
+        0.88,
+        1.2,
+        1.6,
+        1.68,
+        1.76,
+        2,
+        2.16
+      ]
     },
     {
       "seg": "line",
@@ -310,8 +620,21 @@
         {
           "kind": "photo",
           "q": "James Garner 1960s",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b23.flac",
+      "vo_dur": 3.44,
+      "words": [
+        0.08,
+        0.48,
+        0.72,
+        0.96,
+        1.28,
+        1.6,
+        1.76,
+        2.32
       ]
     },
     {
@@ -321,8 +644,22 @@
         {
           "kind": "photo",
           "q": "Steve McQueen Great Escape",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b24.flac",
+      "vo_dur": 2.72,
+      "words": [
+        0.08,
+        0.4,
+        0.48,
+        0.64,
+        0.8,
+        1.04,
+        1.44,
+        1.6,
+        1.76
       ]
     },
     {
@@ -332,8 +669,19 @@
         {
           "kind": "photo",
           "q": "James Garner Great Escape",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b25.flac",
+      "vo_dur": 2.915,
+      "words": [
+        0.08,
+        0.4,
+        0.88,
+        1.12,
+        1.36,
+        1.92
       ]
     },
     {
@@ -343,8 +691,17 @@
         {
           "kind": "photo",
           "q": "The Great Escape 1963",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b26.flac",
+      "vo_dur": 2,
+      "words": [
+        0.08,
+        0.4,
+        0.72,
+        0.88
       ]
     },
     {
@@ -354,8 +711,16 @@
         {
           "kind": "photo",
           "q": "James Garner 1960s",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b27.flac",
+      "vo_dur": 1.76,
+      "words": [
+        0.08,
+        0.32,
+        0.56
       ]
     },
     {
@@ -364,8 +729,18 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Charles Bronson Great Escape"
+          "q": "Charles Bronson Great Escape",
+          "tries": 1
         }
+      ],
+      "vo": "vo/b28.flac",
+      "vo_dur": 2.4,
+      "words": [
+        0.08,
+        0.32,
+        0.64,
+        1.12,
+        1.44
       ]
     },
     {
@@ -375,14 +750,38 @@
         {
           "kind": "photo",
           "q": "Steve McQueen Great Escape",
-          "star": false
+          "star": false,
+          "tries": 1
         },
         {
           "kind": "photo",
           "q": "The Great Escape 1963",
           "star": false,
-          "at": 9
+          "at": 9,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b29.flac",
+      "vo_dur": 5.28,
+      "words": [
+        0.08,
+        0.32,
+        0.56,
+        0.64,
+        0.88,
+        1.36,
+        1.76,
+        1.92,
+        2.08,
+        2.32,
+        2.72,
+        2.8,
+        3.04,
+        3.2,
+        3.48,
+        3.6,
+        3.92,
+        4.24
       ]
     },
     {
@@ -392,8 +791,20 @@
         {
           "kind": "photo",
           "q": "James Garner 1960s",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b30.flac",
+      "vo_dur": 2.605,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        0.96,
+        1.28,
+        1.44,
+        1.68
       ]
     },
     {
@@ -403,13 +814,31 @@
         {
           "kind": "photo",
           "q": "David McCallum 1960s",
-          "star": false
+          "star": false,
+          "tries": 1
         }
       ],
       "lower": {
         "name": "David McCallum",
         "role": "Actor, 1933-2023"
-      }
+      },
+      "vo": "vo/b31.flac",
+      "vo_dur": 5.44,
+      "words": [
+        0.08,
+        0.4,
+        1,
+        1.2,
+        1.92,
+        2,
+        2.16,
+        2.64,
+        2.96,
+        3.28,
+        3.44,
+        3.84,
+        4.46
+      ]
     },
     {
       "seg": "line",
@@ -418,13 +847,27 @@
         {
           "kind": "photo",
           "q": "David McCallum Man from U.N.C.L.E.",
-          "star": false
+          "star": false,
+          "tries": 1
         }
       ],
       "lower": {
         "name": "Jill Ireland",
         "role": "Actress, 1936-1990"
-      }
+      },
+      "vo": "vo/b32.flac",
+      "vo_dur": 3.78,
+      "words": [
+        0.08,
+        0.48,
+        0.72,
+        1.04,
+        1.12,
+        1.28,
+        1.68,
+        2,
+        2.4
+      ]
     },
     {
       "seg": "line",
@@ -433,8 +876,23 @@
         {
           "kind": "photo",
           "q": "Great Escape tunnel scene",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b33.flac",
+      "vo_dur": 3.365,
+      "words": [
+        0.08,
+        0.38,
+        0.7,
+        0.94,
+        1.26,
+        1.34,
+        1.74,
+        1.9,
+        2.06,
+        2.3
       ]
     },
     {
@@ -444,8 +902,19 @@
         {
           "kind": "photo",
           "q": "David McCallum Jill Ireland",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b34.flac",
+      "vo_dur": 3.5,
+      "words": [
+        0.08,
+        0.56,
+        0.8,
+        1.28,
+        1.76,
+        2.3
       ]
     },
     {
@@ -455,8 +924,19 @@
         {
           "kind": "photo",
           "q": "Jill Ireland",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b35.flac",
+      "vo_dur": 2.72,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.88,
+        0.96,
+        1.58
       ]
     },
     {
@@ -466,8 +946,21 @@
         {
           "kind": "photo",
           "q": "David McCallum 1960s",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b36.flac",
+      "vo_dur": 3.2,
+      "words": [
+        0.08,
+        0.56,
+        0.88,
+        1.04,
+        1.2,
+        1.44,
+        1.6,
+        2.16
       ]
     },
     {
@@ -477,8 +970,23 @@
         {
           "kind": "photo",
           "q": "Jill Ireland Charles Bronson",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b37.flac",
+      "vo_dur": 3.755,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        0.72,
+        0.88,
+        1.04,
+        1.28,
+        1.68,
+        2.12,
+        2.4
       ]
     },
     {
@@ -487,8 +995,18 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Charles Bronson Great Escape"
+          "q": "Charles Bronson Great Escape",
+          "tries": 1
         }
+      ],
+      "vo": "vo/b38.flac",
+      "vo_dur": 2.16,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.72,
+        0.88
       ]
     },
     {
@@ -498,8 +1016,28 @@
         {
           "kind": "photo",
           "q": "Steve McQueen Great Escape",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b39.flac",
+      "vo_dur": 4.72,
+      "words": [
+        0.08,
+        0.4,
+        0.64,
+        0.8,
+        1.04,
+        1.36,
+        1.6,
+        1.76,
+        1.92,
+        2.16,
+        2.48,
+        2.8,
+        3.12,
+        3.36,
+        3.6
       ]
     },
     {
@@ -509,8 +1047,23 @@
         {
           "kind": "photo",
           "q": "The Great Escape poster 1963",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b40.flac",
+      "vo_dur": 3.92,
+      "words": [
+        0.08,
+        0.48,
+        0.64,
+        0.88,
+        1.04,
+        1.28,
+        1.6,
+        2.32,
+        2.64,
+        2.8
       ]
     },
     {
@@ -520,8 +1073,23 @@
         {
           "kind": "photo",
           "q": "The Great Escape 1963",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b41.flac",
+      "vo_dur": 3.895,
+      "words": [
+        0.08,
+        0.24,
+        0.48,
+        0.64,
+        0.8,
+        1.2,
+        1.52,
+        2.16,
+        2.56,
+        2.88
       ]
     },
     {
@@ -531,12 +1099,26 @@
         {
           "kind": "photo",
           "q": "James Garner 1960s",
-          "star": false
+          "star": false,
+          "tries": 1
         }
       ],
       "kinetic": {
         "text": "He did not have to pretend to be frightened."
-      }
+      },
+      "vo": "vo/b42.flac",
+      "vo_dur": 2.91,
+      "words": [
+        0.08,
+        0.4,
+        0.64,
+        0.8,
+        0.96,
+        1.12,
+        1.44,
+        1.6,
+        1.76
+      ]
     },
     {
       "seg": "chapter",
@@ -550,8 +1132,22 @@
         {
           "kind": "photo",
           "q": "The Great Escape 1963 cast",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b44.flac",
+      "vo_dur": 3.52,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.72,
+        1.2,
+        1.6,
+        1.84,
+        2.24,
+        2.4
       ]
     },
     {
@@ -561,8 +1157,17 @@
         {
           "kind": "photo",
           "q": "Pennsylvania coal miners 1930s",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b45.flac",
+      "vo_dur": 1.84,
+      "words": [
+        0.08,
+        0.48,
+        0.72,
+        0.88
       ]
     },
     {
@@ -572,8 +1177,16 @@
         {
           "kind": "photo",
           "q": "coal mine Pennsylvania",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b46.flac",
+      "vo_dur": 2.4,
+      "words": [
+        0.08,
+        0.4,
+        0.56
       ]
     },
     {
@@ -583,8 +1196,28 @@
         {
           "kind": "photo",
           "q": "Pennsylvania coal miners 1930s",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b47.flac",
+      "vo_dur": 6.435,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.64,
+        0.8,
+        0.96,
+        1.12,
+        1.36,
+        1.6,
+        2.735,
+        3.615,
+        3.935,
+        4.255,
+        4.575,
+        4.975
       ]
     },
     {
@@ -593,8 +1226,20 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Charles Bronson young"
+          "q": "Charles Bronson young",
+          "tries": 1
         }
+      ],
+      "vo": "vo/b48.flac",
+      "vo_dur": 2.62,
+      "words": [
+        0.08,
+        0.38,
+        0.7,
+        0.86,
+        1.1,
+        1.42,
+        1.66
       ]
     },
     {
@@ -603,8 +1248,26 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Charles Bronson Great Escape"
+          "q": "Charles Bronson Great Escape",
+          "tries": 1
         }
+      ],
+      "vo": "vo/b49.flac",
+      "vo_dur": 3.52,
+      "words": [
+        0.08,
+        0.32,
+        0.64,
+        0.8,
+        1.04,
+        1.12,
+        1.52,
+        1.6,
+        1.76,
+        1.84,
+        2,
+        2.24,
+        2.56
       ]
     },
     {
@@ -614,8 +1277,21 @@
         {
           "kind": "photo",
           "q": "Pennsylvania coal miners 1930s",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b50.flac",
+      "vo_dur": 2.555,
+      "words": [
+        0.08,
+        0.32,
+        0.56,
+        0.72,
+        1.04,
+        1.28,
+        1.44,
+        1.68
       ]
     },
     {
@@ -625,7 +1301,8 @@
         {
           "kind": "photo",
           "q": "coal mine entrance Pennsylvania",
-          "star": false
+          "star": false,
+          "tries": 1
         }
       ],
       "year": 1921,
@@ -633,7 +1310,23 @@
         "value": 1921,
         "label": "Charles Buchinsky is born",
         "at": 1
-      }
+      },
+      "vo": "vo/b51.flac",
+      "vo_dur": 5.44,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        0.88,
+        1.56,
+        1.92,
+        2.6,
+        3.04,
+        3.28,
+        3.44,
+        4.08,
+        4.4
+      ]
     },
     {
       "seg": "line",
@@ -642,14 +1335,29 @@
         {
           "kind": "photo",
           "q": "coal mine Pennsylvania",
-          "star": false
+          "star": false,
+          "tries": 1
         }
       ],
       "figure": {
         "value": 15,
         "label": "children in the family",
         "at": 3
-      }
+      },
+      "vo": "vo/b52.flac",
+      "vo_dur": 3.6,
+      "words": [
+        0.08,
+        0.24,
+        0.48,
+        0.64,
+        0.8,
+        1.2,
+        1.6,
+        1.76,
+        2,
+        2.48
+      ]
     },
     {
       "seg": "line",
@@ -657,8 +1365,20 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Charles Bronson 1990s"
+          "q": "Charles Bronson 1990s",
+          "tries": 1
         }
+      ],
+      "vo": "vo/b53.flac",
+      "vo_dur": 2.56,
+      "words": [
+        0.08,
+        0.4,
+        0.72,
+        1.04,
+        1.28,
+        1.44,
+        1.6
       ]
     },
     {
@@ -668,8 +1388,23 @@
         {
           "kind": "photo",
           "q": "coal miners 1930s",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b54.flac",
+      "vo_dur": 3.975,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        1.12,
+        1.52,
+        1.76,
+        2,
+        2.32,
+        2.4,
+        2.8
       ]
     },
     {
@@ -679,8 +1414,24 @@
         {
           "kind": "photo",
           "q": "Ehrenfeld Pennsylvania coal town",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b55.flac",
+      "vo_dur": 3.84,
+      "words": [
+        0.08,
+        0.4,
+        0.64,
+        0.88,
+        1.12,
+        1.28,
+        1.44,
+        1.76,
+        2.08,
+        2.4,
+        2.64
       ]
     },
     {
@@ -689,8 +1440,20 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Charles Bronson young"
+          "q": "Charles Bronson young",
+          "tries": 1
         }
+      ],
+      "vo": "vo/b56.flac",
+      "vo_dur": 2.48,
+      "words": [
+        0.08,
+        0.48,
+        0.8,
+        0.96,
+        1.12,
+        1.36,
+        1.52
       ]
     },
     {
@@ -699,8 +1462,17 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Charles Bronson Great Escape"
+          "q": "Charles Bronson Great Escape",
+          "tries": 1
         }
+      ],
+      "vo": "vo/b57.flac",
+      "vo_dur": 2,
+      "words": [
+        0.08,
+        0.32,
+        0.64,
+        1.04
       ]
     },
     {
@@ -710,8 +1482,17 @@
         {
           "kind": "photo",
           "q": "Great Depression Pennsylvania mining town",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b58.flac",
+      "vo_dur": 2.08,
+      "words": [
+        0.08,
+        0.32,
+        0.64,
+        1.04
       ]
     },
     {
@@ -721,8 +1502,16 @@
         {
           "kind": "photo",
           "q": "Pennsylvania coal miners 1930s",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b59.flac",
+      "vo_dur": 1.84,
+      "words": [
+        0.08,
+        0.32,
+        0.56
       ]
     },
     {
@@ -732,10 +1521,23 @@
         {
           "kind": "photo",
           "q": "Quentin Tarantino 2023",
-          "star": false
+          "star": false,
+          "tries": 1
         }
       ],
-      "mode": "onair"
+      "mode": "onair",
+      "vo": "vo/b60.flac",
+      "vo_dur": 3.265,
+      "words": [
+        0.08,
+        0.72,
+        0.96,
+        1.12,
+        1.36,
+        1.6,
+        1.76,
+        2
+      ]
     },
     {
       "seg": "line",
@@ -744,11 +1546,24 @@
         {
           "kind": "photo",
           "q": "coal mine entrance Pennsylvania",
-          "star": false
+          "star": false,
+          "tries": 1
         }
       ],
       "mode": "offair",
-      "truth": "Tarantino, 2026: / a coal miner."
+      "truth": "Tarantino, 2026: / a coal miner.",
+      "vo": "vo/b61.flac",
+      "vo_dur": 3.14,
+      "words": [
+        0.08,
+        0.72,
+        0.96,
+        1.12,
+        1.2,
+        1.44,
+        1.84,
+        2
+      ]
     },
     {
       "seg": "line",
@@ -757,8 +1572,16 @@
         {
           "kind": "photo",
           "q": "Pennsylvania coal miners 1930s",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b62.flac",
+      "vo_dur": 1.66,
+      "words": [
+        0.08,
+        0.38,
+        0.7
       ]
     },
     {
@@ -768,8 +1591,20 @@
         {
           "kind": "photo",
           "q": "World War II bomber crew",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b63.flac",
+      "vo_dur": 2.48,
+      "words": [
+        0.08,
+        0.32,
+        0.64,
+        0.8,
+        0.96,
+        1.2,
+        1.52
       ]
     },
     {
@@ -779,8 +1614,20 @@
         {
           "kind": "photo",
           "q": "coal mine Pennsylvania",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b64.flac",
+      "vo_dur": 2.56,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.64,
+        0.88,
+        1.12,
+        1.44
       ]
     },
     {
@@ -790,8 +1637,28 @@
         {
           "kind": "photo",
           "q": "The Great Escape film still",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b65.flac",
+      "vo_dur": 6.295,
+      "words": [
+        0.08,
+        0.4,
+        0.64,
+        1.12,
+        1.36,
+        1.68,
+        2,
+        2.08,
+        2.24,
+        2.48,
+        3.56,
+        4.32,
+        4.72,
+        4.88,
+        5.12
       ]
     },
     {
@@ -800,8 +1667,24 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Charles Bronson young"
+          "q": "Charles Bronson young",
+          "tries": 1
         }
+      ],
+      "vo": "vo/b66.flac",
+      "vo_dur": 2.91,
+      "words": [
+        0.08,
+        0.48,
+        0.8,
+        0.96,
+        1.12,
+        1.36,
+        1.44,
+        1.6,
+        1.76,
+        1.92,
+        2.08
       ]
     },
     {
@@ -816,13 +1699,32 @@
         {
           "kind": "photo",
           "q": "Jack Klugman",
-          "star": false
+          "star": false,
+          "tries": 1
         }
       ],
       "lower": {
         "name": "Jack Klugman",
         "role": "Actor, 1922-2012"
-      }
+      },
+      "vo": "vo/b68.flac",
+      "vo_dur": 4.72,
+      "words": [
+        0.08,
+        0.32,
+        0.64,
+        0.88,
+        1.12,
+        1.6,
+        1.76,
+        1.92,
+        2.16,
+        2.72,
+        3.04,
+        3.28,
+        4.06,
+        4.36
+      ]
     },
     {
       "seg": "line",
@@ -831,8 +1733,24 @@
         {
           "kind": "photo",
           "q": "New York 1950s street",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b69.flac",
+      "vo_dur": 3.52,
+      "words": [
+        0.08,
+        0.4,
+        0.72,
+        0.96,
+        1.12,
+        1.2,
+        1.36,
+        1.68,
+        2.08,
+        2.24,
+        2.48
       ]
     },
     {
@@ -842,8 +1760,18 @@
         {
           "kind": "photo",
           "q": "Jack Klugman",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b70.flac",
+      "vo_dur": 2.155,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.64,
+        1.04
       ]
     },
     {
@@ -853,8 +1781,17 @@
         {
           "kind": "photo",
           "q": "1950s boarding house room New York",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b71.flac",
+      "vo_dur": 1.64,
+      "words": [
+        0.08,
+        0.4,
+        0.72,
+        0.88
       ]
     },
     {
@@ -864,7 +1801,8 @@
         {
           "kind": "photo",
           "q": "Times Square 1950",
-          "star": false
+          "star": false,
+          "tries": 1
         }
       ],
       "figure": {
@@ -872,7 +1810,17 @@
         "prefix": "$",
         "label": "a week for a shared room",
         "at": 4
-      }
+      },
+      "vo": "vo/b72.flac",
+      "vo_dur": 2.36,
+      "words": [
+        0.08,
+        0.38,
+        0.68,
+        1,
+        1.24,
+        1.48
+      ]
     },
     {
       "seg": "line",
@@ -881,8 +1829,23 @@
         {
           "kind": "photo",
           "q": "Jack Klugman Odd Couple",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b73.flac",
+      "vo_dur": 4.24,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.8,
+        1.56,
+        1.76,
+        2.24,
+        2.72,
+        2.96,
+        3.36
       ]
     },
     {
@@ -892,8 +1855,21 @@
         {
           "kind": "photo",
           "q": "New York 1950s street",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b74.flac",
+      "vo_dur": 2.8,
+      "words": [
+        0.08,
+        0.64,
+        0.88,
+        1.04,
+        1.2,
+        1.28,
+        1.68,
+        1.76
       ]
     },
     {
@@ -902,7 +1878,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Charles Bronson 1950s"
+          "q": "Charles Bronson 1950s",
+          "tries": 1
         }
       ],
       "file": {
@@ -914,7 +1891,18 @@
           "TAUGHT:  ironing, exercise"
         ],
         "stamp": "BEFORE THE FAME"
-      }
+      },
+      "vo": "vo/b75.flac",
+      "vo_dur": 2.975,
+      "words": [
+        0.08,
+        0.56,
+        0.8,
+        1.04,
+        1.2,
+        1.44,
+        1.6
+      ]
     },
     {
       "seg": "line",
@@ -923,8 +1911,27 @@
         {
           "kind": "photo",
           "q": "Jack Klugman Quincy",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b76.flac",
+      "vo_dur": 5.84,
+      "words": [
+        0.08,
+        0.64,
+        0.88,
+        1.12,
+        1.36,
+        1.6,
+        2,
+        2.32,
+        2.48,
+        2.96,
+        3.2,
+        4.24,
+        4.48,
+        4.8
       ]
     },
     {
@@ -934,8 +1941,26 @@
         {
           "kind": "photo",
           "q": "Mister Roberts Broadway 1948",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b77.flac",
+      "vo_dur": 3.36,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        0.72,
+        0.96,
+        1.12,
+        1.28,
+        1.44,
+        1.84,
+        1.92,
+        2.08,
+        2.32,
+        2.48
       ]
     },
     {
@@ -945,13 +1970,36 @@
         {
           "kind": "photo",
           "q": "New York 1950s street",
-          "star": false
+          "star": false,
+          "tries": 1
         },
         {
           "kind": "photo",
           "q": "Charles Bronson Magnificent Seven",
-          "at": 8
+          "at": 8,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b78.flac",
+      "vo_dur": 5.095,
+      "words": [
+        0.08,
+        0.48,
+        0.72,
+        0.96,
+        1.2,
+        1.44,
+        1.68,
+        1.92,
+        2.16,
+        2.4,
+        2.64,
+        3.12,
+        3.28,
+        3.52,
+        3.76,
+        4,
+        4.16
       ]
     },
     {
@@ -961,8 +2009,24 @@
         {
           "kind": "photo",
           "q": "Jack Klugman",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b79.flac",
+      "vo_dur": 3.52,
+      "words": [
+        0.08,
+        0.32,
+        0.56,
+        0.8,
+        1.12,
+        1.44,
+        1.6,
+        1.76,
+        1.92,
+        2.24,
+        2.4
       ]
     },
     {
@@ -972,8 +2036,21 @@
         {
           "kind": "photo",
           "q": "New York 1950s street",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b80.flac",
+      "vo_dur": 3.68,
+      "words": [
+        0.08,
+        0.4,
+        0.88,
+        1.12,
+        1.36,
+        2.24,
+        2.56,
+        2.8
       ]
     },
     {
@@ -982,8 +2059,17 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Charles Bronson 1950s"
+          "q": "Charles Bronson 1950s",
+          "tries": 1
         }
+      ],
+      "vo": "vo/b81.flac",
+      "vo_dur": 2.88,
+      "words": [
+        0.08,
+        0.48,
+        1.36,
+        1.76
       ]
     },
     {
@@ -992,8 +2078,15 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Charles Bronson Magnificent Seven"
+          "q": "Charles Bronson Magnificent Seven",
+          "tries": 1
         }
+      ],
+      "vo": "vo/b82.flac",
+      "vo_dur": 1.6,
+      "words": [
+        0.08,
+        0.48
       ]
     },
     {
@@ -1003,8 +2096,20 @@
         {
           "kind": "photo",
           "q": "Jack Klugman",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b83.flac",
+      "vo_dur": 2.375,
+      "words": [
+        0.08,
+        0.32,
+        0.56,
+        0.72,
+        0.88,
+        1.12,
+        1.28
       ]
     },
     {
@@ -1014,8 +2119,18 @@
         {
           "kind": "photo",
           "q": "James Garner Maverick",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b84.flac",
+      "vo_dur": 2.22,
+      "words": [
+        0.08,
+        0.38,
+        0.78,
+        0.94,
+        1.1
       ]
     },
     {
@@ -1025,8 +2140,26 @@
         {
           "kind": "photo",
           "q": "New York 1950s street",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b85.flac",
+      "vo_dur": 4.64,
+      "words": [
+        0.08,
+        0.24,
+        0.4,
+        0.64,
+        0.8,
+        0.96,
+        1.28,
+        1.68,
+        2.08,
+        2.4,
+        2.72,
+        3.2,
+        3.44
       ]
     },
     {
@@ -1035,8 +2168,19 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Charles Bronson 1950s"
+          "q": "Charles Bronson 1950s",
+          "tries": 1
         }
+      ],
+      "vo": "vo/b86.flac",
+      "vo_dur": 3.2,
+      "words": [
+        0.08,
+        0.4,
+        0.72,
+        1.04,
+        1.76,
+        2.08
       ]
     },
     {
@@ -1046,8 +2190,22 @@
         {
           "kind": "photo",
           "q": "Death Wish 1974",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b87.flac",
+      "vo_dur": 3.555,
+      "words": [
+        0.08,
+        0.56,
+        0.88,
+        1.2,
+        1.36,
+        1.6,
+        1.76,
+        2.24,
+        2.4
       ]
     },
     {
@@ -1057,8 +2215,22 @@
         {
           "kind": "photo",
           "q": "coal miners 1930s",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b88.flac",
+      "vo_dur": 4.32,
+      "words": [
+        0.08,
+        0.4,
+        0.64,
+        1.04,
+        1.2,
+        1.44,
+        2.16,
+        2.64,
+        2.96
       ]
     },
     {
@@ -1067,8 +2239,19 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Charles Bronson Magnificent Seven"
+          "q": "Charles Bronson Magnificent Seven",
+          "tries": 1
         }
+      ],
+      "vo": "vo/b89.flac",
+      "vo_dur": 2.64,
+      "words": [
+        0.08,
+        0.32,
+        0.64,
+        0.88,
+        1.12,
+        1.52
       ]
     },
     {
@@ -1078,10 +2261,29 @@
         {
           "kind": "photo",
           "q": "Steve McQueen Great Escape",
-          "star": false
+          "star": false,
+          "tries": 1
         }
       ],
-      "year": 1960
+      "year": 1960,
+      "vo": "vo/b90.flac",
+      "vo_dur": 5.84,
+      "words": [
+        0.08,
+        0.8,
+        1.28,
+        1.36,
+        1.68,
+        2.24,
+        2.48,
+        2.72,
+        2.96,
+        3.2,
+        3.68,
+        3.84,
+        4,
+        4.64
+      ]
     },
     {
       "seg": "line",
@@ -1090,8 +2292,17 @@
         {
           "kind": "photo",
           "q": "The Magnificent Seven 1960 cast",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b91.flac",
+      "vo_dur": 2.895,
+      "words": [
+        0.08,
+        0.64,
+        0.88,
+        1.6
       ]
     },
     {
@@ -1101,8 +2312,26 @@
         {
           "kind": "photo",
           "q": "Magnificent Seven Bernardo O'Reilly",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b92.flac",
+      "vo_dur": 4.64,
+      "words": [
+        0.08,
+        0.32,
+        0.64,
+        1.04,
+        1.12,
+        1.44,
+        1.76,
+        2.24,
+        2.48,
+        2.8,
+        2.96,
+        3.12,
+        3.28
       ]
     },
     {
@@ -1112,8 +2341,22 @@
         {
           "kind": "photo",
           "q": "Jack Klugman",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b93.flac",
+      "vo_dur": 3.04,
+      "words": [
+        0.08,
+        0.4,
+        0.64,
+        0.8,
+        1.04,
+        1.36,
+        1.52,
+        1.68,
+        2
       ]
     },
     {
@@ -1123,8 +2366,22 @@
         {
           "kind": "photo",
           "q": "New York 1950s street",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b94.flac",
+      "vo_dur": 4.16,
+      "words": [
+        0.08,
+        0.4,
+        0.64,
+        0.88,
+        1.2,
+        1.76,
+        2.16,
+        2.56,
+        2.8
       ]
     },
     {
@@ -1133,8 +2390,24 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Charles Bronson 1950s"
+          "q": "Charles Bronson 1950s",
+          "tries": 1
         }
+      ],
+      "vo": "vo/b95.flac",
+      "vo_dur": 4.135,
+      "words": [
+        0.08,
+        0.32,
+        0.88,
+        1.12,
+        1.36,
+        1.52,
+        1.84,
+        2.08,
+        2.4,
+        2.64,
+        2.8
       ]
     },
     {
@@ -1143,8 +2416,23 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Charles Bronson Magnificent Seven"
+          "q": "Charles Bronson Magnificent Seven",
+          "tries": 1
         }
+      ],
+      "vo": "vo/b96.flac",
+      "vo_dur": 3.31,
+      "words": [
+        0.08,
+        0.48,
+        0.72,
+        0.96,
+        1.36,
+        1.44,
+        1.68,
+        1.92,
+        2.08,
+        2.24
       ]
     },
     {
@@ -1159,16 +2447,39 @@
         {
           "kind": "photo",
           "q": "Kurt Russell 1960s Disney",
-          "star": false
+          "star": false,
+          "tries": 1
         },
         {
           "kind": "photo",
           "q": "The Travels of Jaimie McPheeters",
           "star": false,
-          "at": 8
+          "at": 8,
+          "tries": 1
         }
       ],
-      "year": 1963
+      "year": 1963,
+      "vo": "vo/b98.flac",
+      "vo_dur": 7.52,
+      "words": [
+        0.08,
+        0.88,
+        1.44,
+        1.6,
+        2.08,
+        2.48,
+        2.88,
+        3.28,
+        3.44,
+        3.6,
+        3.92,
+        4.4,
+        4.64,
+        4.88,
+        5.66,
+        5.96,
+        6.26
+      ]
     },
     {
       "seg": "line",
@@ -1177,8 +2488,18 @@
         {
           "kind": "photo",
           "q": "Kurt Russell young",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b99.flac",
+      "vo_dur": 2.545,
+      "words": [
+        0.08,
+        0.64,
+        0.88,
+        1.2,
+        1.44
       ]
     },
     {
@@ -1188,10 +2509,21 @@
         {
           "kind": "photo",
           "q": "Kurt Russell young",
-          "star": false
+          "star": false,
+          "tries": 1
         }
       ],
-      "mode": "onair"
+      "mode": "onair",
+      "vo": "vo/b100.flac",
+      "vo_dur": 2.9,
+      "words": [
+        0.08,
+        0.4,
+        0.64,
+        0.96,
+        1.12,
+        1.36
+      ]
     },
     {
       "seg": "line",
@@ -1200,8 +2532,28 @@
         {
           "kind": "photo",
           "q": "Kurt Russell Jaimie McPheeters",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b101.flac",
+      "vo_dur": 4.7,
+      "words": [
+        0.08,
+        0.38,
+        0.62,
+        0.78,
+        0.94,
+        1.1,
+        1.34,
+        1.66,
+        1.82,
+        1.98,
+        2.22,
+        2.38,
+        2.78,
+        3.18,
+        3.58
       ]
     },
     {
@@ -1211,8 +2563,29 @@
         {
           "kind": "photo",
           "q": "Kurt Russell Travels of Jaimie McPheeters",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b102.flac",
+      "vo_dur": 5.525,
+      "words": [
+        0.08,
+        0.4,
+        0.72,
+        0.96,
+        1.12,
+        1.76,
+        2.08,
+        2.4,
+        3.44,
+        3.52,
+        3.68,
+        4,
+        4.08,
+        4.24,
+        4.4,
+        4.56
       ]
     },
     {
@@ -1222,14 +2595,24 @@
         {
           "kind": "photo",
           "q": "remote control airplane 1960s",
-          "star": false
+          "star": false,
+          "tries": 1
         }
       ],
       "figure": {
         "value": 1963,
         "label": "Jaimie McPheeters",
         "at": 1
-      }
+      },
+      "vo": "vo/b103.flac",
+      "vo_dur": 2.8,
+      "words": [
+        0.08,
+        0.4,
+        0.64,
+        0.8,
+        1.52
+      ]
     },
     {
       "seg": "line",
@@ -1238,8 +2621,23 @@
         {
           "kind": "photo",
           "q": "Jimmy Kimmel Live studio",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b104.flac",
+      "vo_dur": 3.36,
+      "words": [
+        0.08,
+        0.4,
+        0.8,
+        0.88,
+        1.04,
+        1.28,
+        1.44,
+        1.68,
+        2,
+        2.4
       ]
     },
     {
@@ -1249,8 +2647,18 @@
         {
           "kind": "photo",
           "q": "vintage model airplane",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b105.flac",
+      "vo_dur": 2.48,
+      "words": [
+        0.08,
+        0.4,
+        0.72,
+        1.28,
+        1.52
       ]
     },
     {
@@ -1259,8 +2667,17 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Charles Bronson 1960s"
+          "q": "Charles Bronson 1960s",
+          "tries": 1
         }
+      ],
+      "vo": "vo/b106.flac",
+      "vo_dur": 1.76,
+      "words": [
+        0.08,
+        0.64,
+        0.88,
+        1.04
       ]
     },
     {
@@ -1270,8 +2687,16 @@
         {
           "kind": "photo",
           "q": "vintage skateboard 1960s",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b107.flac",
+      "vo_dur": 1.775,
+      "words": [
+        0.08,
+        0.48,
+        0.8
       ]
     },
     {
@@ -1281,8 +2706,20 @@
         {
           "kind": "photo",
           "q": "1960s film studio trailer dressing room",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b108.flac",
+      "vo_dur": 2.48,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.8,
+        0.96,
+        1.2,
+        1.36
       ]
     },
     {
@@ -1292,8 +2729,22 @@
         {
           "kind": "photo",
           "q": "Kurt Russell child actor 1960s",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b109.flac",
+      "vo_dur": 2.8,
+      "words": [
+        0.08,
+        0.24,
+        0.48,
+        0.8,
+        1.12,
+        1.28,
+        1.44,
+        1.6,
+        1.76
       ]
     },
     {
@@ -1303,8 +2754,15 @@
         {
           "kind": "photo",
           "q": "Kurt Russell young",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b110.flac",
+      "vo_dur": 1.44,
+      "words": [
+        0.08,
+        0.48
       ]
     },
     {
@@ -1314,8 +2772,22 @@
         {
           "kind": "photo",
           "q": "Kurt Russell 1960s Disney",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b111.flac",
+      "vo_dur": 3.04,
+      "words": [
+        0.08,
+        0.32,
+        0.56,
+        0.96,
+        1.2,
+        1.36,
+        1.6,
+        1.84,
+        2
       ]
     },
     {
@@ -1325,8 +2797,16 @@
         {
           "kind": "photo",
           "q": "Kurt Russell Jaimie McPheeters",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b112.flac",
+      "vo_dur": 2.1,
+      "words": [
+        0.08,
+        0.32,
+        0.72
       ]
     },
     {
@@ -1336,12 +2816,14 @@
         {
           "kind": "photo",
           "q": "Kurt Russell young",
-          "star": false
+          "star": false,
+          "tries": 1
         },
         {
           "kind": "photo",
           "q": "Charles Bronson 1960s",
-          "at": 10
+          "at": 10,
+          "tries": 1
         }
       ],
       "file": {
@@ -1353,7 +2835,30 @@
           "LATER:  a skateboard for Kurt"
         ],
         "stamp": "HIS OWN WORDS"
-      }
+      },
+      "vo": "vo/b113.flac",
+      "vo_dur": 6.925,
+      "words": [
+        0.08,
+        0.38,
+        0.54,
+        0.7,
+        0.86,
+        1.02,
+        1.26,
+        2.045,
+        2.365,
+        2.925,
+        3.565,
+        3.885,
+        4.285,
+        4.525,
+        4.685,
+        4.925,
+        5.165,
+        5.325,
+        5.645
+      ]
     },
     {
       "seg": "quote",
@@ -1361,7 +2866,20 @@
       "quote": "Nobody's ever given me a present before, so thanks.",
       "by": "Kurt Russell, recalling Charles Bronson",
       "mode": "offair",
-      "truth": "Russell, 2015: / Bronson was / good to me."
+      "truth": "Russell, 2015: / Bronson was / good to me.",
+      "vo": "vo/b114.flac",
+      "vo_dur": 3.36,
+      "words": [
+        0.08,
+        0.64,
+        0.8,
+        1.04,
+        1.2,
+        1.36,
+        1.6,
+        2.08,
+        2.24
+      ]
     },
     {
       "seg": "line",
@@ -1370,8 +2888,18 @@
         {
           "kind": "photo",
           "q": "vintage skateboard 1960s",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b115.flac",
+      "vo_dur": 1.68,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.72,
+        0.88
       ]
     },
     {
@@ -1381,8 +2909,18 @@
         {
           "kind": "photo",
           "q": "Kurt Russell young",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b116.flac",
+      "vo_dur": 2,
+      "words": [
+        0.08,
+        0.32,
+        0.56,
+        0.8,
+        1.04
       ]
     },
     {
@@ -1392,8 +2930,21 @@
         {
           "kind": "photo",
           "q": "Kurt Russell Jaimie McPheeters",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b117.flac",
+      "vo_dur": 3.335,
+      "words": [
+        0.08,
+        0.32,
+        0.64,
+        0.8,
+        1.307,
+        1.573,
+        1.84,
+        2
       ]
     },
     {
@@ -1402,8 +2953,21 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Charles Bronson 1960s"
+          "q": "Charles Bronson 1960s",
+          "tries": 1
         }
+      ],
+      "vo": "vo/b118.flac",
+      "vo_dur": 2.8,
+      "words": [
+        0.08,
+        0.48,
+        0.64,
+        0.88,
+        1.12,
+        1.44,
+        1.68,
+        1.84
       ]
     },
     {
@@ -1413,8 +2977,17 @@
         {
           "kind": "photo",
           "q": "Kurt Russell Travels of Jaimie McPheeters",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b119.flac",
+      "vo_dur": 2,
+      "words": [
+        0.08,
+        0.32,
+        0.72,
+        1.04
       ]
     },
     {
@@ -1424,18 +2997,42 @@
         {
           "kind": "photo",
           "q": "vintage skateboard 1960s",
-          "star": false
+          "star": false,
+          "tries": 1
         },
         {
           "kind": "photo",
           "q": "Kurt Russell young",
           "star": false,
-          "at": 9
+          "at": 9,
+          "tries": 1
         }
       ],
       "kinetic": {
         "text": "Nobody had ever given him a present."
-      }
+      },
+      "vo": "vo/b120.flac",
+      "vo_dur": 5.44,
+      "words": [
+        0.08,
+        0.24,
+        0.56,
+        1.04,
+        1.28,
+        1.6,
+        1.92,
+        2,
+        2.24,
+        2.48,
+        2.64,
+        2.88,
+        3.2,
+        3.44,
+        3.6,
+        3.84,
+        4.08,
+        4.32
+      ]
     },
     {
       "seg": "line",
@@ -1444,8 +3041,22 @@
         {
           "kind": "photo",
           "q": "Kurt Russell Jaimie McPheeters",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b121.flac",
+      "vo_dur": 3.595,
+      "words": [
+        0.08,
+        0.32,
+        0.56,
+        0.88,
+        1.36,
+        1.68,
+        1.84,
+        2.08,
+        2.32
       ]
     },
     {
@@ -1454,8 +3065,18 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Charles Bronson 1960s"
+          "q": "Charles Bronson 1960s",
+          "tries": 1
         }
+      ],
+      "vo": "vo/b122.flac",
+      "vo_dur": 2.32,
+      "words": [
+        0.08,
+        0.4,
+        0.64,
+        0.8,
+        1.12
       ]
     },
     {
@@ -1465,8 +3086,18 @@
         {
           "kind": "photo",
           "q": "vintage skateboard 1960s",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b123.flac",
+      "vo_dur": 2.08,
+      "words": [
+        0.08,
+        0.56,
+        0.56,
+        0.72,
+        1.04
       ]
     },
     {
@@ -1476,8 +3107,21 @@
         {
           "kind": "photo",
           "q": "Kurt Russell child actor 1960s",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b124.flac",
+      "vo_dur": 3.28,
+      "words": [
+        0.08,
+        0.48,
+        0.72,
+        0.96,
+        1.28,
+        1.36,
+        1.52,
+        2
       ]
     },
     {
@@ -1487,8 +3131,21 @@
         {
           "kind": "photo",
           "q": "Kurt Russell skateboard",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b125.flac",
+      "vo_dur": 3.76,
+      "words": [
+        0.08,
+        0.56,
+        0.8,
+        1.6,
+        1.84,
+        2.16,
+        2.24,
+        2.4
       ]
     },
     {
@@ -1498,8 +3155,19 @@
         {
           "kind": "photo",
           "q": "Kurt Russell young",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b126.flac",
+      "vo_dur": 2.08,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.72,
+        0.88,
+        1.12
       ]
     },
     {
@@ -1509,8 +3177,17 @@
         {
           "kind": "photo",
           "q": "Kurt Russell Jaimie McPheeters",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b127.flac",
+      "vo_dur": 1.505,
+      "words": [
+        0.08,
+        0.32,
+        0.56,
+        0.8
       ]
     },
     {
@@ -1520,8 +3197,27 @@
         {
           "kind": "photo",
           "q": "1960s skateboard boy",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b128.flac",
+      "vo_dur": 4.56,
+      "words": [
+        0.08,
+        0.48,
+        0.64,
+        0.96,
+        1.12,
+        1.28,
+        1.52,
+        1.6,
+        1.76,
+        2.24,
+        2.88,
+        3.2,
+        3.36,
+        3.84
       ]
     },
     {
@@ -1530,8 +3226,23 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Charles Bronson 1960s"
+          "q": "Charles Bronson 1960s",
+          "tries": 1
         }
+      ],
+      "vo": "vo/b129.flac",
+      "vo_dur": 3.36,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        0.88,
+        0.96,
+        1.36,
+        1.76,
+        1.92,
+        2.08,
+        2.24
       ]
     },
     {
@@ -1541,8 +3252,16 @@
         {
           "kind": "photo",
           "q": "vintage skateboard 1960s",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b130.flac",
+      "vo_dur": 2.08,
+      "words": [
+        0.08,
+        0.88,
+        1.04
       ]
     },
     {
@@ -1552,8 +3271,18 @@
         {
           "kind": "photo",
           "q": "Kurt Russell 1960s Disney",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b131.flac",
+      "vo_dur": 2.08,
+      "words": [
+        0.08,
+        0.48,
+        0.72,
+        0.96,
+        1.12
       ]
     },
     {
@@ -1563,8 +3292,16 @@
         {
           "kind": "photo",
           "q": "Kurt Russell young",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b132.flac",
+      "vo_dur": 1.995,
+      "words": [
+        0.08,
+        0.64,
+        1.04
       ]
     },
     {
@@ -1574,8 +3311,29 @@
         {
           "kind": "photo",
           "q": "MGM studios Culver City",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b133.flac",
+      "vo_dur": 5.68,
+      "words": [
+        0.08,
+        0.56,
+        0.8,
+        1.28,
+        1.68,
+        2,
+        2.16,
+        2.32,
+        2.48,
+        2.96,
+        3.44,
+        3.76,
+        3.92,
+        4.08,
+        4.32,
+        4.56
       ]
     },
     {
@@ -1585,8 +3343,17 @@
         {
           "kind": "photo",
           "q": "Kurt Russell Jaimie McPheeters",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b134.flac",
+      "vo_dur": 2,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        0.8
       ]
     },
     {
@@ -1596,8 +3363,26 @@
         {
           "kind": "photo",
           "q": "vintage skateboard 1960s",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b135.flac",
+      "vo_dur": 4.515,
+      "words": [
+        0.08,
+        0.48,
+        0.88,
+        1.28,
+        1.44,
+        1.92,
+        2.32,
+        2.56,
+        2.72,
+        2.96,
+        3.12,
+        3.36,
+        3.44
       ]
     },
     {
@@ -1607,8 +3392,28 @@
         {
           "kind": "photo",
           "q": "Kurt Russell young",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b136.flac",
+      "vo_dur": 5.84,
+      "words": [
+        0.08,
+        0.4,
+        0.8,
+        1.04,
+        1.2,
+        1.44,
+        2.08,
+        2.48,
+        2.64,
+        2.8,
+        3.36,
+        3.52,
+        3.92,
+        4.16,
+        4.64
       ]
     },
     {
@@ -1617,8 +3422,19 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Charles Bronson 1960s"
+          "q": "Charles Bronson 1960s",
+          "tries": 1
         }
+      ],
+      "vo": "vo/b137.flac",
+      "vo_dur": 2.32,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        0.72,
+        1.04,
+        1.2
       ]
     },
     {
@@ -1628,8 +3444,22 @@
         {
           "kind": "photo",
           "q": "vintage skateboard 1960s",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b138.flac",
+      "vo_dur": 2.88,
+      "words": [
+        0.08,
+        0.24,
+        0.48,
+        0.64,
+        1.12,
+        1.36,
+        1.52,
+        1.76,
+        1.92
       ]
     },
     {
@@ -1639,8 +3469,27 @@
         {
           "kind": "photo",
           "q": "Kurt Russell young",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b139.flac",
+      "vo_dur": 4.19,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.64,
+        0.88,
+        1.2,
+        1.6,
+        1.76,
+        2.24,
+        2.48,
+        2.72,
+        2.88,
+        3.2,
+        3.52
       ]
     },
     {
@@ -1655,16 +3504,39 @@
         {
           "kind": "photo",
           "q": "The Dirty Dozen 1967",
-          "star": false
+          "star": false,
+          "tries": 1
         },
         {
           "kind": "photo",
           "q": "Lee Marvin Dirty Dozen",
           "star": false,
-          "at": 8
+          "at": 8,
+          "tries": 1
         }
       ],
-      "year": 1967
+      "year": 1967,
+      "vo": "vo/b141.flac",
+      "vo_dur": 5.68,
+      "words": [
+        0.08,
+        0.48,
+        0.72,
+        1.12,
+        1.52,
+        1.84,
+        2,
+        2.16,
+        2.32,
+        2.48,
+        2.64,
+        2.72,
+        3.12,
+        3.92,
+        4.32,
+        4.48,
+        4.72
+      ]
     },
     {
       "seg": "line",
@@ -1673,8 +3545,16 @@
         {
           "kind": "photo",
           "q": "The Dirty Dozen 1967 cast",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b142.flac",
+      "vo_dur": 1.78,
+      "words": [
+        0.08,
+        0.32,
+        0.72
       ]
     },
     {
@@ -1684,8 +3564,17 @@
         {
           "kind": "photo",
           "q": "The Dirty Dozen film still",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b143.flac",
+      "vo_dur": 3.18,
+      "words": [
+        0.08,
+        0.38,
+        1.42,
+        2.2
       ]
     },
     {
@@ -1695,8 +3584,17 @@
         {
           "kind": "photo",
           "q": "Lee Marvin Dirty Dozen",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b144.flac",
+      "vo_dur": 2.795,
+      "words": [
+        0.08,
+        1.04,
+        1.52,
+        1.92
       ]
     },
     {
@@ -1706,8 +3604,17 @@
         {
           "kind": "photo",
           "q": "The Dirty Dozen poster",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b145.flac",
+      "vo_dur": 2.8,
+      "words": [
+        0.08,
+        0.4,
+        1.28,
+        1.6
       ]
     },
     {
@@ -1717,8 +3624,17 @@
         {
           "kind": "photo",
           "q": "Robert Aldrich director",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b146.flac",
+      "vo_dur": 3.44,
+      "words": [
+        0.08,
+        0.48,
+        1.6,
+        2
       ]
     },
     {
@@ -1728,10 +3644,24 @@
         {
           "kind": "photo",
           "q": "Ehrenfeld Pennsylvania coal town",
-          "star": false
+          "star": false,
+          "tries": 1
         }
       ],
-      "mode": "onair"
+      "mode": "onair",
+      "vo": "vo/b147.flac",
+      "vo_dur": 3.6,
+      "words": [
+        0.08,
+        0.32,
+        0.92,
+        1.2,
+        1.44,
+        1.6,
+        1.84,
+        2.16,
+        2.56
+      ]
     },
     {
       "seg": "line",
@@ -1740,8 +3670,20 @@
         {
           "kind": "photo",
           "q": "podcast microphone studio",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b148.flac",
+      "vo_dur": 3.095,
+      "words": [
+        0.08,
+        0.8,
+        1.04,
+        1.28,
+        1.6,
+        1.84,
+        2.08
       ]
     },
     {
@@ -1750,8 +3692,26 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Charles Bronson Dirty Dozen"
+          "q": "Charles Bronson Dirty Dozen",
+          "tries": 1
         }
+      ],
+      "vo": "vo/b149.flac",
+      "vo_dur": 4.88,
+      "words": [
+        0.08,
+        0.4,
+        0.8,
+        0.88,
+        1.2,
+        1.36,
+        1.6,
+        1.84,
+        2,
+        2.56,
+        2.88,
+        3.12,
+        3.52
       ]
     },
     {
@@ -1761,8 +3721,21 @@
         {
           "kind": "photo",
           "q": "The Dirty Dozen 1967 cast",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b150.flac",
+      "vo_dur": 2.8,
+      "words": [
+        0.08,
+        0.32,
+        0.4,
+        0.56,
+        0.8,
+        1.04,
+        1.12,
+        1.44
       ]
     },
     {
@@ -1772,13 +3745,27 @@
         {
           "kind": "photo",
           "q": "The Dirty Dozen film still",
-          "star": false
+          "star": false,
+          "tries": 1
         }
       ],
       "lower": {
         "name": "Robert Aldrich",
         "role": "Director, The Dirty Dozen"
-      }
+      },
+      "vo": "vo/b151.flac",
+      "vo_dur": 3.7,
+      "words": [
+        0.08,
+        0.24,
+        0.48,
+        0.8,
+        1.36,
+        1.92,
+        2.24,
+        2.4,
+        2.56
+      ]
     },
     {
       "seg": "line",
@@ -1787,8 +3774,23 @@
         {
           "kind": "photo",
           "q": "Lee Marvin Dirty Dozen",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b152.flac",
+      "vo_dur": 3.925,
+      "words": [
+        0.08,
+        0.38,
+        0.78,
+        1.02,
+        1.18,
+        1.34,
+        1.58,
+        1.74,
+        2.06,
+        2.62
       ]
     },
     {
@@ -1798,7 +3800,8 @@
         {
           "kind": "photo",
           "q": "Dirty Dozen cast",
-          "star": false
+          "star": false,
+          "tries": 1
         }
       ],
       "figure": {
@@ -1806,7 +3809,17 @@
         "suffix": " ft 9",
         "label": "Bronson's height",
         "at": 3
-      }
+      },
+      "vo": "vo/b153.flac",
+      "vo_dur": 2.48,
+      "words": [
+        0.08,
+        0.38,
+        0.54,
+        0.78,
+        1.1,
+        1.34
+      ]
     },
     {
       "seg": "line",
@@ -1815,8 +3828,20 @@
         {
           "kind": "photo",
           "q": "The Dirty Dozen 1967",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b154.flac",
+      "vo_dur": 3.02,
+      "words": [
+        0.08,
+        0.38,
+        0.94,
+        1.02,
+        1.26,
+        1.58,
+        1.98
       ]
     },
     {
@@ -1826,13 +3851,15 @@
         {
           "kind": "photo",
           "q": "Clint Walker Dirty Dozen",
-          "star": false
+          "star": false,
+          "tries": 1
         },
         {
           "kind": "photo",
           "q": "Donald Sutherland Dirty Dozen",
           "star": false,
-          "at": 10
+          "at": 10,
+          "tries": 1
         }
       ],
       "figure": {
@@ -1847,7 +3874,32 @@
         "left_text": "Low boxing shoes",
         "right_text": "Aldrich's joke",
         "diagonal": true
-      }
+      },
+      "vo": "vo/b155.flac",
+      "vo_dur": 7.995,
+      "words": [
+        0.08,
+        0.4,
+        0.48,
+        0.64,
+        0.88,
+        1.04,
+        1.88,
+        2.16,
+        2.48,
+        2.64,
+        2.96,
+        3.28,
+        3.84,
+        4.08,
+        4.32,
+        4.8,
+        4.96,
+        5.36,
+        6.32,
+        6.64,
+        6.96
+      ]
     },
     {
       "seg": "line",
@@ -1856,8 +3908,24 @@
         {
           "kind": "photo",
           "q": "Robert Aldrich director",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b156.flac",
+      "vo_dur": 4.32,
+      "words": [
+        0.08,
+        0.48,
+        0.92,
+        1.12,
+        1.52,
+        1.6,
+        1.84,
+        2.08,
+        2.32,
+        2.64,
+        3.2
       ]
     },
     {
@@ -1866,8 +3934,21 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Charles Bronson Dirty Dozen"
+          "q": "Charles Bronson Dirty Dozen",
+          "tries": 1
         }
+      ],
+      "vo": "vo/b157.flac",
+      "vo_dur": 3.04,
+      "words": [
+        0.08,
+        0.64,
+        0.88,
+        1.04,
+        1.2,
+        1.52,
+        1.76,
+        1.92
       ]
     },
     {
@@ -1877,8 +3958,25 @@
         {
           "kind": "photo",
           "q": "Dirty Dozen cast",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b158.flac",
+      "vo_dur": 4.895,
+      "words": [
+        0.08,
+        0.24,
+        0.48,
+        0.72,
+        1.52,
+        1.84,
+        2,
+        2.24,
+        2.72,
+        3.12,
+        3.52,
+        3.68
       ]
     },
     {
@@ -1888,8 +3986,21 @@
         {
           "kind": "photo",
           "q": "The Dirty Dozen 1967 cast",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b159.flac",
+      "vo_dur": 3.04,
+      "words": [
+        0.08,
+        0.56,
+        0.72,
+        1.12,
+        1.44,
+        1.68,
+        1.92,
+        2.16
       ]
     },
     {
@@ -1899,8 +4010,25 @@
         {
           "kind": "photo",
           "q": "Death Hunt 1981",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b160.flac",
+      "vo_dur": 4.48,
+      "words": [
+        0.08,
+        0.32,
+        0.56,
+        0.8,
+        1.2,
+        1.36,
+        1.6,
+        1.68,
+        1.84,
+        2.08,
+        2.32,
+        2.94
       ]
     },
     {
@@ -1910,7 +4038,8 @@
         {
           "kind": "photo",
           "q": "The Dirty Dozen film still",
-          "star": false
+          "star": false,
+          "tries": 1
         }
       ],
       "year": 1981,
@@ -1919,7 +4048,26 @@
         "suffix": " years",
         "label": "Dirty Dozen to Death Hunt",
         "at": 1
-      }
+      },
+      "vo": "vo/b161.flac",
+      "vo_dur": 5.005,
+      "words": [
+        0.08,
+        0.56,
+        0.72,
+        1.04,
+        1.2,
+        1.44,
+        1.84,
+        1.92,
+        2.24,
+        2.32,
+        2.56,
+        2.72,
+        3.04,
+        3.2,
+        3.74
+      ]
     },
     {
       "seg": "line",
@@ -1928,8 +4076,18 @@
         {
           "kind": "photo",
           "q": "Lee Marvin Dirty Dozen",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b162.flac",
+      "vo_dur": 2.24,
+      "words": [
+        0.08,
+        0.56,
+        0.8,
+        0.88,
+        1.36
       ]
     },
     {
@@ -1939,8 +4097,22 @@
         {
           "kind": "photo",
           "q": "Lee Marvin Death Hunt",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b163.flac",
+      "vo_dur": 3.6,
+      "words": [
+        0.08,
+        0.64,
+        0.96,
+        1.12,
+        1.68,
+        1.92,
+        2.24,
+        2.48,
+        2.64
       ]
     },
     {
@@ -1950,8 +4122,22 @@
         {
           "kind": "photo",
           "q": "The Dirty Dozen 1967",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b164.flac",
+      "vo_dur": 3.28,
+      "words": [
+        0.08,
+        0.32,
+        0.64,
+        0.88,
+        1.2,
+        1.52,
+        1.84,
+        2.08,
+        2.32
       ]
     },
     {
@@ -1961,8 +4147,21 @@
         {
           "kind": "photo",
           "q": "Lee Marvin Dirty Dozen",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b165.flac",
+      "vo_dur": 3.805,
+      "words": [
+        0.08,
+        0.8,
+        1.28,
+        1.68,
+        1.92,
+        2.16,
+        2.32,
+        2.64
       ]
     },
     {
@@ -1971,8 +4170,20 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Charles Bronson Dirty Dozen"
+          "q": "Charles Bronson Dirty Dozen",
+          "tries": 1
         }
+      ],
+      "vo": "vo/b166.flac",
+      "vo_dur": 2.4,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        0.8,
+        1.04,
+        1.2,
+        1.36
       ]
     },
     {
@@ -1982,8 +4193,20 @@
         {
           "kind": "photo",
           "q": "Dirty Dozen cast",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b167.flac",
+      "vo_dur": 3.15,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.72,
+        0.96,
+        1.6,
+        2
       ]
     },
     {
@@ -1997,8 +4220,24 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Charles Bronson Once Upon a Time in the West"
+          "q": "Charles Bronson Once Upon a Time in the West",
+          "tries": 1
         }
+      ],
+      "vo": "vo/b169.flac",
+      "vo_dur": 4.96,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.72,
+        0.88,
+        1.56,
+        2.08,
+        2.4,
+        2.96,
+        3.28,
+        3.92
       ]
     },
     {
@@ -2008,8 +4247,27 @@
         {
           "kind": "photo",
           "q": "Alain Delon 1968",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b170.flac",
+      "vo_dur": 3.775,
+      "words": [
+        0.08,
+        0.32,
+        0.56,
+        0.8,
+        1.04,
+        1.28,
+        1.44,
+        1.6,
+        1.76,
+        1.92,
+        2.24,
+        2.4,
+        2.72,
+        2.88
       ]
     },
     {
@@ -2019,8 +4277,26 @@
         {
           "kind": "photo",
           "q": "Sergio Leone",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b171.flac",
+      "vo_dur": 4.72,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.72,
+        0.96,
+        1.04,
+        1.76,
+        2.56,
+        2.88,
+        3.04,
+        3.2,
+        3.36,
+        3.44
       ]
     },
     {
@@ -2030,8 +4306,17 @@
         {
           "kind": "photo",
           "q": "Alain Delon 1968",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b172.flac",
+      "vo_dur": 2.08,
+      "words": [
+        0.08,
+        0.32,
+        0.64,
+        1.04
       ]
     },
     {
@@ -2041,13 +4326,26 @@
         {
           "kind": "photo",
           "q": "Alain Delon Farewell Friend",
-          "star": false
+          "star": false,
+          "tries": 1
         }
       ],
       "lower": {
         "name": "Alain Delon",
         "role": "French film star"
-      }
+      },
+      "vo": "vo/b173.flac",
+      "vo_dur": 3.36,
+      "words": [
+        0.08,
+        0.48,
+        0.88,
+        1.12,
+        1.44,
+        1.6,
+        1.84,
+        2.24
+      ]
     },
     {
       "seg": "line",
@@ -2056,10 +4354,26 @@
         {
           "kind": "photo",
           "q": "Adieu l'ami 1968",
-          "star": false
+          "star": false,
+          "tries": 1
         }
       ],
-      "year": 1968
+      "year": 1968,
+      "vo": "vo/b174.flac",
+      "vo_dur": 5.135,
+      "words": [
+        0.08,
+        0.88,
+        1.44,
+        1.52,
+        1.76,
+        1.92,
+        2.32,
+        2.56,
+        3.04,
+        3.44,
+        4.08
+      ]
     },
     {
       "seg": "line",
@@ -2067,8 +4381,18 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Charles Bronson 1968"
+          "q": "Charles Bronson 1968",
+          "tries": 1
         }
+      ],
+      "vo": "vo/b175.flac",
+      "vo_dur": 1.92,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        0.64,
+        0.8
       ]
     },
     {
@@ -2078,8 +4402,18 @@
         {
           "kind": "photo",
           "q": "Alain Delon young",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b176.flac",
+      "vo_dur": 2.56,
+      "words": [
+        0.08,
+        0.56,
+        0.72,
+        0.88,
+        1.44
       ]
     },
     {
@@ -2088,8 +4422,26 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Charles Bronson Once Upon a Time in the West"
+          "q": "Charles Bronson Once Upon a Time in the West",
+          "tries": 1
         }
+      ],
+      "vo": "vo/b177.flac",
+      "vo_dur": 4,
+      "words": [
+        0.08,
+        0.64,
+        0.8,
+        0.96,
+        1.28,
+        1.52,
+        1.76,
+        1.92,
+        2.08,
+        2.24,
+        2.48,
+        2.64,
+        2.8
       ]
     },
     {
@@ -2099,8 +4451,26 @@
         {
           "kind": "photo",
           "q": "Alain Delon 1968",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b178.flac",
+      "vo_dur": 3.92,
+      "words": [
+        0.08,
+        0.48,
+        0.64,
+        0.8,
+        1.12,
+        1.28,
+        1.68,
+        1.68,
+        1.92,
+        2.24,
+        2.4,
+        2.56,
+        2.88
       ]
     },
     {
@@ -2110,8 +4480,21 @@
         {
           "kind": "photo",
           "q": "Paris 1960s cinema",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b179.flac",
+      "vo_dur": 2.125,
+      "words": [
+        0.08,
+        0.32,
+        0.64,
+        0.8,
+        0.96,
+        1.12,
+        1.36,
+        1.74
       ]
     },
     {
@@ -2121,8 +4504,19 @@
         {
           "kind": "photo",
           "q": "Sergio Leone",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b180.flac",
+      "vo_dur": 2.62,
+      "words": [
+        0.08,
+        0.38,
+        0.62,
+        1.18,
+        1.34,
+        1.66
       ]
     },
     {
@@ -2131,8 +4525,18 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Charles Bronson 1968"
+          "q": "Charles Bronson 1968",
+          "tries": 1
         }
+      ],
+      "vo": "vo/b181.flac",
+      "vo_dur": 2.48,
+      "words": [
+        0.08,
+        0.64,
+        0.88,
+        1.04,
+        1.2
       ]
     },
     {
@@ -2141,8 +4545,17 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Charles Bronson Once Upon a Time in the West"
+          "q": "Charles Bronson Once Upon a Time in the West",
+          "tries": 1
         }
+      ],
+      "vo": "vo/b182.flac",
+      "vo_dur": 1.68,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.72
       ]
     },
     {
@@ -2152,8 +4565,24 @@
         {
           "kind": "photo",
           "q": "Alain Delon 1968",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b183.flac",
+      "vo_dur": 5.04,
+      "words": [
+        0.08,
+        0.64,
+        1.12,
+        1.52,
+        1.76,
+        2.08,
+        2.56,
+        3.04,
+        3.28,
+        3.6,
+        3.84
       ]
     },
     {
@@ -2163,13 +4592,22 @@
         {
           "kind": "photo",
           "q": "Once Upon a Time in the West 1968",
-          "star": false
+          "star": false,
+          "tries": 1
         }
       ],
       "lower": {
         "name": "Sergio Leone",
         "role": "Director"
-      }
+      },
+      "vo": "vo/b184.flac",
+      "vo_dur": 2.415,
+      "words": [
+        0.08,
+        0.32,
+        0.64,
+        1.28
+      ]
     },
     {
       "seg": "line",
@@ -2178,8 +4616,24 @@
         {
           "kind": "photo",
           "q": "1960s television western set",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b185.flac",
+      "vo_dur": 4.72,
+      "words": [
+        0.08,
+        0.48,
+        0.72,
+        1.04,
+        1.52,
+        1.76,
+        1.92,
+        2.48,
+        3.2,
+        3.36,
+        3.68
       ]
     },
     {
@@ -2189,11 +4643,20 @@
         {
           "kind": "photo",
           "q": "Alain Delon 1968",
-          "star": false
+          "star": false,
+          "tries": 1
         }
       ],
       "mode": "offair",
-      "truth": "Leone's offers: / turned down, / then Harmonica."
+      "truth": "Leone's offers: / turned down, / then Harmonica.",
+      "vo": "vo/b186.flac",
+      "vo_dur": 2.08,
+      "words": [
+        0.08,
+        0.56,
+        0.88,
+        1.04
+      ]
     },
     {
       "seg": "line",
@@ -2202,8 +4665,16 @@
         {
           "kind": "photo",
           "q": "Sergio Leone",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b187.flac",
+      "vo_dur": 1.68,
+      "words": [
+        0.08,
+        0.24,
+        0.72
       ]
     },
     {
@@ -2213,10 +4684,28 @@
         {
           "kind": "photo",
           "q": "Henry Fonda Once Upon a Time in the West",
-          "star": false
+          "star": false,
+          "tries": 1
         }
       ],
-      "year": 1968
+      "year": 1968,
+      "vo": "vo/b188.flac",
+      "vo_dur": 4.535,
+      "words": [
+        0.08,
+        0.32,
+        1,
+        1.52,
+        1.6,
+        1.84,
+        2.32,
+        2.64,
+        2.88,
+        3.04,
+        3.2,
+        3.36,
+        3.52
+      ]
     },
     {
       "seg": "line",
@@ -2225,10 +4714,26 @@
         {
           "kind": "photo",
           "q": "Once Upon a Time in the West poster",
-          "star": false
+          "star": false,
+          "tries": 1
         }
       ],
-      "mode": "onair"
+      "mode": "onair",
+      "vo": "vo/b189.flac",
+      "vo_dur": 5.44,
+      "words": [
+        0.08,
+        0.64,
+        0.96,
+        2.16,
+        2.4,
+        2.64,
+        2.8,
+        2.96,
+        3.6,
+        3.84,
+        4.08
+      ]
     },
     {
       "seg": "line",
@@ -2237,8 +4742,17 @@
         {
           "kind": "photo",
           "q": "Ennio Morricone",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b190.flac",
+      "vo_dur": 2.24,
+      "words": [
+        0.08,
+        0.48,
+        0.72,
+        1.12
       ]
     },
     {
@@ -2248,8 +4762,17 @@
         {
           "kind": "photo",
           "q": "Sergio Leone",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b191.flac",
+      "vo_dur": 2.08,
+      "words": [
+        0.08,
+        0.4,
+        0.64,
+        1.12
       ]
     },
     {
@@ -2258,8 +4781,17 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Charles Bronson 1968"
+          "q": "Charles Bronson 1968",
+          "tries": 1
         }
+      ],
+      "vo": "vo/b192.flac",
+      "vo_dur": 2.16,
+      "words": [
+        0.08,
+        0.4,
+        0.8,
+        0.96
       ]
     },
     {
@@ -2268,8 +4800,16 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Charles Bronson Once Upon a Time in the West"
+          "q": "Charles Bronson Once Upon a Time in the West",
+          "tries": 1
         }
+      ],
+      "vo": "vo/b193.flac",
+      "vo_dur": 2.125,
+      "words": [
+        0.08,
+        0.4,
+        0.64
       ]
     },
     {
@@ -2279,8 +4819,24 @@
         {
           "kind": "photo",
           "q": "Monument Valley western",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b194.flac",
+      "vo_dur": 4.96,
+      "words": [
+        0.08,
+        0.48,
+        1.2,
+        1.68,
+        1.84,
+        2.56,
+        2.72,
+        3.36,
+        3.6,
+        3.84,
+        4
       ]
     },
     {
@@ -2290,13 +4846,26 @@
         {
           "kind": "photo",
           "q": "Once Upon a Time in the West 1968",
-          "star": false
+          "star": false,
+          "tries": 1
         }
       ],
       "lower": {
         "name": "Henry Fonda",
         "role": "Actor"
-      }
+      },
+      "vo": "vo/b195.flac",
+      "vo_dur": 3.36,
+      "words": [
+        0.08,
+        0.48,
+        0.8,
+        1.12,
+        1.44,
+        1.76,
+        1.92,
+        2.32
+      ]
     },
     {
       "seg": "line",
@@ -2305,8 +4874,19 @@
         {
           "kind": "photo",
           "q": "Sergio Leone",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b196.flac",
+      "vo_dur": 3.04,
+      "words": [
+        0.08,
+        0.4,
+        0.88,
+        1.28,
+        1.6,
+        2.16
       ]
     },
     {
@@ -2316,8 +4896,21 @@
         {
           "kind": "photo",
           "q": "1950s boarding house room New York",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b197.flac",
+      "vo_dur": 4.075,
+      "words": [
+        0.08,
+        0.48,
+        0.88,
+        1.04,
+        1.2,
+        2.16,
+        2.32,
+        2.96
       ]
     },
     {
@@ -2327,14 +4920,37 @@
         {
           "kind": "photo",
           "q": "Alain Delon 1968",
-          "star": false
+          "star": false,
+          "tries": 1
         },
         {
           "kind": "photo",
           "q": "Sergio Leone",
           "star": false,
-          "at": 8
+          "at": 8,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b198.flac",
+      "vo_dur": 5.6,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        1.08,
+        1.36,
+        1.6,
+        1.84,
+        2.48,
+        2.96,
+        3.2,
+        3.36,
+        3.52,
+        4,
+        4.08,
+        4.24,
+        4.48,
+        4.88
       ]
     },
     {
@@ -2343,8 +4959,24 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Charles Bronson 1968"
+          "q": "Charles Bronson 1968",
+          "tries": 1
         }
+      ],
+      "vo": "vo/b199.flac",
+      "vo_dur": 3.94,
+      "words": [
+        0.08,
+        0.48,
+        1.12,
+        1.44,
+        1.92,
+        2.16,
+        2.32,
+        2.48,
+        2.64,
+        2.88,
+        3.04
       ]
     },
     {
@@ -2353,8 +4985,19 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Charles Bronson Once Upon a Time in the West"
+          "q": "Charles Bronson Once Upon a Time in the West",
+          "tries": 1
         }
+      ],
+      "vo": "vo/b200.flac",
+      "vo_dur": 2.905,
+      "words": [
+        0.08,
+        0.38,
+        0.62,
+        1.14,
+        1.5,
+        1.98
       ]
     },
     {
@@ -2364,8 +5007,23 @@
         {
           "kind": "photo",
           "q": "Alain Delon 1968",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b201.flac",
+      "vo_dur": 2.99,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        0.8,
+        1.04,
+        1.2,
+        1.36,
+        1.6,
+        1.76,
+        2
       ]
     },
     {
@@ -2380,13 +5038,32 @@
         {
           "kind": "photo",
           "q": "Michael Winner director",
-          "star": false
+          "star": false,
+          "tries": 1
         }
       ],
       "lower": {
         "name": "Michael Winner",
         "role": "Director"
-      }
+      },
+      "vo": "vo/b203.flac",
+      "vo_dur": 6.16,
+      "words": [
+        0.08,
+        0.4,
+        0.72,
+        1.04,
+        1.68,
+        1.84,
+        2.16,
+        2.48,
+        2.8,
+        3.2,
+        3.44,
+        4.08,
+        4.24,
+        4.7
+      ]
     },
     {
       "seg": "line",
@@ -2395,10 +5072,19 @@
         {
           "kind": "photo",
           "q": "Death Wish Paul Kersey",
-          "star": false
+          "star": false,
+          "tries": 1
         }
       ],
-      "year": 1972
+      "year": 1972,
+      "vo": "vo/b204.flac",
+      "vo_dur": 2.645,
+      "words": [
+        0.08,
+        0.32,
+        0.8,
+        1.34
+      ]
     },
     {
       "seg": "line",
@@ -2407,10 +5093,20 @@
         {
           "kind": "photo",
           "q": "The Mechanic 1972",
-          "star": false
+          "star": false,
+          "tries": 1
         }
       ],
-      "year": 1973
+      "year": 1973,
+      "vo": "vo/b205.flac",
+      "vo_dur": 2.96,
+      "words": [
+        0.08,
+        0.4,
+        0.72,
+        1.04,
+        1.58
+      ]
     },
     {
       "seg": "line",
@@ -2419,10 +5115,20 @@
         {
           "kind": "photo",
           "q": "New York City 1974 street",
-          "star": false
+          "star": false,
+          "tries": 1
         }
       ],
-      "year": 1974
+      "year": 1974,
+      "vo": "vo/b206.flac",
+      "vo_dur": 2.78,
+      "words": [
+        0.08,
+        0.4,
+        0.72,
+        0.96,
+        1.58
+      ]
     },
     {
       "seg": "line",
@@ -2431,8 +5137,16 @@
         {
           "kind": "photo",
           "q": "Death Wish poster",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b207.flac",
+      "vo_dur": 2.06,
+      "words": [
+        0.08,
+        0.38,
+        0.94
       ]
     },
     {
@@ -2442,8 +5156,22 @@
         {
           "kind": "photo",
           "q": "Death Wish 1974",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b208.flac",
+      "vo_dur": 3.44,
+      "words": [
+        0.08,
+        0.56,
+        0.8,
+        1.12,
+        1.52,
+        1.84,
+        2.08,
+        2.48,
+        2.64
       ]
     },
     {
@@ -2453,10 +5181,24 @@
         {
           "kind": "photo",
           "q": "Death Wish 1974",
-          "star": false
+          "star": false,
+          "tries": 1
         }
       ],
-      "mode": "onair"
+      "mode": "onair",
+      "vo": "vo/b209.flac",
+      "vo_dur": 3.925,
+      "words": [
+        0.08,
+        0.48,
+        0.72,
+        1.12,
+        1.36,
+        1.84,
+        2.08,
+        2.48,
+        2.72
+      ]
     },
     {
       "seg": "line",
@@ -2465,8 +5207,19 @@
         {
           "kind": "photo",
           "q": "Michael Winner director",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b210.flac",
+      "vo_dur": 3.42,
+      "words": [
+        0.08,
+        0.38,
+        0.62,
+        0.86,
+        1.9,
+        2.14
       ]
     },
     {
@@ -2476,8 +5229,26 @@
         {
           "kind": "photo",
           "q": "Death Wish Paul Kersey",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b211.flac",
+      "vo_dur": 4.24,
+      "words": [
+        0.08,
+        0.64,
+        0.88,
+        1.12,
+        1.36,
+        1.76,
+        1.84,
+        2.08,
+        2.24,
+        2.48,
+        2.8,
+        2.96,
+        3.2
       ]
     },
     {
@@ -2486,8 +5257,19 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Charles Bronson Death Wish"
+          "q": "Charles Bronson Death Wish",
+          "tries": 1
         }
+      ],
+      "vo": "vo/b212.flac",
+      "vo_dur": 2.56,
+      "words": [
+        0.08,
+        0.64,
+        0.96,
+        1.12,
+        1.28,
+        1.6
       ]
     },
     {
@@ -2497,8 +5279,24 @@
         {
           "kind": "photo",
           "q": "Michael Winner",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b213.flac",
+      "vo_dur": 5.125,
+      "words": [
+        0.08,
+        0.56,
+        1.6,
+        1.92,
+        2.16,
+        2.32,
+        2.56,
+        3.04,
+        3.52,
+        3.84,
+        4.16
       ]
     },
     {
@@ -2507,8 +5305,18 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Charles Bronson 1974"
+          "q": "Charles Bronson 1974",
+          "tries": 1
         }
+      ],
+      "vo": "vo/b214.flac",
+      "vo_dur": 2.08,
+      "words": [
+        0.08,
+        0.4,
+        0.72,
+        0.96,
+        1.12
       ]
     },
     {
@@ -2518,8 +5326,28 @@
         {
           "kind": "photo",
           "q": "Death Wish 1974",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b215.flac",
+      "vo_dur": 4.8,
+      "words": [
+        0.08,
+        0.32,
+        0.8,
+        1.12,
+        1.36,
+        1.52,
+        1.68,
+        1.84,
+        2.08,
+        2.4,
+        2.64,
+        2.88,
+        3.04,
+        3.28,
+        3.6
       ]
     },
     {
@@ -2529,8 +5357,24 @@
         {
           "kind": "photo",
           "q": "The Mechanic 1972",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b216.flac",
+      "vo_dur": 4.32,
+      "words": [
+        0.08,
+        0.24,
+        0.56,
+        0.8,
+        1.12,
+        1.52,
+        1.84,
+        2,
+        2.4,
+        2.72,
+        2.96
       ]
     },
     {
@@ -2540,13 +5384,15 @@
         {
           "kind": "photo",
           "q": "Once Upon a Time in the West 1968",
-          "star": false
+          "star": false,
+          "tries": 1
         },
         {
           "kind": "photo",
           "q": "Death Wish 1974",
           "star": false,
-          "at": 9
+          "at": 9,
+          "tries": 1
         }
       ],
       "split": {
@@ -2555,7 +5401,29 @@
         "left_text": "Harmonica. Quiet.",
         "right_text": "Paul Kersey. Revenge.",
         "diagonal": true
-      }
+      },
+      "vo": "vo/b217.flac",
+      "vo_dur": 5.315,
+      "words": [
+        0.08,
+        0.4,
+        0.72,
+        0.88,
+        1.04,
+        1.28,
+        1.52,
+        1.68,
+        1.84,
+        2,
+        2.08,
+        2.32,
+        2.64,
+        2.96,
+        3.2,
+        3.36,
+        3.555,
+        4.115
+      ]
     },
     {
       "seg": "line",
@@ -2564,8 +5432,17 @@
         {
           "kind": "photo",
           "q": "New York City 1974 street",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b218.flac",
+      "vo_dur": 2.96,
+      "words": [
+        0.08,
+        0.48,
+        1.12,
+        1.28
       ]
     },
     {
@@ -2575,8 +5452,17 @@
         {
           "kind": "photo",
           "q": "Death Wish poster",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b219.flac",
+      "vo_dur": 2.66,
+      "words": [
+        0.08,
+        0.48,
+        0.96,
+        1.6
       ]
     },
     {
@@ -2586,12 +5472,20 @@
         {
           "kind": "photo",
           "q": "Michael Winner",
-          "star": false
+          "star": false,
+          "tries": 1
         }
       ],
       "kinetic": {
         "text": "Make another one."
-      }
+      },
+      "vo": "vo/b220.flac",
+      "vo_dur": 1.98,
+      "words": [
+        0.08,
+        0.38,
+        0.94
+      ]
     },
     {
       "seg": "line",
@@ -2600,8 +5494,28 @@
         {
           "kind": "photo",
           "q": "Death Wish 1974",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b221.flac",
+      "vo_dur": 4.485,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.64,
+        0.8,
+        1.2,
+        1.6,
+        1.84,
+        1.92,
+        2.08,
+        2.32,
+        2.4,
+        2.64,
+        2.8,
+        3.2
       ]
     },
     {
@@ -2611,13 +5525,38 @@
         {
           "kind": "photo",
           "q": "Michael Winner director",
-          "star": false
+          "star": false,
+          "tries": 1
         },
         {
           "kind": "photo",
           "q": "Charles Bronson 1974",
-          "at": 10
+          "at": 10,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b222.flac",
+      "vo_dur": 4.99,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        0.72,
+        0.96,
+        1.28,
+        1.6,
+        1.76,
+        1.92,
+        2.48,
+        2.64,
+        2.88,
+        3.04,
+        3.12,
+        3.28,
+        3.52,
+        3.76,
+        3.92,
+        4.16
       ]
     },
     {
@@ -2632,10 +5571,21 @@
         {
           "kind": "photo",
           "q": "Hard Times 1975",
-          "star": false
+          "star": false,
+          "tries": 1
         }
       ],
-      "year": 1975
+      "year": 1975,
+      "vo": "vo/b224.flac",
+      "vo_dur": 2.96,
+      "words": [
+        0.08,
+        0.4,
+        0.64,
+        0.88,
+        1.04,
+        1.5
+      ]
     },
     {
       "seg": "line",
@@ -2644,13 +5594,27 @@
         {
           "kind": "photo",
           "q": "Hard Times Charles Bronson James Coburn",
-          "star": false
+          "star": false,
+          "tries": 1
         }
       ],
       "lower": {
         "name": "Walter Hill",
         "role": "Director, Hard Times"
-      }
+      },
+      "vo": "vo/b225.flac",
+      "vo_dur": 3.44,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.88,
+        1.36,
+        1.6,
+        1.84,
+        2.08,
+        2.24
+      ]
     },
     {
       "seg": "line",
@@ -2659,8 +5623,26 @@
         {
           "kind": "photo",
           "q": "Great Depression Pennsylvania mining town",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b226.flac",
+      "vo_dur": 5.775,
+      "words": [
+        0.08,
+        0.64,
+        1.487,
+        1.855,
+        2.175,
+        2.575,
+        2.735,
+        3.055,
+        3.695,
+        3.855,
+        4.175,
+        4.415,
+        4.575
       ]
     },
     {
@@ -2670,13 +5652,30 @@
         {
           "kind": "photo",
           "q": "Great Escape tunnel scene",
-          "star": false
+          "star": false,
+          "tries": 1
         }
       ],
       "lower": {
         "name": "James Coburn",
         "role": "Actor"
-      }
+      },
+      "vo": "vo/b227.flac",
+      "vo_dur": 4.88,
+      "words": [
+        0.08,
+        0.76,
+        1.04,
+        1.36,
+        1.92,
+        2.08,
+        2.72,
+        2.96,
+        3.2,
+        3.44,
+        3.68,
+        3.84
+      ]
     },
     {
       "seg": "line",
@@ -2685,8 +5684,19 @@
         {
           "kind": "photo",
           "q": "Hard Times 1975",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b228.flac",
+      "vo_dur": 2.34,
+      "words": [
+        0.08,
+        0.32,
+        0.56,
+        0.8,
+        0.96,
+        1.2
       ]
     },
     {
@@ -2696,8 +5706,19 @@
         {
           "kind": "photo",
           "q": "The Great Escape poster 1963",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b229.flac",
+      "vo_dur": 2.3,
+      "words": [
+        0.08,
+        0.38,
+        0.62,
+        0.78,
+        0.94,
+        1.18
       ]
     },
     {
@@ -2706,8 +5727,19 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Charles Bronson Hard Times"
+          "q": "Charles Bronson Hard Times",
+          "tries": 1
         }
+      ],
+      "vo": "vo/b230.flac",
+      "vo_dur": 2.705,
+      "words": [
+        0.08,
+        0.56,
+        0.88,
+        1.2,
+        1.44,
+        1.68
       ]
     },
     {
@@ -2717,8 +5749,17 @@
         {
           "kind": "photo",
           "q": "Walter Hill director",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b231.flac",
+      "vo_dur": 2.14,
+      "words": [
+        0.08,
+        0.38,
+        0.62,
+        1.02
       ]
     },
     {
@@ -2728,8 +5769,17 @@
         {
           "kind": "photo",
           "q": "James Coburn Hard Times",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b232.flac",
+      "vo_dur": 2.58,
+      "words": [
+        0.08,
+        0.32,
+        0.56,
+        1.04
       ]
     },
     {
@@ -2739,8 +5789,28 @@
         {
           "kind": "photo",
           "q": "Walter Hill",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b233.flac",
+      "vo_dur": 4.22,
+      "words": [
+        0.08,
+        0.38,
+        0.62,
+        0.78,
+        0.94,
+        1.18,
+        1.42,
+        1.66,
+        1.82,
+        1.98,
+        2.3,
+        2.46,
+        2.7,
+        3.02,
+        3.18
       ]
     },
     {
@@ -2750,8 +5820,22 @@
         {
           "kind": "photo",
           "q": "Pennsylvania coal miners 1930s",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b234.flac",
+      "vo_dur": 3.635,
+      "words": [
+        0.08,
+        0.32,
+        0.56,
+        0.8,
+        1.2,
+        1.44,
+        2.16,
+        2.32,
+        2.56
       ]
     },
     {
@@ -2761,8 +5845,23 @@
         {
           "kind": "photo",
           "q": "bare-knuckle boxing 1930s",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b235.flac",
+      "vo_dur": 4.16,
+      "words": [
+        0.08,
+        0.48,
+        0.64,
+        0.8,
+        1.04,
+        1.44,
+        1.68,
+        2.46,
+        2.76,
+        3.06
       ]
     },
     {
@@ -2772,8 +5871,17 @@
         {
           "kind": "photo",
           "q": "Hard Times 1975",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b236.flac",
+      "vo_dur": 2.24,
+      "words": [
+        0.08,
+        0.4,
+        0.72,
+        0.88
       ]
     },
     {
@@ -2783,8 +5891,28 @@
         {
           "kind": "photo",
           "q": "James Coburn 1975",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b237.flac",
+      "vo_dur": 4.72,
+      "words": [
+        0.08,
+        0.32,
+        0.64,
+        0.88,
+        1.04,
+        1.52,
+        1.68,
+        1.92,
+        2.08,
+        2.24,
+        2.48,
+        2.88,
+        3.12,
+        3.28,
+        3.6
       ]
     },
     {
@@ -2793,8 +5921,22 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Charles Bronson Hard Times"
+          "q": "Charles Bronson Hard Times",
+          "tries": 1
         }
+      ],
+      "vo": "vo/b238.flac",
+      "vo_dur": 2.565,
+      "words": [
+        0.08,
+        0.24,
+        0.56,
+        0.64,
+        0.72,
+        0.88,
+        1.12,
+        1.36,
+        1.6
       ]
     },
     {
@@ -2804,8 +5946,19 @@
         {
           "kind": "photo",
           "q": "James Coburn Hard Times",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b239.flac",
+      "vo_dur": 2.8,
+      "words": [
+        0.08,
+        0.56,
+        0.72,
+        0.96,
+        1.36,
+        1.6
       ]
     },
     {
@@ -2815,8 +5968,27 @@
         {
           "kind": "photo",
           "q": "Walter Hill",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b240.flac",
+      "vo_dur": 3.87,
+      "words": [
+        0.08,
+        0.32,
+        0.4,
+        0.56,
+        0.8,
+        1.04,
+        1.2,
+        1.36,
+        1.6,
+        1.92,
+        2.16,
+        2.4,
+        2.72,
+        2.96
       ]
     },
     {
@@ -2831,10 +6003,24 @@
         {
           "kind": "photo",
           "q": "Charles Bronson Jill Ireland wedding",
-          "star": false
+          "star": false,
+          "tries": 1
         }
       ],
-      "year": 1984
+      "year": 1984,
+      "vo": "vo/b242.flac",
+      "vo_dur": 4.16,
+      "words": [
+        0.08,
+        0.48,
+        0.88,
+        1.12,
+        1.44,
+        1.68,
+        2,
+        2.4,
+        2.86
+      ]
     },
     {
       "seg": "line",
@@ -2843,8 +6029,19 @@
         {
           "kind": "photo",
           "q": "Jill Ireland Life Wish book",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b243.flac",
+      "vo_dur": 2.875,
+      "words": [
+        0.08,
+        0.4,
+        0.72,
+        1.28,
+        1.6,
+        1.84
       ]
     },
     {
@@ -2854,8 +6051,29 @@
         {
           "kind": "photo",
           "q": "Jill Ireland 1980s",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b244.flac",
+      "vo_dur": 6.48,
+      "words": [
+        0.08,
+        0.48,
+        1.2,
+        2.4,
+        2.8,
+        3.04,
+        3.36,
+        3.52,
+        4.08,
+        4.08,
+        4.4,
+        4.56,
+        4.96,
+        5.36,
+        5.6,
+        5.76
       ]
     },
     {
@@ -2864,10 +6082,21 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Charles Bronson old age"
+          "q": "Charles Bronson old age",
+          "tries": 1
         }
       ],
-      "year": 1990
+      "year": 1990,
+      "vo": "vo/b245.flac",
+      "vo_dur": 3.04,
+      "words": [
+        0.08,
+        0.32,
+        0.56,
+        0.8,
+        1.26,
+        1.56
+      ]
     },
     {
       "seg": "line",
@@ -2876,14 +6105,22 @@
         {
           "kind": "photo",
           "q": "Jill Ireland Charles Bronson",
-          "star": false
+          "star": false,
+          "tries": 1
         }
       ],
       "figure": {
         "value": 54,
         "label": "Jill Ireland's age",
         "at": 2
-      }
+      },
+      "vo": "vo/b246.flac",
+      "vo_dur": 1.6,
+      "words": [
+        0.08,
+        0.32,
+        0.48
+      ]
     },
     {
       "seg": "line",
@@ -2892,7 +6129,8 @@
         {
           "kind": "photo",
           "q": "Jill Ireland actress 1970s",
-          "star": false
+          "star": false,
+          "tries": 1
         }
       ],
       "figure": {
@@ -2900,7 +6138,20 @@
         "suffix": " years",
         "label": "married",
         "at": 6
-      }
+      },
+      "vo": "vo/b247.flac",
+      "vo_dur": 3.445,
+      "words": [
+        0.08,
+        0.32,
+        0.76,
+        1.04,
+        1.28,
+        1.44,
+        1.76,
+        1.92,
+        2.56
+      ]
     },
     {
       "seg": "line",
@@ -2909,8 +6160,18 @@
         {
           "kind": "photo",
           "q": "Jill Ireland",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b248.flac",
+      "vo_dur": 2.64,
+      "words": [
+        0.08,
+        0.4,
+        0.72,
+        1.12,
+        1.52
       ]
     },
     {
@@ -2920,13 +6181,37 @@
         {
           "kind": "photo",
           "q": "Charles Bronson Jill Ireland wedding",
-          "star": false
+          "star": false,
+          "tries": 1
         },
         {
           "kind": "photo",
           "q": "Charles Bronson 1980s",
-          "at": 9
+          "at": 9,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b249.flac",
+      "vo_dur": 7.22,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.64,
+        1.04,
+        1.36,
+        1.68,
+        1.84,
+        2.08,
+        2.48,
+        2.88,
+        3.12,
+        4.16,
+        4.48,
+        5.2,
+        5.52,
+        5.76,
+        5.92
       ]
     },
     {
@@ -2936,10 +6221,22 @@
         {
           "kind": "photo",
           "q": "Jill Ireland",
-          "star": false
+          "star": false,
+          "tries": 1
         }
       ],
-      "year": 1998
+      "year": 1998,
+      "vo": "vo/b250.flac",
+      "vo_dur": 3.525,
+      "words": [
+        0.08,
+        0.38,
+        0.86,
+        1.54,
+        1.98,
+        2.22,
+        2.46
+      ]
     },
     {
       "seg": "line",
@@ -2947,7 +6244,8 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Charles Bronson 1990s"
+          "q": "Charles Bronson 1990s",
+          "tries": 1
         }
       ],
       "year": 2003,
@@ -2955,7 +6253,21 @@
         "value": 81,
         "label": "Bronson's age at his death",
         "at": 9
-      }
+      },
+      "vo": "vo/b251.flac",
+      "vo_dur": 4.16,
+      "words": [
+        0.08,
+        0.4,
+        0.64,
+        0.88,
+        1.72,
+        2.24,
+        2.48,
+        2.64,
+        2.8,
+        2.96
+      ]
     },
     {
       "seg": "line",
@@ -2964,11 +6276,29 @@
         {
           "kind": "photo",
           "q": "Jill Ireland Charles Bronson",
-          "star": false
+          "star": false,
+          "tries": 1
         }
       ],
       "mode": "offair",
-      "truth": "Bronson, 2003: / gone at 81."
+      "truth": "Bronson, 2003: / gone at 81.",
+      "vo": "vo/b252.flac",
+      "vo_dur": 4.24,
+      "words": [
+        0.08,
+        0.32,
+        0.64,
+        0.8,
+        1.28,
+        1.6,
+        1.84,
+        2.08,
+        2.32,
+        2.56,
+        2.64,
+        2.88,
+        3.04
+      ]
     },
     {
       "seg": "line",
@@ -2977,8 +6307,24 @@
         {
           "kind": "photo",
           "q": "Jill Ireland",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b253.flac",
+      "vo_dur": 3.07,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.72,
+        0.88,
+        1.12,
+        1.2,
+        1.44,
+        1.84,
+        2.16,
+        2.48
       ]
     },
     {
@@ -2993,10 +6339,31 @@
         {
           "kind": "photo",
           "q": "Quentin Tarantino",
-          "star": false
+          "star": false,
+          "tries": 1
         }
       ],
-      "mode": "onair"
+      "mode": "onair",
+      "vo": "vo/b255.flac",
+      "vo_dur": 7.36,
+      "words": [
+        0.08,
+        0.8,
+        1.28,
+        1.76,
+        2,
+        2.56,
+        2.96,
+        3.44,
+        3.68,
+        3.84,
+        4.16,
+        4.4,
+        4.96,
+        5.44,
+        5.92,
+        6.24
+      ]
     },
     {
       "seg": "line",
@@ -3004,8 +6371,19 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Charles Bronson"
+          "q": "Charles Bronson",
+          "tries": 1
         }
+      ],
+      "vo": "vo/b256.flac",
+      "vo_dur": 2.24,
+      "words": [
+        0.08,
+        0.32,
+        0.64,
+        0.8,
+        1.04,
+        1.2
       ]
     },
     {
@@ -3015,8 +6393,20 @@
         {
           "kind": "photo",
           "q": "Once Upon a Time in the West",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b257.flac",
+      "vo_dur": 2.425,
+      "words": [
+        0.08,
+        0.24,
+        0.4,
+        0.56,
+        0.96,
+        1.2,
+        1.44
       ]
     },
     {
@@ -3026,8 +6416,26 @@
         {
           "kind": "photo",
           "q": "Kurt Russell skateboard",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b258.flac",
+      "vo_dur": 4.32,
+      "words": [
+        0.08,
+        0.4,
+        0.88,
+        1.04,
+        1.2,
+        1.36,
+        1.68,
+        1.84,
+        2.24,
+        2.48,
+        2.64,
+        2.8,
+        3.28
       ]
     },
     {
@@ -3036,8 +6444,20 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Charles Bronson Hard Times"
+          "q": "Charles Bronson Hard Times",
+          "tries": 1
         }
+      ],
+      "vo": "vo/b259.flac",
+      "vo_dur": 2.56,
+      "words": [
+        0.08,
+        0.56,
+        0.8,
+        1.04,
+        1.2,
+        1.36,
+        1.52
       ]
     },
     {
@@ -3046,8 +6466,19 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Charles Bronson"
+          "q": "Charles Bronson",
+          "tries": 1
         }
+      ],
+      "vo": "vo/b260.flac",
+      "vo_dur": 2.56,
+      "words": [
+        0.08,
+        0.56,
+        0.8,
+        0.96,
+        1.2,
+        1.44
       ]
     },
     {
@@ -3057,8 +6488,25 @@
         {
           "kind": "photo",
           "q": "coal mine entrance Pennsylvania",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b261.flac",
+      "vo_dur": 3.935,
+      "words": [
+        0.08,
+        0.48,
+        0.72,
+        0.88,
+        1.12,
+        1.28,
+        1.52,
+        1.68,
+        1.84,
+        2.08,
+        2.24,
+        2.48
       ]
     },
     {
@@ -3068,8 +6516,19 @@
         {
           "kind": "photo",
           "q": "James Garner young",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b262.flac",
+      "vo_dur": 3.04,
+      "words": [
+        0.08,
+        0.48,
+        0.88,
+        1.36,
+        1.6,
+        2
       ]
     },
     {
@@ -3079,8 +6538,19 @@
         {
           "kind": "photo",
           "q": "Kurt Russell Travels of Jaimie McPheeters",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b263.flac",
+      "vo_dur": 3.04,
+      "words": [
+        0.08,
+        0.4,
+        0.72,
+        1.2,
+        1.36,
+        1.76
       ]
     },
     {
@@ -3090,8 +6560,21 @@
         {
           "kind": "photo",
           "q": "Jill Ireland Charles Bronson",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b264.flac",
+      "vo_dur": 3.04,
+      "words": [
+        0.08,
+        0.4,
+        0.88,
+        1.12,
+        1.36,
+        1.52,
+        1.76,
+        1.92
       ]
     },
     {
@@ -3101,14 +6584,37 @@
         {
           "kind": "photo",
           "q": "Once Upon a Time in the West",
-          "star": false
+          "star": false,
+          "tries": 1
         },
         {
           "kind": "photo",
           "q": "Kurt Russell skateboard",
           "star": false,
-          "at": 8
+          "at": 8,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b265.flac",
+      "vo_dur": 4.885,
+      "words": [
+        0.08,
+        0.4,
+        0.64,
+        0.88,
+        0.96,
+        1.32,
+        1.6,
+        1.76,
+        2,
+        2.24,
+        2.48,
+        2.88,
+        3.04,
+        3.2,
+        3.52,
+        3.76,
+        3.92
       ]
     },
     {
@@ -3117,8 +6623,25 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Charles Bronson Hard Times"
+          "q": "Charles Bronson Hard Times",
+          "tries": 1
         }
+      ],
+      "vo": "vo/b266.flac",
+      "vo_dur": 4.48,
+      "words": [
+        0.08,
+        0.56,
+        0.88,
+        1.04,
+        1.28,
+        1.84,
+        2.08,
+        2.32,
+        2.56,
+        2.8,
+        3.12,
+        3.28
       ]
     },
     {
@@ -3128,14 +6651,37 @@
         {
           "kind": "photo",
           "q": "The Travels of Jaimie McPheeters",
-          "star": false
+          "star": false,
+          "tries": 1
         },
         {
           "kind": "photo",
           "q": "Once Upon a Time in the West poster",
           "star": false,
-          "at": 8
+          "at": 8,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b267.flac",
+      "vo_dur": 6.4,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        0.72,
+        0.96,
+        1.36,
+        1.92,
+        2.32,
+        2.4,
+        2.64,
+        2.88,
+        3.6,
+        4.08,
+        4.24,
+        4.4,
+        4.88,
+        5.36
       ]
     },
     {
@@ -3145,14 +6691,38 @@
         {
           "kind": "photo",
           "q": "Kurt Russell skateboard",
-          "star": false
+          "star": false,
+          "tries": 1
         },
         {
           "kind": "photo",
           "q": "MGM lion logo",
           "star": false,
-          "at": 9
+          "at": 9,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b268.flac",
+      "vo_dur": 6.555,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.72,
+        0.96,
+        1.12,
+        1.28,
+        1.44,
+        1.68,
+        2,
+        2.64,
+        3.04,
+        3.28,
+        3.76,
+        4.395,
+        4.635,
+        4.875,
+        5.435
       ]
     },
     {
@@ -3161,12 +6731,31 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Charles Bronson"
+          "q": "Charles Bronson",
+          "tries": 1
         }
       ],
       "kinetic": {
         "text": "Better than the image Hollywood sold."
-      }
+      },
+      "vo": "vo/b269.flac",
+      "vo_dur": 4.64,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.64,
+        0.88,
+        1.28,
+        1.52,
+        1.68,
+        1.84,
+        2.08,
+        2.48,
+        2.96,
+        3.28,
+        3.98
+      ]
     },
     {
       "seg": "line",
@@ -3174,8 +6763,19 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Charles Bronson"
+          "q": "Charles Bronson",
+          "tries": 1
         }
+      ],
+      "vo": "vo/b270.flac",
+      "vo_dur": 2.884,
+      "words": [
+        0.08,
+        0.48,
+        0.64,
+        0.96,
+        1.64,
+        1.92
       ]
     },
     {
@@ -3185,8 +6785,28 @@
         {
           "kind": "photo",
           "q": "Ennio Morricone",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b271.flac",
+      "vo_dur": 4.64,
+      "words": [
+        0.08,
+        0.4,
+        0.64,
+        0.8,
+        1.04,
+        1.28,
+        1.52,
+        1.68,
+        1.84,
+        2,
+        2.16,
+        2.48,
+        2.72,
+        3.04,
+        3.28
       ]
     },
     {
@@ -3196,8 +6816,22 @@
         {
           "kind": "photo",
           "q": "You're in the Navy Now 1951",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b272.flac",
+      "vo_dur": 3.12,
+      "words": [
+        0.08,
+        0.48,
+        0.64,
+        0.8,
+        1.04,
+        1.36,
+        1.6,
+        1.84,
+        2.16
       ]
     },
     {
@@ -3207,8 +6841,18 @@
         {
           "kind": "photo",
           "q": "Once Upon a Time in the West",
-          "star": false
+          "star": false,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b273.flac",
+      "vo_dur": 1.53,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        0.72,
+        1.18
       ]
     }
   ],
@@ -3235,5 +6879,6 @@
       "Crossing the Chasm Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/",
       "Long Road Ahead Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/"
     ]
-  }
+  },
+  "rejected": []
 }
