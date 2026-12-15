@@ -83,7 +83,18 @@
             "tmdb"
           ],
           "at": 12,
-          "tries": 3
+          "tries": 3,
+          "src": "assets/b01-1.jpg",
+          "credit": "Charles Bronson / TMDB",
+          "source": "https://www.themoviedb.org/person/4960#sQgt01csjHmhkoZ2OZ5mJvKoCf5.jpg",
+          "w": 500,
+          "h": 750,
+          "unchecked": true,
+          "focus": {
+            "x": 0.43,
+            "y": 0.534
+          },
+          "face": 1
         }
       ],
       "lower": {
@@ -212,7 +223,13 @@
             "tmdb"
           ],
           "at": 5,
-          "tries": 3
+          "tries": 3,
+          "src": "assets/b04-1.jpg",
+          "credit": "James Garner / TMDB",
+          "source": "https://www.themoviedb.org/person/16896#67CRvu5Ac76uJL5WD4Z4Db4mx6x.jpg",
+          "w": 500,
+          "h": 750,
+          "unchecked": true
         }
       ],
       "split": {
@@ -396,7 +413,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 3,
+          "src": "assets/b09-0.jpg",
+          "credit": "Kurt Russell / TMDB",
+          "source": "https://www.themoviedb.org/person/6856#6g1d98oH4miG4k0ZiZWmF3Dt0bO.jpg",
+          "w": 784,
+          "h": 1176,
+          "unchecked": true
         }
       ],
       "vo": "vo/b09.flac",
@@ -492,7 +515,18 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 3,
+          "src": "assets/b12-0.jpg",
+          "credit": "Charles Bronson / TMDB",
+          "source": "https://www.themoviedb.org/person/4960#mLes9TsJjAcbsb4PwSRa2TaX7ID.jpg",
+          "w": 617,
+          "h": 925,
+          "unchecked": true,
+          "focus": {
+            "x": 0.544,
+            "y": 0.343
+          },
+          "face": 1
         }
       ],
       "vo": "vo/b12.flac",
@@ -568,7 +602,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 3,
+          "src": "assets/b15-0.jpg",
+          "credit": "The Great Escape (1963) / TMDB",
+          "source": "https://www.themoviedb.org/movie/5925#gBH4H8UMFxl139HaLz6lRuvsel8.jpg",
+          "w": 1000,
+          "h": 1500,
+          "unchecked": true
         }
       ],
       "vo": "vo/b15.flac",
@@ -660,7 +700,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 3,
+          "src": "assets/b18-0.jpg",
+          "credit": "The Great Escape (1963) / TMDB",
+          "source": "https://www.themoviedb.org/movie/5925#zlg0d4pnq1xDOU4cQxqGG8bX5l0.jpg",
+          "w": 2800,
+          "h": 1575,
+          "unchecked": true
         }
       ],
       "vo": "vo/b18.flac",
@@ -686,7 +732,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 3,
+          "src": "assets/b19-0.jpg",
+          "credit": "James Garner / TMDB",
+          "source": "https://www.themoviedb.org/person/16896#8186fvIAGrIGqnvb49CgULo34G4.jpg",
+          "w": 1867,
+          "h": 2800,
+          "unchecked": true
         }
       ],
       "vo": "vo/b19.flac",
@@ -713,7 +765,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 3,
+          "src": "assets/b20-0.jpg",
+          "credit": "James Garner / TMDB",
+          "source": "https://www.themoviedb.org/person/16896#hiPky3VwIOAlmPhJwzRovEsGDrI.jpg",
+          "w": 500,
+          "h": 750,
+          "unchecked": true
         }
       ],
       "vo": "vo/b20.flac",
@@ -741,7 +799,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 4
         }
       ],
       "file": {
@@ -804,7 +862,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 3,
+          "src": "assets/b23-0.jpg",
+          "credit": "Maverick (1994) / TMDB",
+          "source": "https://www.themoviedb.org/movie/9359#tC2ZLH46bHQmrixIZl2salJKB5h.jpg",
+          "w": 1920,
+          "h": 1080,
+          "unchecked": true
         }
       ],
       "vo": "vo/b23.flac",
@@ -833,7 +897,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 3,
+          "src": "assets/b24-0.jpg",
+          "credit": "The Great Escape (1963) / TMDB",
+          "source": "https://www.themoviedb.org/movie/5925#ahIQVSP2L2DZUCI562aXKPIazvv.jpg",
+          "w": 2800,
+          "h": 1575,
+          "unchecked": true
         }
       ],
       "vo": "vo/b24.flac",
@@ -863,7 +933,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 3,
+          "src": "assets/b25-0.jpg",
+          "credit": "The Great Escape (1963) / TMDB",
+          "source": "https://www.themoviedb.org/movie/5925#40h9SLGHbdy7NCfA8hKLIArdWdd.jpg",
+          "w": 1867,
+          "h": 2800,
+          "unchecked": true
         }
       ],
       "vo": "vo/b25.flac",
@@ -889,7 +965,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 3,
+          "src": "assets/b26-0.jpg",
+          "credit": "James Garner / TMDB",
+          "source": "https://www.themoviedb.org/person/16896#qtaFjrtAR94Ov6pm1ElglsvCbKx.jpg",
+          "w": 950,
+          "h": 1425,
+          "unchecked": true
         }
       ],
       "vo": "vo/b26.flac",
@@ -911,7 +993,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 4
         }
       ],
       "vo": "vo/b27.flac",
@@ -935,7 +1017,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 3,
+          "src": "assets/b28-0.jpg",
+          "credit": "The Great Escape (1963) / TMDB",
+          "source": "https://www.themoviedb.org/movie/5925#lb87H6BFXXKMJlUnDHvPOMGfh8z.jpg",
+          "w": 2800,
+          "h": 1575,
+          "unchecked": true
         }
       ],
       "vo": "vo/b28.flac",
@@ -960,7 +1048,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 3,
+          "src": "assets/b29-0.jpg",
+          "credit": "James Garner / TMDB",
+          "source": "https://www.themoviedb.org/person/16896#gELITpJakKwOHMKtX5CUhejvPzk.jpg",
+          "w": 906,
+          "h": 1359,
+          "unchecked": true
         },
         {
           "kind": "photo",
@@ -969,7 +1063,7 @@
             "tmdb"
           ],
           "at": 9,
-          "tries": 3
+          "tries": 4
         }
       ],
       "vo": "vo/b29.flac",
@@ -1008,7 +1102,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 3,
+          "src": "assets/b30-0.jpg",
+          "credit": "The Great Escape (1963) / TMDB",
+          "source": "https://www.themoviedb.org/movie/5925#6GCmNNgmftkqQahQMkVJL6sqZOW.jpg",
+          "w": 1920,
+          "h": 1080,
+          "unchecked": true
         }
       ],
       "vo": "vo/b30.flac",
@@ -1036,7 +1136,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 3,
+          "src": "assets/b31-0.jpg",
+          "credit": "The Great Escape (1963) / TMDB",
+          "source": "https://www.themoviedb.org/movie/5925#2xyEEcG54OOySm1yQbf5zuEepVP.jpg",
+          "w": 1867,
+          "h": 2800,
+          "unchecked": true
         }
       ],
       "lower": {
@@ -1073,7 +1179,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 3,
+          "src": "assets/b32-0.jpg",
+          "credit": "David McCallum / TMDB",
+          "source": "https://www.themoviedb.org/person/24813#blpEToArrhcrYdRlQU6fJckUcuG.jpg",
+          "w": 565,
+          "h": 847,
+          "unchecked": true
         }
       ],
       "lower": {
@@ -1143,7 +1255,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 3,
+          "src": "assets/b34-0.jpg",
+          "credit": "The Great Escape (1963) / TMDB",
+          "source": "https://www.themoviedb.org/movie/5925#6fugUVoeqgxMgfvJGWTSyQr2MSg.jpg",
+          "w": 1867,
+          "h": 2800,
+          "unchecked": true
         }
       ],
       "vo": "vo/b34.flac",
@@ -1201,7 +1319,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 3,
+          "src": "assets/b36-0.jpg",
+          "credit": "David McCallum / TMDB",
+          "source": "https://www.themoviedb.org/person/24813#bWLh8L1RZLcLdx53LLGu11gwVnJ.jpg",
+          "w": 1096,
+          "h": 1644,
+          "unchecked": true
         }
       ],
       "vo": "vo/b36.flac",
@@ -1230,7 +1354,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 3,
+          "src": "assets/b37-0.jpg",
+          "credit": "The Great Escape (1963) / TMDB",
+          "source": "https://www.themoviedb.org/movie/5925#rJKRwojnmCSJL2l7bSVqFJE3lHo.jpg",
+          "w": 1280,
+          "h": 1920,
+          "unchecked": true
         }
       ],
       "vo": "vo/b37.flac",
@@ -1260,7 +1390,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 3,
+          "src": "assets/b38-0.jpg",
+          "credit": "James Garner / TMDB",
+          "source": "https://www.themoviedb.org/person/16896#o3taHchDdik3I6QpF9bXaZN5pP4.jpg",
+          "w": 1867,
+          "h": 2800,
+          "unchecked": true
         }
       ],
       "vo": "vo/b38.flac",
@@ -1283,7 +1419,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 4
         }
       ],
       "vo": "vo/b39.flac",
@@ -1319,7 +1455,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 3,
+          "src": "assets/b40-0.jpg",
+          "credit": "The Great Escape (1963) / TMDB",
+          "source": "https://www.themoviedb.org/movie/5925#uLjcW06bSqHhunKBYKH29cixMax.jpg",
+          "w": 1867,
+          "h": 2800,
+          "unchecked": true
         }
       ],
       "vo": "vo/b40.flac",
@@ -1350,7 +1492,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 3,
+          "src": "assets/b41-0.jpg",
+          "credit": "The Great Escape (1963) / TMDB",
+          "source": "https://www.themoviedb.org/movie/5925#tQnGBWWmNpbFgOWoBheeYEBQVvl.jpg",
+          "w": 1920,
+          "h": 1080,
+          "unchecked": true
         }
       ],
       "vo": "vo/b41.flac",
@@ -1380,7 +1528,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 3,
+          "src": "assets/b42-0.jpg",
+          "credit": "James Garner / TMDB",
+          "source": "https://www.themoviedb.org/person/16896#4LBCkpkZcciyqR6SMi1OesmvmiM.jpg",
+          "w": 1240,
+          "h": 1860,
+          "unchecked": true
         }
       ],
       "kinetic": {
@@ -1418,7 +1572,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 3,
+          "src": "assets/b44-0.jpg",
+          "credit": "The Great Escape (1963) / TMDB",
+          "source": "https://www.themoviedb.org/movie/5925#3yAP7PRv0pfUtUt1nmKlDRZOWjF.jpg",
+          "w": 1452,
+          "h": 817,
+          "unchecked": true
         }
       ],
       "vo": "vo/b44.flac",
@@ -1446,7 +1606,7 @@
           "from": [
             "commons"
           ],
-          "tries": 3
+          "tries": 4
         }
       ],
       "vo": "vo/b45.flac",
@@ -1471,7 +1631,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 3,
+          "src": "assets/b46-0.jpg",
+          "credit": "The Great Escape (1963) / TMDB",
+          "source": "https://www.themoviedb.org/movie/5925#ywPlKf9nsuwUpfeJkmsYPTmvu3T.jpg",
+          "w": 1867,
+          "h": 2800,
+          "unchecked": true
         }
       ],
       "vo": "vo/b46.flac",
@@ -1493,7 +1659,7 @@
           "from": [
             "commons"
           ],
-          "tries": 3
+          "tries": 4
         }
       ],
       "vo": "vo/b47.flac",
@@ -1526,7 +1692,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 4
         }
       ],
       "vo": "vo/b48.flac",
@@ -1552,7 +1718,7 @@
           "from": [
             "commons"
           ],
-          "tries": 3
+          "tries": 4
         }
       ],
       "vo": "vo/b49.flac",
@@ -1583,7 +1749,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 4
         }
       ],
       "vo": "vo/b50.flac",
@@ -1610,7 +1776,7 @@
           "from": [
             "commons"
           ],
-          "tries": 3
+          "tries": 4
         }
       ],
       "year": 1921,
@@ -1647,7 +1813,7 @@
           "from": [
             "commons"
           ],
-          "tries": 3
+          "tries": 4
         }
       ],
       "figure": {
@@ -1680,7 +1846,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 4
         }
       ],
       "vo": "vo/b53.flac",
@@ -1706,7 +1872,7 @@
           "from": [
             "commons"
           ],
-          "tries": 3
+          "tries": 4
         }
       ],
       "vo": "vo/b54.flac",
@@ -1734,7 +1900,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 4
         }
       ],
       "vo": "vo/b55.flac",
@@ -1764,7 +1930,7 @@
           "from": [
             "commons"
           ],
-          "tries": 3
+          "tries": 4
         }
       ],
       "vo": "vo/b56.flac",
@@ -1789,7 +1955,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 4
         }
       ],
       "vo": "vo/b57.flac",
@@ -1812,7 +1978,7 @@
           "from": [
             "commons"
           ],
-          "tries": 3
+          "tries": 4
         }
       ],
       "vo": "vo/b58.flac",
@@ -1835,7 +2001,7 @@
           "from": [
             "commons"
           ],
-          "tries": 3
+          "tries": 4
         }
       ],
       "vo": "vo/b59.flac",
@@ -1892,7 +2058,7 @@
           "from": [
             "commons"
           ],
-          "tries": 3
+          "tries": 4
         }
       ],
       "mode": "offair",
@@ -1921,7 +2087,7 @@
           "from": [
             "commons"
           ],
-          "tries": 3
+          "tries": 4
         }
       ],
       "vo": "vo/b62.flac",
@@ -1943,7 +2109,7 @@
           "from": [
             "commons"
           ],
-          "tries": 3
+          "tries": 4
         }
       ],
       "vo": "vo/b63.flac",
@@ -1968,7 +2134,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 4
         }
       ],
       "vo": "vo/b64.flac",
@@ -1996,7 +2162,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 3,
+          "src": "assets/b65-0.jpg",
+          "credit": "The Great Escape (1963) / TMDB",
+          "source": "https://www.themoviedb.org/movie/5925#A94BEdYdbNaWnL5RxRZLT6xsU0z.jpg",
+          "w": 1280,
+          "h": 720,
+          "unchecked": true
         }
       ],
       "vo": "vo/b65.flac",
@@ -2030,7 +2202,7 @@
           "from": [
             "commons"
           ],
-          "tries": 3
+          "tries": 4
         }
       ],
       "vo": "vo/b66.flac",
@@ -2109,7 +2281,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 3,
+          "src": "assets/b69-0.jpg",
+          "credit": "Jack Klugman / TMDB",
+          "source": "https://www.themoviedb.org/person/5250#oJxveOxlunD8C9OczqKeryU0k6D.jpg",
+          "w": 600,
+          "h": 900,
+          "unchecked": true
         }
       ],
       "vo": "vo/b69.flac",
@@ -2169,7 +2347,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 4
         }
       ],
       "vo": "vo/b71.flac",
@@ -2193,7 +2371,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 4
         }
       ],
       "figure": {
@@ -2379,7 +2557,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 3,
+          "src": "assets/b77-0.jpg",
+          "credit": "Mister Roberts (1955) / TMDB",
+          "source": "https://www.themoviedb.org/movie/37853#tWzWYnlvrUFwcEeRNKbsXPpjiRS.jpg",
+          "w": 1280,
+          "h": 720,
+          "unchecked": true
         }
       ],
       "vo": "vo/b77.flac",
@@ -2413,7 +2597,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 3,
+          "src": "assets/b78-0.jpg",
+          "credit": "The Magnificent Seven (1960) / TMDB",
+          "source": "https://www.themoviedb.org/movie/966#x0JQBBfK68gHm8rmyKk60bnnyw9.jpg",
+          "w": 2800,
+          "h": 1575,
+          "unchecked": true
         },
         {
           "kind": "photo",
@@ -2422,7 +2612,7 @@
             "tmdb"
           ],
           "at": 8,
-          "tries": 3
+          "tries": 4
         }
       ],
       "vo": "vo/b78.flac",
@@ -2459,7 +2649,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 4
         }
       ],
       "vo": "vo/b79.flac",
@@ -2491,7 +2681,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 3,
+          "src": "assets/b80-0.jpg",
+          "credit": "The Magnificent Seven (1960) / TMDB",
+          "source": "https://www.themoviedb.org/movie/966#2aC3284N1p86o6S4Uyj9AaryYeR.jpg",
+          "w": 2800,
+          "h": 1575,
+          "unchecked": true
         }
       ],
       "vo": "vo/b80.flac",
@@ -2517,7 +2713,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 4
         }
       ],
       "vo": "vo/b81.flac",
@@ -2541,7 +2737,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 4
         }
       ],
       "vo": "vo/b82.flac",
@@ -2564,7 +2760,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 3,
+          "src": "assets/b83-0.jpg",
+          "credit": "The Magnificent Seven (1960) / TMDB",
+          "source": "https://www.themoviedb.org/movie/966#xClq7x4kE5l6NL4P0ZzD9sfJW73.jpg",
+          "w": 1920,
+          "h": 1080,
+          "unchecked": true
         }
       ],
       "vo": "vo/b83.flac",
@@ -2591,7 +2793,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 3,
+          "src": "assets/b84-0.jpg",
+          "credit": "James Garner / TMDB",
+          "source": "https://www.themoviedb.org/person/16896#fo6n0csrVnloHjP8AbtV3bGSN28.jpg",
+          "w": 652,
+          "h": 977,
+          "unchecked": true
         }
       ],
       "vo": "vo/b84.flac",
@@ -2614,7 +2822,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 4
         }
       ],
       "vo": "vo/b85.flac",
@@ -2647,7 +2855,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 4
         }
       ],
       "vo": "vo/b86.flac",
@@ -2674,7 +2882,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 3,
+          "src": "assets/b87-0.jpg",
+          "credit": "Once Upon a Time in the West (1968) / TMDB",
+          "source": "https://www.themoviedb.org/movie/335#u5IhDThM1SClL4pkCUp8hOmsDQJ.jpg",
+          "w": 1920,
+          "h": 1080,
+          "unchecked": true
         }
       ],
       "vo": "vo/b87.flac",
@@ -2701,7 +2915,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 4
         }
       ],
       "vo": "vo/b88.flac",
@@ -2731,7 +2945,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 3,
+          "src": "assets/b89-0.jpg",
+          "credit": "The Magnificent Seven (1960) / TMDB",
+          "source": "https://www.themoviedb.org/movie/966#qR8OlNBzhD0gSPEElgVDlRo3EyG.jpg",
+          "w": 2800,
+          "h": 1575,
+          "unchecked": true
         }
       ],
       "vo": "vo/b89.flac",
@@ -2758,7 +2978,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 3,
+          "src": "assets/b90-0.jpg",
+          "credit": "The Magnificent Seven (1960) / TMDB",
+          "source": "https://www.themoviedb.org/movie/966#6aC4otCpNUBNjKlhRvnOXuIBWvv.jpg",
+          "w": 1920,
+          "h": 1080,
+          "unchecked": true
         }
       ],
       "year": 1960,
@@ -2824,7 +3050,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 3,
+          "src": "assets/b92-0.jpg",
+          "credit": "The Magnificent Seven (1960) / TMDB",
+          "source": "https://www.themoviedb.org/movie/966#e5ToxOyJwuZD4VOfI0qEn5uIjeJ.jpg",
+          "w": 1000,
+          "h": 1500,
+          "unchecked": true
         }
       ],
       "vo": "vo/b92.flac",
@@ -2855,7 +3087,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 4
         }
       ],
       "vo": "vo/b93.flac",
@@ -2884,7 +3116,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 4
         }
       ],
       "vo": "vo/b94.flac",
@@ -2914,7 +3146,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 3,
+          "src": "assets/b95-0.jpg",
+          "credit": "The Magnificent Seven (1960) / TMDB",
+          "source": "https://www.themoviedb.org/movie/966#meIxNxb8gmuDdAoBwkq5CFVBCnR.jpg",
+          "w": 2800,
+          "h": 1575,
+          "unchecked": true
         }
       ],
       "vo": "vo/b95.flac",
@@ -2943,7 +3181,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 4
         }
       ],
       "vo": "vo/b96.flac",
@@ -2979,7 +3217,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 3,
+          "src": "assets/b98-0.jpg",
+          "credit": "The Computer Wore Tennis Shoes (1969) / TMDB",
+          "source": "https://www.themoviedb.org/movie/29228#ulSMjQWtePjr0fvGw1l0lZDMo9R.jpg",
+          "w": 1920,
+          "h": 1080,
+          "unchecked": true
         },
         {
           "kind": "photo",
@@ -2990,7 +3234,13 @@
             "tmdb"
           ],
           "at": 8,
-          "tries": 3
+          "tries": 3,
+          "src": "assets/b98-1.jpg",
+          "credit": "Kurt Russell / TMDB",
+          "source": "https://www.themoviedb.org/person/6856#txF5oyVsv5B51R7f5EO5y3Hg8cj.jpg",
+          "w": 1000,
+          "h": 1500,
+          "unchecked": true
         }
       ],
       "year": 1963,
@@ -3026,7 +3276,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 4
         }
       ],
       "vo": "vo/b99.flac",
@@ -3052,7 +3302,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 3,
+          "src": "assets/b100-0.jpg",
+          "credit": "Follow Me, Boys! (1966) / TMDB",
+          "source": "https://www.themoviedb.org/movie/40454#xf5vP9v5DeJkiidaWfk4TbHdJtD.jpg",
+          "w": 1280,
+          "h": 720,
+          "unchecked": true
         }
       ],
       "mode": "onair",
@@ -3079,7 +3335,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 3,
+          "src": "assets/b101-0.jpg",
+          "credit": "Kurt Russell / TMDB",
+          "source": "https://www.themoviedb.org/person/6856#jlDsaslRhAof3lG5GeR422fVigD.jpg",
+          "w": 800,
+          "h": 1200,
+          "unchecked": true
         }
       ],
       "vo": "vo/b101.flac",
@@ -3115,7 +3377,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 3,
+          "src": "assets/b102-0.jpg",
+          "credit": "Guns of Diablo (1964) / TMDB",
+          "source": "https://www.themoviedb.org/movie/96089#Ah2jzDGARGixRVg03KRSRTQO9jD.jpg",
+          "w": 1280,
+          "h": 720,
+          "unchecked": true
         }
       ],
       "vo": "vo/b102.flac",
@@ -3151,7 +3419,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 3,
+          "src": "assets/b103-0.jpg",
+          "credit": "Kurt Russell / TMDB",
+          "source": "https://www.themoviedb.org/person/6856#cw5LDoVzyHP5ZtIxSrCp4D4jW1Z.jpg",
+          "w": 700,
+          "h": 1050,
+          "unchecked": true
         }
       ],
       "figure": {
@@ -3182,7 +3456,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 3,
+          "src": "assets/b104-0.jpg",
+          "credit": "The Computer Wore Tennis Shoes (1969) / TMDB",
+          "source": "https://www.themoviedb.org/movie/29228#5ewGjyD8nZRZKu9hor5IrsjSwVF.jpg",
+          "w": 2800,
+          "h": 1575,
+          "unchecked": true
         }
       ],
       "vo": "vo/b104.flac",
@@ -3210,7 +3490,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 4
         }
       ],
       "vo": "vo/b105.flac",
@@ -3235,7 +3515,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 3,
+          "src": "assets/b106-0.jpg",
+          "credit": "Kurt Russell / TMDB",
+          "source": "https://www.themoviedb.org/person/6856#XzAWAWpbyNj0MPa0QDw2QPTDJp.jpg",
+          "w": 1024,
+          "h": 1536,
+          "unchecked": true
         }
       ],
       "vo": "vo/b106.flac",
@@ -3257,7 +3543,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 4
         }
       ],
       "vo": "vo/b107.flac",
@@ -3281,7 +3567,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 3,
+          "src": "assets/b108-0.jpg",
+          "credit": "Follow Me, Boys! (1966) / TMDB",
+          "source": "https://www.themoviedb.org/movie/40454#vM23WrQb0T7sQT8yhcNg5wBOSXa.jpg",
+          "w": 1499,
+          "h": 843,
+          "unchecked": true
         }
       ],
       "vo": "vo/b108.flac",
@@ -3309,7 +3601,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 3,
+          "src": "assets/b109-0.jpg",
+          "credit": "Guns of Diablo (1964) / TMDB",
+          "source": "https://www.themoviedb.org/movie/96089#le0mscIK57YwmlueKpiYeMf09v8.jpg",
+          "w": 1905,
+          "h": 1072,
+          "unchecked": true
         }
       ],
       "vo": "vo/b109.flac",
@@ -3338,7 +3636,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 3,
+          "src": "assets/b110-0.jpg",
+          "credit": "Kurt Russell / TMDB",
+          "source": "https://www.themoviedb.org/person/6856#yaz2mA2ukMBtGwKrhBes4LeRhVf.jpg",
+          "w": 1067,
+          "h": 1600,
+          "unchecked": true
         }
       ],
       "vo": "vo/b110.flac",
@@ -3360,7 +3664,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 3,
+          "src": "assets/b111-0.jpg",
+          "credit": "Kurt Russell / TMDB",
+          "source": "https://www.themoviedb.org/person/6856#kryLBUon1UsFDLzfmmzdfaQ7Jcs.jpg",
+          "w": 952,
+          "h": 1428,
+          "unchecked": true
         }
       ],
       "vo": "vo/b111.flac",
@@ -3387,7 +3697,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 4
         }
       ],
       "vo": "vo/b112.flac",
@@ -3411,7 +3721,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 3,
+          "src": "assets/b113-0.jpg",
+          "credit": "The Computer Wore Tennis Shoes (1969) / TMDB",
+          "source": "https://www.themoviedb.org/movie/29228#aiJMLLQjsIvIUBVKaYDXk43WVHH.jpg",
+          "w": 1920,
+          "h": 1080,
+          "unchecked": true
         },
         {
           "kind": "photo",
@@ -3422,7 +3738,13 @@
             "tmdb"
           ],
           "at": 10,
-          "tries": 3
+          "tries": 3,
+          "src": "assets/b113-1.jpg",
+          "credit": "Kurt Russell / TMDB",
+          "source": "https://www.themoviedb.org/person/6856#1scCyqdVGa8LwkntO5a2h1eE7dF.jpg",
+          "w": 647,
+          "h": 971,
+          "unchecked": true
         }
       ],
       "file": {
@@ -3448,7 +3770,7 @@
         2.045,
         2.365,
         2.925,
-        3.725,
+        3.565,
         3.885,
         4.285,
         4.525,
@@ -3467,7 +3789,7 @@
       "mode": "offair",
       "truth": "Russell, 2015: / Bronson was / good to me.",
       "vo": "vo/b114.flac",
-      "vo_dur": 3.28,
+      "vo_dur": 3.36,
       "words": [
         0.08,
         0.64,
@@ -3490,17 +3812,17 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 4
         }
       ],
       "vo": "vo/b115.flac",
-      "vo_dur": 1.76,
+      "vo_dur": 1.68,
       "words": [
         0.08,
-        0.4,
-        0.56,
-        0.8,
-        0.96
+        0.32,
+        0.48,
+        0.72,
+        0.88
       ]
     },
     {
@@ -3515,7 +3837,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 4
         }
       ],
       "vo": "vo/b116.flac",
@@ -3538,7 +3860,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 4
         }
       ],
       "vo": "vo/b117.flac",
@@ -3566,7 +3888,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 4
         }
       ],
       "vo": "vo/b118.flac",
@@ -3595,7 +3917,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 3,
+          "src": "assets/b119-0.jpg",
+          "credit": "Follow Me, Boys! (1966) / TMDB",
+          "source": "https://www.themoviedb.org/movie/40454#rrZPLl7U3OAbyDvxiOBwXjdKrYm.jpg",
+          "w": 1280,
+          "h": 720,
+          "unchecked": true
         }
       ],
       "vo": "vo/b119.flac",
@@ -3617,7 +3945,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 4
         },
         {
           "kind": "photo",
@@ -3628,7 +3956,7 @@
             "tmdb"
           ],
           "at": 9,
-          "tries": 3
+          "tries": 4
         }
       ],
       "kinetic": {
@@ -3667,7 +3995,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 4
         }
       ],
       "vo": "vo/b121.flac",
@@ -3696,7 +4024,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 4
         }
       ],
       "vo": "vo/b122.flac",
@@ -3719,7 +4047,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 4
         }
       ],
       "vo": "vo/b123.flac",
@@ -3745,7 +4073,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 3,
+          "src": "assets/b124-0.jpg",
+          "credit": "Guns of Diablo (1964) / TMDB",
+          "source": "https://www.themoviedb.org/movie/96089#dcn9NJwvZdpeS7L95alwRRCgAQD.jpg",
+          "w": 2800,
+          "h": 1575,
+          "unchecked": true
         }
       ],
       "vo": "vo/b124.flac",
@@ -3773,7 +4107,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 4
         }
       ],
       "vo": "vo/b125.flac",
@@ -3801,7 +4135,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 4
         }
       ],
       "vo": "vo/b126.flac",
@@ -3825,7 +4159,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 4
         }
       ],
       "vo": "vo/b127.flac",
@@ -3850,7 +4184,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 3,
+          "src": "assets/b128-0.jpg",
+          "credit": "The Computer Wore Tennis Shoes (1969) / TMDB",
+          "source": "https://www.themoviedb.org/movie/29228#eGWX37HinBEycOVOGnZtZZjZOdf.jpg",
+          "w": 1280,
+          "h": 720,
+          "unchecked": true
         }
       ],
       "vo": "vo/b128.flac",
@@ -3884,7 +4224,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 4
         }
       ],
       "vo": "vo/b129.flac",
@@ -3912,7 +4252,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 4
         }
       ],
       "vo": "vo/b130.flac",
@@ -3936,7 +4276,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 3,
+          "src": "assets/b131-0.jpg",
+          "credit": "Follow Me, Boys! (1966) / TMDB",
+          "source": "https://www.themoviedb.org/movie/40454#PEu2r1Uj709sBFgaSdHRJuQ3p.jpg",
+          "w": 2560,
+          "h": 1440,
+          "unchecked": true
         }
       ],
       "vo": "vo/b131.flac",
@@ -3961,7 +4307,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 4
         }
       ],
       "vo": "vo/b132.flac",
@@ -3985,7 +4331,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 3,
+          "src": "assets/b133-0.jpg",
+          "credit": "Guns of Diablo (1964) / TMDB",
+          "source": "https://www.themoviedb.org/movie/96089#163eGLFiQrNPDkx6ohvboZsnKWj.jpg",
+          "w": 1920,
+          "h": 1080,
+          "unchecked": true
         }
       ],
       "vo": "vo/b133.flac",
@@ -4019,7 +4371,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 4
         }
       ],
       "vo": "vo/b134.flac",
@@ -4043,7 +4395,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 4
         }
       ],
       "vo": "vo/b135.flac",
@@ -4060,7 +4412,7 @@
         2.72,
         2.96,
         3.12,
-        3.36,
+        3.28,
         3.44
       ]
     },
@@ -4077,7 +4429,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 3,
+          "src": "assets/b136-0.jpg",
+          "credit": "The Computer Wore Tennis Shoes (1969) / TMDB",
+          "source": "https://www.themoviedb.org/movie/29228#8h3VVsa8DD2HFL3DlnijXo0PAhW.jpg",
+          "w": 1920,
+          "h": 1080,
+          "unchecked": true
         }
       ],
       "vo": "vo/b136.flac",
@@ -4112,7 +4470,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 4
         }
       ],
       "vo": "vo/b137.flac",
@@ -4136,7 +4494,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 4
         }
       ],
       "vo": "vo/b138.flac",
@@ -4165,7 +4523,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 4
         }
       ],
       "vo": "vo/b139.flac",
@@ -4266,7 +4624,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 3,
+          "src": "assets/b142-0.jpg",
+          "credit": "The Dirty Dozen (1967) / TMDB",
+          "source": "https://www.themoviedb.org/movie/1654#2hABgVIhalvUB30Z2kIPVv8YX9n.jpg",
+          "w": 1920,
+          "h": 1080,
+          "unchecked": true
         }
       ],
       "vo": "vo/b142.flac",
@@ -4289,7 +4653,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 3,
+          "src": "assets/b143-0.jpg",
+          "credit": "Lee Marvin / TMDB",
+          "source": "https://www.themoviedb.org/person/18391#pTIekoTYUcWUUGr52kY7YZdie40.jpg",
+          "w": 1000,
+          "h": 1500,
+          "unchecked": true
         }
       ],
       "vo": "vo/b143.flac",
@@ -4344,7 +4714,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 3,
+          "src": "assets/b145-0.jpg",
+          "credit": "The Dirty Dozen (1967) / TMDB",
+          "source": "https://www.themoviedb.org/movie/1654#ccegwWa7I2vxxaoXrGB8Wl1g5nl.jpg",
+          "w": 2048,
+          "h": 1153,
+          "unchecked": true
         }
       ],
       "vo": "vo/b145.flac",
@@ -4397,7 +4773,7 @@
           "from": [
             "commons"
           ],
-          "tries": 3
+          "tries": 4
         }
       ],
       "mode": "onair",
@@ -4458,7 +4834,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 4
         }
       ],
       "vo": "vo/b149.flac",
@@ -4565,7 +4941,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 3,
+          "src": "assets/b152-0.jpg",
+          "credit": "The Dirty Dozen (1967) / TMDB",
+          "source": "https://www.themoviedb.org/movie/1654#4x0T3WDeaU9HUM9npX4TqiNYUH5.jpg",
+          "w": 1920,
+          "h": 1080,
+          "unchecked": true
         }
       ],
       "vo": "vo/b152.flac",
@@ -4596,7 +4978,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 3,
+          "src": "assets/b153-0.jpg",
+          "credit": "The Dirty Dozen (1967) / TMDB",
+          "source": "https://www.themoviedb.org/movie/1654#hscW8xilF3pi2pUHqUqHd4HqDV9.jpg",
+          "w": 1280,
+          "h": 720,
+          "unchecked": true
         }
       ],
       "figure": {
@@ -4628,7 +5016,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 3,
+          "src": "assets/b154-0.jpg",
+          "credit": "Robert Aldrich / TMDB",
+          "source": "https://www.themoviedb.org/person/18392#AvuC16e9Yw9sFBkj6aaXFy5vSno.jpg",
+          "w": 520,
+          "h": 780,
+          "unchecked": true
         }
       ],
       "vo": "vo/b154.flac",
@@ -4655,7 +5049,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 3,
+          "src": "assets/b155-0.jpg",
+          "credit": "Clint Walker / TMDB",
+          "source": "https://www.themoviedb.org/person/40207#33wokPhHi4j6dUjuBKYWkaB5T7D.jpg",
+          "w": 1246,
+          "h": 1869,
+          "unchecked": true
         },
         {
           "kind": "photo",
@@ -4666,7 +5066,13 @@
             "tmdb"
           ],
           "at": 10,
-          "tries": 3
+          "tries": 3,
+          "src": "assets/b155-1.jpg",
+          "credit": "Donald Sutherland / TMDB",
+          "source": "https://www.themoviedb.org/person/55636#t9rN5Vni7GYmqqNi9nANCZbmewx.jpg",
+          "w": 580,
+          "h": 870,
+          "unchecked": true
         }
       ],
       "figure": {
@@ -4720,7 +5126,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 3,
+          "src": "assets/b156-0.jpg",
+          "credit": "Donald Sutherland / TMDB",
+          "source": "https://www.themoviedb.org/person/55636#xwsupgihUbJvvZvcgubuIK6UAsJ.jpg",
+          "w": 1600,
+          "h": 2400,
+          "unchecked": true
         }
       ],
       "vo": "vo/b156.flac",
@@ -4749,7 +5161,18 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 3,
+          "src": "assets/b157-0.jpg",
+          "credit": "Charles Bronson / TMDB",
+          "source": "https://www.themoviedb.org/person/4960#w0C2Xa6PCQX83Iu2TxPjOCv8ufm.jpg",
+          "w": 700,
+          "h": 1050,
+          "unchecked": true,
+          "focus": {
+            "x": 0.569,
+            "y": 0.427
+          },
+          "face": 0.69
         }
       ],
       "vo": "vo/b157.flac",
@@ -4778,7 +5201,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 3,
+          "src": "assets/b158-0.jpg",
+          "credit": "The Dirty Dozen (1967) / TMDB",
+          "source": "https://www.themoviedb.org/movie/1654#6jEybFfjvmINB3pg5V5GWG6zckX.jpg",
+          "w": 1280,
+          "h": 720,
+          "unchecked": true
         }
       ],
       "vo": "vo/b158.flac",
@@ -4883,7 +5312,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 3,
+          "src": "assets/b161-0.jpg",
+          "credit": "The Dirty Dozen (1967) / TMDB",
+          "source": "https://www.themoviedb.org/movie/1654#iXS9Y5oMwbN9wKsVu7mNzsI7QSM.jpg",
+          "w": 1920,
+          "h": 1080,
+          "unchecked": true
         }
       ],
       "year": 1981,
@@ -4925,7 +5360,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 3,
+          "src": "assets/b162-0.jpg",
+          "credit": "Lee Marvin / TMDB",
+          "source": "https://www.themoviedb.org/person/18391#ibJeHJqZ1CWBlyL6933ZS5c4lNe.jpg",
+          "w": 654,
+          "h": 980,
+          "unchecked": true
         }
       ],
       "vo": "vo/b162.flac",
@@ -4951,7 +5392,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 3,
+          "src": "assets/b163-0.jpg",
+          "credit": "Death Hunt (1981) / TMDB",
+          "source": "https://www.themoviedb.org/movie/26444#m7OyQ5NREEzEemOcLjhvLSShZQH.jpg",
+          "w": 1920,
+          "h": 1080,
+          "unchecked": true
         }
       ],
       "vo": "vo/b163.flac",
@@ -4980,7 +5427,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 4
         }
       ],
       "vo": "vo/b164.flac",
@@ -5007,7 +5454,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 4
         }
       ],
       "vo": "vo/b165.flac",
@@ -5036,7 +5483,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 3,
+          "src": "assets/b166-0.jpg",
+          "credit": "The Dirty Dozen (1967) / TMDB",
+          "source": "https://www.themoviedb.org/movie/1654#gZqkMnORel0oiE0oSrBPfVQPB9w.jpg",
+          "w": 1920,
+          "h": 1080,
+          "unchecked": true
         }
       ],
       "vo": "vo/b166.flac",
@@ -5063,7 +5516,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 4
         }
       ],
       "vo": "vo/b167.flac",
@@ -5096,7 +5549,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 3,
+          "src": "assets/b169-0.jpg",
+          "credit": "Once Upon a Time in the West (1968) / TMDB",
+          "source": "https://www.themoviedb.org/movie/335#26SUDI2iKhZTIKcU4ZzezTH1G15.jpg",
+          "w": 2800,
+          "h": 1575,
+          "unchecked": true
         }
       ],
       "vo": "vo/b169.flac",
@@ -5137,11 +5596,11 @@
         }
       ],
       "vo": "vo/b170.flac",
-      "vo_dur": 3.775,
+      "vo_dur": 3.695,
       "words": [
         0.08,
         0.32,
-        0.64,
+        0.56,
         0.8,
         1.04,
         1.28,
@@ -5165,25 +5624,25 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 4
         }
       ],
       "vo": "vo/b171.flac",
-      "vo_dur": 4.72,
+      "vo_dur": 4.8,
       "words": [
         0.08,
-        0.32,
-        0.48,
-        0.72,
-        0.96,
+        0.4,
+        0.56,
+        0.8,
         1.04,
-        1.76,
-        2.56,
-        2.88,
-        3.04,
-        3.2,
-        3.36,
-        3.44
+        1.12,
+        1.84,
+        2.64,
+        2.96,
+        3.12,
+        3.28,
+        3.44,
+        3.52
       ]
     },
     {
@@ -5198,7 +5657,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 3,
+          "src": "assets/b172-0.jpg",
+          "credit": "Alain Delon / TMDB",
+          "source": "https://www.themoviedb.org/person/15135#u4nu4YAQfwuy5Dnxlk28Z5eNA1S.jpg",
+          "w": 1867,
+          "h": 2800,
+          "unchecked": true
         }
       ],
       "vo": "vo/b172.flac",
@@ -5299,7 +5764,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 3,
+          "src": "assets/b175-0.jpg",
+          "credit": "Once Upon a Time in the West (1968) / TMDB",
+          "source": "https://www.themoviedb.org/movie/335#h31SOVlekuHXsMWVGxI8nPPfY82.jpg",
+          "w": 1920,
+          "h": 1080,
+          "unchecked": true
         }
       ],
       "vo": "vo/b175.flac",
@@ -5324,7 +5795,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 3,
+          "src": "assets/b176-0.jpg",
+          "credit": "Alain Delon / TMDB",
+          "source": "https://www.themoviedb.org/person/15135#jmu91SQe5qSmvpAnEVQTuP33FNd.jpg",
+          "w": 500,
+          "h": 750,
+          "unchecked": true
         }
       ],
       "vo": "vo/b176.flac",
@@ -5349,7 +5826,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 3,
+          "src": "assets/b177-0.jpg",
+          "credit": "Alain Delon / TMDB",
+          "source": "https://www.themoviedb.org/person/15135#3QGWfT4saSHiTJdhLD4IyuRbYDF.jpg",
+          "w": 838,
+          "h": 1258,
+          "unchecked": true
         }
       ],
       "vo": "vo/b177.flac",
@@ -5380,7 +5863,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 4
         }
       ],
       "vo": "vo/b178.flac",
@@ -5414,7 +5897,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 3,
+          "src": "assets/b179-0.jpg",
+          "credit": "Farewell, Friend (1968) / TMDB",
+          "source": "https://www.themoviedb.org/movie/4857#xmG1TmgwpykzVGidMRIZDGoVVSr.jpg",
+          "w": 1920,
+          "h": 1080,
+          "unchecked": true
         }
       ],
       "vo": "vo/b179.flac",
@@ -5443,7 +5932,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 3,
+          "src": "assets/b180-0.jpg",
+          "credit": "Once Upon a Time in the West (1968) / TMDB",
+          "source": "https://www.themoviedb.org/movie/335#vmryZ1Bkko8P2utNaJeO2Yo2Bx4.jpg",
+          "w": 1920,
+          "h": 1080,
+          "unchecked": true
         }
       ],
       "vo": "vo/b180.flac",
@@ -5452,7 +5947,7 @@
         0.08,
         0.38,
         0.62,
-        1.18,
+        1.1,
         1.34,
         1.66
       ]
@@ -5469,7 +5964,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 3,
+          "src": "assets/b181-0.jpg",
+          "credit": "Alain Delon / TMDB",
+          "source": "https://www.themoviedb.org/person/15135#dRPDxFehaVGbHojEUsCvqLSNfqH.jpg",
+          "w": 1867,
+          "h": 2800,
+          "unchecked": true
         }
       ],
       "vo": "vo/b181.flac",
@@ -5492,7 +5993,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 4
         }
       ],
       "vo": "vo/b182.flac",
@@ -5517,11 +6018,17 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 3,
+          "src": "assets/b183-0.jpg",
+          "credit": "Le Samouraï (1967) / TMDB",
+          "source": "https://www.themoviedb.org/movie/5511#znLq5iyuMVvHwDdgZf6HyVUNjWB.jpg",
+          "w": 1920,
+          "h": 1080,
+          "unchecked": true
         }
       ],
       "vo": "vo/b183.flac",
-      "vo_dur": 5.04,
+      "vo_dur": 5.12,
       "words": [
         0.08,
         0.64,
@@ -5562,12 +6069,12 @@
         "role": "Director"
       },
       "vo": "vo/b184.flac",
-      "vo_dur": 2.415,
+      "vo_dur": 2.335,
       "words": [
         0.08,
-        0.32,
-        0.64,
-        1.28
+        0.24,
+        0.56,
+        1.2
       ]
     },
     {
@@ -5620,7 +6127,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 3,
+          "src": "assets/b186-0.jpg",
+          "credit": "Once Upon a Time in the West (1968) / TMDB",
+          "source": "https://www.themoviedb.org/movie/335#fccEQecqrOxrczFnq35OxGQfCXi.jpg",
+          "w": 1920,
+          "h": 1080,
+          "unchecked": true
         }
       ],
       "mode": "offair",
@@ -5675,7 +6188,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 3,
+          "src": "assets/b188-0.jpg",
+          "credit": "Henry Fonda / TMDB",
+          "source": "https://www.themoviedb.org/person/4958#6wXWsqSXF3wCsGcwVqiszy6RX9X.jpg",
+          "w": 1067,
+          "h": 1599,
+          "unchecked": true
         }
       ],
       "year": 1968,
@@ -5710,7 +6229,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 3,
+          "src": "assets/b189-0.jpg",
+          "credit": "Once Upon a Time in the West (1968) / TMDB",
+          "source": "https://www.themoviedb.org/movie/335#qbYgqOczabWNn2XKwgMtVrntD6P.jpg",
+          "w": 1600,
+          "h": 2400,
+          "unchecked": true
         }
       ],
       "mode": "onair",
@@ -5742,11 +6267,17 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 3,
+          "src": "assets/b190-0.jpg",
+          "credit": "Sergio Leone / TMDB",
+          "source": "https://www.themoviedb.org/person/4385#ufmrt45oBeimYjgNRWtZdSrwyJR.jpg",
+          "w": 623,
+          "h": 935,
+          "unchecked": true
         }
       ],
       "vo": "vo/b190.flac",
-      "vo_dur": 2.24,
+      "vo_dur": 2.32,
       "words": [
         0.08,
         0.48,
@@ -5766,16 +6297,22 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 3,
+          "src": "assets/b191-0.jpg",
+          "credit": "Alain Delon / TMDB",
+          "source": "https://www.themoviedb.org/person/15135#wZck4VI8hI49pkEQ14mqHxEZPK4.jpg",
+          "w": 1333,
+          "h": 2000,
+          "unchecked": true
         }
       ],
       "vo": "vo/b191.flac",
-      "vo_dur": 2.08,
+      "vo_dur": 2,
       "words": [
         0.08,
-        0.4,
-        0.64,
-        1.12
+        0.32,
+        0.56,
+        1.04
       ]
     },
     {
@@ -5788,7 +6325,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 4
         }
       ],
       "vo": "vo/b192.flac",
@@ -5813,7 +6350,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 3,
+          "src": "assets/b193-0.jpg",
+          "credit": "Once Upon a Time in the West (1968) / TMDB",
+          "source": "https://www.themoviedb.org/movie/335#p1OFxsff2t8bxQC45TPfyo0ZBfU.jpg",
+          "w": 1920,
+          "h": 1080,
+          "unchecked": true
         }
       ],
       "vo": "vo/b193.flac",
@@ -5837,7 +6380,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 3,
+          "src": "assets/b194-0.jpg",
+          "credit": "A Fistful of Dollars (1964) / TMDB",
+          "source": "https://www.themoviedb.org/movie/391#9gMkOYzk7P9QXwndhLRAC8cMZcJ.jpg",
+          "w": 1920,
+          "h": 1080,
+          "unchecked": true
         }
       ],
       "vo": "vo/b194.flac",
@@ -5869,7 +6418,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 3,
+          "src": "assets/b195-0.jpg",
+          "credit": "The Good, the Bad and the Ugly (1966) / TMDB",
+          "source": "https://www.themoviedb.org/movie/429#x4biAVdPVCghBlsVIzB6NmbghIz.jpg",
+          "w": 1920,
+          "h": 1080,
+          "unchecked": true
         }
       ],
       "lower": {
@@ -5933,7 +6488,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 3,
+          "src": "assets/b197-0.jpg",
+          "credit": "Sergio Leone / TMDB",
+          "source": "https://www.themoviedb.org/person/4385#5LsHPXYnix6TVxRgbHGhLVu84rH.jpg",
+          "w": 600,
+          "h": 900,
+          "unchecked": true
         }
       ],
       "vo": "vo/b197.flac",
@@ -5962,7 +6523,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 3,
+          "src": "assets/b198-0.jpg",
+          "credit": "Once Upon a Time in the West (1968) / TMDB",
+          "source": "https://www.themoviedb.org/movie/335#aKZ9hDmLJTaGSxWdhxqMTcvXmk4.jpg",
+          "w": 1920,
+          "h": 1080,
+          "unchecked": true
         },
         {
           "kind": "photo",
@@ -5973,7 +6540,13 @@
             "tmdb"
           ],
           "at": 8,
-          "tries": 3
+          "tries": 3,
+          "src": "assets/b198-1.jpg",
+          "credit": "Alain Delon / TMDB",
+          "source": "https://www.themoviedb.org/person/15135#8HUyJPFr6wK7r7I4nkH37BVv8kc.jpg",
+          "w": 1867,
+          "h": 2800,
+          "unchecked": true
         }
       ],
       "vo": "vo/b198.flac",
@@ -6008,7 +6581,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 4
         }
       ],
       "vo": "vo/b199.flac",
@@ -6040,7 +6613,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 3,
+          "src": "assets/b200-0.jpg",
+          "credit": "Once Upon a Time in the West (1968) / TMDB",
+          "source": "https://www.themoviedb.org/movie/335#1B44i8YVIEJWiWvOyCTqcE30iyJ.jpg",
+          "w": 1920,
+          "h": 1080,
+          "unchecked": true
         }
       ],
       "vo": "vo/b200.flac",
@@ -6066,7 +6645,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 3,
+          "src": "assets/b201-0.jpg",
+          "credit": "Alain Delon / TMDB",
+          "source": "https://www.themoviedb.org/person/15135#y3i80M6IdgoKn5R3MFOKl2qRErl.jpg",
+          "w": 1867,
+          "h": 2800,
+          "unchecked": true
         }
       ],
       "vo": "vo/b201.flac",
@@ -6102,7 +6687,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 3,
+          "src": "assets/b203-0.jpg",
+          "credit": "Death Wish (1974) / TMDB",
+          "source": "https://www.themoviedb.org/movie/13939#9blNOmgTobqZGpt9A3JbG0mpMi3.jpg",
+          "w": 1920,
+          "h": 1080,
+          "unchecked": true
         }
       ],
       "lower": {
@@ -6236,7 +6827,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 3,
+          "src": "assets/b207-0.jpg",
+          "credit": "Death Wish (1974) / TMDB",
+          "source": "https://www.themoviedb.org/movie/13939#rNksI6UiuTgLtBy69WvKT1PrG0R.jpg",
+          "w": 1000,
+          "h": 1500,
+          "unchecked": true
         }
       ],
       "vo": "vo/b207.flac",
@@ -6260,7 +6857,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 3,
+          "src": "assets/b208-0.jpg",
+          "credit": "Death Wish (1974) / TMDB",
+          "source": "https://www.themoviedb.org/movie/13939#91CbIfKCy7UvtmMC5UfvX3WGeBL.jpg",
+          "w": 1280,
+          "h": 720,
+          "unchecked": true
         }
       ],
       "vo": "vo/b208.flac",
@@ -6289,7 +6892,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 3,
+          "src": "assets/b209-0.jpg",
+          "credit": "Michael Winner / TMDB",
+          "source": "https://www.themoviedb.org/person/19244#u1vykU4undwIORrkCtmg9yrEck5.jpg",
+          "w": 500,
+          "h": 750,
+          "unchecked": true
         }
       ],
       "mode": "onair",
@@ -6320,7 +6929,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 3,
+          "src": "assets/b210-0.jpg",
+          "credit": "The Mechanic (1972) / TMDB",
+          "source": "https://www.themoviedb.org/movie/19403#iyhm15mgNhftuelFfoDoS6M6sLZ.jpg",
+          "w": 1920,
+          "h": 1080,
+          "unchecked": true
         }
       ],
       "vo": "vo/b210.flac",
@@ -6347,7 +6962,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 3,
+          "src": "assets/b211-0.jpg",
+          "credit": "The Stone Killer (1973) / TMDB",
+          "source": "https://www.themoviedb.org/movie/26202#jbIOhXFfLtIiZtlTCd1rExeWgIS.jpg",
+          "w": 1920,
+          "h": 1080,
+          "unchecked": true
         }
       ],
       "vo": "vo/b211.flac",
@@ -6381,7 +7002,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 3,
+          "src": "assets/b212-0.jpg",
+          "credit": "Death Wish (1974) / TMDB",
+          "source": "https://www.themoviedb.org/movie/13939#K7d9ml8U5osq4vwnNu841KXpC.jpg",
+          "w": 1920,
+          "h": 1080,
+          "unchecked": true
         }
       ],
       "vo": "vo/b212.flac",
@@ -6408,7 +7035,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 3,
+          "src": "assets/b213-0.jpg",
+          "credit": "Death Wish (1974) / TMDB",
+          "source": "https://www.themoviedb.org/movie/13939#n0MJPBLSCtt7DBYZGFsOfQkZCWt.jpg",
+          "w": 1000,
+          "h": 1500,
+          "unchecked": true
         }
       ],
       "vo": "vo/b213.flac",
@@ -6437,7 +7070,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 4
         }
       ],
       "vo": "vo/b214.flac",
@@ -6463,7 +7096,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 3,
+          "src": "assets/b215-0.jpg",
+          "credit": "Death Wish (1974) / TMDB",
+          "source": "https://www.themoviedb.org/movie/13939#dItTsaWKZUYkj2hVKAm5HyQYxLv.jpg",
+          "w": 1920,
+          "h": 1080,
+          "unchecked": true
         }
       ],
       "vo": "vo/b215.flac",
@@ -6471,7 +7110,7 @@
       "words": [
         0.08,
         0.32,
-        0.8,
+        0.72,
         1.12,
         1.36,
         1.52,
@@ -6498,7 +7137,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 3,
+          "src": "assets/b216-0.jpg",
+          "credit": "Michael Winner / TMDB",
+          "source": "https://www.themoviedb.org/person/19244#hxRlptqgGWLDNf5IxSn7lwkFl2W.jpg",
+          "w": 666,
+          "h": 999,
+          "unchecked": true
         }
       ],
       "vo": "vo/b216.flac",
@@ -6530,7 +7175,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 3,
+          "src": "assets/b217-0.jpg",
+          "credit": "Once Upon a Time in the West (1968) / TMDB",
+          "source": "https://www.themoviedb.org/movie/335#lrhtzg07YH3fZDK2XDPsCQ1E5lN.jpg",
+          "w": 2800,
+          "h": 1575,
+          "unchecked": true
         },
         {
           "kind": "photo",
@@ -6542,7 +7193,13 @@
             "tmdb"
           ],
           "at": 9,
-          "tries": 3
+          "tries": 3,
+          "src": "assets/b217-1.jpg",
+          "credit": "Death Wish (1974) / TMDB",
+          "source": "https://www.themoviedb.org/movie/13939#9LOda7UpUUvuROdyReVecHSD4nx.jpg",
+          "w": 1920,
+          "h": 1080,
+          "unchecked": true
         }
       ],
       "split": {
@@ -6588,7 +7245,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 3,
+          "src": "assets/b218-0.jpg",
+          "credit": "The Mechanic (1972) / TMDB",
+          "source": "https://www.themoviedb.org/movie/19403#thMdGESFFPyMTt14AACD0qk9v0m.jpg",
+          "w": 2800,
+          "h": 1575,
+          "unchecked": true
         }
       ],
       "vo": "vo/b218.flac",
@@ -6613,7 +7276,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 3,
+          "src": "assets/b219-0.jpg",
+          "credit": "The Stone Killer (1973) / TMDB",
+          "source": "https://www.themoviedb.org/movie/26202#A7BunOjcNmIQ3jcoIqSkITEgqAn.jpg",
+          "w": 1920,
+          "h": 1080,
+          "unchecked": true
         }
       ],
       "vo": "vo/b219.flac",
@@ -6635,7 +7304,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 4
         }
       ],
       "kinetic": {
@@ -6662,7 +7331,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 3,
+          "src": "assets/b221-0.jpg",
+          "credit": "Death Wish (1974) / TMDB",
+          "source": "https://www.themoviedb.org/movie/13939#pPhZHGg7MFsxbVWrJFU0BHnu64P.jpg",
+          "w": 1866,
+          "h": 2800,
+          "unchecked": true
         }
       ],
       "vo": "vo/b221.flac",
@@ -6698,7 +7373,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 3,
+          "src": "assets/b222-0.jpg",
+          "credit": "Death Wish (1974) / TMDB",
+          "source": "https://www.themoviedb.org/movie/13939#AiNPLAT4ltKanMm0IKjbGG39SE0.jpg",
+          "w": 1920,
+          "h": 1080,
+          "unchecked": true
         },
         {
           "kind": "photo",
@@ -6710,7 +7391,13 @@
             "tmdb"
           ],
           "at": 10,
-          "tries": 3
+          "tries": 3,
+          "src": "assets/b222-1.jpg",
+          "credit": "Death Wish (1974) / TMDB",
+          "source": "https://www.themoviedb.org/movie/13939#gTO4GgaQDn5msqOvX6LeTj6H7CR.jpg",
+          "w": 1920,
+          "h": 1080,
+          "unchecked": true
         }
       ],
       "vo": "vo/b222.flac",
@@ -6825,7 +7512,7 @@
           "from": [
             "commons"
           ],
-          "tries": 3
+          "tries": 4
         }
       ],
       "vo": "vo/b226.flac",
@@ -6859,7 +7546,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 3,
+          "src": "assets/b227-0.jpg",
+          "credit": "The Great Escape (1963) / TMDB",
+          "source": "https://www.themoviedb.org/movie/5925#1pz4ZArUTM1jrpR6XkYuDlEQncG.jpg",
+          "w": 1500,
+          "h": 844,
+          "unchecked": true
         }
       ],
       "lower": {
@@ -6896,7 +7589,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 3,
+          "src": "assets/b228-0.jpg",
+          "credit": "Hard Times (1975) / TMDB",
+          "source": "https://www.themoviedb.org/movie/22094#cjA8bxjXcw3I63DlO3qa6uFwrH4.jpg",
+          "w": 2800,
+          "h": 1575,
+          "unchecked": true
         }
       ],
       "vo": "vo/b228.flac",
@@ -6922,7 +7621,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 3,
+          "src": "assets/b229-0.jpg",
+          "credit": "Steve McQueen / TMDB",
+          "source": "https://www.themoviedb.org/person/13565#xUxg7SAM17eEc0rF90gz59Ap0w1.jpg",
+          "w": 1867,
+          "h": 2800,
+          "unchecked": true
         }
       ],
       "vo": "vo/b229.flac",
@@ -6946,7 +7651,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 4
         }
       ],
       "vo": "vo/b230.flac",
@@ -7003,7 +7708,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 3,
+          "src": "assets/b232-0.jpg",
+          "credit": "Hard Times (1975) / TMDB",
+          "source": "https://www.themoviedb.org/movie/22094#nGSzo10XPNO4TnNiUavNyhDD0M1.jpg",
+          "w": 1920,
+          "h": 1080,
+          "unchecked": true
         }
       ],
       "vo": "vo/b232.flac",
@@ -7025,7 +7736,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 4
         }
       ],
       "vo": "vo/b233.flac",
@@ -7059,7 +7770,7 @@
           "from": [
             "commons"
           ],
-          "tries": 3
+          "tries": 4
         }
       ],
       "vo": "vo/b234.flac",
@@ -7125,7 +7836,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 3,
+          "src": "assets/b236-0.jpg",
+          "credit": "Hard Times (1975) / TMDB",
+          "source": "https://www.themoviedb.org/movie/22094#gSVjRbfNtnbSF2MEM7toPPW1XQv.jpg",
+          "w": 1451,
+          "h": 816,
+          "unchecked": true
         }
       ],
       "vo": "vo/b236.flac",
@@ -7150,7 +7867,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 3,
+          "src": "assets/b237-0.jpg",
+          "credit": "Hard Times (1975) / TMDB",
+          "source": "https://www.themoviedb.org/movie/22094#yWIh8cMGd9XubkdhJB2TJ7buGy3.jpg",
+          "w": 1000,
+          "h": 1500,
+          "unchecked": true
         }
       ],
       "vo": "vo/b237.flac",
@@ -7159,7 +7882,7 @@
         0.08,
         0.32,
         0.64,
-        0.88,
+        0.96,
         1.04,
         1.52,
         1.68,
@@ -7183,7 +7906,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 4
         }
       ],
       "vo": "vo/b238.flac",
@@ -7213,7 +7936,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 3,
+          "src": "assets/b239-0.jpg",
+          "credit": "Hard Times (1975) / TMDB",
+          "source": "https://www.themoviedb.org/movie/22094#jmisLyDX30xmEZY0cEpoAjqdNLm.jpg",
+          "w": 1451,
+          "h": 816,
+          "unchecked": true
         }
       ],
       "vo": "vo/b239.flac",
@@ -7237,7 +7966,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 4
         }
       ],
       "vo": "vo/b240.flac",
@@ -7277,7 +8006,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 3,
+          "src": "assets/b242-0.jpg",
+          "credit": "Hard Times (1975) / TMDB",
+          "source": "https://www.themoviedb.org/movie/22094#wYGemfBjGFNKrb3h7HNgeFkGt8t.jpg",
+          "w": 1451,
+          "h": 816,
+          "unchecked": true
         }
       ],
       "year": 1984,
@@ -7307,7 +8042,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 3,
+          "src": "assets/b243-0.jpg",
+          "credit": "Jill Ireland / TMDB",
+          "source": "https://www.themoviedb.org/person/15753#rbu61vKkPU7tlMNsCWTTQDSIpv0.jpg",
+          "w": 800,
+          "h": 1200,
+          "unchecked": true
         }
       ],
       "vo": "vo/b243.flac",
@@ -7373,7 +8114,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 4
         }
       ],
       "year": 1990,
@@ -7400,7 +8141,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 3,
+          "src": "assets/b246-0.jpg",
+          "credit": "Jill Ireland / TMDB",
+          "source": "https://www.themoviedb.org/person/15753#y4EmeH1dI5Dt2Y2dIxptAIW0KiY.jpg",
+          "w": 667,
+          "h": 1000,
+          "unchecked": true
         }
       ],
       "figure": {
@@ -7467,7 +8214,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 4
         }
       ],
       "vo": "vo/b248.flac",
@@ -7492,7 +8239,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 4
         },
         {
           "kind": "photo",
@@ -7501,7 +8248,7 @@
             "tmdb"
           ],
           "at": 9,
-          "tries": 3
+          "tries": 4
         }
       ],
       "vo": "vo/b249.flac",
@@ -7539,7 +8286,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 4
         }
       ],
       "year": 1998,
@@ -7567,7 +8314,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 4
         }
       ],
       "year": 2003,
@@ -7601,7 +8348,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 4
         }
       ],
       "mode": "offair",
@@ -7636,7 +8383,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 4
         }
       ],
       "vo": "vo/b253.flac",
@@ -7673,7 +8420,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 3,
+          "src": "assets/b255-0.jpg",
+          "credit": "Once Upon a Time in... Hollywood (2019) / TMDB",
+          "source": "https://www.themoviedb.org/movie/466272#kKTPv9LKKs5L3oO1y5FNObxAPWI.jpg",
+          "w": 1920,
+          "h": 1080,
+          "unchecked": true
         }
       ],
       "mode": "onair",
@@ -7708,7 +8461,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 4
         }
       ],
       "vo": "vo/b256.flac",
@@ -7735,7 +8488,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 3,
+          "src": "assets/b257-0.jpg",
+          "credit": "Once Upon a Time in the West (1968) / TMDB",
+          "source": "https://www.themoviedb.org/movie/335#16j1Wqg3OXI50rzXUfarOLKxGEy.jpg",
+          "w": 2800,
+          "h": 1575,
+          "unchecked": true
         }
       ],
       "vo": "vo/b257.flac",
@@ -7763,7 +8522,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 3,
+          "src": "assets/b258-0.jpg",
+          "credit": "Hard Times (1975) / TMDB",
+          "source": "https://www.themoviedb.org/movie/22094#oDcPqmdtWqBEDO0v1Tm2Tz9Xq3E.jpg",
+          "w": 1280,
+          "h": 720,
+          "unchecked": true
         }
       ],
       "vo": "vo/b258.flac",
@@ -7794,7 +8559,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 4
         }
       ],
       "vo": "vo/b259.flac",
@@ -7822,7 +8587,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 3,
+          "src": "assets/b260-0.jpg",
+          "credit": "Once Upon a Time in the West (1968) / TMDB",
+          "source": "https://www.themoviedb.org/movie/335#qPOQtAIjCbMbktccBfStLIbJzi2.jpg",
+          "w": 2800,
+          "h": 1575,
+          "unchecked": true
         }
       ],
       "vo": "vo/b260.flac",
@@ -7846,7 +8617,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 4
         }
       ],
       "vo": "vo/b261.flac",
@@ -7879,7 +8650,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 3,
+          "src": "assets/b262-0.jpg",
+          "credit": "Maverick (1994) / TMDB",
+          "source": "https://www.themoviedb.org/movie/9359#1dKByweiQ3b8JeLpWXKxPy6pixO.jpg",
+          "w": 2800,
+          "h": 1575,
+          "unchecked": true
         }
       ],
       "vo": "vo/b262.flac",
@@ -7906,7 +8683,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 3,
+          "src": "assets/b263-0.jpg",
+          "credit": "Follow Me, Boys! (1966) / TMDB",
+          "source": "https://www.themoviedb.org/movie/40454#2DMiimD9jlyGwBLqF3m2PG0aTdE.jpg",
+          "w": 1280,
+          "h": 720,
+          "unchecked": true
         }
       ],
       "vo": "vo/b263.flac",
@@ -7933,7 +8716,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 3,
+          "src": "assets/b264-0.jpg",
+          "credit": "Hard Times (1975) / TMDB",
+          "source": "https://www.themoviedb.org/movie/22094#lCnoxjuWjWsyKGlweVzwhlaYQ6v.jpg",
+          "w": 2048,
+          "h": 1152,
+          "unchecked": true
         }
       ],
       "vo": "vo/b264.flac",
@@ -7962,7 +8751,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 3,
+          "src": "assets/b265-0.jpg",
+          "credit": "Hard Times (1975) / TMDB",
+          "source": "https://www.themoviedb.org/movie/22094#51oui90Usdfxos6V0LwlpJyCuX4.jpg",
+          "w": 2048,
+          "h": 1152,
+          "unchecked": true
         },
         {
           "kind": "photo",
@@ -7971,7 +8766,7 @@
             "tmdb"
           ],
           "at": 8,
-          "tries": 3
+          "tries": 4
         }
       ],
       "vo": "vo/b265.flac",
@@ -8009,7 +8804,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 3,
+          "src": "assets/b266-0.jpg",
+          "credit": "Once Upon a Time in the West (1968) / TMDB",
+          "source": "https://www.themoviedb.org/movie/335#f0h9Go3sqMEfpiiRc15keIF4hq.jpg",
+          "w": 2800,
+          "h": 1575,
+          "unchecked": true
         }
       ],
       "vo": "vo/b266.flac",
@@ -8042,7 +8843,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 3,
+          "src": "assets/b267-0.jpg",
+          "credit": "Once Upon a Time in the West (1968) / TMDB",
+          "source": "https://www.themoviedb.org/movie/335#3RymloPYcEPx30T1vTrz2cXaVnh.jpg",
+          "w": 1000,
+          "h": 1500,
+          "unchecked": true
         },
         {
           "kind": "photo",
@@ -8054,7 +8861,13 @@
             "tmdb"
           ],
           "at": 8,
-          "tries": 3
+          "tries": 3,
+          "src": "assets/b267-1.jpg",
+          "credit": "Hard Times (1975) / TMDB",
+          "source": "https://www.themoviedb.org/movie/22094#nf6xzm6EaqzAEmNTyIpq1zKaS4N.jpg",
+          "w": 2048,
+          "h": 1152,
+          "unchecked": true
         }
       ],
       "vo": "vo/b267.flac",
@@ -8092,7 +8905,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 4
         },
         {
           "kind": "photo",
@@ -8101,7 +8914,7 @@
             "tmdb"
           ],
           "at": 9,
-          "tries": 3
+          "tries": 4
         }
       ],
       "vo": "vo/b268.flac",
@@ -8140,7 +8953,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 3,
+          "src": "assets/b269-0.jpg",
+          "credit": "Once Upon a Time in the West (1968) / TMDB",
+          "source": "https://www.themoviedb.org/movie/335#mmSAtazUyARSsTzB1NkUaGTkUA0.jpg",
+          "w": 1920,
+          "h": 1080,
+          "unchecked": true
         }
       ],
       "kinetic": {
@@ -8178,7 +8997,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 3,
+          "src": "assets/b270-0.jpg",
+          "credit": "Hard Times (1975) / TMDB",
+          "source": "https://www.themoviedb.org/movie/22094#gUmU0JtXdlbHWMsAXREWyX5xgWx.jpg",
+          "w": 2048,
+          "h": 1152,
+          "unchecked": true
         }
       ],
       "vo": "vo/b270.flac",
@@ -8204,7 +9029,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 3,
+          "src": "assets/b271-0.jpg",
+          "credit": "Claudia Cardinale / TMDB",
+          "source": "https://www.themoviedb.org/person/4959#gbTVdZGrOwteJ7qYSzyn8XpUk0H.jpg",
+          "w": 936,
+          "h": 1404,
+          "unchecked": true
         }
       ],
       "vo": "vo/b271.flac",
@@ -8240,7 +9071,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 3,
+          "src": "assets/b272-0.jpg",
+          "credit": "You're in the Navy Now (1951) / TMDB",
+          "source": "https://www.themoviedb.org/movie/81305#2OozoZi4EzBuzMOa4LLWg0mELOw.jpg",
+          "w": 1280,
+          "h": 720,
+          "unchecked": true
         }
       ],
       "vo": "vo/b272.flac",
@@ -8267,7 +9104,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 3
+          "tries": 4
         }
       ],
       "vo": "vo/b273.flac",
