@@ -142,7 +142,7 @@ class TMDB:
             m = p.get("media") or {}
             title = m.get("title") or m.get("name") or ""
             year = (m.get("release_date") or m.get("first_air_date") or "")[:4]
-            out.append({"url": self.img + p["file_path"], "page": f"https://www.themoviedb.org/person/{pid}",
+            out.append({"url": self.img + p["file_path"], "page": f"https://www.themoviedb.org/person/{pid}#{p['file_path'].lstrip('/')}",
                         "credit": f"{title} ({year}) / TMDB" if title else "TMDB", "w": p.get("width"), "h": p.get("height"),
                         "year": int(year) if year.isdigit() else None, "film": title})
         return out
@@ -160,7 +160,7 @@ class TMDB:
             return []
         imgs = self.get(f"/movie/{mv['id']}/images", include_image_language="en,null").get(kind, [])
         y = (mv.get("release_date") or "")[:4]
-        return [{"url": self.img + i["file_path"], "page": f"https://www.themoviedb.org/movie/{mv['id']}",
+        return [{"url": self.img + i["file_path"], "page": f"https://www.themoviedb.org/movie/{mv['id']}#{i['file_path'].lstrip('/')}",
                  "credit": f"{mv['title']} ({y}) / TMDB", "w": i.get("width"), "h": i.get("height")} for i in imgs]
 
 
@@ -353,7 +353,7 @@ def image_candidates(shot, star, tm, pid):
         if s == "tmdb" and tm.ok and shot.get("who"):  # another person: portraits and stills tagged with them
             wp = tm.person(shot["who"])
             if wp:
-                lists.append([{"url": u, "page": f"https://www.themoviedb.org/person/{wp}", "credit": f"{shot['who']} / TMDB"} for u in tm.portraits(wp)])
+                lists.append([{"url": u, "page": f"https://www.themoviedb.org/person/{wp}#{u.rsplit('/', 1)[-1]}", "credit": f"{shot['who']} / TMDB"} for u in tm.portraits(wp)])
                 lists.append(tm.tagged(wp))
         elif s == "tmdb" and tm.ok:
             if shot.get("film"):
@@ -361,7 +361,7 @@ def image_candidates(shot, star, tm, pid):
                 if shot["kind"] == "photo" and pid and shot.get("star", True):  # stills of the star tagged with this film
                     lists.append([c for c in tm.tagged(pid) if c.get("film", "").lower() == shot["film"].lower()])
             elif shot["kind"] == "photo" and pid and shot.get("star", True):  # tagged stills are of the star only
-                lists.append([{"url": u, "page": f"https://www.themoviedb.org/person/{pid}", "credit": f"{star} / TMDB"} for u in tm.portraits(pid)])
+                lists.append([{"url": u, "page": f"https://www.themoviedb.org/person/{pid}#{u.rsplit('/', 1)[-1]}", "credit": f"{star} / TMDB"} for u in tm.portraits(pid)])
                 tagged = tm.tagged(pid)
                 if year:  # only stills from around that year, closest first
                     tagged = [c for c in tagged if c.get("year") and abs(c["year"] - year) <= 6]
