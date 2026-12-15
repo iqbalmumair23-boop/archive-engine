@@ -353,7 +353,7 @@ def image_candidates(shot, star, tm, pid):
         if s == "tmdb" and tm.ok and shot.get("who"):  # another person: portraits and stills tagged with them
             wp = tm.person(shot["who"])
             if wp:
-                lists.append(tm.portraits(wp))
+                lists.append([{"url": u, "page": f"https://www.themoviedb.org/person/{wp}", "credit": f"{shot['who']} / TMDB"} for u in tm.portraits(wp)])
                 lists.append(tm.tagged(wp))
         elif s == "tmdb" and tm.ok:
             if shot.get("film"):
@@ -361,6 +361,7 @@ def image_candidates(shot, star, tm, pid):
                 if shot["kind"] == "photo" and pid and shot.get("star", True):  # stills of the star tagged with this film
                     lists.append([c for c in tm.tagged(pid) if c.get("film", "").lower() == shot["film"].lower()])
             elif shot["kind"] == "photo" and pid and shot.get("star", True):  # tagged stills are of the star only
+                lists.append([{"url": u, "page": f"https://www.themoviedb.org/person/{pid}", "credit": f"{star} / TMDB"} for u in tm.portraits(pid)])
                 tagged = tm.tagged(pid)
                 if year:  # only stills from around that year, closest first
                     tagged = [c for c in tagged if c.get("year") and abs(c["year"] - year) <= 6]
