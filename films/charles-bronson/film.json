@@ -20,7 +20,7 @@
         {
           "kind": "photo",
           "q": "Charles Bronson portrait",
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b00.flac",
@@ -51,14 +51,25 @@
           "kind": "photo",
           "q": "Quentin Tarantino",
           "star": false,
-          "tries": 2
+          "tries": 2,
+          "src": "assets/b01-0.jpg",
+          "credit": "britannica.com",
+          "source": "https://www.britannica.com/facts/Quentin-Tarantino",
+          "w": 1273,
+          "h": 1600,
+          "unchecked": true
         },
         {
           "kind": "photo",
           "q": "podcast microphone studio",
           "star": false,
           "at": 9,
-          "tries": 2
+          "tries": 2,
+          "src": "assets/b01-1.jpg",
+          "credit": "podcasts.apple.com",
+          "source": "https://podcasts.apple.com/nz/new",
+          "w": 1200,
+          "h": 630
         }
       ],
       "lower": {
@@ -101,7 +112,7 @@
         {
           "kind": "photo",
           "q": "Charles Bronson 1970s",
-          "tries": 2
+          "tries": 3
         }
       ],
       "kinetic": {
@@ -129,7 +140,7 @@
           "kind": "photo",
           "q": "James Garner 1960s",
           "star": false,
-          "tries": 2
+          "tries": 3
         }
       ],
       "lower": {
@@ -145,14 +156,20 @@
           "kind": "photo",
           "q": "Kurt Russell young",
           "star": false,
-          "tries": 2
+          "tries": 3
         },
         {
           "kind": "photo",
           "q": "James Garner 1960s",
           "star": false,
           "at": 5,
-          "tries": 2
+          "tries": 2,
+          "src": "assets/b04-1.jpg",
+          "credit": "renaissancejewel.com",
+          "source": "https://renaissancejewel.com/products/white-gold-heart-cut-diamond-pav-engagement-ring-with-round-accents-and-prong-setting",
+          "w": 1100,
+          "h": 825,
+          "unchecked": true
         }
       ],
       "split": {
@@ -185,7 +202,7 @@
           "kind": "photo",
           "q": "Kurt Russell child actor 1960s",
           "star": false,
-          "tries": 2
+          "tries": 3
         }
       ],
       "lower": {
@@ -215,7 +232,7 @@
           "kind": "photo",
           "q": "1960s skateboard boy",
           "star": false,
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b06.flac",
@@ -236,7 +253,7 @@
           "kind": "photo",
           "q": "MGM studio lot 1960s",
           "star": false,
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b07.flac",
@@ -260,7 +277,7 @@
           "kind": "photo",
           "q": "Death Wish Charles Bronson",
           "star": false,
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b08.flac",
@@ -292,7 +309,7 @@
           "kind": "photo",
           "q": "vintage skateboard 1960s",
           "star": false,
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b09.flac",
@@ -319,7 +336,7 @@
         {
           "kind": "photo",
           "q": "Charles Bronson portrait",
-          "tries": 2
+          "tries": 3
         }
       ],
       "kinetic": {
@@ -341,7 +358,7 @@
           "kind": "photo",
           "q": "James Garner Great Escape",
           "star": false,
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b11.flac",
@@ -364,7 +381,17 @@
         {
           "kind": "photo",
           "q": "Charles Bronson",
-          "tries": 2
+          "tries": 2,
+          "src": "assets/b12-0.jpg",
+          "credit": "moonagedaydream.film",
+          "source": "https://moonagedaydream.film/actors/how-tall-was-actor-charles-bronson",
+          "w": 1400,
+          "h": 1750,
+          "focus": {
+            "x": 0.533,
+            "y": 0.321
+          },
+          "face": 0.69
         }
       ],
       "vo": "vo/b12.flac",
@@ -393,7 +420,7 @@
           "kind": "photo",
           "q": "The Great Escape 1963 cast",
           "star": false,
-          "tries": 2
+          "tries": 3
         }
       ],
       "year": 1963,
@@ -425,7 +452,7 @@
           "kind": "photo",
           "q": "James Garner Maverick",
           "star": false,
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b15.flac",
@@ -445,7 +472,13 @@
           "kind": "photo",
           "q": "The Great Escape film still",
           "star": false,
-          "tries": 2
+          "tries": 2,
+          "src": "assets/b16-0.jpg",
+          "credit": "www.travelandleisureasia.com",
+          "source": "https://www.travelandleisureasia.com/global/destinations/asia/great-wall-of-china-history-and-facts/",
+          "w": 1920,
+          "h": 1080,
+          "unchecked": true
         }
       ],
       "vo": "vo/b16.flac",
@@ -465,7 +498,7 @@
           "kind": "photo",
           "q": "Steve McQueen Great Escape",
           "star": false,
-          "tries": 2
+          "tries": 3
         }
       ],
       "mode": "onair",
@@ -493,7 +526,13 @@
           "kind": "photo",
           "q": "The Great Escape 1963",
           "star": false,
-          "tries": 2
+          "tries": 2,
+          "src": "assets/b18-0.jpg",
+          "credit": "www.pinterest.com",
+          "source": "https://www.pinterest.com/pin/blue-great-dane-a-guide-to-this-beautiful-coat-color--489133209544142059/",
+          "w": 736,
+          "h": 1104,
+          "unchecked": true
         }
       ],
       "vo": "vo/b18.flac",
@@ -515,7 +554,7 @@
           "kind": "photo",
           "q": "James Garner 1960s",
           "star": false,
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b19.flac",
@@ -538,7 +577,13 @@
           "kind": "photo",
           "q": "James Garner young",
           "star": false,
-          "tries": 2
+          "tries": 2,
+          "src": "assets/b20-0.jpg",
+          "credit": "konahonudivers.com",
+          "source": "https://konahonudivers.com/snorkeling-hawaii-oahu/",
+          "w": 2048,
+          "h": 1152,
+          "unchecked": true
         }
       ],
       "vo": "vo/b20.flac",
@@ -563,7 +608,7 @@
         {
           "kind": "photo",
           "q": "Charles Bronson Great Escape",
-          "tries": 2
+          "tries": 3
         }
       ],
       "file": {
@@ -621,7 +666,7 @@
           "kind": "photo",
           "q": "James Garner 1960s",
           "star": false,
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b23.flac",
@@ -645,7 +690,13 @@
           "kind": "photo",
           "q": "Steve McQueen Great Escape",
           "star": false,
-          "tries": 2
+          "tries": 2,
+          "src": "assets/b24-0.jpg",
+          "credit": "www.deviantart.com",
+          "source": "https://www.deviantart.com/kidkinobi/art/Minecraft-Steve-Pixel-Art-1194906708",
+          "w": 1152,
+          "h": 1152,
+          "unchecked": true
         }
       ],
       "vo": "vo/b24.flac",
@@ -670,7 +721,7 @@
           "kind": "photo",
           "q": "James Garner Great Escape",
           "star": false,
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b25.flac",
@@ -692,7 +743,7 @@
           "kind": "photo",
           "q": "The Great Escape 1963",
           "star": false,
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b26.flac",
@@ -712,7 +763,7 @@
           "kind": "photo",
           "q": "James Garner 1960s",
           "star": false,
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b27.flac",
@@ -730,7 +781,7 @@
         {
           "kind": "photo",
           "q": "Charles Bronson Great Escape",
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b28.flac",
@@ -751,14 +802,14 @@
           "kind": "photo",
           "q": "Steve McQueen Great Escape",
           "star": false,
-          "tries": 2
+          "tries": 3
         },
         {
           "kind": "photo",
           "q": "The Great Escape 1963",
           "star": false,
           "at": 9,
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b29.flac",
@@ -792,7 +843,7 @@
           "kind": "photo",
           "q": "James Garner 1960s",
           "star": false,
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b30.flac",
@@ -815,7 +866,7 @@
           "kind": "photo",
           "q": "David McCallum 1960s",
           "star": false,
-          "tries": 2
+          "tries": 3
         }
       ],
       "lower": {
@@ -848,7 +899,7 @@
           "kind": "photo",
           "q": "David McCallum Man from U.N.C.L.E.",
           "star": false,
-          "tries": 2
+          "tries": 3
         }
       ],
       "lower": {
@@ -877,7 +928,7 @@
           "kind": "photo",
           "q": "Great Escape tunnel scene",
           "star": false,
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b33.flac",
@@ -903,7 +954,7 @@
           "kind": "photo",
           "q": "David McCallum Jill Ireland",
           "star": false,
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b34.flac",
@@ -925,7 +976,7 @@
           "kind": "photo",
           "q": "Jill Ireland",
           "star": false,
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b35.flac",
@@ -947,7 +998,7 @@
           "kind": "photo",
           "q": "David McCallum 1960s",
           "star": false,
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b36.flac",
@@ -971,7 +1022,7 @@
           "kind": "photo",
           "q": "Jill Ireland Charles Bronson",
           "star": false,
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b37.flac",
@@ -996,7 +1047,7 @@
         {
           "kind": "photo",
           "q": "Charles Bronson Great Escape",
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b38.flac",
@@ -1017,7 +1068,7 @@
           "kind": "photo",
           "q": "Steve McQueen Great Escape",
           "star": false,
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b39.flac",
@@ -1048,7 +1099,7 @@
           "kind": "photo",
           "q": "The Great Escape poster 1963",
           "star": false,
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b40.flac",
@@ -1074,7 +1125,7 @@
           "kind": "photo",
           "q": "The Great Escape 1963",
           "star": false,
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b41.flac",
@@ -1100,7 +1151,7 @@
           "kind": "photo",
           "q": "James Garner 1960s",
           "star": false,
-          "tries": 2
+          "tries": 3
         }
       ],
       "kinetic": {
@@ -1133,7 +1184,7 @@
           "kind": "photo",
           "q": "The Great Escape 1963 cast",
           "star": false,
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b44.flac",
@@ -1158,7 +1209,7 @@
           "kind": "photo",
           "q": "Pennsylvania coal miners 1930s",
           "star": false,
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b45.flac",
@@ -1178,7 +1229,12 @@
           "kind": "photo",
           "q": "coal mine Pennsylvania",
           "star": false,
-          "tries": 2
+          "tries": 2,
+          "src": "assets/b46-0.jpg",
+          "credit": "blueridgecoal.com",
+          "source": "https://blueridgecoal.com/",
+          "w": 2048,
+          "h": 1363
         }
       ],
       "vo": "vo/b46.flac",
@@ -1197,7 +1253,7 @@
           "kind": "photo",
           "q": "Pennsylvania coal miners 1930s",
           "star": false,
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b47.flac",
@@ -1227,7 +1283,7 @@
         {
           "kind": "photo",
           "q": "Charles Bronson young",
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b48.flac",
@@ -1249,7 +1305,7 @@
         {
           "kind": "photo",
           "q": "Charles Bronson Great Escape",
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b49.flac",
@@ -1278,7 +1334,7 @@
           "kind": "photo",
           "q": "Pennsylvania coal miners 1930s",
           "star": false,
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b50.flac",
@@ -1302,7 +1358,12 @@
           "kind": "photo",
           "q": "coal mine entrance Pennsylvania",
           "star": false,
-          "tries": 2
+          "tries": 2,
+          "src": "assets/b51-0.jpg",
+          "credit": "greencarreports.com",
+          "source": "https://www.greencarreports.com/news/1096848_coal-power-plant-that-can-capture-carbon-to-open-in-mid-2016",
+          "w": 2048,
+          "h": 1152
         }
       ],
       "year": 1921,
@@ -1336,7 +1397,12 @@
           "kind": "photo",
           "q": "coal mine Pennsylvania",
           "star": false,
-          "tries": 2
+          "tries": 2,
+          "src": "assets/b52-0.jpg",
+          "credit": "britannica.com",
+          "source": "https://www.britannica.com/science/coal-fossil-fuel/Coal-types",
+          "w": 1600,
+          "h": 1104
         }
       ],
       "figure": {
@@ -1366,7 +1432,7 @@
         {
           "kind": "photo",
           "q": "Charles Bronson 1990s",
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b53.flac",
@@ -1389,7 +1455,7 @@
           "kind": "photo",
           "q": "coal miners 1930s",
           "star": false,
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b54.flac",
@@ -1415,7 +1481,7 @@
           "kind": "photo",
           "q": "Ehrenfeld Pennsylvania coal town",
           "star": false,
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b55.flac",
@@ -1441,7 +1507,7 @@
         {
           "kind": "photo",
           "q": "Charles Bronson young",
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b56.flac",
@@ -1463,7 +1529,7 @@
         {
           "kind": "photo",
           "q": "Charles Bronson Great Escape",
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b57.flac",
@@ -1483,7 +1549,7 @@
           "kind": "photo",
           "q": "Great Depression Pennsylvania mining town",
           "star": false,
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b58.flac",
@@ -1503,7 +1569,7 @@
           "kind": "photo",
           "q": "Pennsylvania coal miners 1930s",
           "star": false,
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b59.flac",
@@ -1522,7 +1588,7 @@
           "kind": "photo",
           "q": "Quentin Tarantino 2023",
           "star": false,
-          "tries": 2
+          "tries": 3
         }
       ],
       "mode": "onair",
@@ -1547,7 +1613,12 @@
           "kind": "photo",
           "q": "coal mine entrance Pennsylvania",
           "star": false,
-          "tries": 2
+          "tries": 2,
+          "src": "assets/b61-0.jpg",
+          "credit": "www.powermag.com",
+          "source": "https://www.powermag.com/china-restarting-massive-coal-to-gas-project-after-decade-long-pause/",
+          "w": 1548,
+          "h": 1026
         }
       ],
       "mode": "offair",
@@ -1573,7 +1644,7 @@
           "kind": "photo",
           "q": "Pennsylvania coal miners 1930s",
           "star": false,
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b62.flac",
@@ -1592,7 +1663,7 @@
           "kind": "photo",
           "q": "World War II bomber crew",
           "star": false,
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b63.flac",
@@ -1615,7 +1686,12 @@
           "kind": "photo",
           "q": "coal mine Pennsylvania",
           "star": false,
-          "tries": 2
+          "tries": 2,
+          "src": "assets/b64-0.jpg",
+          "credit": "www.ndstudies.gov",
+          "source": "https://www.ndstudies.gov/energy/level2/module-3-coal/what-coal",
+          "w": 1000,
+          "h": 668
         }
       ],
       "vo": "vo/b64.flac",
@@ -1638,7 +1714,7 @@
           "kind": "photo",
           "q": "The Great Escape film still",
           "star": false,
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b65.flac",
@@ -1668,7 +1744,7 @@
         {
           "kind": "photo",
           "q": "Charles Bronson young",
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b66.flac",
@@ -1700,7 +1776,7 @@
           "kind": "photo",
           "q": "Jack Klugman",
           "star": false,
-          "tries": 2
+          "tries": 3
         }
       ],
       "lower": {
@@ -1734,7 +1810,7 @@
           "kind": "photo",
           "q": "New York 1950s street",
           "star": false,
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b69.flac",
@@ -1761,7 +1837,7 @@
           "kind": "photo",
           "q": "Jack Klugman",
           "star": false,
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b70.flac",
@@ -1782,7 +1858,7 @@
           "kind": "photo",
           "q": "1950s boarding house room New York",
           "star": false,
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b71.flac",
@@ -1802,7 +1878,7 @@
           "kind": "photo",
           "q": "Times Square 1950",
           "star": false,
-          "tries": 2
+          "tries": 3
         }
       ],
       "figure": {
@@ -1830,7 +1906,7 @@
           "kind": "photo",
           "q": "Jack Klugman Odd Couple",
           "star": false,
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b73.flac",
@@ -1856,7 +1932,7 @@
           "kind": "photo",
           "q": "New York 1950s street",
           "star": false,
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b74.flac",
@@ -1879,7 +1955,7 @@
         {
           "kind": "photo",
           "q": "Charles Bronson 1950s",
-          "tries": 2
+          "tries": 3
         }
       ],
       "file": {
@@ -1912,7 +1988,7 @@
           "kind": "photo",
           "q": "Jack Klugman Quincy",
           "star": false,
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b76.flac",
@@ -1942,7 +2018,7 @@
           "kind": "photo",
           "q": "Mister Roberts Broadway 1948",
           "star": false,
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b77.flac",
@@ -1971,13 +2047,13 @@
           "kind": "photo",
           "q": "New York 1950s street",
           "star": false,
-          "tries": 2
+          "tries": 3
         },
         {
           "kind": "photo",
           "q": "Charles Bronson Magnificent Seven",
           "at": 8,
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b78.flac",
@@ -2010,7 +2086,7 @@
           "kind": "photo",
           "q": "Jack Klugman",
           "star": false,
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b79.flac",
@@ -2037,7 +2113,7 @@
           "kind": "photo",
           "q": "New York 1950s street",
           "star": false,
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b80.flac",
@@ -2060,7 +2136,7 @@
         {
           "kind": "photo",
           "q": "Charles Bronson 1950s",
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b81.flac",
@@ -2079,7 +2155,7 @@
         {
           "kind": "photo",
           "q": "Charles Bronson Magnificent Seven",
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b82.flac",
@@ -2097,7 +2173,13 @@
           "kind": "photo",
           "q": "Jack Klugman",
           "star": false,
-          "tries": 2
+          "tries": 2,
+          "src": "assets/b83-0.jpg",
+          "credit": "freepik.com",
+          "source": "https://www.freepik.com/premium-photo/valley-colca-river-with-agricultural-terraces-famous-touristic-site-arequipa-peruvian-andes_33874611.htm",
+          "w": 2000,
+          "h": 1333,
+          "unchecked": true
         }
       ],
       "vo": "vo/b83.flac",
@@ -2120,7 +2202,7 @@
           "kind": "photo",
           "q": "James Garner Maverick",
           "star": false,
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b84.flac",
@@ -2141,7 +2223,7 @@
           "kind": "photo",
           "q": "New York 1950s street",
           "star": false,
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b85.flac",
@@ -2169,7 +2251,7 @@
         {
           "kind": "photo",
           "q": "Charles Bronson 1950s",
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b86.flac",
@@ -2191,7 +2273,13 @@
           "kind": "photo",
           "q": "Death Wish 1974",
           "star": false,
-          "tries": 2
+          "tries": 2,
+          "src": "assets/b87-0.jpg",
+          "credit": "wallpapercave.com",
+          "source": "https://wallpapercave.com/have-a-nice-death-wallpapers",
+          "w": 1920,
+          "h": 1920,
+          "unchecked": true
         }
       ],
       "vo": "vo/b87.flac",
@@ -2216,7 +2304,7 @@
           "kind": "photo",
           "q": "coal miners 1930s",
           "star": false,
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b88.flac",
@@ -2240,7 +2328,7 @@
         {
           "kind": "photo",
           "q": "Charles Bronson Magnificent Seven",
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b89.flac",
@@ -2262,7 +2350,7 @@
           "kind": "photo",
           "q": "Steve McQueen Great Escape",
           "star": false,
-          "tries": 2
+          "tries": 3
         }
       ],
       "year": 1960,
@@ -2293,7 +2381,7 @@
           "kind": "photo",
           "q": "The Magnificent Seven 1960 cast",
           "star": false,
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b91.flac",
@@ -2313,7 +2401,7 @@
           "kind": "photo",
           "q": "Magnificent Seven Bernardo O'Reilly",
           "star": false,
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b92.flac",
@@ -2342,7 +2430,7 @@
           "kind": "photo",
           "q": "Jack Klugman",
           "star": false,
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b93.flac",
@@ -2367,7 +2455,7 @@
           "kind": "photo",
           "q": "New York 1950s street",
           "star": false,
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b94.flac",
@@ -2391,7 +2479,7 @@
         {
           "kind": "photo",
           "q": "Charles Bronson 1950s",
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b95.flac",
@@ -2417,7 +2505,7 @@
         {
           "kind": "photo",
           "q": "Charles Bronson Magnificent Seven",
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b96.flac",
@@ -2448,14 +2536,14 @@
           "kind": "photo",
           "q": "Kurt Russell 1960s Disney",
           "star": false,
-          "tries": 2
+          "tries": 3
         },
         {
           "kind": "photo",
           "q": "The Travels of Jaimie McPheeters",
           "star": false,
           "at": 8,
-          "tries": 2
+          "tries": 3
         }
       ],
       "year": 1963,
@@ -2489,7 +2577,7 @@
           "kind": "photo",
           "q": "Kurt Russell young",
           "star": false,
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b99.flac",
@@ -2510,7 +2598,7 @@
           "kind": "photo",
           "q": "Kurt Russell young",
           "star": false,
-          "tries": 2
+          "tries": 3
         }
       ],
       "mode": "onair",
@@ -2533,7 +2621,7 @@
           "kind": "photo",
           "q": "Kurt Russell Jaimie McPheeters",
           "star": false,
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b101.flac",
@@ -2564,7 +2652,7 @@
           "kind": "photo",
           "q": "Kurt Russell Travels of Jaimie McPheeters",
           "star": false,
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b102.flac",
@@ -2596,7 +2684,7 @@
           "kind": "photo",
           "q": "remote control airplane 1960s",
           "star": false,
-          "tries": 2
+          "tries": 3
         }
       ],
       "figure": {
@@ -2622,7 +2710,7 @@
           "kind": "photo",
           "q": "Jimmy Kimmel Live studio",
           "star": false,
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b104.flac",
@@ -2648,7 +2736,12 @@
           "kind": "photo",
           "q": "vintage model airplane",
           "star": false,
-          "tries": 2
+          "tries": 2,
+          "src": "assets/b105-0.jpg",
+          "credit": "protectotank.com.mx",
+          "source": "https://protectotank.com.mx/?w=88576778107",
+          "w": 960,
+          "h": 639
         }
       ],
       "vo": "vo/b105.flac",
@@ -2668,7 +2761,7 @@
         {
           "kind": "photo",
           "q": "Charles Bronson 1960s",
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b106.flac",
@@ -2688,7 +2781,7 @@
           "kind": "photo",
           "q": "vintage skateboard 1960s",
           "star": false,
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b107.flac",
@@ -2707,7 +2800,7 @@
           "kind": "photo",
           "q": "1960s film studio trailer dressing room",
           "star": false,
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b108.flac",
@@ -2730,7 +2823,7 @@
           "kind": "photo",
           "q": "Kurt Russell child actor 1960s",
           "star": false,
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b109.flac",
@@ -2755,7 +2848,7 @@
           "kind": "photo",
           "q": "Kurt Russell young",
           "star": false,
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b110.flac",
@@ -2773,7 +2866,7 @@
           "kind": "photo",
           "q": "Kurt Russell 1960s Disney",
           "star": false,
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b111.flac",
@@ -2798,7 +2891,7 @@
           "kind": "photo",
           "q": "Kurt Russell Jaimie McPheeters",
           "star": false,
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b112.flac",
@@ -2817,13 +2910,13 @@
           "kind": "photo",
           "q": "Kurt Russell young",
           "star": false,
-          "tries": 2
+          "tries": 3
         },
         {
           "kind": "photo",
           "q": "Charles Bronson 1960s",
           "at": 10,
-          "tries": 2
+          "tries": 3
         }
       ],
       "file": {
@@ -2843,9 +2936,9 @@
         0.38,
         0.54,
         0.7,
-        0.78,
+        0.86,
         1.02,
-        1.18,
+        1.26,
         2.045,
         2.365,
         2.925,
@@ -2889,7 +2982,7 @@
           "kind": "photo",
           "q": "vintage skateboard 1960s",
           "star": false,
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b115.flac",
@@ -2910,7 +3003,7 @@
           "kind": "photo",
           "q": "Kurt Russell young",
           "star": false,
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b116.flac",
@@ -2931,7 +3024,7 @@
           "kind": "photo",
           "q": "Kurt Russell Jaimie McPheeters",
           "star": false,
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b117.flac",
@@ -2954,7 +3047,7 @@
         {
           "kind": "photo",
           "q": "Charles Bronson 1960s",
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b118.flac",
@@ -2978,7 +3071,7 @@
           "kind": "photo",
           "q": "Kurt Russell Travels of Jaimie McPheeters",
           "star": false,
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b119.flac",
@@ -2998,21 +3091,21 @@
           "kind": "photo",
           "q": "vintage skateboard 1960s",
           "star": false,
-          "tries": 2
+          "tries": 3
         },
         {
           "kind": "photo",
           "q": "Kurt Russell young",
           "star": false,
           "at": 9,
-          "tries": 2
+          "tries": 3
         }
       ],
       "kinetic": {
         "text": "Nobody had ever given him a present."
       },
       "vo": "vo/b120.flac",
-      "vo_dur": 5.36,
+      "vo_dur": 5.44,
       "words": [
         0.08,
         0.24,
@@ -3042,21 +3135,21 @@
           "kind": "photo",
           "q": "Kurt Russell Jaimie McPheeters",
           "star": false,
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b121.flac",
-      "vo_dur": 3.675,
+      "vo_dur": 3.595,
       "words": [
         0.08,
-        0.4,
-        0.64,
-        0.96,
-        1.44,
-        1.76,
-        1.92,
-        2.16,
-        2.4
+        0.32,
+        0.56,
+        0.88,
+        1.36,
+        1.68,
+        1.84,
+        2.08,
+        2.32
       ]
     },
     {
@@ -3066,7 +3159,7 @@
         {
           "kind": "photo",
           "q": "Charles Bronson 1960s",
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b122.flac",
@@ -3087,7 +3180,13 @@
           "kind": "photo",
           "q": "vintage skateboard 1960s",
           "star": false,
-          "tries": 2
+          "tries": 2,
+          "src": "assets/b123-0.jpg",
+          "credit": "fashiongonerogue.com",
+          "source": "https://www.fashiongonerogue.com/8-beautiful-ideas-style-your-vintage-clothes-modern-look/",
+          "w": 800,
+          "h": 1198,
+          "unchecked": true
         }
       ],
       "vo": "vo/b123.flac",
@@ -3108,7 +3207,13 @@
           "kind": "photo",
           "q": "Kurt Russell child actor 1960s",
           "star": false,
-          "tries": 2
+          "tries": 2,
+          "src": "assets/b124-0.jpg",
+          "credit": "hotels.com",
+          "source": "https://www.hotels.com/go/usa/seattle-things-to-do",
+          "w": 1600,
+          "h": 1066,
+          "unchecked": true
         }
       ],
       "vo": "vo/b124.flac",
@@ -3132,7 +3237,7 @@
           "kind": "photo",
           "q": "Kurt Russell skateboard",
           "star": false,
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b125.flac",
@@ -3156,7 +3261,7 @@
           "kind": "photo",
           "q": "Kurt Russell young",
           "star": false,
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b126.flac",
@@ -3178,7 +3283,13 @@
           "kind": "photo",
           "q": "Kurt Russell Jaimie McPheeters",
           "star": false,
-          "tries": 2
+          "tries": 2,
+          "src": "assets/b127-0.jpg",
+          "credit": "hli3dfx.com",
+          "source": "https://hli3dfx.com/product/wacky-races-penelope-pitstop-compact-pussycat-figure-and-car-uel-winner/",
+          "w": 900,
+          "h": 900,
+          "unchecked": true
         }
       ],
       "vo": "vo/b127.flac",
@@ -3198,7 +3309,13 @@
           "kind": "photo",
           "q": "1960s skateboard boy",
           "star": false,
-          "tries": 2
+          "tries": 2,
+          "src": "assets/b128-0.jpg",
+          "credit": "in.pinterest.com",
+          "source": "https://in.pinterest.com/pin/4011087179481117/",
+          "w": 1080,
+          "h": 1920,
+          "unchecked": true
         }
       ],
       "vo": "vo/b128.flac",
@@ -3227,7 +3344,7 @@
         {
           "kind": "photo",
           "q": "Charles Bronson 1960s",
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b129.flac",
@@ -3253,7 +3370,13 @@
           "kind": "photo",
           "q": "vintage skateboard 1960s",
           "star": false,
-          "tries": 2
+          "tries": 2,
+          "src": "assets/b130-0.jpg",
+          "credit": "blogkeepcalmandsmile.blogspot.com",
+          "source": "https://blogkeepcalmandsmile.blogspot.com/2013/01/vintage.html",
+          "w": 1278,
+          "h": 1278,
+          "unchecked": true
         }
       ],
       "vo": "vo/b130.flac",
@@ -3272,7 +3395,7 @@
           "kind": "photo",
           "q": "Kurt Russell 1960s Disney",
           "star": false,
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b131.flac",
@@ -3293,7 +3416,7 @@
           "kind": "photo",
           "q": "Kurt Russell young",
           "star": false,
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b132.flac",
@@ -3312,7 +3435,7 @@
           "kind": "photo",
           "q": "MGM studios Culver City",
           "star": false,
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b133.flac",
@@ -3344,7 +3467,7 @@
           "kind": "photo",
           "q": "Kurt Russell Jaimie McPheeters",
           "star": false,
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b134.flac",
@@ -3364,7 +3487,7 @@
           "kind": "photo",
           "q": "vintage skateboard 1960s",
           "star": false,
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b135.flac",
@@ -3381,7 +3504,7 @@
         2.72,
         2.96,
         3.12,
-        3.28,
+        3.36,
         3.44
       ]
     },
@@ -3393,7 +3516,7 @@
           "kind": "photo",
           "q": "Kurt Russell young",
           "star": false,
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b136.flac",
@@ -3423,7 +3546,7 @@
         {
           "kind": "photo",
           "q": "Charles Bronson 1960s",
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b137.flac",
@@ -3445,7 +3568,13 @@
           "kind": "photo",
           "q": "vintage skateboard 1960s",
           "star": false,
-          "tries": 2
+          "tries": 2,
+          "src": "assets/b138-0.jpg",
+          "credit": "www.freepik.com",
+          "source": "https://www.freepik.com/premium-ai-image/vintage-nostalgia-creating-scenes-with-classic-typography-retro-styles_253753483.htm",
+          "w": 626,
+          "h": 626,
+          "unchecked": true
         }
       ],
       "vo": "vo/b138.flac",
@@ -3470,7 +3599,13 @@
           "kind": "photo",
           "q": "Kurt Russell young",
           "star": false,
-          "tries": 2
+          "tries": 2,
+          "src": "assets/b139-0.jpg",
+          "credit": "medicaldrape.com",
+          "source": "https://www.medicaldrape.com/blog/how-to-drape-the-four-corners-of-the-surgical-drape_b202",
+          "w": 800,
+          "h": 800,
+          "unchecked": true
         }
       ],
       "vo": "vo/b139.flac",
@@ -3505,14 +3640,20 @@
           "kind": "photo",
           "q": "The Dirty Dozen 1967",
           "star": false,
-          "tries": 2
+          "tries": 2,
+          "src": "assets/b141-0.jpg",
+          "credit": "www.etsy.com",
+          "source": "https://www.etsy.com/uk/market/cats_in_fine_art_posters",
+          "w": 800,
+          "h": 800,
+          "unchecked": true
         },
         {
           "kind": "photo",
           "q": "Lee Marvin Dirty Dozen",
           "star": false,
           "at": 8,
-          "tries": 2
+          "tries": 3
         }
       ],
       "year": 1967,
@@ -3546,7 +3687,13 @@
           "kind": "photo",
           "q": "The Dirty Dozen 1967 cast",
           "star": false,
-          "tries": 2
+          "tries": 2,
+          "src": "assets/b142-0.jpg",
+          "credit": "www.pinterest.com",
+          "source": "https://www.pinterest.com/pin/monsieur-hulot--9007267977313605/",
+          "w": 1280,
+          "h": 1707,
+          "unchecked": true
         }
       ],
       "vo": "vo/b142.flac",
@@ -3565,7 +3712,13 @@
           "kind": "photo",
           "q": "The Dirty Dozen film still",
           "star": false,
-          "tries": 2
+          "tries": 2,
+          "src": "assets/b143-0.jpg",
+          "credit": "anwb.nl",
+          "source": "https://www.anwb.nl/eropuit/uitjes-en-tickets/getyourguide/oahu--snorkeltour-met-haaien-zonder-kooi",
+          "w": 1185,
+          "h": 616,
+          "unchecked": true
         }
       ],
       "vo": "vo/b143.flac",
@@ -3585,7 +3738,13 @@
           "kind": "photo",
           "q": "Lee Marvin Dirty Dozen",
           "star": false,
-          "tries": 2
+          "tries": 2,
+          "src": "assets/b144-0.jpg",
+          "credit": "eattheweeds.com",
+          "source": "https://www.eattheweeds.com/harvest-moonwort/",
+          "w": 1024,
+          "h": 773,
+          "unchecked": true
         }
       ],
       "vo": "vo/b144.flac",
@@ -3605,7 +3764,13 @@
           "kind": "photo",
           "q": "The Dirty Dozen poster",
           "star": false,
-          "tries": 2
+          "tries": 2,
+          "src": "assets/b145-0.jpg",
+          "credit": "themoviedb.org",
+          "source": "https://www.themoviedb.org/movie/1654-the-dirty-dozen/images/posters",
+          "w": 1000,
+          "h": 1500,
+          "unchecked": true
         }
       ],
       "vo": "vo/b145.flac",
@@ -3625,7 +3790,13 @@
           "kind": "photo",
           "q": "Robert Aldrich director",
           "star": false,
-          "tries": 2
+          "tries": 2,
+          "src": "assets/b146-0.jpg",
+          "credit": "storage.googleapis.com",
+          "source": "https://storage.googleapis.com/dfawzzjlvunhre/funny-cartoon-pictures-and-jokes.html",
+          "w": 2048,
+          "h": 1536,
+          "unchecked": true
         }
       ],
       "vo": "vo/b146.flac",
@@ -3645,7 +3816,13 @@
           "kind": "photo",
           "q": "Ehrenfeld Pennsylvania coal town",
           "star": false,
-          "tries": 2
+          "tries": 2,
+          "src": "assets/b147-0.jpg",
+          "credit": "www.imdb.com",
+          "source": "https://www.imdb.com/title/tt0101065/mediaviewer/rm3518586368",
+          "w": 1400,
+          "h": 2100,
+          "unchecked": true
         }
       ],
       "mode": "onair",
@@ -3671,7 +3848,13 @@
           "kind": "photo",
           "q": "podcast microphone studio",
           "star": false,
-          "tries": 2
+          "tries": 2,
+          "src": "assets/b148-0.jpg",
+          "credit": "apps.apple.com",
+          "source": "https://apps.apple.com/gb/app/apple-podcasts/id525463029",
+          "w": 1200,
+          "h": 630,
+          "unchecked": true
         }
       ],
       "vo": "vo/b148.flac",
@@ -3693,7 +3876,7 @@
         {
           "kind": "photo",
           "q": "Charles Bronson Dirty Dozen",
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b149.flac",
@@ -3722,7 +3905,13 @@
           "kind": "photo",
           "q": "The Dirty Dozen 1967 cast",
           "star": false,
-          "tries": 2
+          "tries": 2,
+          "src": "assets/b150-0.jpg",
+          "credit": "theridgekids.com",
+          "source": "https://theridgekids.com/products/tween-swimwear-two-piece-fresh-floral-pink-crochet-shade-critters",
+          "w": 1080,
+          "h": 1080,
+          "unchecked": true
         }
       ],
       "vo": "vo/b150.flac",
@@ -3746,7 +3935,13 @@
           "kind": "photo",
           "q": "The Dirty Dozen film still",
           "star": false,
-          "tries": 2
+          "tries": 2,
+          "src": "assets/b151-0.jpg",
+          "credit": "mostviraltoday.com",
+          "source": "https://mostviraltoday.com/story/20-cat-breeds-known-for-their-remarkably-long-lifespans-and-579dc04f#slide-1",
+          "w": 1920,
+          "h": 1080,
+          "unchecked": true
         }
       ],
       "lower": {
@@ -3775,7 +3970,7 @@
           "kind": "photo",
           "q": "Lee Marvin Dirty Dozen",
           "star": false,
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b152.flac",
@@ -3801,7 +3996,13 @@
           "kind": "photo",
           "q": "Dirty Dozen cast",
           "star": false,
-          "tries": 2
+          "tries": 2,
+          "src": "assets/b153-0.jpg",
+          "credit": "troublemaker.fandom.com",
+          "source": "https://troublemaker.fandom.com/wiki/The_Dirty_Dozen_(1967_film)",
+          "w": 1000,
+          "h": 1426,
+          "unchecked": true
         }
       ],
       "figure": {
@@ -3829,7 +4030,7 @@
           "kind": "photo",
           "q": "The Dirty Dozen 1967",
           "star": false,
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b154.flac",
@@ -3852,14 +4053,26 @@
           "kind": "photo",
           "q": "Clint Walker Dirty Dozen",
           "star": false,
-          "tries": 2
+          "tries": 2,
+          "src": "assets/b155-0.jpg",
+          "credit": "kmbreeding.weebly.com",
+          "source": "http://kmbreeding.weebly.com/budgie-mutations.html",
+          "w": 948,
+          "h": 1024,
+          "unchecked": true
         },
         {
           "kind": "photo",
           "q": "Donald Sutherland Dirty Dozen",
           "star": false,
           "at": 10,
-          "tries": 2
+          "tries": 2,
+          "src": "assets/b155-1.jpg",
+          "credit": "www.tyred.se",
+          "source": "https://www.tyred.se/michelin-pilot-sport-4s",
+          "w": 1400,
+          "h": 1627,
+          "unchecked": true
         }
       ],
       "figure": {
@@ -3909,7 +4122,13 @@
           "kind": "photo",
           "q": "Robert Aldrich director",
           "star": false,
-          "tries": 2
+          "tries": 2,
+          "src": "assets/b156-0.jpg",
+          "credit": "www.wthr.com",
+          "source": "https://www.wthr.com/article/sports/motor/indycar/get-360-degree-look-ims-view-picking-your-seats/531-613fce71-71d3-432b-8c99-2b5878cb050b",
+          "w": 1140,
+          "h": 641,
+          "unchecked": true
         }
       ],
       "vo": "vo/b156.flac",
@@ -3935,7 +4154,7 @@
         {
           "kind": "photo",
           "q": "Charles Bronson Dirty Dozen",
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b157.flac",
@@ -3959,7 +4178,13 @@
           "kind": "photo",
           "q": "Dirty Dozen cast",
           "star": false,
-          "tries": 2
+          "tries": 2,
+          "src": "assets/b158-0.jpg",
+          "credit": "screenrant.com",
+          "source": "https://screenrant.com/db/tv-show/the-dirty-dozen/",
+          "w": 780,
+          "h": 1097,
+          "unchecked": true
         }
       ],
       "vo": "vo/b158.flac",
@@ -3987,7 +4212,7 @@
           "kind": "photo",
           "q": "The Dirty Dozen 1967 cast",
           "star": false,
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b159.flac",
@@ -4011,7 +4236,13 @@
           "kind": "photo",
           "q": "Death Hunt 1981",
           "star": false,
-          "tries": 2
+          "tries": 2,
+          "src": "assets/b160-0.jpg",
+          "credit": "stock.adobe.com",
+          "source": "https://stock.adobe.com/images/grim-reaper-generative-ai-death-illustration-of-a-scary-horror-shot/567721271",
+          "w": 1000,
+          "h": 667,
+          "unchecked": true
         }
       ],
       "vo": "vo/b160.flac",
@@ -4039,7 +4270,13 @@
           "kind": "photo",
           "q": "The Dirty Dozen film still",
           "star": false,
-          "tries": 2
+          "tries": 2,
+          "src": "assets/b161-0.jpg",
+          "credit": "www.theknot.com",
+          "source": "https://www.theknot.com/marketplace/flinn-block-hall-albany-or-281807",
+          "w": 1920,
+          "h": 1080,
+          "unchecked": true
         }
       ],
       "year": 1981,
@@ -4077,7 +4314,13 @@
           "kind": "photo",
           "q": "Lee Marvin Dirty Dozen",
           "star": false,
-          "tries": 2
+          "tries": 2,
+          "src": "assets/b162-0.jpg",
+          "credit": "aucfree.com",
+          "source": "https://aucfree.com/items/g1072853299",
+          "w": 1200,
+          "h": 857,
+          "unchecked": true
         }
       ],
       "vo": "vo/b162.flac",
@@ -4098,7 +4341,13 @@
           "kind": "photo",
           "q": "Lee Marvin Death Hunt",
           "star": false,
-          "tries": 2
+          "tries": 2,
+          "src": "assets/b163-0.jpg",
+          "credit": "muhammad-zakra.itch.io",
+          "source": "https://muhammad-zakra.itch.io/arrow-escape-brain-game",
+          "w": 603,
+          "h": 599,
+          "unchecked": true
         }
       ],
       "vo": "vo/b163.flac",
@@ -4123,7 +4372,7 @@
           "kind": "photo",
           "q": "The Dirty Dozen 1967",
           "star": false,
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b164.flac",
@@ -4148,7 +4397,13 @@
           "kind": "photo",
           "q": "Lee Marvin Dirty Dozen",
           "star": false,
-          "tries": 2
+          "tries": 2,
+          "src": "assets/b165-0.jpg",
+          "credit": "rd.com",
+          "source": "https://www.rd.com/list/hilarious-cat-memes-youll-laugh-at-every-time/",
+          "w": 1600,
+          "h": 1600,
+          "unchecked": true
         }
       ],
       "vo": "vo/b165.flac",
@@ -4171,7 +4426,7 @@
         {
           "kind": "photo",
           "q": "Charles Bronson Dirty Dozen",
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b166.flac",
@@ -4194,7 +4449,13 @@
           "kind": "photo",
           "q": "Dirty Dozen cast",
           "star": false,
-          "tries": 2
+          "tries": 2,
+          "src": "assets/b167-0.jpg",
+          "credit": "moonagedaydream.film",
+          "source": "https://moonagedaydream.film/actors/dirty-dozen-actors",
+          "w": 600,
+          "h": 900,
+          "unchecked": true
         }
       ],
       "vo": "vo/b167.flac",
@@ -4221,7 +4482,7 @@
         {
           "kind": "photo",
           "q": "Charles Bronson Once Upon a Time in the West",
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b169.flac",
@@ -4248,7 +4509,13 @@
           "kind": "photo",
           "q": "Alain Delon 1968",
           "star": false,
-          "tries": 2
+          "tries": 2,
+          "src": "assets/b170-0.jpg",
+          "credit": "cattree.uk",
+          "source": "https://cattree.uk/choosing-your-cats-breed/",
+          "w": 1280,
+          "h": 1280,
+          "unchecked": true
         }
       ],
       "vo": "vo/b170.flac",
@@ -4256,7 +4523,7 @@
       "words": [
         0.08,
         0.32,
-        0.56,
+        0.64,
         0.8,
         1.04,
         1.28,
@@ -4278,7 +4545,13 @@
           "kind": "photo",
           "q": "Sergio Leone",
           "star": false,
-          "tries": 2
+          "tries": 2,
+          "src": "assets/b171-0.jpg",
+          "credit": "phonemantra.com",
+          "source": "https://phonemantra.com/the-perks-abundant-benefits-of-amazon-prime-membership/",
+          "w": 1024,
+          "h": 512,
+          "unchecked": true
         }
       ],
       "vo": "vo/b171.flac",
@@ -4307,7 +4580,13 @@
           "kind": "photo",
           "q": "Alain Delon 1968",
           "star": false,
-          "tries": 2
+          "tries": 2,
+          "src": "assets/b172-0.jpg",
+          "credit": "www.history.com",
+          "source": "http://www.history.com/news/from-sputnik-to-spacewalking-7-soviet-space-firsts",
+          "w": 2800,
+          "h": 2016,
+          "unchecked": true
         }
       ],
       "vo": "vo/b172.flac",
@@ -4327,7 +4606,13 @@
           "kind": "photo",
           "q": "Alain Delon Farewell Friend",
           "star": false,
-          "tries": 2
+          "tries": 2,
+          "src": "assets/b173-0.jpg",
+          "credit": "www.ulta.com",
+          "source": "https://www.ulta.com/p/silk-sunscreen-spf-50-weightless-mineral-sunscreen-pimprod2049091?sku=2634113",
+          "w": 2000,
+          "h": 2000,
+          "unchecked": true
         }
       ],
       "lower": {
@@ -4355,7 +4640,13 @@
           "kind": "photo",
           "q": "Adieu l'ami 1968",
           "star": false,
-          "tries": 2
+          "tries": 2,
+          "src": "assets/b174-0.jpg",
+          "credit": "wallpapers.com",
+          "source": "https://wallpapers.com/picture/funny-cat-memes-pictures-d8lv0mys8gq9qnwd.html",
+          "w": 2400,
+          "h": 1643,
+          "unchecked": true
         }
       ],
       "year": 1968,
@@ -4382,7 +4673,7 @@
         {
           "kind": "photo",
           "q": "Charles Bronson 1968",
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b175.flac",
@@ -4403,7 +4694,13 @@
           "kind": "photo",
           "q": "Alain Delon young",
           "star": false,
-          "tries": 2
+          "tries": 2,
+          "src": "assets/b176-0.jpg",
+          "credit": "uk.pinterest.com",
+          "source": "https://uk.pinterest.com/pin/alain-delon-in-full-sun-1960--941604234576134254/",
+          "w": 736,
+          "h": 870,
+          "unchecked": true
         }
       ],
       "vo": "vo/b176.flac",
@@ -4423,7 +4720,7 @@
         {
           "kind": "photo",
           "q": "Charles Bronson Once Upon a Time in the West",
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b177.flac",
@@ -4452,7 +4749,13 @@
           "kind": "photo",
           "q": "Alain Delon 1968",
           "star": false,
-          "tries": 2
+          "tries": 2,
+          "src": "assets/b178-0.jpg",
+          "credit": "hookedonhouses.net",
+          "source": "https://hookedonhouses.net/2013/10/28/sets-baz-luhrmanns-great-gatsby/",
+          "w": 600,
+          "h": 600,
+          "unchecked": true
         }
       ],
       "vo": "vo/b178.flac",
@@ -4481,7 +4784,13 @@
           "kind": "photo",
           "q": "Paris 1960s cinema",
           "star": false,
-          "tries": 2
+          "tries": 2,
+          "src": "assets/b179-0.jpg",
+          "credit": "wallpaperaccess.com",
+          "source": "https://wallpaperaccess.com/4k-paris",
+          "w": 2800,
+          "h": 1575,
+          "unchecked": true
         }
       ],
       "vo": "vo/b179.flac",
@@ -4505,7 +4814,13 @@
           "kind": "photo",
           "q": "Sergio Leone",
           "star": false,
-          "tries": 2
+          "tries": 2,
+          "src": "assets/b180-0.jpg",
+          "credit": "pexels.com",
+          "source": "https://www.pexels.com/search/photos+143+305*70/",
+          "w": 2240,
+          "h": 2800,
+          "unchecked": true
         }
       ],
       "vo": "vo/b180.flac",
@@ -4526,7 +4841,7 @@
         {
           "kind": "photo",
           "q": "Charles Bronson 1968",
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b181.flac",
@@ -4546,7 +4861,7 @@
         {
           "kind": "photo",
           "q": "Charles Bronson Once Upon a Time in the West",
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b182.flac",
@@ -4566,11 +4881,17 @@
           "kind": "photo",
           "q": "Alain Delon 1968",
           "star": false,
-          "tries": 2
+          "tries": 2,
+          "src": "assets/b183-0.jpg",
+          "credit": "pinterest.com",
+          "source": "https://www.pinterest.com/pin/mia-miami-international-airport-terminal-map--100275529182922898/",
+          "w": 540,
+          "h": 707,
+          "unchecked": true
         }
       ],
       "vo": "vo/b183.flac",
-      "vo_dur": 5.12,
+      "vo_dur": 5.04,
       "words": [
         0.08,
         0.64,
@@ -4593,7 +4914,7 @@
           "kind": "photo",
           "q": "Once Upon a Time in the West 1968",
           "star": false,
-          "tries": 2
+          "tries": 3
         }
       ],
       "lower": {
@@ -4601,12 +4922,12 @@
         "role": "Director"
       },
       "vo": "vo/b184.flac",
-      "vo_dur": 2.335,
+      "vo_dur": 2.415,
       "words": [
         0.08,
-        0.24,
-        0.56,
-        1.2
+        0.32,
+        0.64,
+        1.28
       ]
     },
     {
@@ -4617,7 +4938,13 @@
           "kind": "photo",
           "q": "1960s television western set",
           "star": false,
-          "tries": 2
+          "tries": 2,
+          "src": "assets/b185-0.jpg",
+          "credit": "pinterest.com",
+          "source": "https://www.pinterest.com/pin/668080925978900974/",
+          "w": 1500,
+          "h": 1988,
+          "unchecked": true
         }
       ],
       "vo": "vo/b185.flac",
@@ -4644,7 +4971,7 @@
           "kind": "photo",
           "q": "Alain Delon 1968",
           "star": false,
-          "tries": 2
+          "tries": 3
         }
       ],
       "mode": "offair",
@@ -4666,7 +4993,13 @@
           "kind": "photo",
           "q": "Sergio Leone",
           "star": false,
-          "tries": 2
+          "tries": 2,
+          "src": "assets/b187-0.jpg",
+          "credit": "deviantart.com",
+          "source": "https://www.deviantart.com/movi-viento/art/Alice-captured-692174493",
+          "w": 1024,
+          "h": 576,
+          "unchecked": true
         }
       ],
       "vo": "vo/b187.flac",
@@ -4685,7 +5018,13 @@
           "kind": "photo",
           "q": "Henry Fonda Once Upon a Time in the West",
           "star": false,
-          "tries": 2
+          "tries": 2,
+          "src": "assets/b188-0.jpg",
+          "credit": "uppercanadachev.ca",
+          "source": "https://www.uppercanadachev.ca/staff/",
+          "w": 2100,
+          "h": 2800,
+          "unchecked": true
         }
       ],
       "year": 1968,
@@ -4715,7 +5054,13 @@
           "kind": "photo",
           "q": "Once Upon a Time in the West poster",
           "star": false,
-          "tries": 2
+          "tries": 2,
+          "src": "assets/b189-0.jpg",
+          "credit": "thecelebritydresses.com",
+          "source": "https://www.thecelebritydresses.com/jennifer-lawrence-purple-evening-dress-the-hunger-games-world-premiere-tcd6385.html",
+          "w": 600,
+          "h": 900,
+          "unchecked": true
         }
       ],
       "mode": "onair",
@@ -4743,11 +5088,17 @@
           "kind": "photo",
           "q": "Ennio Morricone",
           "star": false,
-          "tries": 2
+          "tries": 2,
+          "src": "assets/b190-0.jpg",
+          "credit": "www.amazon.com",
+          "source": "https://www.amazon.com/Journey-Dad-Jasmines-Adventures-Book-ebook/dp/B0C66JVM4W",
+          "w": 576,
+          "h": 768,
+          "unchecked": true
         }
       ],
       "vo": "vo/b190.flac",
-      "vo_dur": 2.32,
+      "vo_dur": 2.24,
       "words": [
         0.08,
         0.48,
@@ -4763,16 +5114,22 @@
           "kind": "photo",
           "q": "Sergio Leone",
           "star": false,
-          "tries": 2
+          "tries": 2,
+          "src": "assets/b191-0.jpg",
+          "credit": "sportal.it",
+          "source": "https://www.sportal.it/altro/altre-notizie/i-giocatori-di-baseball-piu-pagati-del-giappone-top-15-stipendi-npb",
+          "w": 1920,
+          "h": 1080,
+          "unchecked": true
         }
       ],
       "vo": "vo/b191.flac",
-      "vo_dur": 2,
+      "vo_dur": 2.08,
       "words": [
         0.08,
-        0.32,
-        0.56,
-        1.04
+        0.4,
+        0.64,
+        1.12
       ]
     },
     {
@@ -4782,7 +5139,7 @@
         {
           "kind": "photo",
           "q": "Charles Bronson 1968",
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b192.flac",
@@ -4801,7 +5158,7 @@
         {
           "kind": "photo",
           "q": "Charles Bronson Once Upon a Time in the West",
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b193.flac",
@@ -4820,7 +5177,7 @@
           "kind": "photo",
           "q": "Monument Valley western",
           "star": false,
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b194.flac",
@@ -4847,7 +5204,13 @@
           "kind": "photo",
           "q": "Once Upon a Time in the West 1968",
           "star": false,
-          "tries": 2
+          "tries": 2,
+          "src": "assets/b195-0.jpg",
+          "credit": "www.tripsavvy.com",
+          "source": "https://www.tripsavvy.com/top-bricktown-attractions-2516825",
+          "w": 2121,
+          "h": 1414,
+          "unchecked": true
         }
       ],
       "lower": {
@@ -4875,7 +5238,13 @@
           "kind": "photo",
           "q": "Sergio Leone",
           "star": false,
-          "tries": 2
+          "tries": 2,
+          "src": "assets/b196-0.jpg",
+          "credit": "celebmafia.com",
+          "source": "https://celebmafia.com/emily-feld-runway-goddess-2022-campaign-part-xi-3339899/",
+          "w": 1280,
+          "h": 1920,
+          "unchecked": true
         }
       ],
       "vo": "vo/b196.flac",
@@ -4897,7 +5266,13 @@
           "kind": "photo",
           "q": "1950s boarding house room New York",
           "star": false,
-          "tries": 2
+          "tries": 2,
+          "src": "assets/b197-0.jpg",
+          "credit": "pixabay.com",
+          "source": "https://pixabay.com/images/search/cats+and+kittens/",
+          "w": 1280,
+          "h": 850,
+          "unchecked": true
         }
       ],
       "vo": "vo/b197.flac",
@@ -4921,14 +5296,20 @@
           "kind": "photo",
           "q": "Alain Delon 1968",
           "star": false,
-          "tries": 2
+          "tries": 3
         },
         {
           "kind": "photo",
           "q": "Sergio Leone",
           "star": false,
           "at": 8,
-          "tries": 2
+          "tries": 2,
+          "src": "assets/b198-1.jpg",
+          "credit": "pexels.com",
+          "source": "https://www.pexels.com/search/puppies+spring/",
+          "w": 2800,
+          "h": 2100,
+          "unchecked": true
         }
       ],
       "vo": "vo/b198.flac",
@@ -4960,7 +5341,7 @@
         {
           "kind": "photo",
           "q": "Charles Bronson 1968",
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b199.flac",
@@ -4986,7 +5367,7 @@
         {
           "kind": "photo",
           "q": "Charles Bronson Once Upon a Time in the West",
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b200.flac",
@@ -5008,7 +5389,13 @@
           "kind": "photo",
           "q": "Alain Delon 1968",
           "star": false,
-          "tries": 2
+          "tries": 2,
+          "src": "assets/b201-0.jpg",
+          "credit": "gridironheroics.com",
+          "source": "https://gridironheroics.com/trevor-lawrences-wife-flaunts-tropical-dress/",
+          "w": 2000,
+          "h": 1280,
+          "unchecked": true
         }
       ],
       "vo": "vo/b201.flac",
@@ -5039,7 +5426,7 @@
           "kind": "photo",
           "q": "Michael Winner director",
           "star": false,
-          "tries": 2
+          "tries": 3
         }
       ],
       "lower": {
@@ -5073,7 +5460,13 @@
           "kind": "photo",
           "q": "Death Wish Paul Kersey",
           "star": false,
-          "tries": 2
+          "tries": 2,
+          "src": "assets/b204-0.jpg",
+          "credit": "lspace.org",
+          "source": "https://www.lspace.org/art/fan-art/death.html",
+          "w": 600,
+          "h": 855,
+          "unchecked": true
         }
       ],
       "year": 1972,
@@ -5094,7 +5487,7 @@
           "kind": "photo",
           "q": "The Mechanic 1972",
           "star": false,
-          "tries": 2
+          "tries": 3
         }
       ],
       "year": 1973,
@@ -5116,7 +5509,13 @@
           "kind": "photo",
           "q": "New York City 1974 street",
           "star": false,
-          "tries": 2
+          "tries": 2,
+          "src": "assets/b206-0.jpg",
+          "credit": "creativefabrica.com",
+          "source": "https://www.creativefabrica.com/product/new-year-banner-12/",
+          "w": 2800,
+          "h": 1867,
+          "unchecked": true
         }
       ],
       "year": 1974,
@@ -5138,7 +5537,13 @@
           "kind": "photo",
           "q": "Death Wish poster",
           "star": false,
-          "tries": 2
+          "tries": 2,
+          "src": "assets/b207-0.jpg",
+          "credit": "wallpapers.com",
+          "source": "https://wallpapers.com/death",
+          "w": 1600,
+          "h": 1082,
+          "unchecked": true
         }
       ],
       "vo": "vo/b207.flac",
@@ -5157,7 +5562,13 @@
           "kind": "photo",
           "q": "Death Wish 1974",
           "star": false,
-          "tries": 2
+          "tries": 2,
+          "src": "assets/b208-0.jpg",
+          "credit": "brilliantio.com",
+          "source": "https://brilliantio.com/symbols-of-death/",
+          "w": 1216,
+          "h": 832,
+          "unchecked": true
         }
       ],
       "vo": "vo/b208.flac",
@@ -5182,7 +5593,13 @@
           "kind": "photo",
           "q": "Death Wish 1974",
           "star": false,
-          "tries": 2
+          "tries": 2,
+          "src": "assets/b209-0.jpg",
+          "credit": "deviantart.com",
+          "source": "https://www.deviantart.com/dark-psyco/art/God-of-Death-1031255717",
+          "w": 1024,
+          "h": 1024,
+          "unchecked": true
         }
       ],
       "mode": "onair",
@@ -5208,7 +5625,13 @@
           "kind": "photo",
           "q": "Michael Winner director",
           "star": false,
-          "tries": 2
+          "tries": 2,
+          "src": "assets/b210-0.jpg",
+          "credit": "www.issf-sports.org",
+          "source": "https://www.issf-sports.org/news/4542",
+          "w": 1199,
+          "h": 800,
+          "unchecked": true
         }
       ],
       "vo": "vo/b210.flac",
@@ -5230,7 +5653,13 @@
           "kind": "photo",
           "q": "Death Wish Paul Kersey",
           "star": false,
-          "tries": 2
+          "tries": 2,
+          "src": "assets/b211-0.jpg",
+          "credit": "wallpapers.com",
+          "source": "https://wallpapers.com/death-background",
+          "w": 1920,
+          "h": 1080,
+          "unchecked": true
         }
       ],
       "vo": "vo/b211.flac",
@@ -5258,7 +5687,7 @@
         {
           "kind": "photo",
           "q": "Charles Bronson Death Wish",
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b212.flac",
@@ -5280,7 +5709,7 @@
           "kind": "photo",
           "q": "Michael Winner",
           "star": false,
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b213.flac",
@@ -5306,7 +5735,7 @@
         {
           "kind": "photo",
           "q": "Charles Bronson 1974",
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b214.flac",
@@ -5327,7 +5756,7 @@
           "kind": "photo",
           "q": "Death Wish 1974",
           "star": false,
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b215.flac",
@@ -5335,7 +5764,7 @@
       "words": [
         0.08,
         0.32,
-        0.72,
+        0.8,
         1.12,
         1.36,
         1.52,
@@ -5358,7 +5787,13 @@
           "kind": "photo",
           "q": "The Mechanic 1972",
           "star": false,
-          "tries": 2
+          "tries": 2,
+          "src": "assets/b216-0.jpg",
+          "credit": "pinterest.com",
+          "source": "https://www.pinterest.com/pin/40-incredible-places-to-visit-in-the-usa--649785052469790242/",
+          "w": 736,
+          "h": 1069,
+          "unchecked": true
         }
       ],
       "vo": "vo/b216.flac",
@@ -5385,14 +5820,20 @@
           "kind": "photo",
           "q": "Once Upon a Time in the West 1968",
           "star": false,
-          "tries": 2
+          "tries": 3
         },
         {
           "kind": "photo",
           "q": "Death Wish 1974",
           "star": false,
           "at": 9,
-          "tries": 2
+          "tries": 2,
+          "src": "assets/b217-1.jpg",
+          "credit": "wallpaperaccess.com",
+          "source": "https://wallpaperaccess.com/death-wolf",
+          "w": 1920,
+          "h": 2061,
+          "unchecked": true
         }
       ],
       "split": {
@@ -5433,7 +5874,13 @@
           "kind": "photo",
           "q": "New York City 1974 street",
           "star": false,
-          "tries": 2
+          "tries": 2,
+          "src": "assets/b218-0.jpg",
+          "credit": "freepik.com",
+          "source": "https://www.freepik.com/photos/new-years-set/9",
+          "w": 626,
+          "h": 626,
+          "unchecked": true
         }
       ],
       "vo": "vo/b218.flac",
@@ -5453,7 +5900,7 @@
           "kind": "photo",
           "q": "Death Wish poster",
           "star": false,
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b219.flac",
@@ -5473,7 +5920,13 @@
           "kind": "photo",
           "q": "Michael Winner",
           "star": false,
-          "tries": 2
+          "tries": 2,
+          "src": "assets/b220-0.jpg",
+          "credit": "prnewswire.com",
+          "source": "https://www.prnewswire.com/news-releases/health-ade-kombucha-debuts-new-jalapeno-kiwi-cucumber-flavor-300660771.html",
+          "w": 652,
+          "h": 559,
+          "unchecked": true
         }
       ],
       "kinetic": {
@@ -5495,7 +5948,7 @@
           "kind": "photo",
           "q": "Death Wish 1974",
           "star": false,
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b221.flac",
@@ -5526,13 +5979,19 @@
           "kind": "photo",
           "q": "Michael Winner director",
           "star": false,
-          "tries": 2
+          "tries": 2,
+          "src": "assets/b222-0.jpg",
+          "credit": "boredpanda.com",
+          "source": "https://www.boredpanda.com/funny-memes-cutecats-exe/?page=3",
+          "w": 1200,
+          "h": 630,
+          "unchecked": true
         },
         {
           "kind": "photo",
           "q": "Charles Bronson 1974",
           "at": 10,
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b222.flac",
@@ -5572,7 +6031,13 @@
           "kind": "photo",
           "q": "Hard Times 1975",
           "star": false,
-          "tries": 2
+          "tries": 2,
+          "src": "assets/b224-0.jpg",
+          "credit": "www.collegesearch.in",
+          "source": "https://www.collegesearch.in/articles/5-reasons-why-hard-work-is-the-key-to-success",
+          "w": 1640,
+          "h": 924,
+          "unchecked": true
         }
       ],
       "year": 1975,
@@ -5595,7 +6060,13 @@
           "kind": "photo",
           "q": "Hard Times Charles Bronson James Coburn",
           "star": false,
-          "tries": 2
+          "tries": 2,
+          "src": "assets/b225-0.jpg",
+          "credit": "pixabay.com",
+          "source": "https://pixabay.com/images/search/hard/",
+          "w": 1280,
+          "h": 848,
+          "unchecked": true
         }
       ],
       "lower": {
@@ -5624,7 +6095,13 @@
           "kind": "photo",
           "q": "Great Depression Pennsylvania mining town",
           "star": false,
-          "tries": 2
+          "tries": 2,
+          "src": "assets/b226-0.jpg",
+          "credit": "freepik.com",
+          "source": "https://www.freepik.com/free-photos-vectors/great-job-svg",
+          "w": 626,
+          "h": 626,
+          "unchecked": true
         }
       ],
       "vo": "vo/b226.flac",
@@ -5653,7 +6130,13 @@
           "kind": "photo",
           "q": "Great Escape tunnel scene",
           "star": false,
-          "tries": 2
+          "tries": 2,
+          "src": "assets/b227-0.jpg",
+          "credit": "www.clipartbest.com",
+          "source": "http://www.clipartbest.com/clip-art-great-job",
+          "w": 1100,
+          "h": 1051,
+          "unchecked": true
         }
       ],
       "lower": {
@@ -5685,7 +6168,13 @@
           "kind": "photo",
           "q": "Hard Times 1975",
           "star": false,
-          "tries": 2
+          "tries": 2,
+          "src": "assets/b228-0.jpg",
+          "credit": "golf-in-linden.de",
+          "source": "https://golf-in-linden.de/hard-hard-karte/",
+          "w": 2800,
+          "h": 1765,
+          "unchecked": true
         }
       ],
       "vo": "vo/b228.flac",
@@ -5707,7 +6196,13 @@
           "kind": "photo",
           "q": "The Great Escape poster 1963",
           "star": false,
-          "tries": 2
+          "tries": 2,
+          "src": "assets/b229-0.jpg",
+          "credit": "freepik.com",
+          "source": "https://www.freepik.com/premium-vector/colorful-great-job-sticker-creative-motivational-vector-illustration-rewards-achievement_370133085.htm",
+          "w": 2000,
+          "h": 2000,
+          "unchecked": true
         }
       ],
       "vo": "vo/b229.flac",
@@ -5728,7 +6223,7 @@
         {
           "kind": "photo",
           "q": "Charles Bronson Hard Times",
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b230.flac",
@@ -5750,7 +6245,13 @@
           "kind": "photo",
           "q": "Walter Hill director",
           "star": false,
-          "tries": 2
+          "tries": 2,
+          "src": "assets/b231-0.jpg",
+          "credit": "wallhere.com",
+          "source": "https://wallhere.com/en/wallpaper/1541897",
+          "w": 1600,
+          "h": 1600,
+          "unchecked": true
         }
       ],
       "vo": "vo/b231.flac",
@@ -5770,7 +6271,13 @@
           "kind": "photo",
           "q": "James Coburn Hard Times",
           "star": false,
-          "tries": 2
+          "tries": 2,
+          "src": "assets/b232-0.jpg",
+          "credit": "amazon.ca",
+          "source": "https://www.amazon.ca/Charger-Female-Charging-Direct-Converter/dp/B07H6W1BZG",
+          "w": 1068,
+          "h": 538,
+          "unchecked": true
         }
       ],
       "vo": "vo/b232.flac",
@@ -5790,7 +6297,13 @@
           "kind": "photo",
           "q": "Walter Hill",
           "star": false,
-          "tries": 2
+          "tries": 2,
+          "src": "assets/b233-0.jpg",
+          "credit": "xtrafondos.com",
+          "source": "https://www.xtrafondos.com/en/wallpaper/3840x2160/3695-walter-white-from-breaking-bad.html",
+          "w": 1220,
+          "h": 2160,
+          "unchecked": true
         }
       ],
       "vo": "vo/b233.flac",
@@ -5821,7 +6334,13 @@
           "kind": "photo",
           "q": "Pennsylvania coal miners 1930s",
           "star": false,
-          "tries": 2
+          "tries": 2,
+          "src": "assets/b234-0.jpg",
+          "credit": "tripsavvy.com",
+          "source": "https://www.tripsavvy.com/top-places-to-visit-in-pennsylvania-4846519",
+          "w": 2121,
+          "h": 1414,
+          "unchecked": true
         }
       ],
       "vo": "vo/b234.flac",
@@ -5846,7 +6365,13 @@
           "kind": "photo",
           "q": "bare-knuckle boxing 1930s",
           "star": false,
-          "tries": 2
+          "tries": 2,
+          "src": "assets/b235-0.jpg",
+          "credit": "www.fragrancex.com",
+          "source": "https://www.fragrancex.com/products/victoria-s-secret/victoria-s-secret-bare-perfume",
+          "w": 750,
+          "h": 750,
+          "unchecked": true
         }
       ],
       "vo": "vo/b235.flac",
@@ -5872,7 +6397,13 @@
           "kind": "photo",
           "q": "Hard Times 1975",
           "star": false,
-          "tries": 2
+          "tries": 2,
+          "src": "assets/b236-0.jpg",
+          "credit": "heartlandactors.com",
+          "source": "https://heartlandactors.com/good-and-hard-130-appreciation-messages-and-quotes-for-good-work/",
+          "w": 2000,
+          "h": 1483,
+          "unchecked": true
         }
       ],
       "vo": "vo/b236.flac",
@@ -5892,7 +6423,13 @@
           "kind": "photo",
           "q": "James Coburn 1975",
           "star": false,
-          "tries": 2
+          "tries": 2,
+          "src": "assets/b237-0.jpg",
+          "credit": "ohmyfacts.com",
+          "source": "https://ohmyfacts.com/education/45-facts-about-bullying/",
+          "w": 2300,
+          "h": 1465,
+          "unchecked": true
         }
       ],
       "vo": "vo/b237.flac",
@@ -5901,7 +6438,7 @@
         0.08,
         0.32,
         0.64,
-        0.88,
+        0.96,
         1.04,
         1.52,
         1.68,
@@ -5922,7 +6459,7 @@
         {
           "kind": "photo",
           "q": "Charles Bronson Hard Times",
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b238.flac",
@@ -5947,7 +6484,13 @@
           "kind": "photo",
           "q": "James Coburn Hard Times",
           "star": false,
-          "tries": 2
+          "tries": 2,
+          "src": "assets/b239-0.jpg",
+          "credit": "yahoo.com",
+          "source": "https://www.yahoo.com/lifestyle/pets-animals/articles/30-cat-memes-pet-parents-163000382.html",
+          "w": 1200,
+          "h": 1599,
+          "unchecked": true
         }
       ],
       "vo": "vo/b239.flac",
@@ -5969,7 +6512,13 @@
           "kind": "photo",
           "q": "Walter Hill",
           "star": false,
-          "tries": 2
+          "tries": 2,
+          "src": "assets/b240-0.jpg",
+          "credit": "wallpapersafari.com",
+          "source": "https://wallpapersafari.com/walter-white-wallpaper/",
+          "w": 1080,
+          "h": 1920,
+          "unchecked": true
         }
       ],
       "vo": "vo/b240.flac",
@@ -6004,7 +6553,13 @@
           "kind": "photo",
           "q": "Charles Bronson Jill Ireland wedding",
           "star": false,
-          "tries": 2
+          "tries": 2,
+          "src": "assets/b242-0.jpg",
+          "credit": "pexels.com",
+          "source": "https://www.pexels.com/search/nature+wallpaper/",
+          "w": 2200,
+          "h": 1331,
+          "unchecked": true
         }
       ],
       "year": 1984,
@@ -6030,7 +6585,13 @@
           "kind": "photo",
           "q": "Jill Ireland Life Wish book",
           "star": false,
-          "tries": 2
+          "tries": 2,
+          "src": "assets/b243-0.jpg",
+          "credit": "wallpapers.com",
+          "source": "https://wallpapers.com/jill-valentine",
+          "w": 1080,
+          "h": 1920,
+          "unchecked": true
         }
       ],
       "vo": "vo/b243.flac",
@@ -6052,7 +6613,13 @@
           "kind": "photo",
           "q": "Jill Ireland 1980s",
           "star": false,
-          "tries": 2
+          "tries": 2,
+          "src": "assets/b244-0.jpg",
+          "credit": "be-lingua.de",
+          "source": "https://be-lingua.de/140-jill-valentine-ideas-jill-valentines-bio-explains-why-she-doesnt-look-older/",
+          "w": 1575,
+          "h": 2800,
+          "unchecked": true
         }
       ],
       "vo": "vo/b244.flac",
@@ -6083,7 +6650,7 @@
         {
           "kind": "photo",
           "q": "Charles Bronson old age",
-          "tries": 2
+          "tries": 3
         }
       ],
       "year": 1990,
@@ -6106,7 +6673,13 @@
           "kind": "photo",
           "q": "Jill Ireland Charles Bronson",
           "star": false,
-          "tries": 2
+          "tries": 2,
+          "src": "assets/b246-0.jpg",
+          "credit": "pinterest.com",
+          "source": "https://www.pinterest.com/pin/307511480828116358/",
+          "w": 1280,
+          "h": 1600,
+          "unchecked": true
         }
       ],
       "figure": {
@@ -6130,7 +6703,13 @@
           "kind": "photo",
           "q": "Jill Ireland actress 1970s",
           "star": false,
-          "tries": 2
+          "tries": 2,
+          "src": "assets/b247-0.jpg",
+          "credit": "the-independent.com",
+          "source": "https://www.the-independent.com/news/world/americas/us-politics/jill-biden-ap-joe-biden-north-africa-egypt-b2346600.html",
+          "w": 2800,
+          "h": 1866,
+          "unchecked": true
         }
       ],
       "figure": {
@@ -6161,7 +6740,13 @@
           "kind": "photo",
           "q": "Jill Ireland",
           "star": false,
-          "tries": 2
+          "tries": 2,
+          "src": "assets/b248-0.jpg",
+          "credit": "deadbydaylight.com",
+          "source": "https://deadbydaylight.com/game/characters/jill-valentine/",
+          "w": 876,
+          "h": 1130,
+          "unchecked": true
         }
       ],
       "vo": "vo/b248.flac",
@@ -6182,13 +6767,19 @@
           "kind": "photo",
           "q": "Charles Bronson Jill Ireland wedding",
           "star": false,
-          "tries": 2
+          "tries": 2,
+          "src": "assets/b249-0.jpg",
+          "credit": "www.ebay.com",
+          "source": "https://www.ebay.com/itm/377719580920",
+          "w": 1600,
+          "h": 1310,
+          "unchecked": true
         },
         {
           "kind": "photo",
           "q": "Charles Bronson 1980s",
           "at": 9,
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b249.flac",
@@ -6222,7 +6813,13 @@
           "kind": "photo",
           "q": "Jill Ireland",
           "star": false,
-          "tries": 2
+          "tries": 2,
+          "src": "assets/b250-0.jpg",
+          "credit": "deviantart.com",
+          "source": "https://www.deviantart.com/synthpixel/art/Jill-Valentine-from-Reisdent-Evil-Death-Island-980664216",
+          "w": 1024,
+          "h": 1360,
+          "unchecked": true
         }
       ],
       "year": 1998,
@@ -6245,7 +6842,7 @@
         {
           "kind": "photo",
           "q": "Charles Bronson 1990s",
-          "tries": 2
+          "tries": 3
         }
       ],
       "year": 2003,
@@ -6277,7 +6874,13 @@
           "kind": "photo",
           "q": "Jill Ireland Charles Bronson",
           "star": false,
-          "tries": 2
+          "tries": 2,
+          "src": "assets/b252-0.jpg",
+          "credit": "aw-architektur.de",
+          "source": "https://aw-architektur.de/jill-valentine-resident-evil-6/",
+          "w": 1280,
+          "h": 1661,
+          "unchecked": true
         }
       ],
       "mode": "offair",
@@ -6308,7 +6911,13 @@
           "kind": "photo",
           "q": "Jill Ireland",
           "star": false,
-          "tries": 2
+          "tries": 2,
+          "src": "assets/b253-0.jpg",
+          "credit": "ocean-north.net",
+          "source": "https://ocean-north.net/jill-biden/",
+          "w": 2048,
+          "h": 2560,
+          "unchecked": true
         }
       ],
       "vo": "vo/b253.flac",
@@ -6340,7 +6949,13 @@
           "kind": "photo",
           "q": "Quentin Tarantino",
           "star": false,
-          "tries": 2
+          "tries": 2,
+          "src": "assets/b255-0.jpg",
+          "credit": "screenrant.com",
+          "source": "https://screenrant.com/tag/person/quentin-tarantino/",
+          "w": 1867,
+          "h": 2800,
+          "unchecked": true
         }
       ],
       "mode": "onair",
@@ -6372,7 +6987,18 @@
         {
           "kind": "photo",
           "q": "Charles Bronson",
-          "tries": 2
+          "tries": 2,
+          "src": "assets/b256-0.jpg",
+          "credit": "wallpapers.com",
+          "source": "https://wallpapers.com/charles-bronson-pictures",
+          "w": 1169,
+          "h": 1445,
+          "unchecked": true,
+          "focus": {
+            "x": 0.591,
+            "y": 0.2
+          },
+          "face": 0.56
         }
       ],
       "vo": "vo/b256.flac",
@@ -6394,7 +7020,7 @@
           "kind": "photo",
           "q": "Once Upon a Time in the West",
           "star": false,
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b257.flac",
@@ -6417,7 +7043,13 @@
           "kind": "photo",
           "q": "Kurt Russell skateboard",
           "star": false,
-          "tries": 2
+          "tries": 2,
+          "src": "assets/b258-0.jpg",
+          "credit": "metmuseum.org",
+          "source": "https://www.metmuseum.org/art/collection/search/626371",
+          "w": 963,
+          "h": 1200,
+          "unchecked": true
         }
       ],
       "vo": "vo/b258.flac",
@@ -6445,7 +7077,7 @@
         {
           "kind": "photo",
           "q": "Charles Bronson Hard Times",
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b259.flac",
@@ -6467,7 +7099,7 @@
         {
           "kind": "photo",
           "q": "Charles Bronson",
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b260.flac",
@@ -6489,7 +7121,13 @@
           "kind": "photo",
           "q": "coal mine entrance Pennsylvania",
           "star": false,
-          "tries": 2
+          "tries": 2,
+          "src": "assets/b261-0.jpg",
+          "credit": "vecteezy.com",
+          "source": "https://www.vecteezy.com/photo/49481747-black-coal-chunk-energy-source-fossil-fuel-industrial-material",
+          "w": 552,
+          "h": 980,
+          "unchecked": true
         }
       ],
       "vo": "vo/b261.flac",
@@ -6517,7 +7155,7 @@
           "kind": "photo",
           "q": "James Garner young",
           "star": false,
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b262.flac",
@@ -6539,7 +7177,13 @@
           "kind": "photo",
           "q": "Kurt Russell Travels of Jaimie McPheeters",
           "star": false,
-          "tries": 2
+          "tries": 2,
+          "src": "assets/b263-0.jpg",
+          "credit": "to-bicom.de",
+          "source": "https://to-bicom.de/taylor-swifts-exes-her-dating-history-_-taylor-swift-boyfriend-timeline/",
+          "w": 900,
+          "h": 900,
+          "unchecked": true
         }
       ],
       "vo": "vo/b263.flac",
@@ -6561,7 +7205,13 @@
           "kind": "photo",
           "q": "Jill Ireland Charles Bronson",
           "star": false,
-          "tries": 2
+          "tries": 2,
+          "src": "assets/b264-0.jpg",
+          "credit": "www.pinterest.com",
+          "source": "https://www.pinterest.com/pin/10414642881286477/",
+          "w": 1264,
+          "h": 1266,
+          "unchecked": true
         }
       ],
       "vo": "vo/b264.flac",
@@ -6585,14 +7235,26 @@
           "kind": "photo",
           "q": "Once Upon a Time in the West",
           "star": false,
-          "tries": 2
+          "tries": 2,
+          "src": "assets/b265-0.jpg",
+          "credit": "financebuzz.com",
+          "source": "https://financebuzz.com/best-remote-data-entry-jobs",
+          "w": 1200,
+          "h": 628,
+          "unchecked": true
         },
         {
           "kind": "photo",
           "q": "Kurt Russell skateboard",
           "star": false,
           "at": 8,
-          "tries": 2
+          "tries": 2,
+          "src": "assets/b265-1.jpg",
+          "credit": "www.etsy.com",
+          "source": "https://www.etsy.com/listing/1653098346/cat-breeds-poster-reference-chart",
+          "w": 1588,
+          "h": 2244,
+          "unchecked": true
         }
       ],
       "vo": "vo/b265.flac",
@@ -6624,7 +7286,7 @@
         {
           "kind": "photo",
           "q": "Charles Bronson Hard Times",
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b266.flac",
@@ -6652,14 +7314,20 @@
           "kind": "photo",
           "q": "The Travels of Jaimie McPheeters",
           "star": false,
-          "tries": 2
+          "tries": 2,
+          "src": "assets/b267-0.jpg",
+          "credit": "ahouseinthehills.com",
+          "source": "https://ahouseinthehills.com/living-room-furniture-that-goes-with-dark-wood-floors/",
+          "w": 1456,
+          "h": 816,
+          "unchecked": true
         },
         {
           "kind": "photo",
           "q": "Once Upon a Time in the West poster",
           "star": false,
           "at": 8,
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b267.flac",
@@ -6677,7 +7345,7 @@
         2.64,
         2.88,
         3.6,
-        3.92,
+        4.08,
         4.24,
         4.4,
         4.88,
@@ -6692,14 +7360,20 @@
           "kind": "photo",
           "q": "Kurt Russell skateboard",
           "star": false,
-          "tries": 2
+          "tries": 2,
+          "src": "assets/b268-0.jpg",
+          "credit": "www.tspprocess.com",
+          "source": "https://www.tspprocess.com/",
+          "w": 1867,
+          "h": 2800,
+          "unchecked": true
         },
         {
           "kind": "photo",
           "q": "MGM lion logo",
           "star": false,
           "at": 9,
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b268.flac",
@@ -6732,7 +7406,7 @@
         {
           "kind": "photo",
           "q": "Charles Bronson",
-          "tries": 2
+          "tries": 3
         }
       ],
       "kinetic": {
@@ -6764,7 +7438,7 @@
         {
           "kind": "photo",
           "q": "Charles Bronson",
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b270.flac",
@@ -6786,7 +7460,13 @@
           "kind": "photo",
           "q": "Ennio Morricone",
           "star": false,
-          "tries": 2
+          "tries": 2,
+          "src": "assets/b271-0.jpg",
+          "credit": "www.verywellmind.com",
+          "source": "https://www.verywellmind.com/the-verywell-mind-podcast-5113058",
+          "w": 1080,
+          "h": 1080,
+          "unchecked": true
         }
       ],
       "vo": "vo/b271.flac",
@@ -6817,7 +7497,13 @@
           "kind": "photo",
           "q": "You're in the Navy Now 1951",
           "star": false,
-          "tries": 2
+          "tries": 2,
+          "src": "assets/b272-0.jpg",
+          "credit": "themoviedb.org",
+          "source": "https://www.themoviedb.org/tv/78191-you/images/posters",
+          "w": 1867,
+          "h": 2800,
+          "unchecked": true
         }
       ],
       "vo": "vo/b272.flac",
@@ -6842,7 +7528,13 @@
           "kind": "photo",
           "q": "Once Upon a Time in the West",
           "star": false,
-          "tries": 2
+          "tries": 2,
+          "src": "assets/b273-0.jpg",
+          "credit": "youtube.com",
+          "source": "https://www.youtube.com/watch?v=1gINGB-AOEw",
+          "w": 1280,
+          "h": 720,
+          "unchecked": true
         }
       ],
       "vo": "vo/b273.flac",
