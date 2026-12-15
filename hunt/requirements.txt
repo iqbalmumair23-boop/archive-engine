@@ -3,3 +3,4 @@ requests>=2.31
 pillow>=11.3
 numpy>=1.26
 opencv-python-headless>=4.10
+ddgs>=9.0

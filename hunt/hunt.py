@@ -286,9 +286,28 @@ def commons_search(q, n=8):
         return []
 
 
+def ddg_images(q, n=10):
+    """Keyless fallback when Serper has no credits: DuckDuckGo image search."""
+    try:
+        try:
+            from ddgs import DDGS
+        except ImportError:
+            from duckduckgo_search import DDGS
+        out = []
+        for r in DDGS().images(q, max_results=n) or []:
+            if r.get("image"):
+                out.append({"url": r["image"], "page": r.get("url") or r["image"], "credit": r.get("source") or urlparse(r.get("url", "")).netloc,
+                            "w": r.get("width"), "h": r.get("height")})
+        return out
+    except Exception as e:
+        log(f"    ddg images failed: {e}")
+        return []
+
+
 def google_images(q, n=10):
-    return [{"url": r["imageUrl"], "page": r.get("link", r["imageUrl"]), "credit": r.get("source") or urlparse(r.get("link", "")).netloc,
-             "w": r.get("imageWidth"), "h": r.get("imageHeight")} for r in serper("images", q, n) if r.get("imageUrl")]
+    out = [{"url": r["imageUrl"], "page": r.get("link", r["imageUrl"]), "credit": r.get("source") or urlparse(r.get("link", "")).netloc,
+            "w": r.get("imageWidth"), "h": r.get("imageHeight")} for r in serper("images", q, n) if r.get("imageUrl")]
+    return out or ddg_images(q, n)
 
 
 def shot_year(shot):
