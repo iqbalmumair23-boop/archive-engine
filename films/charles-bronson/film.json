@@ -19,8 +19,10 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Charles Bronson portrait",
-          "tries": 3
+          "q": "Charles Bronson",
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b00.flac",
@@ -49,27 +51,21 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Quentin Tarantino",
+          "q": "Once Upon a Time in Hollywood 2019",
+          "film": "Once Upon a Time in Hollywood",
+          "year": 2019,
           "star": false,
-          "tries": 2,
-          "src": "assets/b01-0.jpg",
-          "credit": "britannica.com",
-          "source": "https://www.britannica.com/facts/Quentin-Tarantino",
-          "w": 1273,
-          "h": 1600,
-          "unchecked": true
+          "from": [
+            "tmdb"
+          ]
         },
         {
           "kind": "photo",
-          "q": "podcast microphone studio",
-          "star": false,
-          "at": 9,
-          "tries": 2,
-          "src": "assets/b01-1.jpg",
-          "credit": "podcasts.apple.com",
-          "source": "https://podcasts.apple.com/nz/new",
-          "w": 1200,
-          "h": 630
+          "q": "Charles Bronson",
+          "from": [
+            "tmdb"
+          ],
+          "at": 12
         }
       ],
       "lower": {
@@ -111,8 +107,13 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Charles Bronson 1970s",
-          "tries": 3
+          "q": "Death Wish 1974",
+          "film": "Death Wish",
+          "year": 1974,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "kinetic": {
@@ -138,9 +139,12 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "James Garner 1960s",
+          "q": "James Garner",
+          "who": "James Garner",
           "star": false,
-          "tries": 3
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "lower": {
@@ -154,22 +158,22 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Kurt Russell young",
+          "q": "Kurt Russell",
+          "who": "Kurt Russell",
           "star": false,
-          "tries": 3
+          "from": [
+            "tmdb"
+          ]
         },
         {
           "kind": "photo",
-          "q": "James Garner 1960s",
+          "q": "James Garner",
+          "who": "James Garner",
           "star": false,
-          "at": 5,
-          "tries": 2,
-          "src": "assets/b04-1.jpg",
-          "credit": "renaissancejewel.com",
-          "source": "https://renaissancejewel.com/products/white-gold-heart-cut-diamond-pav-engagement-ring-with-round-accents-and-prong-setting",
-          "w": 1100,
-          "h": 825,
-          "unchecked": true
+          "from": [
+            "tmdb"
+          ],
+          "at": 5
         }
       ],
       "split": {
@@ -200,9 +204,13 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Kurt Russell child actor 1960s",
+          "q": "The Computer Wore Tennis Shoes 1969",
+          "film": "The Computer Wore Tennis Shoes",
+          "year": 1969,
           "star": false,
-          "tries": 3
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "lower": {
@@ -230,9 +238,13 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "1960s skateboard boy",
+          "q": "Follow Me, Boys! 1966",
+          "film": "Follow Me, Boys!",
+          "year": 1966,
           "star": false,
-          "tries": 3
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b06.flac",
@@ -251,9 +263,13 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "MGM studio lot 1960s",
+          "q": "Guns of Diablo 1965",
+          "film": "Guns of Diablo",
+          "year": 1965,
           "star": false,
-          "tries": 3
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b07.flac",
@@ -275,9 +291,13 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Death Wish Charles Bronson",
+          "q": "Once Upon a Time in the West 1968",
+          "film": "Once Upon a Time in the West",
+          "year": 1968,
           "star": false,
-          "tries": 3
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b08.flac",
@@ -307,9 +327,12 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "vintage skateboard 1960s",
+          "q": "Kurt Russell",
+          "who": "Kurt Russell",
           "star": false,
-          "tries": 3
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b09.flac",
@@ -335,8 +358,13 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Charles Bronson portrait",
-          "tries": 3
+          "q": "Chato's Land 1972",
+          "film": "Chato's Land",
+          "year": 1972,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "kinetic": {
@@ -356,9 +384,13 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "James Garner Great Escape",
+          "q": "Maverick 1994",
+          "film": "Maverick",
+          "year": 1994,
           "star": false,
-          "tries": 3
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b11.flac",
@@ -381,17 +413,9 @@
         {
           "kind": "photo",
           "q": "Charles Bronson",
-          "tries": 2,
-          "src": "assets/b12-0.jpg",
-          "credit": "moonagedaydream.film",
-          "source": "https://moonagedaydream.film/actors/how-tall-was-actor-charles-bronson",
-          "w": 1400,
-          "h": 1750,
-          "focus": {
-            "x": 0.533,
-            "y": 0.321
-          },
-          "face": 0.69
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b12.flac",
@@ -418,9 +442,13 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "The Great Escape 1963 cast",
+          "q": "The Great Escape 1963",
+          "film": "The Great Escape",
+          "year": 1963,
           "star": false,
-          "tries": 3
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "year": 1963,
@@ -449,10 +477,14 @@
       "text": "Steve McQueen. James Garner.",
       "shots": [
         {
-          "kind": "photo",
-          "q": "James Garner Maverick",
+          "kind": "poster",
+          "q": "The Great Escape 1963",
+          "film": "The Great Escape",
+          "year": 1963,
           "star": false,
-          "tries": 3
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b15.flac",
@@ -470,15 +502,12 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "The Great Escape film still",
+          "q": "Steve McQueen",
+          "who": "Steve McQueen",
           "star": false,
-          "tries": 2,
-          "src": "assets/b16-0.jpg",
-          "credit": "www.travelandleisureasia.com",
-          "source": "https://www.travelandleisureasia.com/global/destinations/asia/great-wall-of-china-history-and-facts/",
-          "w": 1920,
-          "h": 1080,
-          "unchecked": true
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b16.flac",
@@ -496,9 +525,12 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Steve McQueen Great Escape",
+          "q": "David McCallum",
+          "who": "David McCallum",
           "star": false,
-          "tries": 3
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "mode": "onair",
@@ -525,14 +557,12 @@
         {
           "kind": "photo",
           "q": "The Great Escape 1963",
+          "film": "The Great Escape",
+          "year": 1963,
           "star": false,
-          "tries": 2,
-          "src": "assets/b18-0.jpg",
-          "credit": "www.pinterest.com",
-          "source": "https://www.pinterest.com/pin/blue-great-dane-a-guide-to-this-beautiful-coat-color--489133209544142059/",
-          "w": 736,
-          "h": 1104,
-          "unchecked": true
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b18.flac",
@@ -552,9 +582,12 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "James Garner 1960s",
+          "q": "James Garner",
+          "who": "James Garner",
           "star": false,
-          "tries": 3
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b19.flac",
@@ -575,15 +608,12 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "James Garner young",
+          "q": "James Garner",
+          "who": "James Garner",
           "star": false,
-          "tries": 2,
-          "src": "assets/b20-0.jpg",
-          "credit": "konahonudivers.com",
-          "source": "https://konahonudivers.com/snorkeling-hawaii-oahu/",
-          "w": 2048,
-          "h": 1152,
-          "unchecked": true
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b20.flac",
@@ -607,8 +637,10 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Charles Bronson Great Escape",
-          "tries": 3
+          "q": "Charles Bronson",
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "file": {
@@ -664,9 +696,13 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "James Garner 1960s",
+          "q": "Maverick 1994",
+          "film": "Maverick",
+          "year": 1994,
           "star": false,
-          "tries": 3
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b23.flac",
@@ -688,15 +724,13 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Steve McQueen Great Escape",
+          "q": "The Great Escape 1963",
+          "film": "The Great Escape",
+          "year": 1963,
           "star": false,
-          "tries": 2,
-          "src": "assets/b24-0.jpg",
-          "credit": "www.deviantart.com",
-          "source": "https://www.deviantart.com/kidkinobi/art/Minecraft-Steve-Pixel-Art-1194906708",
-          "w": 1152,
-          "h": 1152,
-          "unchecked": true
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b24.flac",
@@ -718,10 +752,14 @@
       "text": "Now, Garner was no delicate flower.",
       "shots": [
         {
-          "kind": "photo",
-          "q": "James Garner Great Escape",
+          "kind": "poster",
+          "q": "The Great Escape 1963",
+          "film": "The Great Escape",
+          "year": 1963,
           "star": false,
-          "tries": 3
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b25.flac",
@@ -741,9 +779,12 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "The Great Escape 1963",
+          "q": "James Garner",
+          "who": "James Garner",
           "star": false,
-          "tries": 3
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b26.flac",
@@ -761,9 +802,10 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "James Garner 1960s",
-          "star": false,
-          "tries": 3
+          "q": "Charles Bronson",
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b27.flac",
@@ -780,8 +822,13 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Charles Bronson Great Escape",
-          "tries": 3
+          "q": "The Great Escape 1963",
+          "film": "The Great Escape",
+          "year": 1963,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b28.flac",
@@ -800,16 +847,20 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Steve McQueen Great Escape",
+          "q": "James Garner",
+          "who": "James Garner",
           "star": false,
-          "tries": 3
+          "from": [
+            "tmdb"
+          ]
         },
         {
           "kind": "photo",
-          "q": "The Great Escape 1963",
-          "star": false,
-          "at": 9,
-          "tries": 3
+          "q": "Charles Bronson",
+          "from": [
+            "tmdb"
+          ],
+          "at": 9
         }
       ],
       "vo": "vo/b29.flac",
@@ -841,9 +892,13 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "James Garner 1960s",
+          "q": "The Great Escape 1963",
+          "film": "The Great Escape",
+          "year": 1963,
           "star": false,
-          "tries": 3
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b30.flac",
@@ -863,10 +918,14 @@
       "text": "It involves David McCallum, the man millions later knew as Ducky on NCIS.",
       "shots": [
         {
-          "kind": "photo",
-          "q": "David McCallum 1960s",
+          "kind": "poster",
+          "q": "The Great Escape 1963",
+          "film": "The Great Escape",
+          "year": 1963,
           "star": false,
-          "tries": 3
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "lower": {
@@ -897,9 +956,12 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "David McCallum Man from U.N.C.L.E.",
+          "q": "David McCallum",
+          "who": "David McCallum",
           "star": false,
-          "tries": 3
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "lower": {
@@ -926,9 +988,12 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Great Escape tunnel scene",
+          "q": "Richard Attenborough",
+          "who": "Richard Attenborough",
           "star": false,
-          "tries": 3
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b33.flac",
@@ -951,10 +1016,14 @@
       "text": "Ireland and McCallum divorced in 1967.",
       "shots": [
         {
-          "kind": "photo",
-          "q": "David McCallum Jill Ireland",
+          "kind": "poster",
+          "q": "The Great Escape 1963",
+          "film": "The Great Escape",
+          "year": 1963,
           "star": false,
-          "tries": 3
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b34.flac",
@@ -975,8 +1044,11 @@
         {
           "kind": "photo",
           "q": "Jill Ireland",
+          "who": "Jill Ireland",
           "star": false,
-          "tries": 3
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b35.flac",
@@ -996,9 +1068,12 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "David McCallum 1960s",
+          "q": "David McCallum",
+          "who": "David McCallum",
           "star": false,
-          "tries": 3
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b36.flac",
@@ -1019,10 +1094,14 @@
       "text": "He went on to a long marriage with Katherine Carpenter.",
       "shots": [
         {
-          "kind": "photo",
-          "q": "Jill Ireland Charles Bronson",
+          "kind": "poster",
+          "q": "The Great Escape 1963",
+          "film": "The Great Escape",
+          "year": 1963,
           "star": false,
-          "tries": 3
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b37.flac",
@@ -1046,8 +1125,12 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Charles Bronson Great Escape",
-          "tries": 3
+          "q": "James Garner",
+          "who": "James Garner",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b38.flac",
@@ -1066,9 +1149,10 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Steve McQueen Great Escape",
-          "star": false,
-          "tries": 3
+          "q": "Charles Bronson",
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b39.flac",
@@ -1096,10 +1180,14 @@
       "text": "Still, I rank The Great Escape among Bronson's best work.",
       "shots": [
         {
-          "kind": "photo",
-          "q": "The Great Escape poster 1963",
+          "kind": "poster",
+          "q": "The Great Escape 1963",
+          "film": "The Great Escape",
+          "year": 1963,
           "star": false,
-          "tries": 3
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b40.flac",
@@ -1124,8 +1212,12 @@
         {
           "kind": "photo",
           "q": "The Great Escape 1963",
+          "film": "The Great Escape",
+          "year": 1963,
           "star": false,
-          "tries": 3
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b41.flac",
@@ -1149,9 +1241,12 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "James Garner 1960s",
+          "q": "James Garner",
+          "who": "James Garner",
           "star": false,
-          "tries": 3
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "kinetic": {
@@ -1182,9 +1277,13 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "The Great Escape 1963 cast",
+          "q": "The Great Escape 1963",
+          "film": "The Great Escape",
+          "year": 1963,
           "star": false,
-          "tries": 3
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b44.flac",
@@ -1207,9 +1306,11 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Pennsylvania coal miners 1930s",
+          "q": "coal miners 1930s",
           "star": false,
-          "tries": 3
+          "from": [
+            "commons"
+          ]
         }
       ],
       "vo": "vo/b45.flac",
@@ -1226,15 +1327,14 @@
       "text": "He is claustrophobic.",
       "shots": [
         {
-          "kind": "photo",
-          "q": "coal mine Pennsylvania",
+          "kind": "poster",
+          "q": "The Great Escape 1963",
+          "film": "The Great Escape",
+          "year": 1963,
           "star": false,
-          "tries": 2,
-          "src": "assets/b46-0.jpg",
-          "credit": "blueridgecoal.com",
-          "source": "https://blueridgecoal.com/",
-          "w": 2048,
-          "h": 1363
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b46.flac",
@@ -1251,9 +1351,11 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Pennsylvania coal miners 1930s",
+          "q": "coal miners 1930s",
           "star": false,
-          "tries": 3
+          "from": [
+            "commons"
+          ]
         }
       ],
       "vo": "vo/b47.flac",
@@ -1282,8 +1384,10 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Charles Bronson young",
-          "tries": 3
+          "q": "Charles Bronson",
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b48.flac",
@@ -1304,8 +1408,11 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Charles Bronson Great Escape",
-          "tries": 3
+          "q": "coal miners 1930s",
+          "star": false,
+          "from": [
+            "commons"
+          ]
         }
       ],
       "vo": "vo/b49.flac",
@@ -1332,9 +1439,10 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Pennsylvania coal miners 1930s",
-          "star": false,
-          "tries": 3
+          "q": "Charles Bronson",
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b50.flac",
@@ -1356,14 +1464,11 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "coal mine entrance Pennsylvania",
+          "q": "Pennsylvania coal mine",
           "star": false,
-          "tries": 2,
-          "src": "assets/b51-0.jpg",
-          "credit": "greencarreports.com",
-          "source": "https://www.greencarreports.com/news/1096848_coal-power-plant-that-can-capture-carbon-to-open-in-mid-2016",
-          "w": 2048,
-          "h": 1152
+          "from": [
+            "commons"
+          ]
         }
       ],
       "year": 1921,
@@ -1395,14 +1500,11 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "coal mine Pennsylvania",
+          "q": "coal miners 1930s",
           "star": false,
-          "tries": 2,
-          "src": "assets/b52-0.jpg",
-          "credit": "britannica.com",
-          "source": "https://www.britannica.com/science/coal-fossil-fuel/Coal-types",
-          "w": 1600,
-          "h": 1104
+          "from": [
+            "commons"
+          ]
         }
       ],
       "figure": {
@@ -1431,8 +1533,10 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Charles Bronson 1990s",
-          "tries": 3
+          "q": "Charles Bronson",
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b53.flac",
@@ -1453,9 +1557,11 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "coal miners 1930s",
+          "q": "Ehrenfeld Pennsylvania",
           "star": false,
-          "tries": 3
+          "from": [
+            "commons"
+          ]
         }
       ],
       "vo": "vo/b54.flac",
@@ -1479,9 +1585,10 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Ehrenfeld Pennsylvania coal town",
-          "star": false,
-          "tries": 3
+          "q": "Charles Bronson",
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b55.flac",
@@ -1506,8 +1613,11 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Charles Bronson young",
-          "tries": 3
+          "q": "coal miners 1930s",
+          "star": false,
+          "from": [
+            "commons"
+          ]
         }
       ],
       "vo": "vo/b56.flac",
@@ -1528,8 +1638,10 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Charles Bronson Great Escape",
-          "tries": 3
+          "q": "Charles Bronson",
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b57.flac",
@@ -1547,9 +1659,11 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Great Depression Pennsylvania mining town",
+          "q": "coal miners 1930s",
           "star": false,
-          "tries": 3
+          "from": [
+            "commons"
+          ]
         }
       ],
       "vo": "vo/b58.flac",
@@ -1567,9 +1681,11 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Pennsylvania coal miners 1930s",
+          "q": "Pennsylvania coal mine",
           "star": false,
-          "tries": 3
+          "from": [
+            "commons"
+          ]
         }
       ],
       "vo": "vo/b59.flac",
@@ -1586,9 +1702,13 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Quentin Tarantino 2023",
+          "q": "Pulp Fiction 1994",
+          "film": "Pulp Fiction",
+          "year": 1994,
           "star": false,
-          "tries": 3
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "mode": "onair",
@@ -1611,14 +1731,11 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "coal mine entrance Pennsylvania",
+          "q": "Ehrenfeld Pennsylvania",
           "star": false,
-          "tries": 2,
-          "src": "assets/b61-0.jpg",
-          "credit": "www.powermag.com",
-          "source": "https://www.powermag.com/china-restarting-massive-coal-to-gas-project-after-decade-long-pause/",
-          "w": 1548,
-          "h": 1026
+          "from": [
+            "commons"
+          ]
         }
       ],
       "mode": "offair",
@@ -1642,9 +1759,11 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Pennsylvania coal miners 1930s",
+          "q": "coal miners 1930s",
           "star": false,
-          "tries": 3
+          "from": [
+            "commons"
+          ]
         }
       ],
       "vo": "vo/b62.flac",
@@ -1661,9 +1780,11 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "World War II bomber crew",
+          "q": "B-29 Superfortress crew 1945",
           "star": false,
-          "tries": 3
+          "from": [
+            "commons"
+          ]
         }
       ],
       "vo": "vo/b63.flac",
@@ -1684,14 +1805,10 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "coal mine Pennsylvania",
-          "star": false,
-          "tries": 2,
-          "src": "assets/b64-0.jpg",
-          "credit": "www.ndstudies.gov",
-          "source": "https://www.ndstudies.gov/energy/level2/module-3-coal/what-coal",
-          "w": 1000,
-          "h": 668
+          "q": "Charles Bronson",
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b64.flac",
@@ -1712,9 +1829,13 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "The Great Escape film still",
+          "q": "The Great Escape 1963",
+          "film": "The Great Escape",
+          "year": 1963,
           "star": false,
-          "tries": 3
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b65.flac",
@@ -1743,8 +1864,11 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Charles Bronson young",
-          "tries": 3
+          "q": "coal miners 1930s",
+          "star": false,
+          "from": [
+            "commons"
+          ]
         }
       ],
       "vo": "vo/b66.flac",
@@ -1775,8 +1899,11 @@
         {
           "kind": "photo",
           "q": "Jack Klugman",
+          "who": "Jack Klugman",
           "star": false,
-          "tries": 3
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "lower": {
@@ -1808,9 +1935,12 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "New York 1950s street",
+          "q": "Jack Klugman",
+          "who": "Jack Klugman",
           "star": false,
-          "tries": 3
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b69.flac",
@@ -1835,9 +1965,13 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Jack Klugman",
+          "q": "The Magnificent Seven 1960",
+          "film": "The Magnificent Seven",
+          "year": 1960,
           "star": false,
-          "tries": 3
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b70.flac",
@@ -1856,9 +1990,10 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "1950s boarding house room New York",
-          "star": false,
-          "tries": 3
+          "q": "Charles Bronson",
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b71.flac",
@@ -1876,9 +2011,12 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Times Square 1950",
+          "q": "Jack Klugman",
+          "who": "Jack Klugman",
           "star": false,
-          "tries": 3
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "figure": {
@@ -1904,9 +2042,13 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Jack Klugman Odd Couple",
+          "q": "Twelve Angry Men 1957",
+          "film": "Twelve Angry Men",
+          "year": 1957,
           "star": false,
-          "tries": 3
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b73.flac",
@@ -1930,9 +2072,13 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "New York 1950s street",
+          "q": "Mister Roberts 1955",
+          "film": "Mister Roberts",
+          "year": 1955,
           "star": false,
-          "tries": 3
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b74.flac",
@@ -1954,8 +2100,12 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Charles Bronson 1950s",
-          "tries": 3
+          "q": "Henry Fonda",
+          "who": "Henry Fonda",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "file": {
@@ -1986,9 +2136,13 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Jack Klugman Quincy",
+          "q": "Goodbye, Columbus 1969",
+          "film": "Goodbye, Columbus",
+          "year": 1969,
           "star": false,
-          "tries": 3
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b76.flac",
@@ -2016,9 +2170,13 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Mister Roberts Broadway 1948",
+          "q": "Mister Roberts 1955",
+          "film": "Mister Roberts",
+          "year": 1955,
           "star": false,
-          "tries": 3
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b77.flac",
@@ -2045,15 +2203,21 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "New York 1950s street",
+          "q": "The Magnificent Seven 1960",
+          "film": "The Magnificent Seven",
+          "year": 1960,
           "star": false,
-          "tries": 3
+          "from": [
+            "tmdb"
+          ]
         },
         {
           "kind": "photo",
-          "q": "Charles Bronson Magnificent Seven",
-          "at": 8,
-          "tries": 3
+          "q": "Charles Bronson",
+          "from": [
+            "tmdb"
+          ],
+          "at": 8
         }
       ],
       "vo": "vo/b78.flac",
@@ -2085,8 +2249,11 @@
         {
           "kind": "photo",
           "q": "Jack Klugman",
+          "who": "Jack Klugman",
           "star": false,
-          "tries": 3
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b79.flac",
@@ -2111,9 +2278,13 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "New York 1950s street",
+          "q": "The Magnificent Seven 1960",
+          "film": "The Magnificent Seven",
+          "year": 1960,
           "star": false,
-          "tries": 3
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b80.flac",
@@ -2135,8 +2306,10 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Charles Bronson 1950s",
-          "tries": 3
+          "q": "Charles Bronson",
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b81.flac",
@@ -2154,8 +2327,12 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Charles Bronson Magnificent Seven",
-          "tries": 3
+          "q": "Jack Klugman",
+          "who": "Jack Klugman",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b82.flac",
@@ -2171,15 +2348,13 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Jack Klugman",
+          "q": "The Magnificent Seven 1960",
+          "film": "The Magnificent Seven",
+          "year": 1960,
           "star": false,
-          "tries": 2,
-          "src": "assets/b83-0.jpg",
-          "credit": "freepik.com",
-          "source": "https://www.freepik.com/premium-photo/valley-colca-river-with-agricultural-terraces-famous-touristic-site-arequipa-peruvian-andes_33874611.htm",
-          "w": 2000,
-          "h": 1333,
-          "unchecked": true
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b83.flac",
@@ -2200,9 +2375,12 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "James Garner Maverick",
+          "q": "James Garner",
+          "who": "James Garner",
           "star": false,
-          "tries": 3
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b84.flac",
@@ -2221,9 +2399,10 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "New York 1950s street",
-          "star": false,
-          "tries": 3
+          "q": "Charles Bronson",
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b85.flac",
@@ -2250,8 +2429,12 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Charles Bronson 1950s",
-          "tries": 3
+          "q": "Jack Klugman",
+          "who": "Jack Klugman",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b86.flac",
@@ -2271,15 +2454,13 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Death Wish 1974",
+          "q": "Once Upon a Time in the West 1968",
+          "film": "Once Upon a Time in the West",
+          "year": 1968,
           "star": false,
-          "tries": 2,
-          "src": "assets/b87-0.jpg",
-          "credit": "wallpapercave.com",
-          "source": "https://wallpapercave.com/have-a-nice-death-wallpapers",
-          "w": 1920,
-          "h": 1920,
-          "unchecked": true
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b87.flac",
@@ -2302,9 +2483,10 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "coal miners 1930s",
-          "star": false,
-          "tries": 3
+          "q": "Charles Bronson",
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b88.flac",
@@ -2327,8 +2509,13 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Charles Bronson Magnificent Seven",
-          "tries": 3
+          "q": "The Magnificent Seven 1960",
+          "film": "The Magnificent Seven",
+          "year": 1960,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b89.flac",
@@ -2348,9 +2535,13 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Steve McQueen Great Escape",
+          "q": "The Magnificent Seven 1960",
+          "film": "The Magnificent Seven",
+          "year": 1960,
           "star": false,
-          "tries": 3
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "year": 1960,
@@ -2379,9 +2570,12 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "The Magnificent Seven 1960 cast",
+          "q": "Yul Brynner",
+          "who": "Yul Brynner",
           "star": false,
-          "tries": 3
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b91.flac",
@@ -2398,10 +2592,14 @@
       "text": "In one scene, the village boys admire him because he is a gunfighter.",
       "shots": [
         {
-          "kind": "photo",
-          "q": "Magnificent Seven Bernardo O'Reilly",
+          "kind": "poster",
+          "q": "The Magnificent Seven 1960",
+          "film": "The Magnificent Seven",
+          "year": 1960,
           "star": false,
-          "tries": 3
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b92.flac",
@@ -2428,9 +2626,10 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Jack Klugman",
-          "star": false,
-          "tries": 3
+          "q": "Charles Bronson",
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b93.flac",
@@ -2453,9 +2652,12 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "New York 1950s street",
+          "q": "Jack Klugman",
+          "who": "Jack Klugman",
           "star": false,
-          "tries": 3
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b94.flac",
@@ -2478,8 +2680,13 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Charles Bronson 1950s",
-          "tries": 3
+          "q": "The Magnificent Seven 1960",
+          "film": "The Magnificent Seven",
+          "year": 1960,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b95.flac",
@@ -2504,8 +2711,10 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Charles Bronson Magnificent Seven",
-          "tries": 3
+          "q": "Charles Bronson",
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b96.flac",
@@ -2534,16 +2743,23 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Kurt Russell 1960s Disney",
+          "q": "The Computer Wore Tennis Shoes 1969",
+          "film": "The Computer Wore Tennis Shoes",
+          "year": 1969,
           "star": false,
-          "tries": 3
+          "from": [
+            "tmdb"
+          ]
         },
         {
           "kind": "photo",
-          "q": "The Travels of Jaimie McPheeters",
+          "q": "Kurt Russell",
+          "who": "Kurt Russell",
           "star": false,
-          "at": 8,
-          "tries": 3
+          "from": [
+            "tmdb"
+          ],
+          "at": 8
         }
       ],
       "year": 1963,
@@ -2575,9 +2791,10 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Kurt Russell young",
-          "star": false,
-          "tries": 3
+          "q": "Charles Bronson",
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b99.flac",
@@ -2596,9 +2813,13 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Kurt Russell young",
+          "q": "Follow Me, Boys! 1966",
+          "film": "Follow Me, Boys!",
+          "year": 1966,
           "star": false,
-          "tries": 3
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "mode": "onair",
@@ -2619,9 +2840,12 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Kurt Russell Jaimie McPheeters",
+          "q": "Kurt Russell",
+          "who": "Kurt Russell",
           "star": false,
-          "tries": 3
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b101.flac",
@@ -2650,9 +2874,13 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Kurt Russell Travels of Jaimie McPheeters",
+          "q": "Guns of Diablo 1965",
+          "film": "Guns of Diablo",
+          "year": 1965,
           "star": false,
-          "tries": 3
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b102.flac",
@@ -2682,9 +2910,12 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "remote control airplane 1960s",
+          "q": "Kurt Russell",
+          "who": "Kurt Russell",
           "star": false,
-          "tries": 3
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "figure": {
@@ -2708,9 +2939,13 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Jimmy Kimmel Live studio",
+          "q": "The Computer Wore Tennis Shoes 1969",
+          "film": "The Computer Wore Tennis Shoes",
+          "year": 1969,
           "star": false,
-          "tries": 3
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b104.flac",
@@ -2734,14 +2969,10 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "vintage model airplane",
-          "star": false,
-          "tries": 2,
-          "src": "assets/b105-0.jpg",
-          "credit": "protectotank.com.mx",
-          "source": "https://protectotank.com.mx/?w=88576778107",
-          "w": 960,
-          "h": 639
+          "q": "Charles Bronson",
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b105.flac",
@@ -2760,8 +2991,12 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Charles Bronson 1960s",
-          "tries": 3
+          "q": "Kurt Russell",
+          "who": "Kurt Russell",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b106.flac",
@@ -2779,9 +3014,10 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "vintage skateboard 1960s",
-          "star": false,
-          "tries": 3
+          "q": "Charles Bronson",
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b107.flac",
@@ -2798,9 +3034,13 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "1960s film studio trailer dressing room",
+          "q": "Follow Me, Boys! 1966",
+          "film": "Follow Me, Boys!",
+          "year": 1966,
           "star": false,
-          "tries": 3
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b108.flac",
@@ -2821,9 +3061,13 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Kurt Russell child actor 1960s",
+          "q": "Guns of Diablo 1965",
+          "film": "Guns of Diablo",
+          "year": 1965,
           "star": false,
-          "tries": 3
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b109.flac",
@@ -2846,9 +3090,12 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Kurt Russell young",
+          "q": "Kurt Russell",
+          "who": "Kurt Russell",
           "star": false,
-          "tries": 3
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b110.flac",
@@ -2864,9 +3111,12 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Kurt Russell 1960s Disney",
+          "q": "Kurt Russell",
+          "who": "Kurt Russell",
           "star": false,
-          "tries": 3
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b111.flac",
@@ -2889,9 +3139,10 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Kurt Russell Jaimie McPheeters",
-          "star": false,
-          "tries": 3
+          "q": "Charles Bronson",
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b112.flac",
@@ -2908,15 +3159,23 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Kurt Russell young",
+          "q": "The Computer Wore Tennis Shoes 1969",
+          "film": "The Computer Wore Tennis Shoes",
+          "year": 1969,
           "star": false,
-          "tries": 3
+          "from": [
+            "tmdb"
+          ]
         },
         {
           "kind": "photo",
-          "q": "Charles Bronson 1960s",
-          "at": 10,
-          "tries": 3
+          "q": "Kurt Russell",
+          "who": "Kurt Russell",
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 10
         }
       ],
       "file": {
@@ -2980,9 +3239,10 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "vintage skateboard 1960s",
-          "star": false,
-          "tries": 3
+          "q": "Charles Bronson",
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b115.flac",
@@ -3001,9 +3261,12 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Kurt Russell young",
+          "q": "Kurt Russell",
+          "who": "Kurt Russell",
           "star": false,
-          "tries": 3
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b116.flac",
@@ -3022,9 +3285,10 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Kurt Russell Jaimie McPheeters",
-          "star": false,
-          "tries": 3
+          "q": "Charles Bronson",
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b117.flac",
@@ -3046,8 +3310,12 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Charles Bronson 1960s",
-          "tries": 3
+          "q": "Kurt Russell",
+          "who": "Kurt Russell",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b118.flac",
@@ -3069,9 +3337,13 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Kurt Russell Travels of Jaimie McPheeters",
+          "q": "Follow Me, Boys! 1966",
+          "film": "Follow Me, Boys!",
+          "year": 1966,
           "star": false,
-          "tries": 3
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b119.flac",
@@ -3089,16 +3361,20 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "vintage skateboard 1960s",
-          "star": false,
-          "tries": 3
+          "q": "Charles Bronson",
+          "from": [
+            "tmdb"
+          ]
         },
         {
           "kind": "photo",
-          "q": "Kurt Russell young",
+          "q": "Kurt Russell",
+          "who": "Kurt Russell",
           "star": false,
-          "at": 9,
-          "tries": 3
+          "from": [
+            "tmdb"
+          ],
+          "at": 9
         }
       ],
       "kinetic": {
@@ -3133,9 +3409,10 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Kurt Russell Jaimie McPheeters",
-          "star": false,
-          "tries": 3
+          "q": "Charles Bronson",
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b121.flac",
@@ -3158,8 +3435,12 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Charles Bronson 1960s",
-          "tries": 3
+          "q": "Kurt Russell",
+          "who": "Kurt Russell",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b122.flac",
@@ -3178,15 +3459,10 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "vintage skateboard 1960s",
-          "star": false,
-          "tries": 2,
-          "src": "assets/b123-0.jpg",
-          "credit": "fashiongonerogue.com",
-          "source": "https://www.fashiongonerogue.com/8-beautiful-ideas-style-your-vintage-clothes-modern-look/",
-          "w": 800,
-          "h": 1198,
-          "unchecked": true
+          "q": "Charles Bronson",
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b123.flac",
@@ -3205,15 +3481,13 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Kurt Russell child actor 1960s",
+          "q": "Guns of Diablo 1965",
+          "film": "Guns of Diablo",
+          "year": 1965,
           "star": false,
-          "tries": 2,
-          "src": "assets/b124-0.jpg",
-          "credit": "hotels.com",
-          "source": "https://www.hotels.com/go/usa/seattle-things-to-do",
-          "w": 1600,
-          "h": 1066,
-          "unchecked": true
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b124.flac",
@@ -3235,9 +3509,12 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Kurt Russell skateboard",
+          "q": "Kurt Russell",
+          "who": "Kurt Russell",
           "star": false,
-          "tries": 3
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b125.flac",
@@ -3259,9 +3536,12 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Kurt Russell young",
+          "q": "Kurt Russell",
+          "who": "Kurt Russell",
           "star": false,
-          "tries": 3
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b126.flac",
@@ -3281,15 +3561,10 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Kurt Russell Jaimie McPheeters",
-          "star": false,
-          "tries": 2,
-          "src": "assets/b127-0.jpg",
-          "credit": "hli3dfx.com",
-          "source": "https://hli3dfx.com/product/wacky-races-penelope-pitstop-compact-pussycat-figure-and-car-uel-winner/",
-          "w": 900,
-          "h": 900,
-          "unchecked": true
+          "q": "Charles Bronson",
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b127.flac",
@@ -3307,15 +3582,13 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "1960s skateboard boy",
+          "q": "The Computer Wore Tennis Shoes 1969",
+          "film": "The Computer Wore Tennis Shoes",
+          "year": 1969,
           "star": false,
-          "tries": 2,
-          "src": "assets/b128-0.jpg",
-          "credit": "in.pinterest.com",
-          "source": "https://in.pinterest.com/pin/4011087179481117/",
-          "w": 1080,
-          "h": 1920,
-          "unchecked": true
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b128.flac",
@@ -3343,8 +3616,12 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Charles Bronson 1960s",
-          "tries": 3
+          "q": "Kurt Russell",
+          "who": "Kurt Russell",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b129.flac",
@@ -3368,15 +3645,10 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "vintage skateboard 1960s",
-          "star": false,
-          "tries": 2,
-          "src": "assets/b130-0.jpg",
-          "credit": "blogkeepcalmandsmile.blogspot.com",
-          "source": "https://blogkeepcalmandsmile.blogspot.com/2013/01/vintage.html",
-          "w": 1278,
-          "h": 1278,
-          "unchecked": true
+          "q": "Charles Bronson",
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b130.flac",
@@ -3393,9 +3665,13 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Kurt Russell 1960s Disney",
+          "q": "Follow Me, Boys! 1966",
+          "film": "Follow Me, Boys!",
+          "year": 1966,
           "star": false,
-          "tries": 3
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b131.flac",
@@ -3414,9 +3690,12 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Kurt Russell young",
+          "q": "Kurt Russell",
+          "who": "Kurt Russell",
           "star": false,
-          "tries": 3
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b132.flac",
@@ -3433,9 +3712,13 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "MGM studios Culver City",
+          "q": "Guns of Diablo 1965",
+          "film": "Guns of Diablo",
+          "year": 1965,
           "star": false,
-          "tries": 3
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b133.flac",
@@ -3465,9 +3748,10 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Kurt Russell Jaimie McPheeters",
-          "star": false,
-          "tries": 3
+          "q": "Charles Bronson",
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b134.flac",
@@ -3485,9 +3769,12 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "vintage skateboard 1960s",
+          "q": "Kurt Russell",
+          "who": "Kurt Russell",
           "star": false,
-          "tries": 3
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b135.flac",
@@ -3514,9 +3801,13 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Kurt Russell young",
+          "q": "The Computer Wore Tennis Shoes 1969",
+          "film": "The Computer Wore Tennis Shoes",
+          "year": 1969,
           "star": false,
-          "tries": 3
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b136.flac",
@@ -3545,8 +3836,12 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Charles Bronson 1960s",
-          "tries": 3
+          "q": "Kurt Russell",
+          "who": "Kurt Russell",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b137.flac",
@@ -3566,15 +3861,10 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "vintage skateboard 1960s",
-          "star": false,
-          "tries": 2,
-          "src": "assets/b138-0.jpg",
-          "credit": "www.freepik.com",
-          "source": "https://www.freepik.com/premium-ai-image/vintage-nostalgia-creating-scenes-with-classic-typography-retro-styles_253753483.htm",
-          "w": 626,
-          "h": 626,
-          "unchecked": true
+          "q": "Charles Bronson",
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b138.flac",
@@ -3597,15 +3887,12 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Kurt Russell young",
+          "q": "Kurt Russell",
+          "who": "Kurt Russell",
           "star": false,
-          "tries": 2,
-          "src": "assets/b139-0.jpg",
-          "credit": "medicaldrape.com",
-          "source": "https://www.medicaldrape.com/blog/how-to-drape-the-four-corners-of-the-surgical-drape_b202",
-          "w": 800,
-          "h": 800,
-          "unchecked": true
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b139.flac",
@@ -3639,21 +3926,22 @@
         {
           "kind": "photo",
           "q": "The Dirty Dozen 1967",
+          "film": "The Dirty Dozen",
+          "year": 1967,
           "star": false,
-          "tries": 2,
-          "src": "assets/b141-0.jpg",
-          "credit": "www.etsy.com",
-          "source": "https://www.etsy.com/uk/market/cats_in_fine_art_posters",
-          "w": 800,
-          "h": 800,
-          "unchecked": true
+          "from": [
+            "tmdb"
+          ]
         },
         {
           "kind": "photo",
-          "q": "Lee Marvin Dirty Dozen",
+          "q": "Lee Marvin",
+          "who": "Lee Marvin",
           "star": false,
-          "at": 8,
-          "tries": 3
+          "from": [
+            "tmdb"
+          ],
+          "at": 8
         }
       ],
       "year": 1967,
@@ -3685,15 +3973,13 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "The Dirty Dozen 1967 cast",
+          "q": "The Dirty Dozen 1967",
+          "film": "The Dirty Dozen",
+          "year": 1967,
           "star": false,
-          "tries": 2,
-          "src": "assets/b142-0.jpg",
-          "credit": "www.pinterest.com",
-          "source": "https://www.pinterest.com/pin/monsieur-hulot--9007267977313605/",
-          "w": 1280,
-          "h": 1707,
-          "unchecked": true
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b142.flac",
@@ -3710,15 +3996,12 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "The Dirty Dozen film still",
+          "q": "Lee Marvin",
+          "who": "Lee Marvin",
           "star": false,
-          "tries": 2,
-          "src": "assets/b143-0.jpg",
-          "credit": "anwb.nl",
-          "source": "https://www.anwb.nl/eropuit/uitjes-en-tickets/getyourguide/oahu--snorkeltour-met-haaien-zonder-kooi",
-          "w": 1185,
-          "h": 616,
-          "unchecked": true
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b143.flac",
@@ -3736,15 +4019,12 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Lee Marvin Dirty Dozen",
+          "q": "Ernest Borgnine",
+          "who": "Ernest Borgnine",
           "star": false,
-          "tries": 2,
-          "src": "assets/b144-0.jpg",
-          "credit": "eattheweeds.com",
-          "source": "https://www.eattheweeds.com/harvest-moonwort/",
-          "w": 1024,
-          "h": 773,
-          "unchecked": true
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b144.flac",
@@ -3762,15 +4042,13 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "The Dirty Dozen poster",
+          "q": "The Dirty Dozen 1967",
+          "film": "The Dirty Dozen",
+          "year": 1967,
           "star": false,
-          "tries": 2,
-          "src": "assets/b145-0.jpg",
-          "credit": "themoviedb.org",
-          "source": "https://www.themoviedb.org/movie/1654-the-dirty-dozen/images/posters",
-          "w": 1000,
-          "h": 1500,
-          "unchecked": true
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b145.flac",
@@ -3788,15 +4066,12 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Robert Aldrich director",
+          "q": "Robert Aldrich",
+          "who": "Robert Aldrich",
           "star": false,
-          "tries": 2,
-          "src": "assets/b146-0.jpg",
-          "credit": "storage.googleapis.com",
-          "source": "https://storage.googleapis.com/dfawzzjlvunhre/funny-cartoon-pictures-and-jokes.html",
-          "w": 2048,
-          "h": 1536,
-          "unchecked": true
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b146.flac",
@@ -3814,15 +4089,11 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Ehrenfeld Pennsylvania coal town",
+          "q": "coal miners 1930s",
           "star": false,
-          "tries": 2,
-          "src": "assets/b147-0.jpg",
-          "credit": "www.imdb.com",
-          "source": "https://www.imdb.com/title/tt0101065/mediaviewer/rm3518586368",
-          "w": 1400,
-          "h": 2100,
-          "unchecked": true
+          "from": [
+            "commons"
+          ]
         }
       ],
       "mode": "onair",
@@ -3846,15 +4117,12 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "podcast microphone studio",
+          "q": "Quentin Tarantino",
+          "who": "Quentin Tarantino",
           "star": false,
-          "tries": 2,
-          "src": "assets/b148-0.jpg",
-          "credit": "apps.apple.com",
-          "source": "https://apps.apple.com/gb/app/apple-podcasts/id525463029",
-          "w": 1200,
-          "h": 630,
-          "unchecked": true
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b148.flac",
@@ -3875,8 +4143,10 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Charles Bronson Dirty Dozen",
-          "tries": 3
+          "q": "Charles Bronson",
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b149.flac",
@@ -3903,15 +4173,12 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "The Dirty Dozen 1967 cast",
+          "q": "Clint Walker",
+          "who": "Clint Walker",
           "star": false,
-          "tries": 2,
-          "src": "assets/b150-0.jpg",
-          "credit": "theridgekids.com",
-          "source": "https://theridgekids.com/products/tween-swimwear-two-piece-fresh-floral-pink-crochet-shade-critters",
-          "w": 1080,
-          "h": 1080,
-          "unchecked": true
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b150.flac",
@@ -3933,15 +4200,12 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "The Dirty Dozen film still",
+          "q": "Donald Sutherland",
+          "who": "Donald Sutherland",
           "star": false,
-          "tries": 2,
-          "src": "assets/b151-0.jpg",
-          "credit": "mostviraltoday.com",
-          "source": "https://mostviraltoday.com/story/20-cat-breeds-known-for-their-remarkably-long-lifespans-and-579dc04f#slide-1",
-          "w": 1920,
-          "h": 1080,
-          "unchecked": true
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "lower": {
@@ -3968,9 +4232,13 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Lee Marvin Dirty Dozen",
+          "q": "The Dirty Dozen 1967",
+          "film": "The Dirty Dozen",
+          "year": 1967,
           "star": false,
-          "tries": 3
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b152.flac",
@@ -3994,15 +4262,13 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Dirty Dozen cast",
+          "q": "The Dirty Dozen 1967",
+          "film": "The Dirty Dozen",
+          "year": 1967,
           "star": false,
-          "tries": 2,
-          "src": "assets/b153-0.jpg",
-          "credit": "troublemaker.fandom.com",
-          "source": "https://troublemaker.fandom.com/wiki/The_Dirty_Dozen_(1967_film)",
-          "w": 1000,
-          "h": 1426,
-          "unchecked": true
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "figure": {
@@ -4028,9 +4294,12 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "The Dirty Dozen 1967",
+          "q": "Robert Aldrich",
+          "who": "Robert Aldrich",
           "star": false,
-          "tries": 3
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b154.flac",
@@ -4051,28 +4320,22 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Clint Walker Dirty Dozen",
+          "q": "Clint Walker",
+          "who": "Clint Walker",
           "star": false,
-          "tries": 2,
-          "src": "assets/b155-0.jpg",
-          "credit": "kmbreeding.weebly.com",
-          "source": "http://kmbreeding.weebly.com/budgie-mutations.html",
-          "w": 948,
-          "h": 1024,
-          "unchecked": true
+          "from": [
+            "tmdb"
+          ]
         },
         {
           "kind": "photo",
-          "q": "Donald Sutherland Dirty Dozen",
+          "q": "Donald Sutherland",
+          "who": "Donald Sutherland",
           "star": false,
-          "at": 10,
-          "tries": 2,
-          "src": "assets/b155-1.jpg",
-          "credit": "www.tyred.se",
-          "source": "https://www.tyred.se/michelin-pilot-sport-4s",
-          "w": 1400,
-          "h": 1627,
-          "unchecked": true
+          "from": [
+            "tmdb"
+          ],
+          "at": 10
         }
       ],
       "figure": {
@@ -4120,15 +4383,12 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Robert Aldrich director",
+          "q": "Donald Sutherland",
+          "who": "Donald Sutherland",
           "star": false,
-          "tries": 2,
-          "src": "assets/b156-0.jpg",
-          "credit": "www.wthr.com",
-          "source": "https://www.wthr.com/article/sports/motor/indycar/get-360-degree-look-ims-view-picking-your-seats/531-613fce71-71d3-432b-8c99-2b5878cb050b",
-          "w": 1140,
-          "h": 641,
-          "unchecked": true
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b156.flac",
@@ -4153,8 +4413,10 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Charles Bronson Dirty Dozen",
-          "tries": 3
+          "q": "Charles Bronson",
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b157.flac",
@@ -4176,15 +4438,13 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Dirty Dozen cast",
+          "q": "The Dirty Dozen 1967",
+          "film": "The Dirty Dozen",
+          "year": 1967,
           "star": false,
-          "tries": 2,
-          "src": "assets/b158-0.jpg",
-          "credit": "screenrant.com",
-          "source": "https://screenrant.com/db/tv-show/the-dirty-dozen/",
-          "w": 780,
-          "h": 1097,
-          "unchecked": true
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b158.flac",
@@ -4210,9 +4470,13 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "The Dirty Dozen 1967 cast",
+          "q": "Death Hunt 1981",
+          "film": "Death Hunt",
+          "year": 1981,
           "star": false,
-          "tries": 3
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b159.flac",
@@ -4234,15 +4498,13 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Death Hunt 1981",
+          "q": "You're in the Navy Now 1951",
+          "film": "You're in the Navy Now",
+          "year": 1951,
           "star": false,
-          "tries": 2,
-          "src": "assets/b160-0.jpg",
-          "credit": "stock.adobe.com",
-          "source": "https://stock.adobe.com/images/grim-reaper-generative-ai-death-illustration-of-a-scary-horror-shot/567721271",
-          "w": 1000,
-          "h": 667,
-          "unchecked": true
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b160.flac",
@@ -4268,15 +4530,13 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "The Dirty Dozen film still",
+          "q": "The Dirty Dozen 1967",
+          "film": "The Dirty Dozen",
+          "year": 1967,
           "star": false,
-          "tries": 2,
-          "src": "assets/b161-0.jpg",
-          "credit": "www.theknot.com",
-          "source": "https://www.theknot.com/marketplace/flinn-block-hall-albany-or-281807",
-          "w": 1920,
-          "h": 1080,
-          "unchecked": true
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "year": 1981,
@@ -4312,15 +4572,12 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Lee Marvin Dirty Dozen",
+          "q": "Lee Marvin",
+          "who": "Lee Marvin",
           "star": false,
-          "tries": 2,
-          "src": "assets/b162-0.jpg",
-          "credit": "aucfree.com",
-          "source": "https://aucfree.com/items/g1072853299",
-          "w": 1200,
-          "h": 857,
-          "unchecked": true
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b162.flac",
@@ -4339,15 +4596,13 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Lee Marvin Death Hunt",
+          "q": "Death Hunt 1981",
+          "film": "Death Hunt",
+          "year": 1981,
           "star": false,
-          "tries": 2,
-          "src": "assets/b163-0.jpg",
-          "credit": "muhammad-zakra.itch.io",
-          "source": "https://muhammad-zakra.itch.io/arrow-escape-brain-game",
-          "w": 603,
-          "h": 599,
-          "unchecked": true
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b163.flac",
@@ -4370,9 +4625,12 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "The Dirty Dozen 1967",
+          "q": "Lee Marvin",
+          "who": "Lee Marvin",
           "star": false,
-          "tries": 3
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b164.flac",
@@ -4395,15 +4653,10 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Lee Marvin Dirty Dozen",
-          "star": false,
-          "tries": 2,
-          "src": "assets/b165-0.jpg",
-          "credit": "rd.com",
-          "source": "https://www.rd.com/list/hilarious-cat-memes-youll-laugh-at-every-time/",
-          "w": 1600,
-          "h": 1600,
-          "unchecked": true
+          "q": "Charles Bronson",
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b165.flac",
@@ -4425,8 +4678,13 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Charles Bronson Dirty Dozen",
-          "tries": 3
+          "q": "The Dirty Dozen 1967",
+          "film": "The Dirty Dozen",
+          "year": 1967,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b166.flac",
@@ -4447,15 +4705,12 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Dirty Dozen cast",
+          "q": "Lee Marvin",
+          "who": "Lee Marvin",
           "star": false,
-          "tries": 2,
-          "src": "assets/b167-0.jpg",
-          "credit": "moonagedaydream.film",
-          "source": "https://moonagedaydream.film/actors/dirty-dozen-actors",
-          "w": 600,
-          "h": 900,
-          "unchecked": true
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b167.flac",
@@ -4481,8 +4736,13 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Charles Bronson Once Upon a Time in the West",
-          "tries": 3
+          "q": "Once Upon a Time in the West 1968",
+          "film": "Once Upon a Time in the West",
+          "year": 1968,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b169.flac",
@@ -4507,15 +4767,12 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Alain Delon 1968",
+          "q": "Alain Delon",
+          "who": "Alain Delon",
           "star": false,
-          "tries": 2,
-          "src": "assets/b170-0.jpg",
-          "credit": "cattree.uk",
-          "source": "https://cattree.uk/choosing-your-cats-breed/",
-          "w": 1280,
-          "h": 1280,
-          "unchecked": true
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b170.flac",
@@ -4543,15 +4800,10 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Sergio Leone",
-          "star": false,
-          "tries": 2,
-          "src": "assets/b171-0.jpg",
-          "credit": "phonemantra.com",
-          "source": "https://phonemantra.com/the-perks-abundant-benefits-of-amazon-prime-membership/",
-          "w": 1024,
-          "h": 512,
-          "unchecked": true
+          "q": "Charles Bronson",
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b171.flac",
@@ -4578,15 +4830,12 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Alain Delon 1968",
+          "q": "Alain Delon",
+          "who": "Alain Delon",
           "star": false,
-          "tries": 2,
-          "src": "assets/b172-0.jpg",
-          "credit": "www.history.com",
-          "source": "http://www.history.com/news/from-sputnik-to-spacewalking-7-soviet-space-firsts",
-          "w": 2800,
-          "h": 2016,
-          "unchecked": true
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b172.flac",
@@ -4604,15 +4853,13 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Alain Delon Farewell Friend",
+          "q": "Farewell, Friend 1968",
+          "film": "Farewell, Friend",
+          "year": 1968,
           "star": false,
-          "tries": 2,
-          "src": "assets/b173-0.jpg",
-          "credit": "www.ulta.com",
-          "source": "https://www.ulta.com/p/silk-sunscreen-spf-50-weightless-mineral-sunscreen-pimprod2049091?sku=2634113",
-          "w": 2000,
-          "h": 2000,
-          "unchecked": true
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "lower": {
@@ -4638,15 +4885,13 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Adieu l'ami 1968",
+          "q": "Le Samouraï 1967",
+          "film": "Le Samouraï",
+          "year": 1967,
           "star": false,
-          "tries": 2,
-          "src": "assets/b174-0.jpg",
-          "credit": "wallpapers.com",
-          "source": "https://wallpapers.com/picture/funny-cat-memes-pictures-d8lv0mys8gq9qnwd.html",
-          "w": 2400,
-          "h": 1643,
-          "unchecked": true
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "year": 1968,
@@ -4672,8 +4917,13 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Charles Bronson 1968",
-          "tries": 3
+          "q": "Once Upon a Time in the West 1968",
+          "film": "Once Upon a Time in the West",
+          "year": 1968,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b175.flac",
@@ -4692,15 +4942,12 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Alain Delon young",
+          "q": "Alain Delon",
+          "who": "Alain Delon",
           "star": false,
-          "tries": 2,
-          "src": "assets/b176-0.jpg",
-          "credit": "uk.pinterest.com",
-          "source": "https://uk.pinterest.com/pin/alain-delon-in-full-sun-1960--941604234576134254/",
-          "w": 736,
-          "h": 870,
-          "unchecked": true
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b176.flac",
@@ -4719,8 +4966,12 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Charles Bronson Once Upon a Time in the West",
-          "tries": 3
+          "q": "Alain Delon",
+          "who": "Alain Delon",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b177.flac",
@@ -4747,15 +4998,10 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Alain Delon 1968",
-          "star": false,
-          "tries": 2,
-          "src": "assets/b178-0.jpg",
-          "credit": "hookedonhouses.net",
-          "source": "https://hookedonhouses.net/2013/10/28/sets-baz-luhrmanns-great-gatsby/",
-          "w": 600,
-          "h": 600,
-          "unchecked": true
+          "q": "Charles Bronson",
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b178.flac",
@@ -4782,15 +5028,13 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Paris 1960s cinema",
+          "q": "Farewell, Friend 1968",
+          "film": "Farewell, Friend",
+          "year": 1968,
           "star": false,
-          "tries": 2,
-          "src": "assets/b179-0.jpg",
-          "credit": "wallpaperaccess.com",
-          "source": "https://wallpaperaccess.com/4k-paris",
-          "w": 2800,
-          "h": 1575,
-          "unchecked": true
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b179.flac",
@@ -4812,15 +5056,13 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Sergio Leone",
+          "q": "Once Upon a Time in the West 1968",
+          "film": "Once Upon a Time in the West",
+          "year": 1968,
           "star": false,
-          "tries": 2,
-          "src": "assets/b180-0.jpg",
-          "credit": "pexels.com",
-          "source": "https://www.pexels.com/search/photos+143+305*70/",
-          "w": 2240,
-          "h": 2800,
-          "unchecked": true
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b180.flac",
@@ -4840,8 +5082,12 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Charles Bronson 1968",
-          "tries": 3
+          "q": "Alain Delon",
+          "who": "Alain Delon",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b181.flac",
@@ -4860,8 +5106,10 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Charles Bronson Once Upon a Time in the West",
-          "tries": 3
+          "q": "Charles Bronson",
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b182.flac",
@@ -4879,15 +5127,13 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Alain Delon 1968",
+          "q": "Le Samouraï 1967",
+          "film": "Le Samouraï",
+          "year": 1967,
           "star": false,
-          "tries": 2,
-          "src": "assets/b183-0.jpg",
-          "credit": "pinterest.com",
-          "source": "https://www.pinterest.com/pin/mia-miami-international-airport-terminal-map--100275529182922898/",
-          "w": 540,
-          "h": 707,
-          "unchecked": true
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b183.flac",
@@ -4912,9 +5158,12 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Once Upon a Time in the West 1968",
+          "q": "Sergio Leone",
+          "who": "Sergio Leone",
           "star": false,
-          "tries": 3
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "lower": {
@@ -4936,15 +5185,13 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "1960s television western set",
+          "q": "A Fistful of Dollars 1964",
+          "film": "A Fistful of Dollars",
+          "year": 1964,
           "star": false,
-          "tries": 2,
-          "src": "assets/b185-0.jpg",
-          "credit": "pinterest.com",
-          "source": "https://www.pinterest.com/pin/668080925978900974/",
-          "w": 1500,
-          "h": 1988,
-          "unchecked": true
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b185.flac",
@@ -4969,9 +5216,13 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Alain Delon 1968",
+          "q": "Once Upon a Time in the West 1968",
+          "film": "Once Upon a Time in the West",
+          "year": 1968,
           "star": false,
-          "tries": 3
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "mode": "offair",
@@ -4991,15 +5242,13 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Sergio Leone",
+          "q": "The Good, the Bad and the Ugly 1966",
+          "film": "The Good, the Bad and the Ugly",
+          "year": 1966,
           "star": false,
-          "tries": 2,
-          "src": "assets/b187-0.jpg",
-          "credit": "deviantart.com",
-          "source": "https://www.deviantart.com/movi-viento/art/Alice-captured-692174493",
-          "w": 1024,
-          "h": 576,
-          "unchecked": true
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b187.flac",
@@ -5016,15 +5265,12 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Henry Fonda Once Upon a Time in the West",
+          "q": "Henry Fonda",
+          "who": "Henry Fonda",
           "star": false,
-          "tries": 2,
-          "src": "assets/b188-0.jpg",
-          "credit": "uppercanadachev.ca",
-          "source": "https://www.uppercanadachev.ca/staff/",
-          "w": 2100,
-          "h": 2800,
-          "unchecked": true
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "year": 1968,
@@ -5051,16 +5297,14 @@
       "text": "Bronson played Harmonica, a man with a harmonica and a secret.",
       "shots": [
         {
-          "kind": "photo",
-          "q": "Once Upon a Time in the West poster",
+          "kind": "poster",
+          "q": "Once Upon a Time in the West 1968",
+          "film": "Once Upon a Time in the West",
+          "year": 1968,
           "star": false,
-          "tries": 2,
-          "src": "assets/b189-0.jpg",
-          "credit": "thecelebritydresses.com",
-          "source": "https://www.thecelebritydresses.com/jennifer-lawrence-purple-evening-dress-the-hunger-games-world-premiere-tcd6385.html",
-          "w": 600,
-          "h": 900,
-          "unchecked": true
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "mode": "onair",
@@ -5086,15 +5330,12 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Ennio Morricone",
+          "q": "Sergio Leone",
+          "who": "Sergio Leone",
           "star": false,
-          "tries": 2,
-          "src": "assets/b190-0.jpg",
-          "credit": "www.amazon.com",
-          "source": "https://www.amazon.com/Journey-Dad-Jasmines-Adventures-Book-ebook/dp/B0C66JVM4W",
-          "w": 576,
-          "h": 768,
-          "unchecked": true
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b190.flac",
@@ -5112,15 +5353,12 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Sergio Leone",
+          "q": "Alain Delon",
+          "who": "Alain Delon",
           "star": false,
-          "tries": 2,
-          "src": "assets/b191-0.jpg",
-          "credit": "sportal.it",
-          "source": "https://www.sportal.it/altro/altre-notizie/i-giocatori-di-baseball-piu-pagati-del-giappone-top-15-stipendi-npb",
-          "w": 1920,
-          "h": 1080,
-          "unchecked": true
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b191.flac",
@@ -5138,8 +5376,10 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Charles Bronson 1968",
-          "tries": 3
+          "q": "Charles Bronson",
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b192.flac",
@@ -5157,8 +5397,13 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Charles Bronson Once Upon a Time in the West",
-          "tries": 3
+          "q": "Once Upon a Time in the West 1968",
+          "film": "Once Upon a Time in the West",
+          "year": 1968,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b193.flac",
@@ -5175,9 +5420,13 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Monument Valley western",
+          "q": "A Fistful of Dollars 1964",
+          "film": "A Fistful of Dollars",
+          "year": 1964,
           "star": false,
-          "tries": 3
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b194.flac",
@@ -5202,15 +5451,13 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Once Upon a Time in the West 1968",
+          "q": "The Good, the Bad and the Ugly 1966",
+          "film": "The Good, the Bad and the Ugly",
+          "year": 1966,
           "star": false,
-          "tries": 2,
-          "src": "assets/b195-0.jpg",
-          "credit": "www.tripsavvy.com",
-          "source": "https://www.tripsavvy.com/top-bricktown-attractions-2516825",
-          "w": 2121,
-          "h": 1414,
-          "unchecked": true
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "lower": {
@@ -5236,15 +5483,12 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Sergio Leone",
+          "q": "Claudia Cardinale",
+          "who": "Claudia Cardinale",
           "star": false,
-          "tries": 2,
-          "src": "assets/b196-0.jpg",
-          "credit": "celebmafia.com",
-          "source": "https://celebmafia.com/emily-feld-runway-goddess-2022-campaign-part-xi-3339899/",
-          "w": 1280,
-          "h": 1920,
-          "unchecked": true
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b196.flac",
@@ -5264,15 +5508,12 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "1950s boarding house room New York",
+          "q": "Sergio Leone",
+          "who": "Sergio Leone",
           "star": false,
-          "tries": 2,
-          "src": "assets/b197-0.jpg",
-          "credit": "pixabay.com",
-          "source": "https://pixabay.com/images/search/cats+and+kittens/",
-          "w": 1280,
-          "h": 850,
-          "unchecked": true
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b197.flac",
@@ -5294,22 +5535,23 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Alain Delon 1968",
+          "q": "Once Upon a Time in the West 1968",
+          "film": "Once Upon a Time in the West",
+          "year": 1968,
           "star": false,
-          "tries": 3
+          "from": [
+            "tmdb"
+          ]
         },
         {
           "kind": "photo",
-          "q": "Sergio Leone",
+          "q": "Alain Delon",
+          "who": "Alain Delon",
           "star": false,
-          "at": 8,
-          "tries": 2,
-          "src": "assets/b198-1.jpg",
-          "credit": "pexels.com",
-          "source": "https://www.pexels.com/search/puppies+spring/",
-          "w": 2800,
-          "h": 2100,
-          "unchecked": true
+          "from": [
+            "tmdb"
+          ],
+          "at": 8
         }
       ],
       "vo": "vo/b198.flac",
@@ -5340,8 +5582,10 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Charles Bronson 1968",
-          "tries": 3
+          "q": "Charles Bronson",
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b199.flac",
@@ -5366,8 +5610,13 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Charles Bronson Once Upon a Time in the West",
-          "tries": 3
+          "q": "Once Upon a Time in the West 1968",
+          "film": "Once Upon a Time in the West",
+          "year": 1968,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b200.flac",
@@ -5387,15 +5636,12 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Alain Delon 1968",
+          "q": "Alain Delon",
+          "who": "Alain Delon",
           "star": false,
-          "tries": 2,
-          "src": "assets/b201-0.jpg",
-          "credit": "gridironheroics.com",
-          "source": "https://gridironheroics.com/trevor-lawrences-wife-flaunts-tropical-dress/",
-          "w": 2000,
-          "h": 1280,
-          "unchecked": true
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b201.flac",
@@ -5424,9 +5670,13 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Michael Winner director",
+          "q": "Death Wish 1974",
+          "film": "Death Wish",
+          "year": 1974,
           "star": false,
-          "tries": 3
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "lower": {
@@ -5458,15 +5708,12 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Death Wish Paul Kersey",
+          "q": "Michael Winner",
+          "who": "Michael Winner",
           "star": false,
-          "tries": 2,
-          "src": "assets/b204-0.jpg",
-          "credit": "lspace.org",
-          "source": "https://www.lspace.org/art/fan-art/death.html",
-          "w": 600,
-          "h": 855,
-          "unchecked": true
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "year": 1972,
@@ -5486,8 +5733,12 @@
         {
           "kind": "photo",
           "q": "The Mechanic 1972",
+          "film": "The Mechanic",
+          "year": 1972,
           "star": false,
-          "tries": 3
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "year": 1973,
@@ -5507,15 +5758,13 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "New York City 1974 street",
+          "q": "The Stone Killer 1973",
+          "film": "The Stone Killer",
+          "year": 1973,
           "star": false,
-          "tries": 2,
-          "src": "assets/b206-0.jpg",
-          "credit": "creativefabrica.com",
-          "source": "https://www.creativefabrica.com/product/new-year-banner-12/",
-          "w": 2800,
-          "h": 1867,
-          "unchecked": true
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "year": 1974,
@@ -5534,16 +5783,14 @@
       "text": "Winner understood something.",
       "shots": [
         {
-          "kind": "photo",
-          "q": "Death Wish poster",
+          "kind": "poster",
+          "q": "Death Wish 1974",
+          "film": "Death Wish",
+          "year": 1974,
           "star": false,
-          "tries": 2,
-          "src": "assets/b207-0.jpg",
-          "credit": "wallpapers.com",
-          "source": "https://wallpapers.com/death",
-          "w": 1600,
-          "h": 1082,
-          "unchecked": true
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b207.flac",
@@ -5561,14 +5808,12 @@
         {
           "kind": "photo",
           "q": "Death Wish 1974",
+          "film": "Death Wish",
+          "year": 1974,
           "star": false,
-          "tries": 2,
-          "src": "assets/b208-0.jpg",
-          "credit": "brilliantio.com",
-          "source": "https://brilliantio.com/symbols-of-death/",
-          "w": 1216,
-          "h": 832,
-          "unchecked": true
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b208.flac",
@@ -5591,15 +5836,12 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Death Wish 1974",
+          "q": "Michael Winner",
+          "who": "Michael Winner",
           "star": false,
-          "tries": 2,
-          "src": "assets/b209-0.jpg",
-          "credit": "deviantart.com",
-          "source": "https://www.deviantart.com/dark-psyco/art/God-of-Death-1031255717",
-          "w": 1024,
-          "h": 1024,
-          "unchecked": true
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "mode": "onair",
@@ -5623,15 +5865,13 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Michael Winner director",
+          "q": "The Mechanic 1972",
+          "film": "The Mechanic",
+          "year": 1972,
           "star": false,
-          "tries": 2,
-          "src": "assets/b210-0.jpg",
-          "credit": "www.issf-sports.org",
-          "source": "https://www.issf-sports.org/news/4542",
-          "w": 1199,
-          "h": 800,
-          "unchecked": true
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b210.flac",
@@ -5651,15 +5891,13 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Death Wish Paul Kersey",
+          "q": "The Stone Killer 1973",
+          "film": "The Stone Killer",
+          "year": 1973,
           "star": false,
-          "tries": 2,
-          "src": "assets/b211-0.jpg",
-          "credit": "wallpapers.com",
-          "source": "https://wallpapers.com/death-background",
-          "w": 1920,
-          "h": 1080,
-          "unchecked": true
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b211.flac",
@@ -5686,8 +5924,13 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Charles Bronson Death Wish",
-          "tries": 3
+          "q": "Death Wish 1974",
+          "film": "Death Wish",
+          "year": 1974,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b212.flac",
@@ -5706,10 +5949,14 @@
       "text": "Critics split. Some thought it made private revenge look too good.",
       "shots": [
         {
-          "kind": "photo",
-          "q": "Michael Winner",
+          "kind": "poster",
+          "q": "Death Wish 1974",
+          "film": "Death Wish",
+          "year": 1974,
           "star": false,
-          "tries": 3
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b213.flac",
@@ -5734,8 +5981,10 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Charles Bronson 1974",
-          "tries": 3
+          "q": "Charles Bronson",
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b214.flac",
@@ -5755,8 +6004,12 @@
         {
           "kind": "photo",
           "q": "Death Wish 1974",
+          "film": "Death Wish",
+          "year": 1974,
           "star": false,
-          "tries": 3
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b215.flac",
@@ -5785,15 +6038,12 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "The Mechanic 1972",
+          "q": "Michael Winner",
+          "who": "Michael Winner",
           "star": false,
-          "tries": 2,
-          "src": "assets/b216-0.jpg",
-          "credit": "pinterest.com",
-          "source": "https://www.pinterest.com/pin/40-incredible-places-to-visit-in-the-usa--649785052469790242/",
-          "w": 736,
-          "h": 1069,
-          "unchecked": true
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b216.flac",
@@ -5819,21 +6069,23 @@
         {
           "kind": "photo",
           "q": "Once Upon a Time in the West 1968",
+          "film": "Once Upon a Time in the West",
+          "year": 1968,
           "star": false,
-          "tries": 3
+          "from": [
+            "tmdb"
+          ]
         },
         {
           "kind": "photo",
           "q": "Death Wish 1974",
+          "film": "Death Wish",
+          "year": 1974,
           "star": false,
-          "at": 9,
-          "tries": 2,
-          "src": "assets/b217-1.jpg",
-          "credit": "wallpaperaccess.com",
-          "source": "https://wallpaperaccess.com/death-wolf",
-          "w": 1920,
-          "h": 2061,
-          "unchecked": true
+          "from": [
+            "tmdb"
+          ],
+          "at": 9
         }
       ],
       "split": {
@@ -5872,15 +6124,13 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "New York City 1974 street",
+          "q": "The Mechanic 1972",
+          "film": "The Mechanic",
+          "year": 1972,
           "star": false,
-          "tries": 2,
-          "src": "assets/b218-0.jpg",
-          "credit": "freepik.com",
-          "source": "https://www.freepik.com/photos/new-years-set/9",
-          "w": 626,
-          "h": 626,
-          "unchecked": true
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b218.flac",
@@ -5898,9 +6148,13 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Death Wish poster",
+          "q": "The Stone Killer 1973",
+          "film": "The Stone Killer",
+          "year": 1973,
           "star": false,
-          "tries": 3
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b219.flac",
@@ -5918,15 +6172,10 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Michael Winner",
-          "star": false,
-          "tries": 2,
-          "src": "assets/b220-0.jpg",
-          "credit": "prnewswire.com",
-          "source": "https://www.prnewswire.com/news-releases/health-ade-kombucha-debuts-new-jalapeno-kiwi-cucumber-flavor-300660771.html",
-          "w": 652,
-          "h": 559,
-          "unchecked": true
+          "q": "Charles Bronson",
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "kinetic": {
@@ -5945,10 +6194,14 @@
       "text": "By the time the sequels piled up, it was hard to take the character seriously.",
       "shots": [
         {
-          "kind": "photo",
+          "kind": "poster",
           "q": "Death Wish 1974",
+          "film": "Death Wish",
+          "year": 1974,
           "star": false,
-          "tries": 3
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b221.flac",
@@ -5977,21 +6230,24 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Michael Winner director",
+          "q": "Death Wish 1974",
+          "film": "Death Wish",
+          "year": 1974,
           "star": false,
-          "tries": 2,
-          "src": "assets/b222-0.jpg",
-          "credit": "boredpanda.com",
-          "source": "https://www.boredpanda.com/funny-memes-cutecats-exe/?page=3",
-          "w": 1200,
-          "h": 630,
-          "unchecked": true
+          "from": [
+            "tmdb"
+          ]
         },
         {
           "kind": "photo",
-          "q": "Charles Bronson 1974",
-          "at": 10,
-          "tries": 3
+          "q": "Death Wish 1974",
+          "film": "Death Wish",
+          "year": 1974,
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 10
         }
       ],
       "vo": "vo/b222.flac",
@@ -6030,14 +6286,12 @@
         {
           "kind": "photo",
           "q": "Hard Times 1975",
+          "film": "Hard Times",
+          "year": 1975,
           "star": false,
-          "tries": 2,
-          "src": "assets/b224-0.jpg",
-          "credit": "www.collegesearch.in",
-          "source": "https://www.collegesearch.in/articles/5-reasons-why-hard-work-is-the-key-to-success",
-          "w": 1640,
-          "h": 924,
-          "unchecked": true
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "year": 1975,
@@ -6058,15 +6312,12 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Hard Times Charles Bronson James Coburn",
+          "q": "Walter Hill",
+          "who": "Walter Hill",
           "star": false,
-          "tries": 2,
-          "src": "assets/b225-0.jpg",
-          "credit": "pixabay.com",
-          "source": "https://pixabay.com/images/search/hard/",
-          "w": 1280,
-          "h": 848,
-          "unchecked": true
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "lower": {
@@ -6093,15 +6344,11 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Great Depression Pennsylvania mining town",
+          "q": "Pennsylvania coal mine",
           "star": false,
-          "tries": 2,
-          "src": "assets/b226-0.jpg",
-          "credit": "freepik.com",
-          "source": "https://www.freepik.com/free-photos-vectors/great-job-svg",
-          "w": 626,
-          "h": 626,
-          "unchecked": true
+          "from": [
+            "commons"
+          ]
         }
       ],
       "vo": "vo/b226.flac",
@@ -6128,15 +6375,13 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Great Escape tunnel scene",
+          "q": "The Great Escape 1963",
+          "film": "The Great Escape",
+          "year": 1963,
           "star": false,
-          "tries": 2,
-          "src": "assets/b227-0.jpg",
-          "credit": "www.clipartbest.com",
-          "source": "http://www.clipartbest.com/clip-art-great-job",
-          "w": 1100,
-          "h": 1051,
-          "unchecked": true
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "lower": {
@@ -6167,14 +6412,12 @@
         {
           "kind": "photo",
           "q": "Hard Times 1975",
+          "film": "Hard Times",
+          "year": 1975,
           "star": false,
-          "tries": 2,
-          "src": "assets/b228-0.jpg",
-          "credit": "golf-in-linden.de",
-          "source": "https://golf-in-linden.de/hard-hard-karte/",
-          "w": 2800,
-          "h": 1765,
-          "unchecked": true
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b228.flac",
@@ -6194,15 +6437,12 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "The Great Escape poster 1963",
+          "q": "Steve McQueen",
+          "who": "Steve McQueen",
           "star": false,
-          "tries": 2,
-          "src": "assets/b229-0.jpg",
-          "credit": "freepik.com",
-          "source": "https://www.freepik.com/premium-vector/colorful-great-job-sticker-creative-motivational-vector-illustration-rewards-achievement_370133085.htm",
-          "w": 2000,
-          "h": 2000,
-          "unchecked": true
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b229.flac",
@@ -6222,8 +6462,10 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Charles Bronson Hard Times",
-          "tries": 3
+          "q": "Charles Bronson",
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b230.flac",
@@ -6243,15 +6485,12 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Walter Hill director",
+          "q": "James Coburn",
+          "who": "James Coburn",
           "star": false,
-          "tries": 2,
-          "src": "assets/b231-0.jpg",
-          "credit": "wallhere.com",
-          "source": "https://wallhere.com/en/wallpaper/1541897",
-          "w": 1600,
-          "h": 1600,
-          "unchecked": true
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b231.flac",
@@ -6269,15 +6508,13 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "James Coburn Hard Times",
+          "q": "Hard Times 1975",
+          "film": "Hard Times",
+          "year": 1975,
           "star": false,
-          "tries": 2,
-          "src": "assets/b232-0.jpg",
-          "credit": "amazon.ca",
-          "source": "https://www.amazon.ca/Charger-Female-Charging-Direct-Converter/dp/B07H6W1BZG",
-          "w": 1068,
-          "h": 538,
-          "unchecked": true
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b232.flac",
@@ -6295,15 +6532,10 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Walter Hill",
-          "star": false,
-          "tries": 2,
-          "src": "assets/b233-0.jpg",
-          "credit": "xtrafondos.com",
-          "source": "https://www.xtrafondos.com/en/wallpaper/3840x2160/3695-walter-white-from-breaking-bad.html",
-          "w": 1220,
-          "h": 2160,
-          "unchecked": true
+          "q": "Charles Bronson",
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b233.flac",
@@ -6332,15 +6564,11 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Pennsylvania coal miners 1930s",
+          "q": "Ehrenfeld Pennsylvania",
           "star": false,
-          "tries": 2,
-          "src": "assets/b234-0.jpg",
-          "credit": "tripsavvy.com",
-          "source": "https://www.tripsavvy.com/top-places-to-visit-in-pennsylvania-4846519",
-          "w": 2121,
-          "h": 1414,
-          "unchecked": true
+          "from": [
+            "commons"
+          ]
         }
       ],
       "vo": "vo/b234.flac",
@@ -6363,15 +6591,13 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "bare-knuckle boxing 1930s",
+          "q": "The Warriors 1979",
+          "film": "The Warriors",
+          "year": 1979,
           "star": false,
-          "tries": 2,
-          "src": "assets/b235-0.jpg",
-          "credit": "www.fragrancex.com",
-          "source": "https://www.fragrancex.com/products/victoria-s-secret/victoria-s-secret-bare-perfume",
-          "w": 750,
-          "h": 750,
-          "unchecked": true
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b235.flac",
@@ -6396,14 +6622,12 @@
         {
           "kind": "photo",
           "q": "Hard Times 1975",
+          "film": "Hard Times",
+          "year": 1975,
           "star": false,
-          "tries": 2,
-          "src": "assets/b236-0.jpg",
-          "credit": "heartlandactors.com",
-          "source": "https://heartlandactors.com/good-and-hard-130-appreciation-messages-and-quotes-for-good-work/",
-          "w": 2000,
-          "h": 1483,
-          "unchecked": true
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b236.flac",
@@ -6420,16 +6644,14 @@
       "text": "If anyone tells you Bronson could only play a cold killer, show them Hard Times.",
       "shots": [
         {
-          "kind": "photo",
-          "q": "James Coburn 1975",
+          "kind": "poster",
+          "q": "Hard Times 1975",
+          "film": "Hard Times",
+          "year": 1975,
           "star": false,
-          "tries": 2,
-          "src": "assets/b237-0.jpg",
-          "credit": "ohmyfacts.com",
-          "source": "https://ohmyfacts.com/education/45-facts-about-bullying/",
-          "w": 2300,
-          "h": 1465,
-          "unchecked": true
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b237.flac",
@@ -6458,8 +6680,10 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Charles Bronson Hard Times",
-          "tries": 3
+          "q": "Charles Bronson",
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b238.flac",
@@ -6482,15 +6706,13 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "James Coburn Hard Times",
+          "q": "Hard Times 1975",
+          "film": "Hard Times",
+          "year": 1975,
           "star": false,
-          "tries": 2,
-          "src": "assets/b239-0.jpg",
-          "credit": "yahoo.com",
-          "source": "https://www.yahoo.com/lifestyle/pets-animals/articles/30-cat-memes-pet-parents-163000382.html",
-          "w": 1200,
-          "h": 1599,
-          "unchecked": true
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b239.flac",
@@ -6510,15 +6732,10 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Walter Hill",
-          "star": false,
-          "tries": 2,
-          "src": "assets/b240-0.jpg",
-          "credit": "wallpapersafari.com",
-          "source": "https://wallpapersafari.com/walter-white-wallpaper/",
-          "w": 1080,
-          "h": 1920,
-          "unchecked": true
+          "q": "Charles Bronson",
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b240.flac",
@@ -6551,15 +6768,13 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Charles Bronson Jill Ireland wedding",
+          "q": "Hard Times 1975",
+          "film": "Hard Times",
+          "year": 1975,
           "star": false,
-          "tries": 2,
-          "src": "assets/b242-0.jpg",
-          "credit": "pexels.com",
-          "source": "https://www.pexels.com/search/nature+wallpaper/",
-          "w": 2200,
-          "h": 1331,
-          "unchecked": true
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "year": 1984,
@@ -6583,15 +6798,12 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Jill Ireland Life Wish book",
+          "q": "Jill Ireland",
+          "who": "Jill Ireland",
           "star": false,
-          "tries": 2,
-          "src": "assets/b243-0.jpg",
-          "credit": "wallpapers.com",
-          "source": "https://wallpapers.com/jill-valentine",
-          "w": 1080,
-          "h": 1920,
-          "unchecked": true
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b243.flac",
@@ -6611,15 +6823,13 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Jill Ireland 1980s",
+          "q": "Death Wish II 1982",
+          "film": "Death Wish II",
+          "year": 1982,
           "star": false,
-          "tries": 2,
-          "src": "assets/b244-0.jpg",
-          "credit": "be-lingua.de",
-          "source": "https://be-lingua.de/140-jill-valentine-ideas-jill-valentines-bio-explains-why-she-doesnt-look-older/",
-          "w": 1575,
-          "h": 2800,
-          "unchecked": true
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b244.flac",
@@ -6649,8 +6859,10 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Charles Bronson old age",
-          "tries": 3
+          "q": "Charles Bronson",
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "year": 1990,
@@ -6671,15 +6883,12 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Jill Ireland Charles Bronson",
+          "q": "Jill Ireland",
+          "who": "Jill Ireland",
           "star": false,
-          "tries": 2,
-          "src": "assets/b246-0.jpg",
-          "credit": "pinterest.com",
-          "source": "https://www.pinterest.com/pin/307511480828116358/",
-          "w": 1280,
-          "h": 1600,
-          "unchecked": true
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "figure": {
@@ -6701,15 +6910,13 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Jill Ireland actress 1970s",
+          "q": "Breakout 1975",
+          "film": "Breakout",
+          "year": 1975,
           "star": false,
-          "tries": 2,
-          "src": "assets/b247-0.jpg",
-          "credit": "the-independent.com",
-          "source": "https://www.the-independent.com/news/world/americas/us-politics/jill-biden-ap-joe-biden-north-africa-egypt-b2346600.html",
-          "w": 2800,
-          "h": 1866,
-          "unchecked": true
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "figure": {
@@ -6738,15 +6945,10 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Jill Ireland",
-          "star": false,
-          "tries": 2,
-          "src": "assets/b248-0.jpg",
-          "credit": "deadbydaylight.com",
-          "source": "https://deadbydaylight.com/game/characters/jill-valentine/",
-          "w": 876,
-          "h": 1130,
-          "unchecked": true
+          "q": "Charles Bronson",
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b248.flac",
@@ -6765,21 +6967,20 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Charles Bronson Jill Ireland wedding",
+          "q": "Jill Ireland",
+          "who": "Jill Ireland",
           "star": false,
-          "tries": 2,
-          "src": "assets/b249-0.jpg",
-          "credit": "www.ebay.com",
-          "source": "https://www.ebay.com/itm/377719580920",
-          "w": 1600,
-          "h": 1310,
-          "unchecked": true
+          "from": [
+            "tmdb"
+          ]
         },
         {
           "kind": "photo",
-          "q": "Charles Bronson 1980s",
-          "at": 9,
-          "tries": 3
+          "q": "Charles Bronson",
+          "from": [
+            "tmdb"
+          ],
+          "at": 9
         }
       ],
       "vo": "vo/b249.flac",
@@ -6812,14 +7013,11 @@
         {
           "kind": "photo",
           "q": "Jill Ireland",
+          "who": "Jill Ireland",
           "star": false,
-          "tries": 2,
-          "src": "assets/b250-0.jpg",
-          "credit": "deviantart.com",
-          "source": "https://www.deviantart.com/synthpixel/art/Jill-Valentine-from-Reisdent-Evil-Death-Island-980664216",
-          "w": 1024,
-          "h": 1360,
-          "unchecked": true
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "year": 1998,
@@ -6841,8 +7039,12 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Charles Bronson 1990s",
-          "tries": 3
+          "q": "Jill Ireland",
+          "who": "Jill Ireland",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "year": 2003,
@@ -6872,15 +7074,10 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Jill Ireland Charles Bronson",
-          "star": false,
-          "tries": 2,
-          "src": "assets/b252-0.jpg",
-          "credit": "aw-architektur.de",
-          "source": "https://aw-architektur.de/jill-valentine-resident-evil-6/",
-          "w": 1280,
-          "h": 1661,
-          "unchecked": true
+          "q": "Charles Bronson",
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "mode": "offair",
@@ -6910,14 +7107,11 @@
         {
           "kind": "photo",
           "q": "Jill Ireland",
+          "who": "Jill Ireland",
           "star": false,
-          "tries": 2,
-          "src": "assets/b253-0.jpg",
-          "credit": "ocean-north.net",
-          "source": "https://ocean-north.net/jill-biden/",
-          "w": 2048,
-          "h": 2560,
-          "unchecked": true
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b253.flac",
@@ -6947,15 +7141,13 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Quentin Tarantino",
+          "q": "Once Upon a Time in Hollywood 2019",
+          "film": "Once Upon a Time in Hollywood",
+          "year": 2019,
           "star": false,
-          "tries": 2,
-          "src": "assets/b255-0.jpg",
-          "credit": "screenrant.com",
-          "source": "https://screenrant.com/tag/person/quentin-tarantino/",
-          "w": 1867,
-          "h": 2800,
-          "unchecked": true
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "mode": "onair",
@@ -6987,18 +7179,9 @@
         {
           "kind": "photo",
           "q": "Charles Bronson",
-          "tries": 2,
-          "src": "assets/b256-0.jpg",
-          "credit": "wallpapers.com",
-          "source": "https://wallpapers.com/charles-bronson-pictures",
-          "w": 1169,
-          "h": 1445,
-          "unchecked": true,
-          "focus": {
-            "x": 0.591,
-            "y": 0.2
-          },
-          "face": 0.56
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b256.flac",
@@ -7018,9 +7201,13 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Once Upon a Time in the West",
+          "q": "Once Upon a Time in the West 1968",
+          "film": "Once Upon a Time in the West",
+          "year": 1968,
           "star": false,
-          "tries": 3
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b257.flac",
@@ -7041,15 +7228,13 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Kurt Russell skateboard",
+          "q": "Hard Times 1975",
+          "film": "Hard Times",
+          "year": 1975,
           "star": false,
-          "tries": 2,
-          "src": "assets/b258-0.jpg",
-          "credit": "metmuseum.org",
-          "source": "https://www.metmuseum.org/art/collection/search/626371",
-          "w": 963,
-          "h": 1200,
-          "unchecked": true
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b258.flac",
@@ -7076,8 +7261,10 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Charles Bronson Hard Times",
-          "tries": 3
+          "q": "Charles Bronson",
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b259.flac",
@@ -7098,8 +7285,13 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Charles Bronson",
-          "tries": 3
+          "q": "Once Upon a Time in the West 1968",
+          "film": "Once Upon a Time in the West",
+          "year": 1968,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b260.flac",
@@ -7119,15 +7311,10 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "coal mine entrance Pennsylvania",
-          "star": false,
-          "tries": 2,
-          "src": "assets/b261-0.jpg",
-          "credit": "vecteezy.com",
-          "source": "https://www.vecteezy.com/photo/49481747-black-coal-chunk-energy-source-fossil-fuel-industrial-material",
-          "w": 552,
-          "h": 980,
-          "unchecked": true
+          "q": "Charles Bronson",
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b261.flac",
@@ -7153,9 +7340,13 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "James Garner young",
+          "q": "Maverick 1994",
+          "film": "Maverick",
+          "year": 1994,
           "star": false,
-          "tries": 3
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b262.flac",
@@ -7175,15 +7366,13 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Kurt Russell Travels of Jaimie McPheeters",
+          "q": "Follow Me, Boys! 1966",
+          "film": "Follow Me, Boys!",
+          "year": 1966,
           "star": false,
-          "tries": 2,
-          "src": "assets/b263-0.jpg",
-          "credit": "to-bicom.de",
-          "source": "https://to-bicom.de/taylor-swifts-exes-her-dating-history-_-taylor-swift-boyfriend-timeline/",
-          "w": 900,
-          "h": 900,
-          "unchecked": true
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b263.flac",
@@ -7203,15 +7392,13 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Jill Ireland Charles Bronson",
+          "q": "Hard Times 1975",
+          "film": "Hard Times",
+          "year": 1975,
           "star": false,
-          "tries": 2,
-          "src": "assets/b264-0.jpg",
-          "credit": "www.pinterest.com",
-          "source": "https://www.pinterest.com/pin/10414642881286477/",
-          "w": 1264,
-          "h": 1266,
-          "unchecked": true
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b264.flac",
@@ -7233,28 +7420,21 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Once Upon a Time in the West",
+          "q": "Hard Times 1975",
+          "film": "Hard Times",
+          "year": 1975,
           "star": false,
-          "tries": 2,
-          "src": "assets/b265-0.jpg",
-          "credit": "financebuzz.com",
-          "source": "https://financebuzz.com/best-remote-data-entry-jobs",
-          "w": 1200,
-          "h": 628,
-          "unchecked": true
+          "from": [
+            "tmdb"
+          ]
         },
         {
           "kind": "photo",
-          "q": "Kurt Russell skateboard",
-          "star": false,
-          "at": 8,
-          "tries": 2,
-          "src": "assets/b265-1.jpg",
-          "credit": "www.etsy.com",
-          "source": "https://www.etsy.com/listing/1653098346/cat-breeds-poster-reference-chart",
-          "w": 1588,
-          "h": 2244,
-          "unchecked": true
+          "q": "Charles Bronson",
+          "from": [
+            "tmdb"
+          ],
+          "at": 8
         }
       ],
       "vo": "vo/b265.flac",
@@ -7285,8 +7465,13 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Charles Bronson Hard Times",
-          "tries": 3
+          "q": "Once Upon a Time in the West 1968",
+          "film": "Once Upon a Time in the West",
+          "year": 1968,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b266.flac",
@@ -7311,23 +7496,25 @@
       "text": "When I think about Charles Bronson now, I still see Harmonica, standing in that dusty western town.",
       "shots": [
         {
-          "kind": "photo",
-          "q": "The Travels of Jaimie McPheeters",
+          "kind": "poster",
+          "q": "Once Upon a Time in the West 1968",
+          "film": "Once Upon a Time in the West",
+          "year": 1968,
           "star": false,
-          "tries": 2,
-          "src": "assets/b267-0.jpg",
-          "credit": "ahouseinthehills.com",
-          "source": "https://ahouseinthehills.com/living-room-furniture-that-goes-with-dark-wood-floors/",
-          "w": 1456,
-          "h": 816,
-          "unchecked": true
+          "from": [
+            "tmdb"
+          ]
         },
         {
           "kind": "photo",
-          "q": "Once Upon a Time in the West poster",
+          "q": "Hard Times 1975",
+          "film": "Hard Times",
+          "year": 1975,
           "star": false,
-          "at": 8,
-          "tries": 3
+          "from": [
+            "tmdb"
+          ],
+          "at": 8
         }
       ],
       "vo": "vo/b267.flac",
@@ -7358,22 +7545,21 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Kurt Russell skateboard",
+          "q": "Guns of Diablo 1965",
+          "film": "Guns of Diablo",
+          "year": 1965,
           "star": false,
-          "tries": 2,
-          "src": "assets/b268-0.jpg",
-          "credit": "www.tspprocess.com",
-          "source": "https://www.tspprocess.com/",
-          "w": 1867,
-          "h": 2800,
-          "unchecked": true
+          "from": [
+            "tmdb"
+          ]
         },
         {
           "kind": "photo",
-          "q": "MGM lion logo",
-          "star": false,
-          "at": 9,
-          "tries": 3
+          "q": "Charles Bronson",
+          "from": [
+            "tmdb"
+          ],
+          "at": 9
         }
       ],
       "vo": "vo/b268.flac",
@@ -7405,8 +7591,13 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Charles Bronson",
-          "tries": 3
+          "q": "Once Upon a Time in the West 1968",
+          "film": "Once Upon a Time in the West",
+          "year": 1968,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "kinetic": {
@@ -7437,8 +7628,13 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Charles Bronson",
-          "tries": 3
+          "q": "Hard Times 1975",
+          "film": "Hard Times",
+          "year": 1975,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b270.flac",
@@ -7458,15 +7654,12 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Ennio Morricone",
+          "q": "Claudia Cardinale",
+          "who": "Claudia Cardinale",
           "star": false,
-          "tries": 2,
-          "src": "assets/b271-0.jpg",
-          "credit": "www.verywellmind.com",
-          "source": "https://www.verywellmind.com/the-verywell-mind-podcast-5113058",
-          "w": 1080,
-          "h": 1080,
-          "unchecked": true
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b271.flac",
@@ -7496,14 +7689,12 @@
         {
           "kind": "photo",
           "q": "You're in the Navy Now 1951",
+          "film": "You're in the Navy Now",
+          "year": 1951,
           "star": false,
-          "tries": 2,
-          "src": "assets/b272-0.jpg",
-          "credit": "themoviedb.org",
-          "source": "https://www.themoviedb.org/tv/78191-you/images/posters",
-          "w": 1867,
-          "h": 2800,
-          "unchecked": true
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b272.flac",
@@ -7526,15 +7717,10 @@
       "shots": [
         {
           "kind": "photo",
-          "q": "Once Upon a Time in the West",
-          "star": false,
-          "tries": 2,
-          "src": "assets/b273-0.jpg",
-          "credit": "youtube.com",
-          "source": "https://www.youtube.com/watch?v=1gINGB-AOEw",
-          "w": 1280,
-          "h": 720,
-          "unchecked": true
+          "q": "Charles Bronson",
+          "from": [
+            "tmdb"
+          ]
         }
       ],
       "vo": "vo/b273.flac",

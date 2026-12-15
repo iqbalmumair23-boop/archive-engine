@@ -307,7 +307,9 @@ def ddg_images(q, n=10):
 def google_images(q, n=10):
     out = [{"url": r["imageUrl"], "page": r.get("link", r["imageUrl"]), "credit": r.get("source") or urlparse(r.get("link", "")).netloc,
             "w": r.get("imageWidth"), "h": r.get("imageHeight")} for r in serper("images", q, n) if r.get("imageUrl")]
-    return out or ddg_images(q, n)
+    if not out and os.environ.get("HUNT_DDG"):
+        return ddg_images(q, n)
+    return out
 
 
 def shot_year(shot):
@@ -348,7 +350,12 @@ def image_candidates(shot, star, tm, pid):
     q, sources, year = shot.get("q", ""), shot.get("from") or (PRINT_SOURCES if shot["kind"] == "print" else PHOTO_SOURCES), shot_year(shot)
     lists = []
     for s in sources:
-        if s == "tmdb" and tm.ok:
+        if s == "tmdb" and tm.ok and shot.get("who"):  # another person: portraits and stills tagged with them
+            wp = tm.person(shot["who"])
+            if wp:
+                lists.append(tm.portraits(wp))
+                lists.append(tm.tagged(wp))
+        elif s == "tmdb" and tm.ok:
             if shot.get("film"):
                 lists.append(tm.movie_images(shot["film"], shot.get("year"), "posters" if shot["kind"] == "poster" else "backdrops"))
                 if shot["kind"] == "photo" and pid and shot.get("star", True):  # stills of the star tagged with this film
