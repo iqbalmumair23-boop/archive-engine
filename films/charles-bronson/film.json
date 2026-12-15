@@ -83,7 +83,7 @@
             "tmdb"
           ],
           "at": 12,
-          "tries": 2
+          "tries": 3
         }
       ],
       "lower": {
@@ -212,7 +212,7 @@
             "tmdb"
           ],
           "at": 5,
-          "tries": 2
+          "tries": 3
         }
       ],
       "split": {
@@ -396,7 +396,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b09.flac",
@@ -492,7 +492,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b12.flac",
@@ -568,7 +568,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b15.flac",
@@ -660,7 +660,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b18.flac",
@@ -686,7 +686,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b19.flac",
@@ -713,7 +713,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b20.flac",
@@ -741,7 +741,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "file": {
@@ -804,7 +804,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b23.flac",
@@ -833,7 +833,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b24.flac",
@@ -863,7 +863,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b25.flac",
@@ -889,7 +889,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b26.flac",
@@ -911,7 +911,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b27.flac",
@@ -935,7 +935,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b28.flac",
@@ -960,7 +960,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         },
         {
           "kind": "photo",
@@ -969,7 +969,7 @@
             "tmdb"
           ],
           "at": 9,
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b29.flac",
@@ -1008,7 +1008,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b30.flac",
@@ -1036,7 +1036,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "lower": {
@@ -1073,7 +1073,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "lower": {
@@ -1143,7 +1143,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b34.flac",
@@ -1201,7 +1201,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b36.flac",
@@ -1230,7 +1230,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b37.flac",
@@ -1260,7 +1260,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b38.flac",
@@ -1283,7 +1283,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b39.flac",
@@ -1319,7 +1319,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b40.flac",
@@ -1350,7 +1350,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b41.flac",
@@ -1380,7 +1380,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "kinetic": {
@@ -1418,7 +1418,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b44.flac",
@@ -1446,7 +1446,7 @@
           "from": [
             "commons"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b45.flac",
@@ -1471,7 +1471,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b46.flac",
@@ -1493,7 +1493,7 @@
           "from": [
             "commons"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b47.flac",
@@ -1526,7 +1526,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b48.flac",
@@ -1552,7 +1552,7 @@
           "from": [
             "commons"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b49.flac",
@@ -1583,7 +1583,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b50.flac",
@@ -1610,7 +1610,7 @@
           "from": [
             "commons"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "year": 1921,
@@ -1647,7 +1647,7 @@
           "from": [
             "commons"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "figure": {
@@ -1680,7 +1680,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b53.flac",
@@ -1706,7 +1706,7 @@
           "from": [
             "commons"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b54.flac",
@@ -1734,7 +1734,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b55.flac",
@@ -1764,7 +1764,7 @@
           "from": [
             "commons"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b56.flac",
@@ -1789,7 +1789,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b57.flac",
@@ -1812,7 +1812,7 @@
           "from": [
             "commons"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b58.flac",
@@ -1835,7 +1835,7 @@
           "from": [
             "commons"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b59.flac",
@@ -1892,7 +1892,7 @@
           "from": [
             "commons"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "mode": "offair",
@@ -1921,7 +1921,7 @@
           "from": [
             "commons"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b62.flac",
@@ -1943,7 +1943,7 @@
           "from": [
             "commons"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b63.flac",
@@ -1968,7 +1968,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b64.flac",
@@ -1996,7 +1996,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b65.flac",
@@ -2030,7 +2030,7 @@
           "from": [
             "commons"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b66.flac",
@@ -2109,7 +2109,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b69.flac",
@@ -2169,7 +2169,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b71.flac",
@@ -2193,7 +2193,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "figure": {
@@ -2379,7 +2379,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b77.flac",
@@ -2413,7 +2413,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         },
         {
           "kind": "photo",
@@ -2422,7 +2422,7 @@
             "tmdb"
           ],
           "at": 8,
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b78.flac",
@@ -2459,7 +2459,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b79.flac",
@@ -2491,7 +2491,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b80.flac",
@@ -2517,7 +2517,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b81.flac",
@@ -2541,7 +2541,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b82.flac",
@@ -2564,7 +2564,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b83.flac",
@@ -2591,7 +2591,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b84.flac",
@@ -2614,7 +2614,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b85.flac",
@@ -2647,7 +2647,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b86.flac",
@@ -2674,7 +2674,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b87.flac",
@@ -2701,7 +2701,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b88.flac",
@@ -2731,7 +2731,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b89.flac",
@@ -2758,7 +2758,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "year": 1960,
@@ -2824,7 +2824,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b92.flac",
@@ -2855,7 +2855,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b93.flac",
@@ -2884,7 +2884,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b94.flac",
@@ -2914,7 +2914,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b95.flac",
@@ -2943,7 +2943,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b96.flac",
@@ -2979,7 +2979,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         },
         {
           "kind": "photo",
@@ -2990,7 +2990,7 @@
             "tmdb"
           ],
           "at": 8,
-          "tries": 2
+          "tries": 3
         }
       ],
       "year": 1963,
@@ -3026,7 +3026,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b99.flac",
@@ -3052,7 +3052,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "mode": "onair",
@@ -3079,7 +3079,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b101.flac",
@@ -3115,7 +3115,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b102.flac",
@@ -3151,7 +3151,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "figure": {
@@ -3182,7 +3182,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b104.flac",
@@ -3210,7 +3210,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b105.flac",
@@ -3235,7 +3235,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b106.flac",
@@ -3257,7 +3257,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b107.flac",
@@ -3281,7 +3281,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b108.flac",
@@ -3309,7 +3309,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b109.flac",
@@ -3338,7 +3338,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b110.flac",
@@ -3360,7 +3360,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b111.flac",
@@ -3387,7 +3387,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b112.flac",
@@ -3411,7 +3411,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         },
         {
           "kind": "photo",
@@ -3422,7 +3422,7 @@
             "tmdb"
           ],
           "at": 10,
-          "tries": 2
+          "tries": 3
         }
       ],
       "file": {
@@ -3442,13 +3442,13 @@
         0.38,
         0.54,
         0.7,
-        0.86,
+        0.78,
         1.02,
-        1.26,
+        1.18,
         2.045,
         2.365,
         2.925,
-        3.565,
+        3.725,
         3.885,
         4.285,
         4.525,
@@ -3467,7 +3467,7 @@
       "mode": "offair",
       "truth": "Russell, 2015: / Bronson was / good to me.",
       "vo": "vo/b114.flac",
-      "vo_dur": 3.36,
+      "vo_dur": 3.28,
       "words": [
         0.08,
         0.64,
@@ -3490,17 +3490,17 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b115.flac",
-      "vo_dur": 1.68,
+      "vo_dur": 1.76,
       "words": [
         0.08,
-        0.32,
-        0.48,
-        0.72,
-        0.88
+        0.4,
+        0.56,
+        0.8,
+        0.96
       ]
     },
     {
@@ -3515,7 +3515,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b116.flac",
@@ -3538,7 +3538,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b117.flac",
@@ -3566,7 +3566,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b118.flac",
@@ -3595,7 +3595,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b119.flac",
@@ -3617,7 +3617,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         },
         {
           "kind": "photo",
@@ -3628,7 +3628,7 @@
             "tmdb"
           ],
           "at": 9,
-          "tries": 2
+          "tries": 3
         }
       ],
       "kinetic": {
@@ -3667,7 +3667,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b121.flac",
@@ -3696,7 +3696,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b122.flac",
@@ -3719,7 +3719,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b123.flac",
@@ -3745,7 +3745,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b124.flac",
@@ -3773,7 +3773,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b125.flac",
@@ -3801,7 +3801,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b126.flac",
@@ -3825,7 +3825,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b127.flac",
@@ -3850,7 +3850,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b128.flac",
@@ -3884,7 +3884,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b129.flac",
@@ -3912,7 +3912,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b130.flac",
@@ -3936,7 +3936,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b131.flac",
@@ -3961,7 +3961,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b132.flac",
@@ -3985,7 +3985,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b133.flac",
@@ -4019,7 +4019,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b134.flac",
@@ -4043,7 +4043,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b135.flac",
@@ -4077,7 +4077,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b136.flac",
@@ -4112,7 +4112,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b137.flac",
@@ -4136,7 +4136,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b138.flac",
@@ -4165,7 +4165,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b139.flac",
@@ -4266,7 +4266,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b142.flac",
@@ -4289,7 +4289,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b143.flac",
@@ -4344,7 +4344,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b145.flac",
@@ -4397,7 +4397,7 @@
           "from": [
             "commons"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "mode": "onair",
@@ -4458,7 +4458,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b149.flac",
@@ -4565,7 +4565,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b152.flac",
@@ -4596,7 +4596,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "figure": {
@@ -4628,7 +4628,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b154.flac",
@@ -4655,7 +4655,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         },
         {
           "kind": "photo",
@@ -4666,7 +4666,7 @@
             "tmdb"
           ],
           "at": 10,
-          "tries": 2
+          "tries": 3
         }
       ],
       "figure": {
@@ -4720,7 +4720,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b156.flac",
@@ -4749,7 +4749,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b157.flac",
@@ -4778,7 +4778,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b158.flac",
@@ -4883,7 +4883,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "year": 1981,
@@ -4925,7 +4925,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b162.flac",
@@ -4951,7 +4951,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b163.flac",
@@ -4980,7 +4980,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b164.flac",
@@ -5007,7 +5007,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b165.flac",
@@ -5036,7 +5036,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b166.flac",
@@ -5063,7 +5063,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b167.flac",
@@ -5096,7 +5096,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b169.flac",
@@ -5165,7 +5165,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b171.flac",
@@ -5198,7 +5198,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b172.flac",
@@ -5299,7 +5299,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b175.flac",
@@ -5324,7 +5324,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b176.flac",
@@ -5349,7 +5349,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b177.flac",
@@ -5380,7 +5380,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b178.flac",
@@ -5414,7 +5414,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b179.flac",
@@ -5443,7 +5443,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b180.flac",
@@ -5469,7 +5469,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b181.flac",
@@ -5492,7 +5492,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b182.flac",
@@ -5517,7 +5517,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b183.flac",
@@ -5620,7 +5620,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "mode": "offair",
@@ -5675,7 +5675,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "year": 1968,
@@ -5710,7 +5710,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "mode": "onair",
@@ -5742,7 +5742,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b190.flac",
@@ -5766,7 +5766,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b191.flac",
@@ -5788,7 +5788,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b192.flac",
@@ -5813,7 +5813,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b193.flac",
@@ -5837,7 +5837,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b194.flac",
@@ -5869,7 +5869,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "lower": {
@@ -5933,7 +5933,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b197.flac",
@@ -5962,7 +5962,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         },
         {
           "kind": "photo",
@@ -5973,7 +5973,7 @@
             "tmdb"
           ],
           "at": 8,
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b198.flac",
@@ -6008,7 +6008,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b199.flac",
@@ -6040,7 +6040,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b200.flac",
@@ -6051,7 +6051,7 @@
         0.62,
         1.14,
         1.5,
-        1.98
+        1.9
       ]
     },
     {
@@ -6066,7 +6066,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b201.flac",
@@ -6102,7 +6102,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "lower": {
@@ -6236,7 +6236,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b207.flac",
@@ -6260,7 +6260,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b208.flac",
@@ -6289,7 +6289,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "mode": "onair",
@@ -6320,7 +6320,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b210.flac",
@@ -6347,7 +6347,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b211.flac",
@@ -6381,7 +6381,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b212.flac",
@@ -6408,7 +6408,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b213.flac",
@@ -6437,7 +6437,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b214.flac",
@@ -6463,7 +6463,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b215.flac",
@@ -6498,7 +6498,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b216.flac",
@@ -6530,7 +6530,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         },
         {
           "kind": "photo",
@@ -6542,7 +6542,7 @@
             "tmdb"
           ],
           "at": 9,
-          "tries": 2
+          "tries": 3
         }
       ],
       "split": {
@@ -6588,7 +6588,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b218.flac",
@@ -6613,7 +6613,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b219.flac",
@@ -6635,7 +6635,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "kinetic": {
@@ -6662,7 +6662,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b221.flac",
@@ -6698,7 +6698,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         },
         {
           "kind": "photo",
@@ -6710,7 +6710,7 @@
             "tmdb"
           ],
           "at": 10,
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b222.flac",
@@ -6825,7 +6825,7 @@
           "from": [
             "commons"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b226.flac",
@@ -6859,7 +6859,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "lower": {
@@ -6896,7 +6896,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b228.flac",
@@ -6922,7 +6922,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b229.flac",
@@ -6946,7 +6946,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b230.flac",
@@ -7003,7 +7003,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b232.flac",
@@ -7025,7 +7025,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b233.flac",
@@ -7059,7 +7059,7 @@
           "from": [
             "commons"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b234.flac",
@@ -7125,7 +7125,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b236.flac",
@@ -7150,7 +7150,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b237.flac",
@@ -7159,7 +7159,7 @@
         0.08,
         0.32,
         0.64,
-        0.96,
+        0.88,
         1.04,
         1.52,
         1.68,
@@ -7183,7 +7183,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b238.flac",
@@ -7213,7 +7213,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b239.flac",
@@ -7237,7 +7237,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b240.flac",
@@ -7277,7 +7277,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "year": 1984,
@@ -7307,7 +7307,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b243.flac",
@@ -7373,7 +7373,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "year": 1990,
@@ -7400,7 +7400,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "figure": {
@@ -7467,7 +7467,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b248.flac",
@@ -7492,7 +7492,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         },
         {
           "kind": "photo",
@@ -7501,7 +7501,7 @@
             "tmdb"
           ],
           "at": 9,
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b249.flac",
@@ -7539,7 +7539,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "year": 1998,
@@ -7567,7 +7567,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "year": 2003,
@@ -7601,7 +7601,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "mode": "offair",
@@ -7636,7 +7636,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b253.flac",
@@ -7673,7 +7673,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "mode": "onair",
@@ -7708,7 +7708,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b256.flac",
@@ -7735,7 +7735,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b257.flac",
@@ -7763,7 +7763,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b258.flac",
@@ -7794,7 +7794,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b259.flac",
@@ -7822,7 +7822,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b260.flac",
@@ -7846,7 +7846,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b261.flac",
@@ -7879,7 +7879,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b262.flac",
@@ -7906,7 +7906,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b263.flac",
@@ -7933,7 +7933,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b264.flac",
@@ -7962,7 +7962,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         },
         {
           "kind": "photo",
@@ -7971,7 +7971,7 @@
             "tmdb"
           ],
           "at": 8,
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b265.flac",
@@ -8009,7 +8009,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b266.flac",
@@ -8042,7 +8042,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         },
         {
           "kind": "photo",
@@ -8054,7 +8054,7 @@
             "tmdb"
           ],
           "at": 8,
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b267.flac",
@@ -8092,7 +8092,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         },
         {
           "kind": "photo",
@@ -8101,7 +8101,7 @@
             "tmdb"
           ],
           "at": 9,
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b268.flac",
@@ -8140,7 +8140,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "kinetic": {
@@ -8178,7 +8178,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b270.flac",
@@ -8204,7 +8204,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b271.flac",
@@ -8240,7 +8240,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b272.flac",
@@ -8267,7 +8267,7 @@
           "from": [
             "tmdb"
           ],
-          "tries": 2
+          "tries": 3
         }
       ],
       "vo": "vo/b273.flac",
