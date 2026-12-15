@@ -22,7 +22,8 @@
           "q": "Charles Bronson",
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b00.flac",
@@ -57,7 +58,13 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b01-0.jpg",
+          "credit": "Once Upon a Time in... Hollywood (2019) / TMDB",
+          "source": "https://www.themoviedb.org/movie/466272",
+          "w": 1920,
+          "h": 1080,
+          "unchecked": true
         },
         {
           "kind": "photo",
@@ -65,7 +72,8 @@
           "from": [
             "tmdb"
           ],
-          "at": 12
+          "at": 12,
+          "tries": 1
         }
       ],
       "lower": {
@@ -113,7 +121,13 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b02-0.jpg",
+          "credit": "Death Wish (1974) / TMDB",
+          "source": "https://www.themoviedb.org/movie/13939",
+          "w": 1920,
+          "h": 1080,
+          "unchecked": true
         }
       ],
       "kinetic": {
@@ -144,7 +158,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "lower": {
@@ -163,7 +178,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         },
         {
           "kind": "photo",
@@ -173,7 +189,8 @@
           "from": [
             "tmdb"
           ],
-          "at": 5
+          "at": 5,
+          "tries": 1
         }
       ],
       "split": {
@@ -210,7 +227,13 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b05-0.jpg",
+          "credit": "The Computer Wore Tennis Shoes (1969) / TMDB",
+          "source": "https://www.themoviedb.org/movie/29228",
+          "w": 1920,
+          "h": 1080,
+          "unchecked": true
         }
       ],
       "lower": {
@@ -244,7 +267,13 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b06-0.jpg",
+          "credit": "Follow Me, Boys! (1966) / TMDB",
+          "source": "https://www.themoviedb.org/movie/40454",
+          "w": 1280,
+          "h": 720,
+          "unchecked": true
         }
       ],
       "vo": "vo/b06.flac",
@@ -269,7 +298,13 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b07-0.jpg",
+          "credit": "Guns of Diablo (1964) / TMDB",
+          "source": "https://www.themoviedb.org/movie/96089",
+          "w": 1280,
+          "h": 720,
+          "unchecked": true
         }
       ],
       "vo": "vo/b07.flac",
@@ -297,7 +332,13 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b08-0.jpg",
+          "credit": "Once Upon a Time in the West (1968) / TMDB",
+          "source": "https://www.themoviedb.org/movie/335",
+          "w": 1920,
+          "h": 1080,
+          "unchecked": true
         }
       ],
       "vo": "vo/b08.flac",
@@ -332,7 +373,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b09.flac",
@@ -364,7 +406,13 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b10-0.jpg",
+          "credit": "Chato's Land (1972) / TMDB",
+          "source": "https://www.themoviedb.org/movie/26119",
+          "w": 1849,
+          "h": 1040,
+          "unchecked": true
         }
       ],
       "kinetic": {
@@ -390,7 +438,13 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b11-0.jpg",
+          "credit": "Maverick (1994) / TMDB",
+          "source": "https://www.themoviedb.org/movie/9359",
+          "w": 1920,
+          "h": 1080,
+          "unchecked": true
         }
       ],
       "vo": "vo/b11.flac",
@@ -415,7 +469,8 @@
           "q": "Charles Bronson",
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b12.flac",
@@ -448,7 +503,13 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b14-0.jpg",
+          "credit": "The Great Escape (1963) / TMDB",
+          "source": "https://www.themoviedb.org/movie/5925",
+          "w": 2800,
+          "h": 1575,
+          "unchecked": true
         }
       ],
       "year": 1963,
@@ -484,7 +545,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b15.flac",
@@ -507,7 +569,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b16.flac",
@@ -530,7 +593,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "mode": "onair",
@@ -562,7 +626,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b18.flac",
@@ -587,7 +652,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b19.flac",
@@ -613,7 +679,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b20.flac",
@@ -640,7 +707,8 @@
           "q": "Charles Bronson",
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "file": {
@@ -702,7 +770,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b23.flac",
@@ -730,7 +799,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b24.flac",
@@ -759,7 +829,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b25.flac",
@@ -784,7 +855,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b26.flac",
@@ -805,7 +877,8 @@
           "q": "Charles Bronson",
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b27.flac",
@@ -828,7 +901,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b28.flac",
@@ -852,7 +926,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         },
         {
           "kind": "photo",
@@ -860,7 +935,8 @@
           "from": [
             "tmdb"
           ],
-          "at": 9
+          "at": 9,
+          "tries": 1
         }
       ],
       "vo": "vo/b29.flac",
@@ -898,7 +974,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b30.flac",
@@ -925,7 +1002,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "lower": {
@@ -961,7 +1039,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "lower": {
@@ -993,7 +1072,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b33.flac",
@@ -1023,7 +1103,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b34.flac",
@@ -1048,7 +1129,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b35.flac",
@@ -1073,7 +1155,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b36.flac",
@@ -1101,7 +1184,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b37.flac",
@@ -1130,7 +1214,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b38.flac",
@@ -1152,7 +1237,8 @@
           "q": "Charles Bronson",
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b39.flac",
@@ -1187,7 +1273,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b40.flac",
@@ -1217,7 +1304,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b41.flac",
@@ -1246,7 +1334,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "kinetic": {
@@ -1283,7 +1372,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b44.flac",
@@ -1310,7 +1400,8 @@
           "star": false,
           "from": [
             "commons"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b45.flac",
@@ -1334,7 +1425,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b46.flac",
@@ -1355,7 +1447,8 @@
           "star": false,
           "from": [
             "commons"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b47.flac",
@@ -1387,7 +1480,8 @@
           "q": "Charles Bronson",
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b48.flac",
@@ -1412,7 +1506,8 @@
           "star": false,
           "from": [
             "commons"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b49.flac",
@@ -1442,7 +1537,8 @@
           "q": "Charles Bronson",
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b50.flac",
@@ -1468,7 +1564,8 @@
           "star": false,
           "from": [
             "commons"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "year": 1921,
@@ -1504,7 +1601,8 @@
           "star": false,
           "from": [
             "commons"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "figure": {
@@ -1536,7 +1634,8 @@
           "q": "Charles Bronson",
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b53.flac",
@@ -1561,7 +1660,8 @@
           "star": false,
           "from": [
             "commons"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b54.flac",
@@ -1588,7 +1688,8 @@
           "q": "Charles Bronson",
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b55.flac",
@@ -1617,7 +1718,8 @@
           "star": false,
           "from": [
             "commons"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b56.flac",
@@ -1641,7 +1743,8 @@
           "q": "Charles Bronson",
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b57.flac",
@@ -1663,7 +1766,8 @@
           "star": false,
           "from": [
             "commons"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b58.flac",
@@ -1685,7 +1789,8 @@
           "star": false,
           "from": [
             "commons"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b59.flac",
@@ -1708,7 +1813,13 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b60-0.jpg",
+          "credit": "Pulp Fiction (1994) / TMDB",
+          "source": "https://www.themoviedb.org/movie/680",
+          "w": 2631,
+          "h": 1480,
+          "unchecked": true
         }
       ],
       "mode": "onair",
@@ -1735,7 +1846,8 @@
           "star": false,
           "from": [
             "commons"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "mode": "offair",
@@ -1763,7 +1875,8 @@
           "star": false,
           "from": [
             "commons"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b62.flac",
@@ -1784,7 +1897,8 @@
           "star": false,
           "from": [
             "commons"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b63.flac",
@@ -1808,7 +1922,8 @@
           "q": "Charles Bronson",
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b64.flac",
@@ -1835,7 +1950,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b65.flac",
@@ -1868,7 +1984,8 @@
           "star": false,
           "from": [
             "commons"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b66.flac",
@@ -1903,7 +2020,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "lower": {
@@ -1940,7 +2058,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b69.flac",
@@ -1971,7 +2090,13 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b70-0.jpg",
+          "credit": "The Magnificent Seven (1960) / TMDB",
+          "source": "https://www.themoviedb.org/movie/966",
+          "w": 2800,
+          "h": 1575,
+          "unchecked": true
         }
       ],
       "vo": "vo/b70.flac",
@@ -1993,7 +2118,8 @@
           "q": "Charles Bronson",
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b71.flac",
@@ -2016,7 +2142,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "figure": {
@@ -2048,7 +2175,13 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b73-0.jpg",
+          "credit": "12 Angry Men (1957) / TMDB",
+          "source": "https://www.themoviedb.org/movie/389",
+          "w": 1920,
+          "h": 1080,
+          "unchecked": true
         }
       ],
       "vo": "vo/b73.flac",
@@ -2078,7 +2211,13 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b74-0.jpg",
+          "credit": "Mister Roberts (1955) / TMDB",
+          "source": "https://www.themoviedb.org/movie/37853",
+          "w": 1280,
+          "h": 720,
+          "unchecked": true
         }
       ],
       "vo": "vo/b74.flac",
@@ -2105,7 +2244,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "file": {
@@ -2142,7 +2282,13 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b76-0.jpg",
+          "credit": "Goodbye, Columbus (1969) / TMDB",
+          "source": "https://www.themoviedb.org/movie/42604",
+          "w": 1440,
+          "h": 810,
+          "unchecked": true
         }
       ],
       "vo": "vo/b76.flac",
@@ -2176,7 +2322,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b77.flac",
@@ -2209,7 +2356,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         },
         {
           "kind": "photo",
@@ -2217,7 +2365,8 @@
           "from": [
             "tmdb"
           ],
-          "at": 8
+          "at": 8,
+          "tries": 1
         }
       ],
       "vo": "vo/b78.flac",
@@ -2253,7 +2402,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b79.flac",
@@ -2284,7 +2434,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b80.flac",
@@ -2309,7 +2460,8 @@
           "q": "Charles Bronson",
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b81.flac",
@@ -2332,7 +2484,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b82.flac",
@@ -2354,7 +2507,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b83.flac",
@@ -2380,7 +2534,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b84.flac",
@@ -2402,7 +2557,8 @@
           "q": "Charles Bronson",
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b85.flac",
@@ -2434,7 +2590,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b86.flac",
@@ -2460,7 +2617,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b87.flac",
@@ -2486,7 +2644,8 @@
           "q": "Charles Bronson",
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b88.flac",
@@ -2515,7 +2674,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b89.flac",
@@ -2541,7 +2701,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "year": 1960,
@@ -2575,7 +2736,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b91.flac",
@@ -2599,7 +2761,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b92.flac",
@@ -2629,7 +2792,8 @@
           "q": "Charles Bronson",
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b93.flac",
@@ -2657,7 +2821,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b94.flac",
@@ -2686,7 +2851,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b95.flac",
@@ -2714,7 +2880,8 @@
           "q": "Charles Bronson",
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b96.flac",
@@ -2749,7 +2916,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         },
         {
           "kind": "photo",
@@ -2759,7 +2927,8 @@
           "from": [
             "tmdb"
           ],
-          "at": 8
+          "at": 8,
+          "tries": 1
         }
       ],
       "year": 1963,
@@ -2794,7 +2963,8 @@
           "q": "Charles Bronson",
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b99.flac",
@@ -2819,7 +2989,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "mode": "onair",
@@ -2845,7 +3016,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b101.flac",
@@ -2880,7 +3052,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b102.flac",
@@ -2915,7 +3088,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "figure": {
@@ -2945,7 +3119,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b104.flac",
@@ -2972,7 +3147,8 @@
           "q": "Charles Bronson",
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b105.flac",
@@ -2996,7 +3172,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b106.flac",
@@ -3017,7 +3194,8 @@
           "q": "Charles Bronson",
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b107.flac",
@@ -3040,7 +3218,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b108.flac",
@@ -3067,7 +3246,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b109.flac",
@@ -3095,7 +3275,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b110.flac",
@@ -3116,7 +3297,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b111.flac",
@@ -3142,7 +3324,8 @@
           "q": "Charles Bronson",
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b112.flac",
@@ -3165,7 +3348,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         },
         {
           "kind": "photo",
@@ -3175,7 +3359,8 @@
           "from": [
             "tmdb"
           ],
-          "at": 10
+          "at": 10,
+          "tries": 1
         }
       ],
       "file": {
@@ -3242,7 +3427,8 @@
           "q": "Charles Bronson",
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b115.flac",
@@ -3266,7 +3452,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b116.flac",
@@ -3288,7 +3475,8 @@
           "q": "Charles Bronson",
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b117.flac",
@@ -3315,7 +3503,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b118.flac",
@@ -3343,7 +3532,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b119.flac",
@@ -3364,7 +3554,8 @@
           "q": "Charles Bronson",
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         },
         {
           "kind": "photo",
@@ -3374,7 +3565,8 @@
           "from": [
             "tmdb"
           ],
-          "at": 9
+          "at": 9,
+          "tries": 1
         }
       ],
       "kinetic": {
@@ -3412,7 +3604,8 @@
           "q": "Charles Bronson",
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b121.flac",
@@ -3440,7 +3633,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b122.flac",
@@ -3462,7 +3656,8 @@
           "q": "Charles Bronson",
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b123.flac",
@@ -3487,7 +3682,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b124.flac",
@@ -3514,7 +3710,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b125.flac",
@@ -3541,7 +3738,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b126.flac",
@@ -3564,7 +3762,8 @@
           "q": "Charles Bronson",
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b127.flac",
@@ -3588,11 +3787,12 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b128.flac",
-      "vo_dur": 4.56,
+      "vo_dur": 4.64,
       "words": [
         0.08,
         0.48,
@@ -3621,22 +3821,23 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b129.flac",
-      "vo_dur": 3.36,
+      "vo_dur": 3.28,
       "words": [
         0.08,
-        0.4,
-        0.56,
+        0.32,
+        0.48,
+        0.8,
         0.88,
-        0.96,
-        1.36,
-        1.76,
-        1.92,
-        2.08,
-        2.24
+        1.28,
+        1.68,
+        1.84,
+        2,
+        2.16
       ]
     },
     {
@@ -3648,7 +3849,8 @@
           "q": "Charles Bronson",
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b130.flac",
@@ -3671,7 +3873,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b131.flac",
@@ -3695,7 +3898,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b132.flac",
@@ -3718,7 +3922,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b133.flac",
@@ -3751,7 +3956,8 @@
           "q": "Charles Bronson",
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b134.flac",
@@ -3774,7 +3980,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b135.flac",
@@ -3791,7 +3998,7 @@
         2.72,
         2.96,
         3.12,
-        3.36,
+        3.28,
         3.44
       ]
     },
@@ -3807,7 +4014,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b136.flac",
@@ -3841,7 +4049,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b137.flac",
@@ -3864,7 +4073,8 @@
           "q": "Charles Bronson",
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b138.flac",
@@ -3892,7 +4102,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b139.flac",
@@ -3931,7 +4142,13 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b141-0.jpg",
+          "credit": "The Dirty Dozen (1967) / TMDB",
+          "source": "https://www.themoviedb.org/movie/1654",
+          "w": 1920,
+          "h": 1080,
+          "unchecked": true
         },
         {
           "kind": "photo",
@@ -3941,7 +4158,8 @@
           "from": [
             "tmdb"
           ],
-          "at": 8
+          "at": 8,
+          "tries": 1
         }
       ],
       "year": 1967,
@@ -3979,7 +4197,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b142.flac",
@@ -4001,7 +4220,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b143.flac",
@@ -4024,7 +4244,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b144.flac",
@@ -4048,7 +4269,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b145.flac",
@@ -4071,7 +4293,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b146.flac",
@@ -4093,7 +4316,8 @@
           "star": false,
           "from": [
             "commons"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "mode": "onair",
@@ -4122,7 +4346,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b148.flac",
@@ -4146,7 +4371,8 @@
           "q": "Charles Bronson",
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b149.flac",
@@ -4178,7 +4404,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b150.flac",
@@ -4205,7 +4432,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "lower": {
@@ -4238,7 +4466,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b152.flac",
@@ -4268,7 +4497,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "figure": {
@@ -4299,7 +4529,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b154.flac",
@@ -4325,7 +4556,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         },
         {
           "kind": "photo",
@@ -4335,7 +4567,8 @@
           "from": [
             "tmdb"
           ],
-          "at": 10
+          "at": 10,
+          "tries": 1
         }
       ],
       "figure": {
@@ -4388,7 +4621,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b156.flac",
@@ -4416,7 +4650,8 @@
           "q": "Charles Bronson",
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b157.flac",
@@ -4444,7 +4679,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b158.flac",
@@ -4476,7 +4712,13 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b159-0.jpg",
+          "credit": "Death Hunt (1981) / TMDB",
+          "source": "https://www.themoviedb.org/movie/26444",
+          "w": 1920,
+          "h": 1080,
+          "unchecked": true
         }
       ],
       "vo": "vo/b159.flac",
@@ -4504,7 +4746,13 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b160-0.jpg",
+          "credit": "You're in the Navy Now (1951) / TMDB",
+          "source": "https://www.themoviedb.org/movie/81305",
+          "w": 1280,
+          "h": 720,
+          "unchecked": true
         }
       ],
       "vo": "vo/b160.flac",
@@ -4536,7 +4784,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "year": 1981,
@@ -4577,7 +4826,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b162.flac",
@@ -4602,7 +4852,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b163.flac",
@@ -4630,7 +4881,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b164.flac",
@@ -4656,7 +4908,8 @@
           "q": "Charles Bronson",
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b165.flac",
@@ -4684,7 +4937,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b166.flac",
@@ -4710,7 +4964,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b167.flac",
@@ -4742,7 +4997,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b169.flac",
@@ -4772,7 +5028,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b170.flac",
@@ -4803,7 +5060,8 @@
           "q": "Charles Bronson",
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b171.flac",
@@ -4835,7 +5093,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b172.flac",
@@ -4859,7 +5118,13 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b173-0.jpg",
+          "credit": "Farewell, Friend (1968) / TMDB",
+          "source": "https://www.themoviedb.org/movie/4857",
+          "w": 1920,
+          "h": 1080,
+          "unchecked": true
         }
       ],
       "lower": {
@@ -4891,7 +5156,13 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b174-0.jpg",
+          "credit": "Le Samouraï (1967) / TMDB",
+          "source": "https://www.themoviedb.org/movie/5511",
+          "w": 1920,
+          "h": 1080,
+          "unchecked": true
         }
       ],
       "year": 1968,
@@ -4923,7 +5194,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b175.flac",
@@ -4947,7 +5219,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b176.flac",
@@ -4971,7 +5244,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b177.flac",
@@ -5001,7 +5275,8 @@
           "q": "Charles Bronson",
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b178.flac",
@@ -5034,7 +5309,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b179.flac",
@@ -5062,7 +5338,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b180.flac",
@@ -5087,7 +5364,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b181.flac",
@@ -5109,7 +5387,8 @@
           "q": "Charles Bronson",
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b182.flac",
@@ -5133,7 +5412,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b183.flac",
@@ -5163,7 +5443,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "lower": {
@@ -5191,7 +5472,13 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b185-0.jpg",
+          "credit": "A Fistful of Dollars (1964) / TMDB",
+          "source": "https://www.themoviedb.org/movie/391",
+          "w": 1920,
+          "h": 1080,
+          "unchecked": true
         }
       ],
       "vo": "vo/b185.flac",
@@ -5222,7 +5509,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "mode": "offair",
@@ -5248,7 +5536,13 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b187-0.jpg",
+          "credit": "The Good, the Bad and the Ugly (1966) / TMDB",
+          "source": "https://www.themoviedb.org/movie/429",
+          "w": 1920,
+          "h": 1080,
+          "unchecked": true
         }
       ],
       "vo": "vo/b187.flac",
@@ -5270,7 +5564,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "year": 1968,
@@ -5304,7 +5599,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "mode": "onair",
@@ -5335,7 +5631,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b190.flac",
@@ -5358,7 +5655,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b191.flac",
@@ -5379,7 +5677,8 @@
           "q": "Charles Bronson",
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b192.flac",
@@ -5403,7 +5702,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b193.flac",
@@ -5426,7 +5726,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b194.flac",
@@ -5457,7 +5758,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "lower": {
@@ -5488,7 +5790,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b196.flac",
@@ -5513,7 +5816,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b197.flac",
@@ -5541,7 +5845,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         },
         {
           "kind": "photo",
@@ -5551,7 +5856,8 @@
           "from": [
             "tmdb"
           ],
-          "at": 8
+          "at": 8,
+          "tries": 1
         }
       ],
       "vo": "vo/b198.flac",
@@ -5585,7 +5891,8 @@
           "q": "Charles Bronson",
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b199.flac",
@@ -5616,7 +5923,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b200.flac",
@@ -5641,7 +5949,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b201.flac",
@@ -5676,7 +5985,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "lower": {
@@ -5713,7 +6023,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "year": 1972,
@@ -5738,7 +6049,13 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b205-0.jpg",
+          "credit": "The Mechanic (1972) / TMDB",
+          "source": "https://www.themoviedb.org/movie/19403",
+          "w": 1920,
+          "h": 1080,
+          "unchecked": true
         }
       ],
       "year": 1973,
@@ -5764,7 +6081,13 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b206-0.jpg",
+          "credit": "The Stone Killer (1973) / TMDB",
+          "source": "https://www.themoviedb.org/movie/26202",
+          "w": 1920,
+          "h": 1080,
+          "unchecked": true
         }
       ],
       "year": 1974,
@@ -5790,7 +6113,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b207.flac",
@@ -5813,7 +6137,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b208.flac",
@@ -5841,7 +6166,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "mode": "onair",
@@ -5871,7 +6197,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b210.flac",
@@ -5897,7 +6224,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b211.flac",
@@ -5930,7 +6258,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b212.flac",
@@ -5956,7 +6285,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b213.flac",
@@ -5984,7 +6314,8 @@
           "q": "Charles Bronson",
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b214.flac",
@@ -6009,7 +6340,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b215.flac",
@@ -6043,7 +6375,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b216.flac",
@@ -6074,7 +6407,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         },
         {
           "kind": "photo",
@@ -6085,7 +6419,8 @@
           "from": [
             "tmdb"
           ],
-          "at": 9
+          "at": 9,
+          "tries": 1
         }
       ],
       "split": {
@@ -6130,7 +6465,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b218.flac",
@@ -6154,7 +6490,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b219.flac",
@@ -6175,7 +6512,8 @@
           "q": "Charles Bronson",
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "kinetic": {
@@ -6201,7 +6539,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b221.flac",
@@ -6236,7 +6575,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         },
         {
           "kind": "photo",
@@ -6247,7 +6587,8 @@
           "from": [
             "tmdb"
           ],
-          "at": 10
+          "at": 10,
+          "tries": 1
         }
       ],
       "vo": "vo/b222.flac",
@@ -6291,7 +6632,13 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b224-0.jpg",
+          "credit": "Hard Times (1975) / TMDB",
+          "source": "https://www.themoviedb.org/movie/22094",
+          "w": 2800,
+          "h": 1575,
+          "unchecked": true
         }
       ],
       "year": 1975,
@@ -6317,7 +6664,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "lower": {
@@ -6348,7 +6696,8 @@
           "star": false,
           "from": [
             "commons"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b226.flac",
@@ -6381,7 +6730,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "lower": {
@@ -6417,7 +6767,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b228.flac",
@@ -6442,7 +6793,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b229.flac",
@@ -6465,7 +6817,8 @@
           "q": "Charles Bronson",
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b230.flac",
@@ -6490,7 +6843,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b231.flac",
@@ -6514,7 +6868,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b232.flac",
@@ -6535,7 +6890,8 @@
           "q": "Charles Bronson",
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b233.flac",
@@ -6568,7 +6924,8 @@
           "star": false,
           "from": [
             "commons"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b234.flac",
@@ -6597,7 +6954,13 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b235-0.jpg",
+          "credit": "The Warriors (1979) / TMDB",
+          "source": "https://www.themoviedb.org/movie/11474",
+          "w": 1920,
+          "h": 1080,
+          "unchecked": true
         }
       ],
       "vo": "vo/b235.flac",
@@ -6627,7 +6990,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b236.flac",
@@ -6651,7 +7015,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b237.flac",
@@ -6683,7 +7048,8 @@
           "q": "Charles Bronson",
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b238.flac",
@@ -6712,7 +7078,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b239.flac",
@@ -6735,7 +7102,8 @@
           "q": "Charles Bronson",
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b240.flac",
@@ -6774,7 +7142,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "year": 1984,
@@ -6803,7 +7172,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b243.flac",
@@ -6829,7 +7199,13 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b244-0.jpg",
+          "credit": "Death Wish II (1982) / TMDB",
+          "source": "https://www.themoviedb.org/movie/14373",
+          "w": 2800,
+          "h": 1575,
+          "unchecked": true
         }
       ],
       "vo": "vo/b244.flac",
@@ -6862,7 +7238,8 @@
           "q": "Charles Bronson",
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "year": 1990,
@@ -6888,7 +7265,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "figure": {
@@ -6916,7 +7294,13 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b247-0.jpg",
+          "credit": "Breakout (1975) / TMDB",
+          "source": "https://www.themoviedb.org/movie/31671",
+          "w": 1280,
+          "h": 720,
+          "unchecked": true
         }
       ],
       "figure": {
@@ -6948,7 +7332,8 @@
           "q": "Charles Bronson",
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b248.flac",
@@ -6972,7 +7357,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         },
         {
           "kind": "photo",
@@ -6980,7 +7366,8 @@
           "from": [
             "tmdb"
           ],
-          "at": 9
+          "at": 9,
+          "tries": 1
         }
       ],
       "vo": "vo/b249.flac",
@@ -7017,7 +7404,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "year": 1998,
@@ -7044,7 +7432,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "year": 2003,
@@ -7077,7 +7466,8 @@
           "q": "Charles Bronson",
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "mode": "offair",
@@ -7111,7 +7501,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b253.flac",
@@ -7147,7 +7538,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "mode": "onair",
@@ -7181,7 +7573,8 @@
           "q": "Charles Bronson",
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b256.flac",
@@ -7207,7 +7600,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b257.flac",
@@ -7234,7 +7628,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b258.flac",
@@ -7264,7 +7659,8 @@
           "q": "Charles Bronson",
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b259.flac",
@@ -7291,7 +7687,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b260.flac",
@@ -7314,7 +7711,8 @@
           "q": "Charles Bronson",
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b261.flac",
@@ -7346,7 +7744,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b262.flac",
@@ -7372,7 +7771,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b263.flac",
@@ -7398,7 +7798,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b264.flac",
@@ -7426,7 +7827,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         },
         {
           "kind": "photo",
@@ -7434,7 +7836,8 @@
           "from": [
             "tmdb"
           ],
-          "at": 8
+          "at": 8,
+          "tries": 1
         }
       ],
       "vo": "vo/b265.flac",
@@ -7471,7 +7874,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b266.flac",
@@ -7503,7 +7907,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         },
         {
           "kind": "photo",
@@ -7514,7 +7919,8 @@
           "from": [
             "tmdb"
           ],
-          "at": 8
+          "at": 8,
+          "tries": 1
         }
       ],
       "vo": "vo/b267.flac",
@@ -7551,7 +7957,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         },
         {
           "kind": "photo",
@@ -7559,7 +7966,8 @@
           "from": [
             "tmdb"
           ],
-          "at": 9
+          "at": 9,
+          "tries": 1
         }
       ],
       "vo": "vo/b268.flac",
@@ -7597,7 +8005,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "kinetic": {
@@ -7634,7 +8043,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b270.flac",
@@ -7659,7 +8069,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b271.flac",
@@ -7675,7 +8086,7 @@
         1.68,
         1.84,
         2,
-        2.24,
+        2.16,
         2.48,
         2.72,
         3.04,
@@ -7694,7 +8105,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b272.flac",
@@ -7720,7 +8132,8 @@
           "q": "Charles Bronson",
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "vo": "vo/b273.flac",
