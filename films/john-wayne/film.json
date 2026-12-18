@@ -24,7 +24,12 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b00-0.jpg",
+          "credit": "Ron Howard / TMDB",
+          "source": "https://www.themoviedb.org/person/6159#yzoH4hz895kZxLLOIKHgC67IYpF.jpg",
+          "w": 1211,
+          "h": 1816
         },
         {
           "kind": "photo",
@@ -32,13 +37,48 @@
           "from": [
             "tmdb"
           ],
-          "at": 12
+          "at": 12,
+          "src": "assets/b00-1.jpg",
+          "credit": "John Wayne / TMDB",
+          "source": "https://www.themoviedb.org/person/4165#4VmiGmCwSnratHtYmT2AyXrdQ64.jpg",
+          "w": 700,
+          "h": 1050,
+          "focus": {
+            "x": 0.523,
+            "y": 0.465
+          },
+          "face": 1
         }
       ],
       "lower": {
         "name": "Ron Howard",
         "role": "Actor, The Shootist"
-      }
+      },
+      "vo": "vo/b00.flac",
+      "vo_dur": 6.88,
+      "words": [
+        0.08,
+        0.48,
+        0.72,
+        0.88,
+        1.2,
+        1.6,
+        2,
+        2.16,
+        2.32,
+        2.56,
+        2.8,
+        3.04,
+        3.36,
+        3.6,
+        3.92,
+        4.24,
+        4.56,
+        4.72,
+        5.04,
+        5.2,
+        5.68
+      ]
     },
     {
       "seg": "hook",
@@ -49,10 +89,27 @@
           "q": "John Wayne",
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b01-0.jpg",
+          "credit": "John Wayne / TMDB",
+          "source": "https://www.themoviedb.org/person/4165#oAJdLbam4C2C4rUBVEF2z34lJEa.jpg",
+          "w": 600,
+          "h": 900,
+          "focus": {
+            "x": 0.474,
+            "y": 0.551
+          },
+          "face": 1
         }
       ],
-      "year": 1976
+      "year": 1976,
+      "vo": "vo/b01.flac",
+      "vo_dur": 1.98,
+      "words": [
+        0.08,
+        0.32,
+        0.78
+      ]
     },
     {
       "seg": "hook",
@@ -65,7 +122,13 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b02-0.jpg",
+          "credit": "Henry Winkler / TMDB",
+          "source": "https://www.themoviedb.org/person/31903#mGlSRA5RDswEDmY8oWEizXliShp.jpg",
+          "w": 800,
+          "h": 1200,
+          "unchecked": true
         },
         {
           "kind": "photo",
@@ -76,10 +139,42 @@
           "from": [
             "tmdb"
           ],
-          "at": 12
+          "at": 12,
+          "src": "assets/b02-1.jpg",
+          "credit": "The Shootist (1976) / TMDB",
+          "source": "https://www.themoviedb.org/movie/12584#qQScTWYSFIeMbywR2qZpbZtzkum.jpg",
+          "w": 1920,
+          "h": 1080
         }
       ],
-      "mode": "onair"
+      "mode": "onair",
+      "vo": "vo/b02.flac",
+      "vo_dur": 7.535,
+      "words": [
+        0.08,
+        0.48,
+        0.72,
+        0.96,
+        1.12,
+        1.2,
+        1.36,
+        1.68,
+        2,
+        2.24,
+        3.055,
+        3.375,
+        3.535,
+        3.855,
+        4.255,
+        4.575,
+        4.815,
+        5.135,
+        5.375,
+        5.935,
+        6.175,
+        6.415,
+        6.495
+      ]
     },
     {
       "seg": "hook",
@@ -92,8 +187,27 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b03-0.jpg",
+          "credit": "Don Siegel / TMDB",
+          "source": "https://www.themoviedb.org/person/14773#wjhr8oJr3fVfOphN7lIlr0R6nF9.jpg",
+          "w": 1400,
+          "h": 2100
         }
+      ],
+      "vo": "vo/b03.flac",
+      "vo_dur": 3.68,
+      "words": [
+        0.08,
+        0.48,
+        0.64,
+        0.8,
+        1.12,
+        1.52,
+        1.84,
+        2.08,
+        2.24,
+        2.7
       ]
     },
     {
@@ -108,13 +222,32 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b04-0.jpg",
+          "credit": "The Shootist (1976) / TMDB",
+          "source": "https://www.themoviedb.org/movie/12584#30uoQ0AHiAfDm7GdtUrTUntfS02.jpg",
+          "w": 1365,
+          "h": 768
         }
       ],
       "lower": {
         "name": "Don Siegel",
         "role": "Director, 1912-1991"
-      }
+      },
+      "vo": "vo/b04.flac",
+      "vo_dur": 3.6,
+      "words": [
+        0.08,
+        0.4,
+        0.8,
+        1.2,
+        1.44,
+        1.6,
+        1.68,
+        1.84,
+        2.32,
+        2.72
+      ]
     },
     {
       "seg": "hook",
@@ -127,8 +260,29 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b05-0.jpg",
+          "credit": "Ron Howard / TMDB",
+          "source": "https://www.themoviedb.org/person/6159#rmH2IgKgNDgfnTmzWZguziOAlY7.jpg",
+          "w": 923,
+          "h": 1384
         }
+      ],
+      "vo": "vo/b05.flac",
+      "vo_dur": 3.965,
+      "words": [
+        0.08,
+        0.48,
+        0.96,
+        1.2,
+        1.44,
+        1.68,
+        1.76,
+        2,
+        2.24,
+        2.48,
+        2.96,
+        3.42
       ]
     },
     {
@@ -142,8 +296,19 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b06.flac",
+      "vo_dur": 2.88,
+      "words": [
+        0.08,
+        0.693,
+        0.987,
+        1.28,
+        1.52,
+        1.76
       ]
     },
     {
@@ -158,15 +323,39 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b07-0.jpg",
+          "credit": "The Shootist (1976) / TMDB",
+          "source": "https://www.themoviedb.org/movie/12584#r4hrvxb7qVlNtNpkK9QWfDzypKh.jpg",
+          "w": 1920,
+          "h": 1080
         }
+      ],
+      "vo": "vo/b07.flac",
+      "vo_dur": 2.74,
+      "words": [
+        0.08,
+        0.48,
+        0.72,
+        0.88,
+        1.04,
+        1.52,
+        1.84
       ]
     },
     {
       "seg": "quote",
       "text": "Ah, big shot, huh?",
       "quote": "Ah, big shot, huh?",
-      "by": "John Wayne, to Ron Howard, 1976"
+      "by": "John Wayne, to Ron Howard, 1976",
+      "vo": "vo/b08.flac",
+      "vo_dur": 1.74,
+      "words": [
+        0.08,
+        0.38,
+        0.7,
+        1.64
+      ]
     },
     {
       "seg": "hook",
@@ -180,7 +369,12 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b09-0.jpg",
+          "credit": "The Shootist (1976) / TMDB",
+          "source": "https://www.themoviedb.org/movie/12584#g3wLYbY699Uq3s49VLOp1FE7tws.jpg",
+          "w": 1291,
+          "h": 726
         },
         {
           "kind": "photo",
@@ -191,8 +385,36 @@
           "from": [
             "tmdb"
           ],
-          "at": 10
+          "at": 10,
+          "src": "assets/b09-1.jpg",
+          "credit": "Stagecoach (1939) / TMDB",
+          "source": "https://www.themoviedb.org/movie/995#7SYNEG50fKODsTP6h9phYM3BueV.jpg",
+          "w": 1920,
+          "h": 1080
         }
+      ],
+      "vo": "vo/b09.flac",
+      "vo_dur": 5.255,
+      "words": [
+        0.08,
+        0.4,
+        0.64,
+        0.8,
+        0.96,
+        1.12,
+        1.44,
+        1.6,
+        1.92,
+        2.2,
+        2.32,
+        2.64,
+        2.8,
+        2.96,
+        3.28,
+        3.76,
+        4,
+        4.16,
+        4.32
       ]
     },
     {
@@ -206,8 +428,29 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b10.flac",
+      "vo_dur": 6.4,
+      "words": [
+        0.08,
+        0.4,
+        1.6,
+        2,
+        2.16,
+        2.48,
+        2.64,
+        3.12,
+        3.36,
+        3.68,
+        3.84,
+        4.08,
+        4.4,
+        4.64,
+        4.88,
+        5.2
       ]
     },
     {
@@ -219,8 +462,32 @@
           "q": "John Wayne",
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b11-0.jpg",
+          "credit": "John Wayne / TMDB",
+          "source": "https://www.themoviedb.org/person/4165#qjsB9rOboU4ZphUpKf0yWC62U1u.jpg",
+          "w": 600,
+          "h": 900,
+          "focus": {
+            "x": 0.497,
+            "y": 0.535
+          },
+          "face": 1
         }
+      ],
+      "vo": "vo/b11.flac",
+      "vo_dur": 3.92,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.64,
+        0.88,
+        1.2,
+        1.44,
+        1.84,
+        2.24,
+        2.56
       ]
     },
     {
@@ -232,12 +499,31 @@
           "q": "John Wayne",
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b12-0.jpg",
+          "credit": "John Wayne / TMDB",
+          "source": "https://www.themoviedb.org/person/4165#qRwSDHyfUQV7YtEtYueNbV8795b.jpg",
+          "w": 539,
+          "h": 808,
+          "focus": {
+            "x": 0.502,
+            "y": 0.393
+          },
+          "face": 1
         }
       ],
       "kinetic": {
         "text": "One that never got made."
-      }
+      },
+      "vo": "vo/b12.flac",
+      "vo_dur": 2.16,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        0.88,
+        1.04
+      ]
     },
     {
       "seg": "hook",
@@ -251,14 +537,29 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b13-0.jpg",
+          "credit": "The Shootist (1976) / TMDB",
+          "source": "https://www.themoviedb.org/movie/12584#e2Lgs2vQRJtGwhs0aDAAP1G51yw.jpg",
+          "w": 1280,
+          "h": 720
         }
       ],
       "kinetic": {
         "text": "What Hollywood Legends Really Said About John Wayne",
         "kind": "title",
         "dur": 4.5
-      }
+      },
+      "vo": "vo/b13.flac",
+      "vo_dur": 3.225,
+      "words": [
+        0.08,
+        0.56,
+        0.8,
+        1.12,
+        1.44,
+        1.6
+      ]
     },
     {
       "seg": "hook",
@@ -272,7 +573,12 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b14-0.jpg",
+          "credit": "Stagecoach (1939) / TMDB",
+          "source": "https://www.themoviedb.org/movie/995#hNIvGXaQmdW7hKNDYsGp3NDMR5f.jpg",
+          "w": 1766,
+          "h": 994
         },
         {
           "kind": "photo",
@@ -283,8 +589,36 @@
           "from": [
             "tmdb"
           ],
-          "at": 10
+          "at": 10,
+          "src": "assets/b14-1.jpg",
+          "credit": "The Searchers (1956) / TMDB",
+          "source": "https://www.themoviedb.org/movie/3114#gQpNejv8i1MUasARDIHAJ7wdBMu.jpg",
+          "w": 2800,
+          "h": 1575
         }
+      ],
+      "vo": "vo/b14.flac",
+      "vo_dur": 6.16,
+      "words": [
+        0.08,
+        0.4,
+        0.72,
+        0.96,
+        1.12,
+        1.36,
+        1.6,
+        1.84,
+        2.16,
+        2.48,
+        2.8,
+        3.04,
+        3.68,
+        4,
+        4.24,
+        4.48,
+        4.64,
+        4.8,
+        5.04
       ]
     },
     {
@@ -296,7 +630,17 @@
           "q": "John Wayne",
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b15-0.jpg",
+          "credit": "John Wayne / TMDB",
+          "source": "https://www.themoviedb.org/person/4165#uXlr2lfSgdC1gCAGfKvCYMNrIpL.jpg",
+          "w": 608,
+          "h": 912,
+          "focus": {
+            "x": 0.513,
+            "y": 0.562
+          },
+          "face": 1
         },
         {
           "kind": "photo",
@@ -307,8 +651,34 @@
           "from": [
             "tmdb"
           ],
-          "at": 8
+          "at": 8,
+          "src": "assets/b15-1.jpg",
+          "credit": "The Shootist (1976) / TMDB",
+          "source": "https://www.themoviedb.org/movie/12584#bI7YiWisDbd4uOaZqE6tYXMKUkX.jpg",
+          "w": 1892,
+          "h": 1064
         }
+      ],
+      "vo": "vo/b15.flac",
+      "vo_dur": 5.04,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.56,
+        0.96,
+        1.36,
+        1.52,
+        1.68,
+        2,
+        2.4,
+        2.8,
+        3.04,
+        3.36,
+        3.44,
+        3.68,
+        3.92,
+        4.08
       ]
     },
     {
@@ -322,13 +692,33 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b16-0.jpg",
+          "credit": "Kirk Douglas / TMDB",
+          "source": "https://www.themoviedb.org/person/2090#t94It9bPI6uBvNuuQlQipyYyURC.jpg",
+          "w": 1000,
+          "h": 1500,
+          "unchecked": true
         }
       ],
       "lower": {
         "name": "Kirk Douglas",
         "role": "Actor, 1916-2020"
-      }
+      },
+      "vo": "vo/b16.flac",
+      "vo_dur": 3.375,
+      "words": [
+        0.08,
+        0.4,
+        0.8,
+        1.04,
+        1.2,
+        1.28,
+        1.44,
+        1.6,
+        1.68,
+        1.84
+      ]
     },
     {
       "seg": "hook",
@@ -341,13 +731,32 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b17-0.jpg",
+          "credit": "Dennis Hopper / TMDB",
+          "source": "https://www.themoviedb.org/person/2778#3rADQ49lwnqbIFv0fu416e9F6Vv.jpg",
+          "w": 750,
+          "h": 1125,
+          "unchecked": true
         }
       ],
       "lower": {
         "name": "Dennis Hopper",
         "role": "Actor, 1936-2010"
-      }
+      },
+      "vo": "vo/b17.flac",
+      "vo_dur": 3,
+      "words": [
+        0.08,
+        0.38,
+        0.68,
+        0.84,
+        1.16,
+        1.32,
+        1.48,
+        1.64,
+        1.88
+      ]
     },
     {
       "seg": "hook",
@@ -360,13 +769,34 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b18-0.jpg",
+          "credit": "Maureen O'Hara / TMDB",
+          "source": "https://www.themoviedb.org/person/70035#yGNh18kBF7afOdjTcEP2zFCxzCH.jpg",
+          "w": 836,
+          "h": 1254
         }
       ],
       "lower": {
         "name": "Maureen O'Hara",
         "role": "Actress, 1920-2015"
-      }
+      },
+      "vo": "vo/b18.flac",
+      "vo_dur": 4.16,
+      "words": [
+        0.08,
+        0.4,
+        0.88,
+        1.2,
+        1.36,
+        1.6,
+        1.76,
+        1.92,
+        2.08,
+        2.56,
+        2.72,
+        3.04
+      ]
     },
     {
       "seg": "hook",
@@ -379,13 +809,31 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b19-0.jpg",
+          "credit": "Clint Eastwood / TMDB",
+          "source": "https://www.themoviedb.org/person/190#8TwdCfeOZH7ucRlfLZ6wObxa7cO.jpg",
+          "w": 1171,
+          "h": 1757
         }
       ],
       "lower": {
         "name": "Clint Eastwood",
         "role": "Actor and director"
-      }
+      },
+      "vo": "vo/b19.flac",
+      "vo_dur": 3.6,
+      "words": [
+        0.08,
+        0.48,
+        0.8,
+        1.04,
+        1.2,
+        1.36,
+        1.52,
+        1.84,
+        2.16
+      ]
     },
     {
       "seg": "hook",
@@ -396,8 +844,30 @@
           "q": "John Wayne",
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b20-0.jpg",
+          "credit": "John Wayne / TMDB",
+          "source": "https://www.themoviedb.org/person/4165#9W9a65A2CJAsa3RAHHS6BLsZTgr.jpg",
+          "w": 600,
+          "h": 900,
+          "focus": {
+            "x": 0.511,
+            "y": 0.547
+          },
+          "face": 0.72
         }
+      ],
+      "vo": "vo/b20.flac",
+      "vo_dur": 2.645,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.64,
+        0.96,
+        1.2,
+        1.36,
+        1.68
       ]
     },
     {
@@ -412,7 +882,12 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b21-0.jpg",
+          "credit": "The Searchers (1956) / TMDB",
+          "source": "https://www.themoviedb.org/movie/3114#feXFirFyddpQBL8PJ1WGXXU39k8.jpg",
+          "w": 1920,
+          "h": 1080
         },
         {
           "kind": "photo",
@@ -420,8 +895,32 @@
           "from": [
             "tmdb"
           ],
-          "at": 10
+          "at": 10,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b21.flac",
+      "vo_dur": 4.91,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        0.72,
+        0.88,
+        1.04,
+        1.12,
+        1.28,
+        1.52,
+        1.76,
+        2,
+        2.4,
+        2.56,
+        2.8,
+        3.04,
+        3.28,
+        3.44,
+        3.6,
+        3.84
       ]
     },
     {
@@ -441,8 +940,33 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b23-0.jpg",
+          "credit": "The Big Trail (1930) / TMDB",
+          "source": "https://www.themoviedb.org/movie/42640#ea9rdcxr7NZwI5MVCoF3x3VzWHq.jpg",
+          "w": 1600,
+          "h": 900
         }
+      ],
+      "vo": "vo/b23.flac",
+      "vo_dur": 5.84,
+      "words": [
+        0.08,
+        0.48,
+        1.12,
+        1.2,
+        1.36,
+        1.76,
+        2.72,
+        2.96,
+        3.2,
+        3.36,
+        3.6,
+        3.84,
+        4,
+        4.08,
+        4.4,
+        4.96
       ]
     },
     {
@@ -457,10 +981,34 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b24-0.jpg",
+          "credit": "The Big Trail (1930) / TMDB",
+          "source": "https://www.themoviedb.org/movie/42640#8RkTuHMSx705F2bPcesNKI8CTpT.jpg",
+          "w": 1600,
+          "h": 900
         }
       ],
-      "year": 1930
+      "year": 1930,
+      "vo": "vo/b24.flac",
+      "vo_dur": 4.945,
+      "words": [
+        0.08,
+        0.4,
+        0.64,
+        0.88,
+        1.32,
+        1.44,
+        1.6,
+        2,
+        2.48,
+        2.8,
+        3.2,
+        3.36,
+        3.6,
+        3.825,
+        3.905
+      ]
     },
     {
       "seg": "line",
@@ -471,8 +1019,22 @@
           "q": "John Wayne 1930s",
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b25.flac",
+      "vo_dur": 3.76,
+      "words": [
+        0.08,
+        0.32,
+        0.64,
+        0.8,
+        0.96,
+        1.12,
+        1.44,
+        1.92,
+        2.32
       ]
     },
     {
@@ -487,7 +1049,12 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b26-0.jpg",
+          "credit": "Stagecoach (1939) / TMDB",
+          "source": "https://www.themoviedb.org/movie/995#lmPqMn50o4LAYlWHweNKYp9C5xg.jpg",
+          "w": 2644,
+          "h": 1488
         },
         {
           "kind": "photo",
@@ -495,8 +1062,33 @@
           "from": [
             "tmdb"
           ],
-          "at": 10
+          "at": 10,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b26.flac",
+      "vo_dur": 5.04,
+      "words": [
+        0.08,
+        0.4,
+        0.48,
+        0.56,
+        0.8,
+        1.04,
+        1.28,
+        1.36,
+        1.52,
+        1.76,
+        2,
+        2.24,
+        2.4,
+        2.72,
+        3.36,
+        3.44,
+        3.52,
+        3.68,
+        3.92,
+        4.08
       ]
     },
     {
@@ -508,7 +1100,8 @@
           "q": "John Wayne 1930s",
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         },
         {
           "kind": "photo",
@@ -519,8 +1112,39 @@
           "from": [
             "tmdb"
           ],
-          "at": 11
+          "at": 11,
+          "src": "assets/b27-1.jpg",
+          "credit": "The Big Trail (1930) / TMDB",
+          "source": "https://www.themoviedb.org/movie/42640#qaKm7Gu4hcgRxR7I5HuPbLr943E.jpg",
+          "w": 1600,
+          "h": 900
         }
+      ],
+      "vo": "vo/b27.flac",
+      "vo_dur": 6.985,
+      "words": [
+        0.08,
+        0.4,
+        0.64,
+        0.88,
+        1.12,
+        1.52,
+        2.185,
+        2.505,
+        2.745,
+        3.145,
+        3.385,
+        3.625,
+        3.865,
+        4.265,
+        4.505,
+        4.585,
+        4.745,
+        4.905,
+        5.065,
+        5.225,
+        5.545,
+        5.945
       ]
     },
     {
@@ -535,8 +1159,22 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b28-0.jpg",
+          "credit": "The Big Trail (1930) / TMDB",
+          "source": "https://www.themoviedb.org/movie/42640#4nY0QEpSX69rQ4h19zunJwy3PwO.jpg",
+          "w": 1600,
+          "h": 900
         }
+      ],
+      "vo": "vo/b28.flac",
+      "vo_dur": 2.64,
+      "words": [
+        0.08,
+        0.4,
+        0.8,
+        1.04,
+        1.28
       ]
     },
     {
@@ -551,14 +1189,31 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b29-0.jpg",
+          "credit": "Stagecoach (1939) / TMDB",
+          "source": "https://www.themoviedb.org/movie/995#nkUbnGJZI5Pv9V58hUTgjrwc7tO.jpg",
+          "w": 1280,
+          "h": 720
         }
       ],
       "lower": {
         "name": "John Ford",
         "role": "Director, 1894-1973"
       },
-      "year": 1939
+      "year": 1939,
+      "vo": "vo/b29.flac",
+      "vo_dur": 3.84,
+      "words": [
+        0.08,
+        0.76,
+        1.2,
+        1.36,
+        1.68,
+        2,
+        2.16,
+        2.32
+      ]
     },
     {
       "seg": "line",
@@ -572,7 +1227,12 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b30-0.jpg",
+          "credit": "Stagecoach (1939) / TMDB",
+          "source": "https://www.themoviedb.org/movie/995#uIWZB1lzxk6RGwzakM2lMnRah86.jpg",
+          "w": 1867,
+          "h": 2800
         },
         {
           "kind": "photo",
@@ -583,10 +1243,49 @@
           "from": [
             "tmdb"
           ],
-          "at": 15
+          "at": 15,
+          "src": "assets/b30-1.jpg",
+          "credit": "Stagecoach (1939) / TMDB",
+          "source": "https://www.themoviedb.org/movie/995#2lfDV3DCNumvNyEhgsIGsrB19fs.jpg",
+          "w": 2800,
+          "h": 1576
         }
       ],
-      "mode": "onair"
+      "mode": "onair",
+      "vo": "vo/b30.flac",
+      "vo_dur": 9.555,
+      "words": [
+        0.08,
+        0.32,
+        0.8,
+        1.44,
+        1.52,
+        2,
+        2.32,
+        2.72,
+        2.96,
+        3.04,
+        3.28,
+        3.6,
+        3.76,
+        4.16,
+        4.515,
+        4.835,
+        5.075,
+        5.395,
+        5.715,
+        5.955,
+        6.195,
+        6.435,
+        6.995,
+        7.315,
+        7.555,
+        7.715,
+        7.875,
+        8.115,
+        8.275,
+        8.435
+      ]
     },
     {
       "seg": "line",
@@ -599,8 +1298,26 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b31-0.jpg",
+          "credit": "John Ford / TMDB",
+          "source": "https://www.themoviedb.org/person/8500#ffgVJWV8pDomSdTkjOqdrwMX9G6.jpg",
+          "w": 900,
+          "h": 1350,
+          "unchecked": true
         }
+      ],
+      "vo": "vo/b31.flac",
+      "vo_dur": 3.76,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.72,
+        0.96,
+        1.2,
+        2,
+        2.48
       ]
     },
     {
@@ -615,7 +1332,12 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b32-0.jpg",
+          "credit": "Red River (1948) / TMDB",
+          "source": "https://www.themoviedb.org/movie/3089#1YKPTMTH50PotwCRD8B1lQfpXe3.jpg",
+          "w": 1920,
+          "h": 1080
         },
         {
           "kind": "photo",
@@ -625,8 +1347,40 @@
           "from": [
             "tmdb"
           ],
-          "at": 12
+          "at": 12,
+          "src": "assets/b32-1.jpg",
+          "credit": "Howard Hawks / TMDB",
+          "source": "https://www.themoviedb.org/person/11435#hG2oF9wZlqwGqP6EhG0qaN9Afg7.jpg",
+          "w": 560,
+          "h": 840
         }
+      ],
+      "vo": "vo/b32.flac",
+      "vo_dur": 6.015,
+      "words": [
+        0.08,
+        0.32,
+        0.64,
+        0.8,
+        0.96,
+        1.2,
+        1.52,
+        1.84,
+        2.16,
+        2.32,
+        2.48,
+        2.64,
+        2.72,
+        2.88,
+        3.12,
+        3.44,
+        3.68,
+        3.84,
+        4.24,
+        4.48,
+        4.64,
+        4.8,
+        4.96
       ]
     },
     {
@@ -640,13 +1394,24 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b33-0.jpg",
+          "credit": "Howard Hawks / TMDB",
+          "source": "https://www.themoviedb.org/person/11435#qIckyax6e9dp0Ic4wj7oG4UY4Oc.jpg",
+          "w": 667,
+          "h": 1000
         }
       ],
       "lower": {
         "name": "Howard Hawks",
         "role": "Director, 1896-1977"
-      }
+      },
+      "vo": "vo/b33.flac",
+      "vo_dur": 1.6,
+      "words": [
+        0.08,
+        0.48
+      ]
     },
     {
       "seg": "line",
@@ -659,7 +1424,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         },
         {
           "kind": "photo",
@@ -667,10 +1433,34 @@
           "from": [
             "tmdb"
           ],
-          "at": 10
+          "at": 10,
+          "tries": 1
         }
       ],
-      "year": 1948
+      "year": 1948,
+      "vo": "vo/b34.flac",
+      "vo_dur": 6.8,
+      "words": [
+        0.08,
+        0.48,
+        0.64,
+        0.96,
+        1.28,
+        1.76,
+        1.92,
+        2.16,
+        2.32,
+        2.48,
+        2.8,
+        3.12,
+        3.44,
+        3.6,
+        3.76,
+        4.24,
+        4.64,
+        4.88,
+        5.44
+      ]
     },
     {
       "seg": "line",
@@ -684,8 +1474,30 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b35-0.jpg",
+          "credit": "Red River (1948) / TMDB",
+          "source": "https://www.themoviedb.org/movie/3089#jnwIO4HasO9APdBaGeMcZi0JFXs.jpg",
+          "w": 2800,
+          "h": 1575
         }
+      ],
+      "vo": "vo/b35.flac",
+      "vo_dur": 4.305,
+      "words": [
+        0.08,
+        0.24,
+        0.48,
+        0.8,
+        0.96,
+        1.28,
+        1.44,
+        1.68,
+        2,
+        2.16,
+        2.48,
+        2.88,
+        3.36
       ]
     },
     {
@@ -700,14 +1512,35 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b36-0.jpg",
+          "credit": "Red River (1948) / TMDB",
+          "source": "https://www.themoviedb.org/movie/3089#tT5oAENh9incULPNKUAmEIOJXgN.jpg",
+          "w": 2800,
+          "h": 1575
         }
       ],
       "figure": {
         "value": 40,
         "label": "Wayne's age in Red River",
         "at": 3
-      }
+      },
+      "vo": "vo/b36.flac",
+      "vo_dur": 3.6,
+      "words": [
+        0.08,
+        0.48,
+        0.64,
+        0.88,
+        1.36,
+        1.44,
+        1.6,
+        1.76,
+        1.92,
+        2.16,
+        2.32,
+        2.56
+      ]
     },
     {
       "seg": "line",
@@ -720,7 +1553,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         },
         {
           "kind": "photo",
@@ -731,8 +1565,36 @@
           "from": [
             "tmdb"
           ],
-          "at": 10
+          "at": 10,
+          "src": "assets/b37-1.jpg",
+          "credit": "Red River (1948) / TMDB",
+          "source": "https://www.themoviedb.org/movie/3089#v59GXlHsHCZS5u7vTTbo3J5j27o.jpg",
+          "w": 1488,
+          "h": 837
         }
+      ],
+      "vo": "vo/b37.flac",
+      "vo_dur": 5.04,
+      "words": [
+        0.08,
+        0.48,
+        0.64,
+        0.8,
+        0.96,
+        1.2,
+        1.28,
+        1.44,
+        1.6,
+        1.92,
+        2.16,
+        2.64,
+        2.72,
+        2.88,
+        3.04,
+        3.2,
+        3.36,
+        3.6,
+        3.84
       ]
     },
     {
@@ -746,8 +1608,32 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b38-0.jpg",
+          "credit": "Walter Brennan / TMDB",
+          "source": "https://www.themoviedb.org/person/4302#7hlZ3WbT4JQxeN3fLMongUXNHma.jpg",
+          "w": 500,
+          "h": 750
         }
+      ],
+      "vo": "vo/b38.flac",
+      "vo_dur": 4.645,
+      "words": [
+        0.08,
+        0.32,
+        0.56,
+        0.8,
+        1.12,
+        1.36,
+        1.68,
+        2,
+        2.24,
+        2.56,
+        2.8,
+        2.96,
+        3.2,
+        3.36,
+        3.6
       ]
     },
     {
@@ -762,8 +1648,33 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b39-0.jpg",
+          "credit": "Red River (1948) / TMDB",
+          "source": "https://www.themoviedb.org/movie/3089#jyNTsAzrIWB441OtvfbgKtx1kFS.jpg",
+          "w": 1600,
+          "h": 2400
         }
+      ],
+      "vo": "vo/b39.flac",
+      "vo_dur": 6.4,
+      "words": [
+        0.08,
+        0.48,
+        0.8,
+        1.36,
+        2.16,
+        2.4,
+        2.88,
+        3.12,
+        3.76,
+        3.92,
+        4.16,
+        4.4,
+        4.56,
+        4.72,
+        4.96,
+        5.12
       ]
     },
     {
@@ -778,8 +1689,26 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b40-0.jpg",
+          "credit": "The Searchers (1956) / TMDB",
+          "source": "https://www.themoviedb.org/movie/3114#ejK9J6qS132RxtzT5qKts9tXhFJ.jpg",
+          "w": 1920,
+          "h": 1080
         }
+      ],
+      "vo": "vo/b40.flac",
+      "vo_dur": 3.12,
+      "words": [
+        0.08,
+        0.427,
+        0.533,
+        0.64,
+        0.96,
+        1.04,
+        1.28,
+        1.68,
+        1.84
       ]
     },
     {
@@ -793,15 +1722,52 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b41-0.jpg",
+          "credit": "John Ford / TMDB",
+          "source": "https://www.themoviedb.org/person/8500#6D2TkBR5R46HX6XV5p8Vrqc4EGp.jpg",
+          "w": 1067,
+          "h": 1600
         }
+      ],
+      "vo": "vo/b41.flac",
+      "vo_dur": 4.975,
+      "words": [
+        0.08,
+        0.4,
+        0.72,
+        1.04,
+        1.28,
+        1.6,
+        2,
+        2.16,
+        2.56,
+        2.8,
+        3.04,
+        3.2,
+        3.76
       ]
     },
     {
       "seg": "quote",
       "text": "I didn't know the big son of a bitch could act.",
       "quote": "I didn't know the big son of a bitch could act.",
-      "by": "John Ford, on seeing Red River"
+      "by": "John Ford, on seeing Red River",
+      "vo": "vo/b42.flac",
+      "vo_dur": 3.28,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        0.72,
+        0.88,
+        1.12,
+        1.36,
+        1.52,
+        1.68,
+        2,
+        2.32
+      ]
     },
     {
       "seg": "line",
@@ -815,8 +1781,26 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b43-0.jpg",
+          "credit": "Red River (1948) / TMDB",
+          "source": "https://www.themoviedb.org/movie/3089#14kI5tFwOf1sgvUFYxOR2Imz3pc.jpg",
+          "w": 1440,
+          "h": 810
         }
+      ],
+      "vo": "vo/b43.flac",
+      "vo_dur": 4.1,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.64,
+        1.04,
+        1.6,
+        2,
+        2.4,
+        2.72
       ]
     },
     {
@@ -831,8 +1815,31 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b44-0.jpg",
+          "credit": "Red River (1948) / TMDB",
+          "source": "https://www.themoviedb.org/movie/3089#gbOAL63h4Fb82mF253NDMvdyDWa.jpg",
+          "w": 1920,
+          "h": 1080
         }
+      ],
+      "vo": "vo/b44.flac",
+      "vo_dur": 4.985,
+      "words": [
+        0.08,
+        0.38,
+        0.78,
+        1.02,
+        1.18,
+        1.5,
+        1.82,
+        2.14,
+        2.38,
+        2.7,
+        3.42,
+        3.66,
+        3.82,
+        4.14
       ]
     },
     {
@@ -847,8 +1854,22 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b45-0.jpg",
+          "credit": "The Searchers (1956) / TMDB",
+          "source": "https://www.themoviedb.org/movie/3114#wTSv5HEJvRIxGrj14lovNRQ2Gyf.jpg",
+          "w": 1920,
+          "h": 1080
         }
+      ],
+      "vo": "vo/b45.flac",
+      "vo_dur": 2.48,
+      "words": [
+        0.08,
+        0.48,
+        0.72,
+        0.88,
+        1.12
       ]
     },
     {
@@ -863,7 +1884,13 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b46-0.jpg",
+          "credit": "The Searchers (1956) / TMDB",
+          "source": "https://www.themoviedb.org/movie/3114#56jS8kqKQb5g1aJkUp9gKWywRp0.jpg",
+          "w": 1867,
+          "h": 2800,
+          "unchecked": true
         },
         {
           "kind": "photo",
@@ -874,8 +1901,44 @@
           "from": [
             "tmdb"
           ],
-          "at": 14
+          "at": 14,
+          "src": "assets/b46-1.jpg",
+          "credit": "The Shootist (1976) / TMDB",
+          "source": "https://www.themoviedb.org/movie/12584#uq3eZGzCPHnr4gl5p46r1NuTvwA.jpg",
+          "w": 1845,
+          "h": 1038
         }
+      ],
+      "vo": "vo/b46.flac",
+      "vo_dur": 7.44,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.72,
+        0.88,
+        1.04,
+        1.36,
+        1.52,
+        1.6,
+        2,
+        2.4,
+        2.56,
+        2.72,
+        3.12,
+        3.44,
+        3.68,
+        3.92,
+        4.16,
+        4.48,
+        4.72,
+        4.96,
+        5.04,
+        5.36,
+        5.68,
+        5.92,
+        6,
+        6.4
       ]
     },
     {
@@ -890,8 +1953,25 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b47-0.jpg",
+          "credit": "The Searchers (1956) / TMDB",
+          "source": "https://www.themoviedb.org/movie/3114#rIPR0nGJmmUeF5wF2OtbeeOZxni.jpg",
+          "w": 1920,
+          "h": 1080,
+          "unchecked": true
         }
+      ],
+      "vo": "vo/b47.flac",
+      "vo_dur": 2.825,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.72,
+        1.04,
+        1.36,
+        1.68
       ]
     },
     {
@@ -905,7 +1985,12 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b48-0.jpg",
+          "credit": "John Ford / TMDB",
+          "source": "https://www.themoviedb.org/person/8500#g0hgcsjtrcmnhW09wnNdJF4lR2M.jpg",
+          "w": 1020,
+          "h": 1530
         },
         {
           "kind": "photo",
@@ -916,8 +2001,39 @@
           "from": [
             "tmdb"
           ],
-          "at": 11
+          "at": 11,
+          "src": "assets/b48-1.jpg",
+          "credit": "The Searchers (1956) / TMDB",
+          "source": "https://www.themoviedb.org/movie/3114#evnkZNfOAMzwja3pruzPAbcnj5p.jpg",
+          "w": 2124,
+          "h": 1195
         }
+      ],
+      "vo": "vo/b48.flac",
+      "vo_dur": 7.68,
+      "words": [
+        0.08,
+        0.4,
+        0.48,
+        0.64,
+        0.88,
+        1.12,
+        1.28,
+        1.6,
+        2.56,
+        2.8,
+        3.04,
+        3.2,
+        3.76,
+        4,
+        4.24,
+        4.88,
+        5.12,
+        5.52,
+        5.76,
+        6.08,
+        6.4,
+        6.56
       ]
     },
     {
@@ -932,8 +2048,24 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b49-0.jpg",
+          "credit": "The Searchers (1956) / TMDB",
+          "source": "https://www.themoviedb.org/movie/3114#aQIoKc8PHE0MVEBMz2fXAQnosYK.jpg",
+          "w": 1920,
+          "h": 1080,
+          "unchecked": true
         }
+      ],
+      "vo": "vo/b49.flac",
+      "vo_dur": 2.56,
+      "words": [
+        0.08,
+        0.4,
+        0.8,
+        1.04,
+        1.36,
+        1.68
       ]
     },
     {
@@ -948,8 +2080,28 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b50-0.jpg",
+          "credit": "The Searchers (1956) / TMDB",
+          "source": "https://www.themoviedb.org/movie/3114#2yIZet4vRwSxDryOuzmsX4Xmh5W.jpg",
+          "w": 1920,
+          "h": 1080
         }
+      ],
+      "vo": "vo/b50.flac",
+      "vo_dur": 3.515,
+      "words": [
+        0.08,
+        0.32,
+        0.4,
+        0.8,
+        1.04,
+        1.28,
+        1.52,
+        1.68,
+        1.92,
+        2.36,
+        2.48
       ]
     },
     {
@@ -964,8 +2116,21 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b51-0.jpg",
+          "credit": "The Searchers (1956) / TMDB",
+          "source": "https://www.themoviedb.org/movie/3114#dX31RJfIvAMx0Mz4N7QPtZTYIpK.jpg",
+          "w": 1831,
+          "h": 2800,
+          "unchecked": true
         }
+      ],
+      "vo": "vo/b51.flac",
+      "vo_dur": 2.08,
+      "words": [
+        0.08,
+        0.56,
+        0.88
       ]
     },
     {
@@ -980,8 +2145,22 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b52-0.jpg",
+          "credit": "The Searchers (1956) / TMDB",
+          "source": "https://www.themoviedb.org/movie/3114#twZSX3J7K1QTcxd3DzNW10l2cp5.jpg",
+          "w": 1867,
+          "h": 2800
         }
+      ],
+      "vo": "vo/b52.flac",
+      "vo_dur": 2.16,
+      "words": [
+        0.08,
+        0.4,
+        0.64,
+        0.8,
+        1.12
       ]
     },
     {
@@ -993,12 +2172,27 @@
           "q": "John Wayne",
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "kinetic": {
         "text": "Without saying a word."
-      }
+      },
+      "vo": "vo/b53.flac",
+      "vo_dur": 3.39,
+      "words": [
+        0.08,
+        0.4,
+        0.64,
+        0.8,
+        0.96,
+        1.36,
+        1.68,
+        2,
+        2.24,
+        2.48
+      ]
     },
     {
       "seg": "chapter",
@@ -1016,8 +2210,29 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b55-0.jpg",
+          "credit": "Kirk Douglas / TMDB",
+          "source": "https://www.themoviedb.org/person/2090#yvunzQgnILw6uNBFMyld5nhkBCX.jpg",
+          "w": 1067,
+          "h": 1599
         }
+      ],
+      "vo": "vo/b55.flac",
+      "vo_dur": 4.295,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        0.64,
+        0.96,
+        1.12,
+        1.6,
+        2,
+        2.24,
+        2.4,
+        2.88,
+        3.28
       ]
     },
     {
@@ -1032,7 +2247,12 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b56-0.jpg",
+          "credit": "Lust for Life (1956) / TMDB",
+          "source": "https://www.themoviedb.org/movie/29592#94Svsxxbww7xR7LrfDIjlQpJUeY.jpg",
+          "w": 2800,
+          "h": 1575
         },
         {
           "kind": "photo",
@@ -1043,8 +2263,36 @@
           "from": [
             "tmdb"
           ],
-          "at": 10
+          "at": 10,
+          "src": "assets/b56-1.jpg",
+          "credit": "Lust for Life (1956) / TMDB",
+          "source": "https://www.themoviedb.org/movie/29592#uPx88qS8l4tJ4kfeZ7QHRcFANTy.jpg",
+          "w": 1920,
+          "h": 1080
         }
+      ],
+      "vo": "vo/b56.flac",
+      "vo_dur": 6.14,
+      "words": [
+        0.08,
+        0.38,
+        0.78,
+        1.02,
+        1.18,
+        1.42,
+        1.82,
+        2.3,
+        2.54,
+        2.7,
+        3.02,
+        3.18,
+        3.58,
+        3.74,
+        3.9,
+        4.22,
+        4.54,
+        4.78,
+        4.94
       ]
     },
     {
@@ -1059,10 +2307,30 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b57-0.jpg",
+          "credit": "Lust for Life (1956) / TMDB",
+          "source": "https://www.themoviedb.org/movie/29592#mPJ3m17upGWwDSSZLOPckFWGior.jpg",
+          "w": 1867,
+          "h": 2800
         }
       ],
-      "year": 1956
+      "year": 1956,
+      "vo": "vo/b57.flac",
+      "vo_dur": 4.96,
+      "words": [
+        0.08,
+        0.8,
+        1.28,
+        1.68,
+        2,
+        2.48,
+        2.8,
+        3.2,
+        3.44,
+        3.76,
+        4
+      ]
     },
     {
       "seg": "line",
@@ -1075,8 +2343,24 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b58-0.jpg",
+          "credit": "Kirk Douglas / TMDB",
+          "source": "https://www.themoviedb.org/person/2090#fW2XItxuG9wsdy4naTzpv6vc9Mi.jpg",
+          "w": 768,
+          "h": 1151
         }
+      ],
+      "vo": "vo/b58.flac",
+      "vo_dur": 2.815,
+      "words": [
+        0.08,
+        0.48,
+        0.72,
+        0.88,
+        1.44,
+        1.6,
+        1.92
       ]
     },
     {
@@ -1091,8 +2375,27 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b59-0.jpg",
+          "credit": "Lust for Life (1956) / TMDB",
+          "source": "https://www.themoviedb.org/movie/29592#wxxnaj1QiWIKe6w1aomQJZiNjU1.jpg",
+          "w": 2800,
+          "h": 1575
         }
+      ],
+      "vo": "vo/b59.flac",
+      "vo_dur": 4.96,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        0.72,
+        1.12,
+        1.44,
+        2.48,
+        3.12,
+        3.2,
+        3.76
       ]
     },
     {
@@ -1107,8 +2410,33 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b60-0.jpg",
+          "credit": "Lust for Life (1956) / TMDB",
+          "source": "https://www.themoviedb.org/movie/29592#o0rNNKvqcdT0yA0httYdO1pECp9.jpg",
+          "w": 1280,
+          "h": 720
         }
+      ],
+      "vo": "vo/b60.flac",
+      "vo_dur": 5.12,
+      "words": [
+        0.08,
+        0.48,
+        0.64,
+        0.88,
+        1.36,
+        1.6,
+        1.84,
+        2,
+        2.16,
+        2.32,
+        2.56,
+        2.8,
+        3.12,
+        3.36,
+        3.6,
+        3.76
       ]
     },
     {
@@ -1123,8 +2451,27 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b61-0.jpg",
+          "credit": "Lust for Life (1956) / TMDB",
+          "source": "https://www.themoviedb.org/movie/29592#7ogibYWwzmbyQMxKuDSKv3CovP2.jpg",
+          "w": 1866,
+          "h": 2800
         }
+      ],
+      "vo": "vo/b61.flac",
+      "vo_dur": 3.045,
+      "words": [
+        0.08,
+        0.56,
+        0.88,
+        1.04,
+        1.28,
+        1.44,
+        1.6,
+        1.76,
+        1.92,
+        2.08
       ]
     },
     {
@@ -1138,8 +2485,29 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b62-0.jpg",
+          "credit": "Kirk Douglas / TMDB",
+          "source": "https://www.themoviedb.org/person/2090#v3fiaCblKy1rmRwpWSCJ1hn2WhX.jpg",
+          "w": 1000,
+          "h": 1500
         }
+      ],
+      "vo": "vo/b62.flac",
+      "vo_dur": 4.98,
+      "words": [
+        0.08,
+        0.48,
+        0.72,
+        1.12,
+        1.28,
+        1.44,
+        1.6,
+        1.92,
+        2.16,
+        2.32,
+        3.32,
+        3.68
       ]
     },
     {
@@ -1153,7 +2521,12 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b63-0.jpg",
+          "credit": "Kirk Douglas / TMDB",
+          "source": "https://www.themoviedb.org/person/2090#yFgF88ZDohVsCgYr1uNCk54lwnm.jpg",
+          "w": 800,
+          "h": 1200
         },
         {
           "kind": "photo",
@@ -1161,7 +2534,8 @@
           "from": [
             "tmdb"
           ],
-          "at": 6
+          "at": 6,
+          "tries": 1
         }
       ],
       "split": {
@@ -1170,7 +2544,24 @@
         "left_text": "Play the broken man",
         "right_text": "Protect the image",
         "diagonal": true
-      }
+      },
+      "vo": "vo/b63.flac",
+      "vo_dur": 5.1,
+      "words": [
+        0.08,
+        0.38,
+        0.94,
+        1.18,
+        1.58,
+        1.98,
+        2.38,
+        2.62,
+        2.78,
+        3.1,
+        3.26,
+        3.66,
+        3.82
+      ]
     },
     {
       "seg": "line",
@@ -1184,7 +2575,12 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b64-0.jpg",
+          "credit": "Lust for Life (1956) / TMDB",
+          "source": "https://www.themoviedb.org/movie/29592#hUYkNcAihC3pNTw4Iu9Ld7zNAP.jpg",
+          "w": 1866,
+          "h": 2800
         },
         {
           "kind": "photo",
@@ -1194,11 +2590,33 @@
           "from": [
             "tmdb"
           ],
-          "at": 8
+          "at": 8,
+          "tries": 1
         }
       ],
       "mode": "offair",
-      "truth": "Douglas, recalling it: / it's all make-believe."
+      "truth": "Douglas, recalling it: / it's all make-believe.",
+      "vo": "vo/b64.flac",
+      "vo_dur": 4.895,
+      "words": [
+        0.08,
+        0.48,
+        0.8,
+        0.96,
+        1.2,
+        1.44,
+        1.52,
+        1.68,
+        1.84,
+        2.4,
+        2.64,
+        2.8,
+        2.96,
+        3.12,
+        3.28,
+        3.52,
+        3.84
+      ]
     },
     {
       "seg": "line",
@@ -1212,8 +2630,28 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b65-0.jpg",
+          "credit": "Lust for Life (1956) / TMDB",
+          "source": "https://www.themoviedb.org/movie/29592#oESu5TNhlG4C0By61t6M98p8e7f.jpg",
+          "w": 1280,
+          "h": 720
         }
+      ],
+      "vo": "vo/b65.flac",
+      "vo_dur": 3.22,
+      "words": [
+        0.08,
+        0.4,
+        0.72,
+        0.88,
+        1.04,
+        1.2,
+        1.36,
+        1.52,
+        1.68,
+        1.92,
+        2.08
       ]
     },
     {
@@ -1227,8 +2665,18 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b66.flac",
+      "vo_dur": 3.02,
+      "words": [
+        0.08,
+        0.38,
+        0.86,
+        1.26,
+        1.66
       ]
     },
     {
@@ -1243,7 +2691,12 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b67-0.jpg",
+          "credit": "Lust for Life (1956) / TMDB",
+          "source": "https://www.themoviedb.org/movie/29592#zW0pcaAuucFnFDniBrhiA5kKLoo.jpg",
+          "w": 2800,
+          "h": 1575
         },
         {
           "kind": "photo",
@@ -1253,8 +2706,50 @@
           "from": [
             "tmdb"
           ],
-          "at": 18
+          "at": 18,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b67.flac",
+      "vo_dur": 11.475,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.8,
+        1.2,
+        1.36,
+        1.6,
+        2.16,
+        2.24,
+        2.4,
+        2.64,
+        2.8,
+        2.88,
+        3.04,
+        3.28,
+        3.44,
+        3.92,
+        4.08,
+        4.24,
+        4.4,
+        4.88,
+        5.36,
+        6.195,
+        6.435,
+        6.675,
+        6.835,
+        7.315,
+        7.555,
+        8.435,
+        8.675,
+        8.915,
+        9.075,
+        9.315,
+        9.635,
+        9.795,
+        9.955,
+        10.195
       ]
     },
     {
@@ -1268,8 +2763,21 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b68.flac",
+      "vo_dur": 3.2,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        0.8,
+        0.96,
+        1.12,
+        1.52,
+        2
       ]
     },
     {
@@ -1284,8 +2792,31 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b69-0.jpg",
+          "credit": "In Harm's Way (1965) / TMDB",
+          "source": "https://www.themoviedb.org/movie/37921#cVF8SSqbInJpCtGbeWsfzFqL7Fy.jpg",
+          "w": 1920,
+          "h": 1080
         }
+      ],
+      "vo": "vo/b69.flac",
+      "vo_dur": 6.265,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        1.12,
+        1.28,
+        1.76,
+        2.64,
+        3.32,
+        3.68,
+        4.04,
+        4.4,
+        4.64,
+        4.8,
+        5.34
       ]
     },
     {
@@ -1299,14 +2830,28 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "lower": {
         "name": "Dick Cavett",
         "role": "Talk show host"
       },
-      "year": 1971
+      "year": 1971,
+      "vo": "vo/b70.flac",
+      "vo_dur": 4.66,
+      "words": [
+        0.08,
+        0.4,
+        1.12,
+        1.6,
+        1.92,
+        2.32,
+        2.48,
+        3,
+        3.28
+      ]
     },
     {
       "seg": "line",
@@ -1319,7 +2864,13 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b71-0.jpg",
+          "credit": "Kirk Douglas / TMDB",
+          "source": "https://www.themoviedb.org/person/2090#sv7g1XTHDnzO8A7wCQXsxXRfMt9.jpg",
+          "w": 1867,
+          "h": 2800,
+          "unchecked": true
         },
         {
           "kind": "photo",
@@ -1329,7 +2880,8 @@
           "from": [
             "tmdb"
           ],
-          "at": 10
+          "at": 10,
+          "tries": 1
         }
       ],
       "file": {
@@ -1341,7 +2893,30 @@
           "ON WAYNE:  very professional"
         ],
         "stamp": "ON THE RECORD"
-      }
+      },
+      "vo": "vo/b71.flac",
+      "vo_dur": 6.54,
+      "words": [
+        0.08,
+        0.38,
+        0.62,
+        0.78,
+        0.94,
+        1.66,
+        1.9,
+        2.38,
+        2.86,
+        3.26,
+        3.5,
+        3.74,
+        4.14,
+        4.38,
+        4.54,
+        4.7,
+        4.86,
+        5.02,
+        5.18
+      ]
     },
     {
       "seg": "line",
@@ -1354,8 +2929,21 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b72.flac",
+      "vo_dur": 3.845,
+      "words": [
+        0.08,
+        0.64,
+        1.12,
+        1.44,
+        1.84,
+        2.08,
+        2.16,
+        2.4
       ]
     },
     {
@@ -1369,8 +2957,28 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b73.flac",
+      "vo_dur": 4.32,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        0.88,
+        1.12,
+        1.44,
+        1.6,
+        1.76,
+        1.92,
+        2.24,
+        2.48,
+        2.64,
+        2.8,
+        2.96,
+        3.28
       ]
     },
     {
@@ -1384,8 +2992,27 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b74.flac",
+      "vo_dur": 4.88,
+      "words": [
+        0.08,
+        0.32,
+        0.64,
+        1.04,
+        1.28,
+        1.44,
+        1.52,
+        1.84,
+        2.4,
+        2.8,
+        3.12,
+        3.28,
+        3.52,
+        3.84
       ]
     },
     {
@@ -1397,7 +3024,8 @@
           "q": "John Wayne",
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         },
         {
           "kind": "photo",
@@ -1407,8 +3035,37 @@
           "from": [
             "tmdb"
           ],
-          "at": 12
+          "at": 12,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b75.flac",
+      "vo_dur": 8.915,
+      "words": [
+        0.08,
+        0.24,
+        0.48,
+        0.64,
+        1.04,
+        1.28,
+        1.52,
+        1.68,
+        2,
+        2.16,
+        2.32,
+        3.155,
+        3.555,
+        3.795,
+        4.195,
+        4.595,
+        4.675,
+        4.915,
+        6.035,
+        6.115,
+        6.355,
+        6.515,
+        6.835,
+        7.315
       ]
     },
     {
@@ -1422,7 +3079,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         },
         {
           "kind": "photo",
@@ -1430,8 +3088,39 @@
           "from": [
             "tmdb"
           ],
-          "at": 13
+          "at": 13,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b76.flac",
+      "vo_dur": 7.95,
+      "words": [
+        0.08,
+        0.48,
+        0.72,
+        0.96,
+        1.12,
+        1.44,
+        1.84,
+        2,
+        2.24,
+        3.04,
+        3.44,
+        3.68,
+        3.84,
+        4.08,
+        4.24,
+        4.4,
+        4.88,
+        5.04,
+        5.52,
+        5.84,
+        6.08,
+        6.4,
+        6.64,
+        6.96,
+        7.2,
+        7.36
       ]
     },
     {
@@ -1450,7 +3139,12 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b78-0.jpg",
+          "credit": "Michael Caine / TMDB",
+          "source": "https://www.themoviedb.org/person/3895#hFyjoAH6Lxcc0nZo3w1fZe1uf1X.jpg",
+          "w": 905,
+          "h": 1358
         },
         {
           "kind": "photo",
@@ -1460,8 +3154,30 @@
           "from": [
             "tmdb"
           ],
-          "at": 8
+          "at": 8,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b78.flac",
+      "vo_dur": 6.08,
+      "words": [
+        0.08,
+        0.4,
+        0.64,
+        0.96,
+        1.12,
+        1.6,
+        1.76,
+        1.92,
+        2.32,
+        2.64,
+        2.88,
+        3.12,
+        3.52,
+        3.68,
+        4.08,
+        4.48,
+        4.72
       ]
     },
     {
@@ -1476,14 +3192,29 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b79-0.jpg",
+          "credit": "Alfie (1966) / TMDB",
+          "source": "https://www.themoviedb.org/movie/15598#7zge4CKItulYjbdxNPUpk6OKX2.jpg",
+          "w": 2800,
+          "h": 1575
         }
       ],
       "lower": {
         "name": "Michael Caine",
         "role": "Actor"
       },
-      "year": 1966
+      "year": 1966,
+      "vo": "vo/b79.flac",
+      "vo_dur": 2.64,
+      "words": [
+        0.08,
+        0.4,
+        0.8,
+        0.96,
+        1.2,
+        1.44
+      ]
     },
     {
       "seg": "line",
@@ -1495,7 +3226,8 @@
           "star": false,
           "from": [
             "commons"
-          ]
+          ],
+          "tries": 1
         },
         {
           "kind": "photo",
@@ -1505,8 +3237,39 @@
           "from": [
             "tmdb"
           ],
-          "at": 13
+          "at": 13,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b80.flac",
+      "vo_dur": 8.955,
+      "words": [
+        0.08,
+        0.24,
+        0.48,
+        0.72,
+        0.88,
+        0.96,
+        1.36,
+        1.68,
+        2.395,
+        2.715,
+        3.115,
+        3.355,
+        3.755,
+        3.835,
+        3.995,
+        4.475,
+        4.955,
+        5.355,
+        5.675,
+        5.995,
+        6.395,
+        6.715,
+        6.955,
+        7.275,
+        7.515,
+        7.675
       ]
     },
     {
@@ -1521,8 +3284,23 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b81-0.jpg",
+          "credit": "Alfie (1966) / TMDB",
+          "source": "https://www.themoviedb.org/movie/15598#58uSEYwW4Yb1i5FPXrxN4lRUFCa.jpg",
+          "w": 1867,
+          "h": 2800
         }
+      ],
+      "vo": "vo/b81.flac",
+      "vo_dur": 2.64,
+      "words": [
+        0.08,
+        0.4,
+        0.92,
+        1.12,
+        1.36,
+        1.52
       ]
     },
     {
@@ -1536,7 +3314,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         },
         {
           "kind": "photo",
@@ -1544,15 +3323,50 @@
           "from": [
             "tmdb"
           ],
-          "at": 8
+          "at": 8,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b82.flac",
+      "vo_dur": 4.905,
+      "words": [
+        0.08,
+        0.32,
+        0.56,
+        0.72,
+        0.8,
+        0.96,
+        1.2,
+        1.36,
+        1.52,
+        1.6,
+        2.4,
+        2.64,
+        2.96,
+        3.2,
+        3.44,
+        3.6,
+        3.84
       ]
     },
     {
       "seg": "quote",
       "text": "Talk low, talk slow, and don't say too much.",
       "quote": "Talk low, talk slow, and don't say too much.",
-      "by": "John Wayne, to Michael Caine"
+      "by": "John Wayne, to Michael Caine",
+      "vo": "vo/b83.flac",
+      "vo_dur": 3.84,
+      "words": [
+        0.08,
+        0.32,
+        0.8,
+        0.96,
+        1.92,
+        2.08,
+        2.4,
+        2.64,
+        2.88
+      ]
     },
     {
       "seg": "line",
@@ -1563,8 +3377,20 @@
           "q": "John Wayne",
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b84.flac",
+      "vo_dur": 2.96,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.72,
+        0.96,
+        1.28,
+        1.68
       ]
     },
     {
@@ -1578,8 +3404,19 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b85.flac",
+      "vo_dur": 2.34,
+      "words": [
+        0.08,
+        0.24,
+        0.4,
+        0.72,
+        0.88,
+        1.12
       ]
     },
     {
@@ -1594,8 +3431,27 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b86-0.jpg",
+          "credit": "Alfie (1966) / TMDB",
+          "source": "https://www.themoviedb.org/movie/15598#uRr0FhHGg4kkEYgAHnL97zsds9s.jpg",
+          "w": 1920,
+          "h": 1080
         }
+      ],
+      "vo": "vo/b86.flac",
+      "vo_dur": 3.295,
+      "words": [
+        0.08,
+        0.38,
+        0.62,
+        0.94,
+        1.18,
+        1.26,
+        1.58,
+        1.82,
+        2.14,
+        2.38
       ]
     },
     {
@@ -1608,8 +3464,16 @@
           "star": false,
           "from": [
             "commons"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b87.flac",
+      "vo_dur": 1.84,
+      "words": [
+        0.08,
+        0.4,
+        0.72
       ]
     },
     {
@@ -1622,8 +3486,30 @@
           "star": false,
           "from": [
             "commons"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b88.flac",
+      "vo_dur": 6.16,
+      "words": [
+        0.08,
+        0.24,
+        0.64,
+        1.12,
+        1.36,
+        1.68,
+        1.92,
+        2.08,
+        2.32,
+        2.8,
+        3.04,
+        3.6,
+        3.92,
+        4.08,
+        4.24,
+        4.48,
+        4.96
       ]
     },
     {
@@ -1635,8 +3521,18 @@
           "q": "John Wayne",
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b89.flac",
+      "vo_dur": 1.84,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.64,
+        0.8
       ]
     },
     {
@@ -1651,8 +3547,26 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b90-0.jpg",
+          "credit": "Alfie (1966) / TMDB",
+          "source": "https://www.themoviedb.org/movie/15598#s2hsLl4PGsfstV76UmTezXL67vP.jpg",
+          "w": 1000,
+          "h": 1500,
+          "unchecked": true
         }
+      ],
+      "vo": "vo/b90.flac",
+      "vo_dur": 3.075,
+      "words": [
+        0.08,
+        0.48,
+        0.72,
+        0.8,
+        1.12,
+        1.28,
+        1.6,
+        1.84
       ]
     },
     {
@@ -1666,8 +3580,32 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b91-0.jpg",
+          "credit": "Michael Caine / TMDB",
+          "source": "https://www.themoviedb.org/person/3895#18KBkrB7QTk7kRLhcvvllCYI6cX.jpg",
+          "w": 640,
+          "h": 960,
+          "unchecked": true
         }
+      ],
+      "vo": "vo/b91.flac",
+      "vo_dur": 4.24,
+      "words": [
+        0.08,
+        0.4,
+        0.64,
+        0.8,
+        0.96,
+        1.2,
+        1.52,
+        1.68,
+        1.84,
+        2.24,
+        2.4,
+        2.88,
+        3.12,
+        3.2
       ]
     },
     {
@@ -1682,8 +3620,24 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b92-0.jpg",
+          "credit": "Alfie (1966) / TMDB",
+          "source": "https://www.themoviedb.org/movie/15598#g7P0wKU2It35gi6w8a9w0Jl56ri.jpg",
+          "w": 1920,
+          "h": 1080,
+          "unchecked": true
         }
+      ],
+      "vo": "vo/b92.flac",
+      "vo_dur": 2.56,
+      "words": [
+        0.08,
+        0.32,
+        0.72,
+        0.96,
+        1.2,
+        1.36
       ]
     },
     {
@@ -1697,8 +3651,30 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b93-0.jpg",
+          "credit": "James Caan / TMDB",
+          "source": "https://www.themoviedb.org/person/3085#v3flJtQEyczxENi29yJyvnN6LVt.jpg",
+          "w": 800,
+          "h": 1200
         }
+      ],
+      "vo": "vo/b93.flac",
+      "vo_dur": 4.24,
+      "words": [
+        0.08,
+        0.32,
+        0.88,
+        1.12,
+        1.36,
+        1.84,
+        2,
+        2.08,
+        2.32,
+        2.48,
+        2.72,
+        2.88,
+        3.5
       ]
     },
     {
@@ -1713,14 +3689,35 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b94-0.jpg",
+          "credit": "El Dorado (1966) / TMDB",
+          "source": "https://www.themoviedb.org/movie/6644#ysMN7eVMqFIE3GXU5ctPdLTF7CN.jpg",
+          "w": 1920,
+          "h": 1080
         }
       ],
       "lower": {
         "name": "James Caan",
         "role": "Actor, 1940-2022"
       },
-      "year": 1966
+      "year": 1966,
+      "vo": "vo/b94.flac",
+      "vo_dur": 5.735,
+      "words": [
+        0.08,
+        0.48,
+        0.64,
+        1.52,
+        1.68,
+        2.295,
+        2.615,
+        3.095,
+        3.415,
+        3.815,
+        4.135,
+        4.835
+      ]
     },
     {
       "seg": "line",
@@ -1734,7 +3731,12 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b95-0.jpg",
+          "credit": "El Dorado (1966) / TMDB",
+          "source": "https://www.themoviedb.org/movie/6644#pDSOlQHRqWFXoJ0B7BYjpuaxaML.jpg",
+          "w": 2048,
+          "h": 1152
         },
         {
           "kind": "photo",
@@ -1744,8 +3746,35 @@
           "from": [
             "tmdb"
           ],
-          "at": 11
+          "at": 11,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b95.flac",
+      "vo_dur": 6.82,
+      "words": [
+        0.08,
+        0.24,
+        0.4,
+        0.56,
+        0.88,
+        1.28,
+        2.24,
+        2.6,
+        2.8,
+        2.96,
+        3.12,
+        3.44,
+        3.76,
+        4.08,
+        4.32,
+        4.48,
+        4.64,
+        5.04,
+        5.28,
+        5.52,
+        5.6,
+        5.84
       ]
     },
     {
@@ -1759,7 +3788,12 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b96-0.jpg",
+          "credit": "James Caan / TMDB",
+          "source": "https://www.themoviedb.org/person/3085#1x4C9LLAKZmDHmdkD3AWeyEBWBR.jpg",
+          "w": 709,
+          "h": 1063
         },
         {
           "kind": "photo",
@@ -1767,8 +3801,31 @@
           "from": [
             "tmdb"
           ],
-          "at": 9
+          "at": 9,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b96.flac",
+      "vo_dur": 5.755,
+      "words": [
+        0.08,
+        0.38,
+        0.54,
+        0.86,
+        1.18,
+        1.34,
+        1.9,
+        2.06,
+        2.3,
+        3.1,
+        3.34,
+        3.5,
+        3.74,
+        3.9,
+        4.14,
+        4.38,
+        4.54,
+        4.78
       ]
     },
     {
@@ -1782,8 +3839,23 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b97-0.jpg",
+          "credit": "James Caan / TMDB",
+          "source": "https://www.themoviedb.org/person/3085#oRTyqWg0LReELvjms8WwkeTsDFS.jpg",
+          "w": 680,
+          "h": 1020
         }
+      ],
+      "vo": "vo/b97.flac",
+      "vo_dur": 3.22,
+      "words": [
+        0.08,
+        0.48,
+        0.8,
+        1.04,
+        1.44,
+        2
       ]
     },
     {
@@ -1798,11 +3870,32 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b98-0.jpg",
+          "credit": "El Dorado (1966) / TMDB",
+          "source": "https://www.themoviedb.org/movie/6644#4mtwj88V0otZNOyMwe3R5EcMRUA.jpg",
+          "w": 1920,
+          "h": 1080
         }
       ],
       "mode": "offair",
-      "truth": "Caan, 1999: / Wayne always cheated at chess."
+      "truth": "Caan, 1999: / Wayne always cheated at chess.",
+      "vo": "vo/b98.flac",
+      "vo_dur": 4.3,
+      "words": [
+        0.08,
+        0.38,
+        0.62,
+        0.78,
+        1.1,
+        1.42,
+        1.58,
+        1.82,
+        1.9,
+        2.06,
+        2.54,
+        3.02
+      ]
     },
     {
       "seg": "line",
@@ -1815,7 +3908,12 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b99-0.jpg",
+          "credit": "Robert Mitchum / TMDB",
+          "source": "https://www.themoviedb.org/person/10158#eXbqoAGBdF3gWqcuS3Zb7zkkqFw.jpg",
+          "w": 600,
+          "h": 900
         },
         {
           "kind": "photo",
@@ -1825,8 +3923,40 @@
           "from": [
             "tmdb"
           ],
-          "at": 11
+          "at": 11,
+          "src": "assets/b99-1.jpg",
+          "credit": "James Caan / TMDB",
+          "source": "https://www.themoviedb.org/person/3085#lrgcEvZjhZr2g7YfSmwla43KIOr.jpg",
+          "w": 572,
+          "h": 858,
+          "unchecked": true
         }
+      ],
+      "vo": "vo/b99.flac",
+      "vo_dur": 7.365,
+      "words": [
+        0.08,
+        0.32,
+        0.4,
+        0.72,
+        1.12,
+        1.44,
+        1.6,
+        1.76,
+        2,
+        2.08,
+        2.24,
+        2.56,
+        2.96,
+        3.36,
+        3.52,
+        3.68,
+        4.56,
+        4.56,
+        5.04,
+        5.44,
+        5.92,
+        6.32
       ]
     },
     {
@@ -1840,10 +3970,30 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
-      "mode": "onair"
+      "mode": "onair",
+      "vo": "vo/b100.flac",
+      "vo_dur": 4.3,
+      "words": [
+        0.08,
+        0.38,
+        0.62,
+        0.86,
+        1.18,
+        1.42,
+        1.58,
+        1.74,
+        1.82,
+        1.98,
+        2.14,
+        2.38,
+        2.62,
+        2.94,
+        3.18
+      ]
     },
     {
       "seg": "line",
@@ -1857,8 +4007,30 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b101-0.jpg",
+          "credit": "El Dorado (1966) / TMDB",
+          "source": "https://www.themoviedb.org/movie/6644#poJxkMtTA3E95lJ6RnBgNxF0Vmx.jpg",
+          "w": 1000,
+          "h": 1500,
+          "unchecked": true
         }
+      ],
+      "vo": "vo/b101.flac",
+      "vo_dur": 3.28,
+      "words": [
+        0.08,
+        0.24,
+        0.4,
+        0.56,
+        0.72,
+        0.96,
+        1.12,
+        1.28,
+        1.56,
+        1.68,
+        1.84,
+        2.16
       ]
     },
     {
@@ -1873,8 +4045,28 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b102-0.jpg",
+          "credit": "El Dorado (1966) / TMDB",
+          "source": "https://www.themoviedb.org/movie/6644#pxNdirW4aezjykmJ6zGPHO14pGq.jpg",
+          "w": 1920,
+          "h": 1080
         }
+      ],
+      "vo": "vo/b102.flac",
+      "vo_dur": 5.355,
+      "words": [
+        0.08,
+        0.4,
+        0.72,
+        1.64,
+        1.84,
+        2.8,
+        2.96,
+        3.2,
+        3.6,
+        4.16,
+        4.24
       ]
     },
     {
@@ -1888,7 +4080,13 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b103-0.jpg",
+          "credit": "Robert Mitchum / TMDB",
+          "source": "https://www.themoviedb.org/person/10158#rWmVOFxcOjGyOGpvRzSP0zbBLks.jpg",
+          "w": 1350,
+          "h": 2025,
+          "unchecked": true
         },
         {
           "kind": "photo",
@@ -1896,8 +4094,35 @@
           "from": [
             "tmdb"
           ],
-          "at": 11
+          "at": 11,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b103.flac",
+      "vo_dur": 7.07,
+      "words": [
+        0.08,
+        0.4,
+        0.8,
+        1.12,
+        1.6,
+        2,
+        2.16,
+        2.48,
+        2.72,
+        2.88,
+        3.36,
+        3.68,
+        3.84,
+        4.08,
+        4.56,
+        4.64,
+        4.96,
+        5.12,
+        5.28,
+        5.44,
+        5.68,
+        6
       ]
     },
     {
@@ -1917,8 +4142,23 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b105-0.jpg",
+          "credit": "The Quiet Man (1952) / TMDB",
+          "source": "https://www.themoviedb.org/movie/3109#phAfwFH41hNLbJjMjvEzMpdMZNl.jpg",
+          "w": 2800,
+          "h": 1575,
+          "unchecked": true
         }
+      ],
+      "vo": "vo/b105.flac",
+      "vo_dur": 2.64,
+      "words": [
+        0.08,
+        0.48,
+        0.88,
+        1.44,
+        1.68
       ]
     },
     {
@@ -1932,8 +4172,24 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b106-0.jpg",
+          "credit": "Maureen O'Hara / TMDB",
+          "source": "https://www.themoviedb.org/person/70035#zGEcsihaZTqTjzJLipRikwkXQF7.jpg",
+          "w": 1000,
+          "h": 1500
         }
+      ],
+      "vo": "vo/b106.flac",
+      "vo_dur": 2.825,
+      "words": [
+        0.08,
+        0.32,
+        0.56,
+        0.8,
+        0.96,
+        1.44,
+        1.68
       ]
     },
     {
@@ -1948,7 +4204,13 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b107-0.jpg",
+          "credit": "The Quiet Man (1952) / TMDB",
+          "source": "https://www.themoviedb.org/movie/3109#u3B1hVKHE56yBRoxF3Nk9uxHdYN.jpg",
+          "w": 1066,
+          "h": 1600,
+          "unchecked": true
         },
         {
           "kind": "photo",
@@ -1959,8 +4221,35 @@
           "from": [
             "tmdb"
           ],
-          "at": 9
+          "at": 9,
+          "src": "assets/b107-1.jpg",
+          "credit": "The Quiet Man (1952) / TMDB",
+          "source": "https://www.themoviedb.org/movie/3109#wUETmGLEmVT00iAIjAeZwSdjMxH.jpg",
+          "w": 1474,
+          "h": 830
         }
+      ],
+      "vo": "vo/b107.flac",
+      "vo_dur": 5.82,
+      "words": [
+        0.08,
+        0.38,
+        0.54,
+        0.78,
+        1.02,
+        1.26,
+        1.42,
+        1.66,
+        1.98,
+        2.22,
+        2.38,
+        2.7,
+        3.34,
+        3.66,
+        3.82,
+        4.14,
+        4.38,
+        4.62
       ]
     },
     {
@@ -1972,8 +4261,24 @@
           "q": "John Wayne",
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b108.flac",
+      "vo_dur": 3.86,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.96,
+        1.12,
+        1.28,
+        1.6,
+        1.92,
+        2.32,
+        2.56,
+        2.8
       ]
     },
     {
@@ -1987,8 +4292,30 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b109-0.jpg",
+          "credit": "Maureen O'Hara / TMDB",
+          "source": "https://www.themoviedb.org/person/70035#cZ9paCScbYICu1J3jv7cQwiQauH.jpg",
+          "w": 520,
+          "h": 780
         }
+      ],
+      "vo": "vo/b109.flac",
+      "vo_dur": 4.535,
+      "words": [
+        0.08,
+        0.38,
+        0.62,
+        0.7,
+        0.86,
+        1.18,
+        1.66,
+        2.22,
+        2.38,
+        2.62,
+        3.02,
+        3.34,
+        3.58
       ]
     },
     {
@@ -2003,8 +4330,22 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b110-0.jpg",
+          "credit": "The Quiet Man (1952) / TMDB",
+          "source": "https://www.themoviedb.org/movie/3109#x67V2BApRy3XURCh6jccMT2GbIO.jpg",
+          "w": 1362,
+          "h": 766
         }
+      ],
+      "vo": "vo/b110.flac",
+      "vo_dur": 2.08,
+      "words": [
+        0.08,
+        0.32,
+        0.72,
+        0.96,
+        1.12
       ]
     },
     {
@@ -2018,7 +4359,12 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b111-0.jpg",
+          "credit": "Maureen O'Hara / TMDB",
+          "source": "https://www.themoviedb.org/person/70035#ovy2YHGSCb9oLzNNibTEMT5FIxQ.jpg",
+          "w": 720,
+          "h": 1080
         },
         {
           "kind": "photo",
@@ -2026,8 +4372,38 @@
           "from": [
             "tmdb"
           ],
-          "at": 12
+          "at": 12,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b111.flac",
+      "vo_dur": 10.875,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.88,
+        1.04,
+        1.6,
+        2.76,
+        3.68,
+        4.24,
+        4.48,
+        4.72,
+        5.2,
+        5.6,
+        6.24,
+        6.4,
+        6.56,
+        6.96,
+        8.08,
+        8.32,
+        8.48,
+        8.8,
+        8.96,
+        9.36,
+        9.68,
+        10.08
       ]
     },
     {
@@ -2042,8 +4418,33 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b112-0.jpg",
+          "credit": "The Quiet Man (1952) / TMDB",
+          "source": "https://www.themoviedb.org/movie/3109#5vuQnRJURp6rZoEEnhW0HC7DBQc.jpg",
+          "w": 1429,
+          "h": 804,
+          "unchecked": true
         }
+      ],
+      "vo": "vo/b112.flac",
+      "vo_dur": 5.84,
+      "words": [
+        0.08,
+        0.4,
+        0.64,
+        0.96,
+        1.12,
+        1.44,
+        1.6,
+        1.84,
+        2.24,
+        3.04,
+        3.36,
+        3.68,
+        4,
+        4.32,
+        4.72
       ]
     },
     {
@@ -2057,7 +4458,12 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b113-0.jpg",
+          "credit": "Maureen O'Hara / TMDB",
+          "source": "https://www.themoviedb.org/person/70035#zilLxmynOSpL6W1bLJCgdZZ1wTv.jpg",
+          "w": 1056,
+          "h": 1584
         },
         {
           "kind": "photo",
@@ -2068,8 +4474,36 @@
           "from": [
             "tmdb"
           ],
-          "at": 10
+          "at": 10,
+          "src": "assets/b113-1.jpg",
+          "credit": "The Quiet Man (1952) / TMDB",
+          "source": "https://www.themoviedb.org/movie/3109#9Ql4HLrmaVu7adIIuu7yMQWsCYe.jpg",
+          "w": 1920,
+          "h": 1080
         }
+      ],
+      "vo": "vo/b113.flac",
+      "vo_dur": 5.6,
+      "words": [
+        0.08,
+        0.24,
+        0.4,
+        0.56,
+        0.64,
+        0.88,
+        1.12,
+        1.28,
+        1.44,
+        1.52,
+        1.6,
+        1.84,
+        2.08,
+        2.32,
+        2.8,
+        3.04,
+        3.64,
+        3.92,
+        4.4
       ]
     },
     {
@@ -2084,8 +4518,29 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b114-0.jpg",
+          "credit": "The Quiet Man (1952) / TMDB",
+          "source": "https://www.themoviedb.org/movie/3109#9twLidKb0ZmPPyslgpvJI8Gbjyd.jpg",
+          "w": 1400,
+          "h": 2100
         }
+      ],
+      "vo": "vo/b114.flac",
+      "vo_dur": 4.965,
+      "words": [
+        0.08,
+        0.56,
+        0.96,
+        1.36,
+        1.52,
+        2.165,
+        2.485,
+        2.645,
+        3.045,
+        3.205,
+        3.445,
+        3.765
       ]
     },
     {
@@ -2097,8 +4552,20 @@
           "q": "John Wayne",
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b115.flac",
+      "vo_dur": 2.8,
+      "words": [
+        0.08,
+        0.4,
+        0.72,
+        0.96,
+        1.36,
+        1.6,
+        1.84
       ]
     },
     {
@@ -2112,8 +4579,30 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b116-0.jpg",
+          "credit": "Maureen O'Hara / TMDB",
+          "source": "https://www.themoviedb.org/person/70035#35LU3NAM1wG4jWMIelCFEFeYMTq.jpg",
+          "w": 985,
+          "h": 1477
         }
+      ],
+      "vo": "vo/b116.flac",
+      "vo_dur": 3.92,
+      "words": [
+        0.08,
+        0.4,
+        0.48,
+        0.64,
+        0.96,
+        1.2,
+        1.44,
+        1.6,
+        2,
+        2.08,
+        2.24,
+        2.4,
+        2.72
       ]
     },
     {
@@ -2128,8 +4617,26 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b117-0.jpg",
+          "credit": "The Quiet Man (1952) / TMDB",
+          "source": "https://www.themoviedb.org/movie/3109#esqaOzLU2DCSjVpe2M3oxA3dz8M.jpg",
+          "w": 1920,
+          "h": 1080
         }
+      ],
+      "vo": "vo/b117.flac",
+      "vo_dur": 3.055,
+      "words": [
+        0.08,
+        0.4,
+        0.64,
+        0.72,
+        0.96,
+        1.12,
+        1.28,
+        1.44,
+        1.68
       ]
     },
     {
@@ -2141,8 +4648,19 @@
           "q": "John Wayne",
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b118.flac",
+      "vo_dur": 2.52,
+      "words": [
+        0.08,
+        0.4,
+        0.72,
+        0.96,
+        1.2,
+        1.52
       ]
     },
     {
@@ -2156,8 +4674,24 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b119-0.jpg",
+          "credit": "Maureen O'Hara / TMDB",
+          "source": "https://www.themoviedb.org/person/70035#8PbqAsKx9ZjKjyFUOU3Rb46qWgw.jpg",
+          "w": 590,
+          "h": 882
         }
+      ],
+      "vo": "vo/b119.flac",
+      "vo_dur": 2.47,
+      "words": [
+        0.08,
+        0.38,
+        0.68,
+        0.84,
+        1,
+        1.16,
+        1.56
       ]
     },
     {
@@ -2176,7 +4710,12 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b121-0.jpg",
+          "credit": "James Dean / TMDB",
+          "source": "https://www.themoviedb.org/person/2749#75apPPzS3S2Locr188241hGUiYm.jpg",
+          "w": 1581,
+          "h": 2371
         },
         {
           "kind": "photo",
@@ -2187,8 +4726,35 @@
           "from": [
             "tmdb"
           ],
-          "at": 9
+          "at": 9,
+          "src": "assets/b121-1.jpg",
+          "credit": "Rebel Without a Cause (1955) / TMDB",
+          "source": "https://www.themoviedb.org/movie/221#iRUBsjkPeK21nlHqH4szJCz2Ma1.jpg",
+          "w": 2800,
+          "h": 1575
         }
+      ],
+      "vo": "vo/b121.flac",
+      "vo_dur": 5.76,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        1.04,
+        1.28,
+        1.68,
+        1.92,
+        2.32,
+        2.64,
+        2.88,
+        3.2,
+        3.44,
+        3.6,
+        3.76,
+        4,
+        4.32,
+        4.56,
+        4.8
       ]
     },
     {
@@ -2203,8 +4769,25 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b122-0.jpg",
+          "credit": "Rebel Without a Cause (1955) / TMDB",
+          "source": "https://www.themoviedb.org/movie/221#9EH3OSdW2ILqG665Y0vbiz4Sd2x.jpg",
+          "w": 1280,
+          "h": 720
         }
+      ],
+      "vo": "vo/b122.flac",
+      "vo_dur": 3.465,
+      "words": [
+        0.08,
+        0.4,
+        0.64,
+        0.88,
+        1.44,
+        1.84,
+        2.16,
+        2.32
       ]
     },
     {
@@ -2218,8 +4801,23 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b123-0.jpg",
+          "credit": "Dennis Hopper / TMDB",
+          "source": "https://www.themoviedb.org/person/2778#8qgrHITunVA5RXiaUPI0NFNIZeK.jpg",
+          "w": 527,
+          "h": 790
         }
+      ],
+      "vo": "vo/b123.flac",
+      "vo_dur": 2.32,
+      "words": [
+        0.08,
+        0.48,
+        0.8,
+        1.04,
+        1.2,
+        1.28
       ]
     },
     {
@@ -2234,14 +4832,36 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b124-0.jpg",
+          "credit": "From Hell to Texas (1958) / TMDB",
+          "source": "https://www.themoviedb.org/movie/57664#5DyKnEPWm6giyKcETEdh8ufl5YS.jpg",
+          "w": 1600,
+          "h": 900
         }
       ],
       "lower": {
         "name": "Henry Hathaway",
         "role": "Director, 1898-1985"
       },
-      "year": 1958
+      "year": 1958,
+      "vo": "vo/b124.flac",
+      "vo_dur": 4.96,
+      "words": [
+        0.08,
+        0.72,
+        1.2,
+        1.44,
+        1.84,
+        2,
+        2.32,
+        2.72,
+        3.2,
+        3.44,
+        3.68,
+        3.84,
+        4
+      ]
     },
     {
       "seg": "line",
@@ -2254,7 +4874,12 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b125-0.jpg",
+          "credit": "Dennis Hopper / TMDB",
+          "source": "https://www.themoviedb.org/person/2778#22ktwOCaxnyF5S1arcWZ2JceusP.jpg",
+          "w": 1365,
+          "h": 2048
         },
         {
           "kind": "photo",
@@ -2264,7 +4889,12 @@
           "from": [
             "tmdb"
           ],
-          "at": 10
+          "at": 10,
+          "src": "assets/b125-1.jpg",
+          "credit": "Henry Hathaway / TMDB",
+          "source": "https://www.themoviedb.org/person/37360#evp15Bzb8mC2rLU774Nz7xKYLjN.jpg",
+          "w": 800,
+          "h": 1200
         }
       ],
       "figure": {
@@ -2272,7 +4902,31 @@
         "suffix": "+",
         "label": "takes of one scene",
         "at": 5
-      }
+      },
+      "vo": "vo/b125.flac",
+      "vo_dur": 6.645,
+      "words": [
+        0.08,
+        0.32,
+        0.56,
+        1.26,
+        1.4,
+        1.54,
+        1.68,
+        2.08,
+        2.4,
+        2.56,
+        2.72,
+        3.04,
+        3.28,
+        3.6,
+        4,
+        4.48,
+        4.64,
+        4.88,
+        4.96,
+        5.6
+      ]
     },
     {
       "seg": "line",
@@ -2285,8 +4939,31 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b126-0.jpg",
+          "credit": "Dennis Hopper / TMDB",
+          "source": "https://www.themoviedb.org/person/2778#l02PF4BuSnqHvOhIaqJbBK8KNe1.jpg",
+          "w": 1000,
+          "h": 1500,
+          "unchecked": true
         }
+      ],
+      "vo": "vo/b126.flac",
+      "vo_dur": 4.48,
+      "words": [
+        0.08,
+        0.4,
+        0.64,
+        0.8,
+        1.04,
+        1.28,
+        1.36,
+        1.52,
+        1.76,
+        1.92,
+        2.24,
+        2.72,
+        3.04
       ]
     },
     {
@@ -2301,10 +4978,29 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b127-0.jpg",
+          "credit": "The Sons of Katie Elder (1965) / TMDB",
+          "source": "https://www.themoviedb.org/movie/16211#u9Yrx1ZYMSvtujeCRlLbNON8hR2.jpg",
+          "w": 1920,
+          "h": 1080
         }
       ],
-      "year": 1965
+      "year": 1965,
+      "vo": "vo/b127.flac",
+      "vo_dur": 3.76,
+      "words": [
+        0.08,
+        0.32,
+        0.64,
+        0.8,
+        1.12,
+        1.28,
+        1.6,
+        1.92,
+        2.24,
+        2.48
+      ]
     },
     {
       "seg": "line",
@@ -2317,8 +5013,20 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b128.flac",
+      "vo_dur": 3.04,
+      "words": [
+        0.08,
+        0.32,
+        0.72,
+        0.96,
+        1.12,
+        1.28,
+        1.68
       ]
     },
     {
@@ -2330,8 +5038,18 @@
           "q": "John Wayne",
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b129.flac",
+      "vo_dur": 2.045,
+      "words": [
+        0.08,
+        0.32,
+        0.56,
+        0.8,
+        1.04
       ]
     },
     {
@@ -2346,8 +5064,30 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b130-0.jpg",
+          "credit": "The Sons of Katie Elder (1965) / TMDB",
+          "source": "https://www.themoviedb.org/movie/16211#baMPR0ePNEjfAAZsBubzRmH15uM.jpg",
+          "w": 1280,
+          "h": 720
         }
+      ],
+      "vo": "vo/b130.flac",
+      "vo_dur": 4.8,
+      "words": [
+        0.08,
+        0.6,
+        0.72,
+        1.12,
+        1.36,
+        1.52,
+        1.68,
+        2.4,
+        2.56,
+        2.72,
+        3.12,
+        3.44,
+        3.68
       ]
     },
     {
@@ -2362,8 +5102,26 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b131-0.jpg",
+          "credit": "True Grit (1969) / TMDB",
+          "source": "https://www.themoviedb.org/movie/17529#i7n9u1SppzXcSO2EVgwEehzABzm.jpg",
+          "w": 1920,
+          "h": 1080
         }
+      ],
+      "vo": "vo/b131.flac",
+      "vo_dur": 3.36,
+      "words": [
+        0.08,
+        0.32,
+        0.64,
+        0.8,
+        1.04,
+        1.28,
+        1.68,
+        2,
+        2.32
       ]
     },
     {
@@ -2375,8 +5133,26 @@
           "q": "John Wayne",
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b132.flac",
+      "vo_dur": 4.245,
+      "words": [
+        0.08,
+        0.4,
+        0.64,
+        0.88,
+        1.12,
+        1.28,
+        1.44,
+        2.16,
+        2.32,
+        2.48,
+        2.72,
+        2.96,
+        3.28
       ]
     },
     {
@@ -2390,8 +5166,20 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b133.flac",
+      "vo_dur": 2.72,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        0.72,
+        0.96,
+        1.12,
+        1.44
       ]
     },
     {
@@ -2406,8 +5194,33 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b134-0.jpg",
+          "credit": "Easy Rider (1969) / TMDB",
+          "source": "https://www.themoviedb.org/movie/624#qvTmYyYsv71qTq5syAq24k1kGk.jpg",
+          "w": 1920,
+          "h": 1080
         }
+      ],
+      "vo": "vo/b134.flac",
+      "vo_dur": 6.4,
+      "words": [
+        0.08,
+        0.24,
+        0.4,
+        0.64,
+        0.96,
+        1.44,
+        1.68,
+        1.84,
+        2.24,
+        2.4,
+        2.72,
+        3.04,
+        3.2,
+        4.4,
+        4.8,
+        5.2
       ]
     },
     {
@@ -2421,7 +5234,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         },
         {
           "kind": "photo",
@@ -2432,8 +5246,41 @@
           "from": [
             "tmdb"
           ],
-          "at": 12
+          "at": 12,
+          "src": "assets/b135-1.jpg",
+          "credit": "The Sons of Katie Elder (1965) / TMDB",
+          "source": "https://www.themoviedb.org/movie/16211#gFncivLXExVdUvnH6EGM8uFnzEW.jpg",
+          "w": 2800,
+          "h": 1575
         }
+      ],
+      "vo": "vo/b135.flac",
+      "vo_dur": 7.515,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.72,
+        0.88,
+        1.12,
+        1.76,
+        2.08,
+        2.32,
+        2.56,
+        2.72,
+        2.96,
+        3.36,
+        3.6,
+        3.76,
+        4.08,
+        4.48,
+        4.88,
+        5.04,
+        5.2,
+        5.6,
+        6,
+        6.24,
+        6.4
       ]
     },
     {
@@ -2445,8 +5292,29 @@
           "q": "John Wayne",
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b136.flac",
+      "vo_dur": 5.84,
+      "words": [
+        0.08,
+        0.48,
+        0.72,
+        1.28,
+        1.6,
+        1.84,
+        2.16,
+        2.48,
+        2.8,
+        3.04,
+        3.36,
+        3.76,
+        4,
+        4.32,
+        4.48,
+        4.72
       ]
     },
     {
@@ -2460,8 +5328,27 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b137-0.jpg",
+          "credit": "Dennis Hopper / TMDB",
+          "source": "https://www.themoviedb.org/person/2778#tZhJCAZYhVquSkKmdZCqyD5VPUk.jpg",
+          "w": 559,
+          "h": 838,
+          "unchecked": true
         }
+      ],
+      "vo": "vo/b137.flac",
+      "vo_dur": 3.55,
+      "words": [
+        0.08,
+        0.32,
+        0.64,
+        0.88,
+        1.12,
+        1.6,
+        1.92,
+        2.08,
+        2.64
       ]
     },
     {
@@ -2480,7 +5367,12 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b139-0.jpg",
+          "credit": "Bruce Dern / TMDB",
+          "source": "https://www.themoviedb.org/person/6905#5RKGcElQiFZh4Mu9gInyUhr9Uu7.jpg",
+          "w": 683,
+          "h": 1024
         },
         {
           "kind": "photo",
@@ -2491,8 +5383,36 @@
           "from": [
             "tmdb"
           ],
-          "at": 10
+          "at": 10,
+          "src": "assets/b139-1.jpg",
+          "credit": "The Cowboys (1972) / TMDB",
+          "source": "https://www.themoviedb.org/movie/15573#pzWkw7Acgn7OyAwMHTlrB6PGnNa.jpg",
+          "w": 1920,
+          "h": 1080
         }
+      ],
+      "vo": "vo/b139.flac",
+      "vo_dur": 5.815,
+      "words": [
+        0.08,
+        0.56,
+        0.8,
+        1.2,
+        1.6,
+        1.92,
+        2.08,
+        2.24,
+        2.48,
+        2.72,
+        2.88,
+        3.04,
+        3.2,
+        3.36,
+        3.68,
+        3.76,
+        3.92,
+        4.16,
+        4.48
       ]
     },
     {
@@ -2507,14 +5427,32 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b140-0.jpg",
+          "credit": "The Cowboys (1972) / TMDB",
+          "source": "https://www.themoviedb.org/movie/15573#dhZ0wrnc9f1fMLGn9N7CO2VQg1c.jpg",
+          "w": 2800,
+          "h": 1575,
+          "unchecked": true
         }
       ],
       "lower": {
         "name": "Bruce Dern",
         "role": "Actor"
       },
-      "year": 1972
+      "year": 1972,
+      "vo": "vo/b140.flac",
+      "vo_dur": 3.2,
+      "words": [
+        0.08,
+        0.4,
+        0.8,
+        1.04,
+        1.2,
+        1.52,
+        1.68,
+        1.84
+      ]
     },
     {
       "seg": "line",
@@ -2528,8 +5466,33 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b141-0.jpg",
+          "credit": "The Cowboys (1972) / TMDB",
+          "source": "https://www.themoviedb.org/movie/15573#wwuKIvXzXnohnNG2DHs6N3CUWbL.jpg",
+          "w": 1000,
+          "h": 1500,
+          "unchecked": true
         }
+      ],
+      "vo": "vo/b141.flac",
+      "vo_dur": 5.04,
+      "words": [
+        0.08,
+        0.24,
+        0.48,
+        0.72,
+        1.04,
+        1.36,
+        2,
+        2.4,
+        2.72,
+        2.88,
+        3.04,
+        3.2,
+        3.36,
+        3.6,
+        3.84
       ]
     },
     {
@@ -2544,7 +5507,12 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b142-0.jpg",
+          "credit": "The Cowboys (1972) / TMDB",
+          "source": "https://www.themoviedb.org/movie/15573#xGdRDYcqnN8W6mr8IC1b7BJHSCq.jpg",
+          "w": 1436,
+          "h": 807
         },
         {
           "kind": "photo",
@@ -2554,8 +5522,39 @@
           "from": [
             "tmdb"
           ],
-          "at": 10
+          "at": 10,
+          "src": "assets/b142-1.jpg",
+          "credit": "Bruce Dern / TMDB",
+          "source": "https://www.themoviedb.org/person/6905#taiQhICNNaLlngn1FOg5I7Fo0gf.jpg",
+          "w": 1097,
+          "h": 1645,
+          "unchecked": true
         }
+      ],
+      "vo": "vo/b142.flac",
+      "vo_dur": 5.975,
+      "words": [
+        0.08,
+        0.32,
+        0.56,
+        0.88,
+        1.04,
+        1.12,
+        1.44,
+        1.68,
+        1.92,
+        2,
+        2.48,
+        2.88,
+        3.04,
+        3.4,
+        3.52,
+        3.6,
+        3.92,
+        4.16,
+        4.32,
+        4.64,
+        4.8
       ]
     },
     {
@@ -2569,8 +5568,28 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b143-0.jpg",
+          "credit": "Bruce Dern / TMDB",
+          "source": "https://www.themoviedb.org/person/6905#lumA2Tb4YAfClkCRDCR0YrDimmF.jpg",
+          "w": 1000,
+          "h": 1500,
+          "unchecked": true
         }
+      ],
+      "vo": "vo/b143.flac",
+      "vo_dur": 2.96,
+      "words": [
+        0.08,
+        0.24,
+        0.32,
+        0.56,
+        0.88,
+        1.04,
+        1.52,
+        1.6,
+        1.76,
+        2
       ]
     },
     {
@@ -2584,8 +5603,23 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b144-0.jpg",
+          "credit": "Bruce Dern / TMDB",
+          "source": "https://www.themoviedb.org/person/6905#dRXQfe0XrtcktPinp79OyMOxIPf.jpg",
+          "w": 533,
+          "h": 799,
+          "unchecked": true
         }
+      ],
+      "vo": "vo/b144.flac",
+      "vo_dur": 3.36,
+      "words": [
+        0.08,
+        0.56,
+        0.96,
+        1.52,
+        2.16
       ]
     },
     {
@@ -2600,15 +5634,46 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b145-0.jpg",
+          "credit": "The Cowboys (1972) / TMDB",
+          "source": "https://www.themoviedb.org/movie/15573#g4hcqj3xgEIpvdLDQcCe3rnIiQn.jpg",
+          "w": 1920,
+          "h": 1080
         }
+      ],
+      "vo": "vo/b145.flac",
+      "vo_dur": 3.28,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.56,
+        0.8,
+        0.96,
+        1.2,
+        1.36,
+        1.6,
+        1.92,
+        2.24
       ]
     },
     {
       "seg": "quote",
       "text": "They're going to hate you for this.",
       "quote": "They're going to hate you for this.",
-      "by": "John Wayne, to Bruce Dern, 1972"
+      "by": "John Wayne, to Bruce Dern, 1972",
+      "vo": "vo/b146.flac",
+      "vo_dur": 2.08,
+      "words": [
+        0.08,
+        0.453,
+        0.507,
+        0.56,
+        0.72,
+        0.96,
+        1.12
+      ]
     },
     {
       "seg": "line",
@@ -2622,8 +5687,23 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b147-0.jpg",
+          "credit": "The Cowboys (1972) / TMDB",
+          "source": "https://www.themoviedb.org/movie/15573#lzzbIXOlWKFdHuNP5atmMydtiH2.jpg",
+          "w": 1867,
+          "h": 2800
         }
+      ],
+      "vo": "vo/b147.flac",
+      "vo_dur": 2.225,
+      "words": [
+        0.08,
+        0.48,
+        0.72,
+        0.96,
+        1.12,
+        1.28
       ]
     },
     {
@@ -2637,7 +5717,12 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b148-0.jpg",
+          "credit": "Bruce Dern / TMDB",
+          "source": "https://www.themoviedb.org/person/6905#oI51spuPOz92BbM2mAqBrDDDmzh.jpg",
+          "w": 683,
+          "h": 1024
         },
         {
           "kind": "photo",
@@ -2648,7 +5733,12 @@
           "from": [
             "tmdb"
           ],
-          "at": 5
+          "at": 5,
+          "src": "assets/b148-1.jpg",
+          "credit": "The Cowboys (1972) / TMDB",
+          "source": "https://www.themoviedb.org/movie/15573#hL1ONpktoqw0W6kQ2K2DsR0LXOu.jpg",
+          "w": 1600,
+          "h": 900
         }
       ],
       "split": {
@@ -2657,7 +5747,22 @@
         "left_text": "They will hate you",
         "right_text": "I will be a hero",
         "diagonal": true
-      }
+      },
+      "vo": "vo/b148.flac",
+      "vo_dur": 3.6,
+      "words": [
+        0.08,
+        0.48,
+        0.72,
+        1.2,
+        1.44,
+        1.6,
+        2.08,
+        2.24,
+        2.4,
+        2.48,
+        2.64
+      ]
     },
     {
       "seg": "line",
@@ -2671,8 +5776,21 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b149-0.jpg",
+          "credit": "The Cowboys (1972) / TMDB",
+          "source": "https://www.themoviedb.org/movie/15573#cnoL9qkrXRLFkDvXiQjxx1eYeyB.jpg",
+          "w": 1280,
+          "h": 720
         }
+      ],
+      "vo": "vo/b149.flac",
+      "vo_dur": 2.18,
+      "words": [
+        0.08,
+        0.48,
+        0.8,
+        0.96
       ]
     },
     {
@@ -2686,7 +5804,13 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b150-0.jpg",
+          "credit": "Bruce Dern / TMDB",
+          "source": "https://www.themoviedb.org/person/6905#dIBmt3DPklPrkPwPdJxNmKDvjtZ.jpg",
+          "w": 616,
+          "h": 924,
+          "unchecked": true
         },
         {
           "kind": "photo",
@@ -2694,8 +5818,31 @@
           "from": [
             "tmdb"
           ],
-          "at": 9
+          "at": 9,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b150.flac",
+      "vo_dur": 4.94,
+      "words": [
+        0.08,
+        0.38,
+        0.78,
+        0.94,
+        1.26,
+        1.42,
+        1.58,
+        1.74,
+        1.9,
+        2.14,
+        2.38,
+        2.78,
+        2.94,
+        3.18,
+        3.34,
+        3.42,
+        3.58,
+        3.82
       ]
     },
     {
@@ -2709,8 +5856,23 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b151-0.jpg",
+          "credit": "Bruce Dern / TMDB",
+          "source": "https://www.themoviedb.org/person/6905#j9AaHmBiik2GcsMfm8XyKdVNL6p.jpg",
+          "w": 1867,
+          "h": 2800,
+          "unchecked": true
         }
+      ],
+      "vo": "vo/b151.flac",
+      "vo_dur": 2.535,
+      "words": [
+        0.08,
+        0.24,
+        0.4,
+        0.72,
+        1.12
       ]
     },
     {
@@ -2725,8 +5887,34 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b152-0.jpg",
+          "credit": "The Cowboys (1972) / TMDB",
+          "source": "https://www.themoviedb.org/movie/15573#szgocBXyeSb0g89FLGpDpYsIPt0.jpg",
+          "w": 1280,
+          "h": 720,
+          "unchecked": true
         }
+      ],
+      "vo": "vo/b152.flac",
+      "vo_dur": 5.76,
+      "words": [
+        0.08,
+        0.64,
+        1.04,
+        1.36,
+        1.6,
+        1.84,
+        2.24,
+        2.48,
+        2.88,
+        3.12,
+        3.36,
+        3.6,
+        4,
+        4.24,
+        4.4,
+        4.72
       ]
     },
     {
@@ -2741,8 +5929,30 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b153-0.jpg",
+          "credit": "The Cowboys (1972) / TMDB",
+          "source": "https://www.themoviedb.org/movie/15573#t601a9dYiGx5cTdRYIBPkJzquy5.jpg",
+          "w": 1920,
+          "h": 1080,
+          "unchecked": true
         }
+      ],
+      "vo": "vo/b153.flac",
+      "vo_dur": 4.48,
+      "words": [
+        0.08,
+        0.32,
+        0.8,
+        1.04,
+        1.44,
+        1.92,
+        2.24,
+        2.48,
+        2.8,
+        3.04,
+        3.28,
+        3.44
       ]
     },
     {
@@ -2757,7 +5967,13 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b154-0.jpg",
+          "credit": "The Cowboys (1972) / TMDB",
+          "source": "https://www.themoviedb.org/movie/15573#obayaCBQUSCP6kBNPUOpwZwwjQ7.jpg",
+          "w": 1920,
+          "h": 1080,
+          "unchecked": true
         },
         {
           "kind": "photo",
@@ -2765,8 +5981,30 @@
           "from": [
             "tmdb"
           ],
-          "at": 8
+          "at": 8,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b154.flac",
+      "vo_dur": 4.785,
+      "words": [
+        0.08,
+        0.4,
+        0.8,
+        1.04,
+        1.2,
+        1.44,
+        1.6,
+        1.76,
+        1.92,
+        2.267,
+        2.373,
+        2.48,
+        2.56,
+        2.88,
+        3.2,
+        3.44,
+        3.68
       ]
     },
     {
@@ -2778,8 +6016,24 @@
           "q": "John Wayne",
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b155.flac",
+      "vo_dur": 3.36,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        0.72,
+        0.96,
+        1.2,
+        1.44,
+        1.6,
+        1.76,
+        2.16,
+        2.4
       ]
     },
     {
@@ -2793,7 +6047,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         },
         {
           "kind": "photo",
@@ -2804,8 +6059,48 @@
           "from": [
             "tmdb"
           ],
-          "at": 16
+          "at": 16,
+          "src": "assets/b156-1.jpg",
+          "credit": "The Cowboys (1972) / TMDB",
+          "source": "https://www.themoviedb.org/movie/15573#lmPhRWKJwMoRDUei6rmY30YwruK.jpg",
+          "w": 2800,
+          "h": 1575
         }
+      ],
+      "vo": "vo/b156.flac",
+      "vo_dur": 8,
+      "words": [
+        0.08,
+        0.24,
+        0.48,
+        0.64,
+        0.8,
+        1.04,
+        1.36,
+        1.68,
+        1.92,
+        2.16,
+        2.48,
+        2.64,
+        2.8,
+        3.04,
+        3.28,
+        3.6,
+        3.84,
+        4,
+        4.32,
+        4.48,
+        4.64,
+        4.88,
+        5.2,
+        5.44,
+        5.76,
+        5.92,
+        6.16,
+        6.32,
+        6.48,
+        6.64,
+        6.88
       ]
     },
     {
@@ -2820,8 +6115,32 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b157-0.jpg",
+          "credit": "True Grit (1969) / TMDB",
+          "source": "https://www.themoviedb.org/movie/17529#lmexRC57l39elaIcnxhaHpcaIW2.jpg",
+          "w": 1867,
+          "h": 2800,
+          "unchecked": true
         }
+      ],
+      "vo": "vo/b157.flac",
+      "vo_dur": 5.515,
+      "words": [
+        0.08,
+        0.32,
+        0.64,
+        1.12,
+        1.28,
+        1.44,
+        1.68,
+        1.92,
+        2.24,
+        2.64,
+        3.2,
+        3.915,
+        4.155,
+        4.475
       ]
     },
     {
@@ -2836,7 +6155,12 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b158-0.jpg",
+          "credit": "True Grit (1969) / TMDB",
+          "source": "https://www.themoviedb.org/movie/17529#oejOWx7dtW35LlaLYzm0sBVpSbw.jpg",
+          "w": 1920,
+          "h": 1080
         },
         {
           "kind": "photo",
@@ -2844,8 +6168,32 @@
           "from": [
             "tmdb"
           ],
-          "at": 10
+          "at": 10,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b158.flac",
+      "vo_dur": 7.15,
+      "words": [
+        0.08,
+        0.24,
+        0.48,
+        0.72,
+        1.04,
+        1.58,
+        1.8,
+        2.02,
+        2.24,
+        2.48,
+        2.72,
+        3.36,
+        4.16,
+        4.48,
+        4.88,
+        5.04,
+        5.28,
+        5.6,
+        5.76
       ]
     },
     {
@@ -2865,8 +6213,29 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b160-0.jpg",
+          "credit": "A Fistful of Dollars (1964) / TMDB",
+          "source": "https://www.themoviedb.org/movie/391#9gMkOYzk7P9QXwndhLRAC8cMZcJ.jpg",
+          "w": 1920,
+          "h": 1080
         }
+      ],
+      "vo": "vo/b160.flac",
+      "vo_dur": 3.845,
+      "words": [
+        0.08,
+        0.64,
+        0.88,
+        1.28,
+        1.52,
+        1.84,
+        2,
+        2.16,
+        2.32,
+        2.48,
+        2.64,
+        2.72
       ]
     },
     {
@@ -2881,8 +6250,25 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b161-0.jpg",
+          "credit": "The Good, the Bad and the Ugly (1966) / TMDB",
+          "source": "https://www.themoviedb.org/movie/429#x4biAVdPVCghBlsVIzB6NmbghIz.jpg",
+          "w": 1920,
+          "h": 1080
         }
+      ],
+      "vo": "vo/b161.flac",
+      "vo_dur": 3.12,
+      "words": [
+        0.08,
+        0.48,
+        0.64,
+        0.96,
+        1.2,
+        1.44,
+        1.52,
+        1.84
       ]
     },
     {
@@ -2896,8 +6282,32 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b162-0.jpg",
+          "credit": "Clint Eastwood / TMDB",
+          "source": "https://www.themoviedb.org/person/190#iGgljl8yozXF5WoGQy5zQD97i9Z.jpg",
+          "w": 817,
+          "h": 1225,
+          "unchecked": true
         }
+      ],
+      "vo": "vo/b162.flac",
+      "vo_dur": 4.16,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.72,
+        0.8,
+        0.96,
+        1.12,
+        1.68,
+        2,
+        2.32,
+        2.48,
+        2.64,
+        2.88,
+        3.04
       ]
     },
     {
@@ -2912,7 +6322,12 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b163-0.jpg",
+          "credit": "A Fistful of Dollars (1964) / TMDB",
+          "source": "https://www.themoviedb.org/movie/391#rTJRWO9zHcB29JecTXHg0wUa4Xs.jpg",
+          "w": 2800,
+          "h": 1575
         },
         {
           "kind": "photo",
@@ -2923,10 +6338,37 @@
           "from": [
             "tmdb"
           ],
-          "at": 9
+          "at": 9,
+          "src": "assets/b163-1.jpg",
+          "credit": "Dirty Harry (1971) / TMDB",
+          "source": "https://www.themoviedb.org/movie/984#3m9hY5uixci0XpUawRG0mGEUe4r.jpg",
+          "w": 1920,
+          "h": 1080
         }
       ],
-      "mode": "onair"
+      "mode": "onair",
+      "vo": "vo/b163.flac",
+      "vo_dur": 5.985,
+      "words": [
+        0.08,
+        0.4,
+        0.48,
+        0.72,
+        1.44,
+        1.92,
+        2.08,
+        2.64,
+        2.72,
+        2.88,
+        3.04,
+        3.2,
+        3.44,
+        3.92,
+        4.24,
+        4.48,
+        4.64,
+        4.8
+      ]
     },
     {
       "seg": "line",
@@ -2939,8 +6381,29 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b164-0.jpg",
+          "credit": "Clint Eastwood / TMDB",
+          "source": "https://www.themoviedb.org/person/190#qbULP0F4gOlnQGxFSE51KWeKtPA.jpg",
+          "w": 1280,
+          "h": 1922
         }
+      ],
+      "vo": "vo/b164.flac",
+      "vo_dur": 5.28,
+      "words": [
+        0.08,
+        0.4,
+        0.96,
+        1.52,
+        1.84,
+        2.32,
+        2.72,
+        3.04,
+        3.2,
+        3.44,
+        3.68,
+        4.08
       ]
     },
     {
@@ -2955,8 +6418,26 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b165-0.jpg",
+          "credit": "The Good, the Bad and the Ugly (1966) / TMDB",
+          "source": "https://www.themoviedb.org/movie/429#xnFmcq40R0umHHLXTpvOW5GTdMh.jpg",
+          "w": 1920,
+          "h": 1080
         }
+      ],
+      "vo": "vo/b165.flac",
+      "vo_dur": 3.44,
+      "words": [
+        0.08,
+        0.32,
+        0.56,
+        0.72,
+        1.12,
+        1.44,
+        1.76,
+        2.08,
+        2.32
       ]
     },
     {
@@ -2970,8 +6451,29 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b166-0.jpg",
+          "credit": "Clint Eastwood / TMDB",
+          "source": "https://www.themoviedb.org/person/190#jnaqpuEx636YUwmPJASYOmqGA0b.jpg",
+          "w": 1000,
+          "h": 1500,
+          "unchecked": true
         }
+      ],
+      "vo": "vo/b166.flac",
+      "vo_dur": 3.695,
+      "words": [
+        0.08,
+        0.56,
+        0.8,
+        0.96,
+        1.12,
+        1.36,
+        1.6,
+        1.76,
+        1.92,
+        2.16,
+        2.4
       ]
     },
     {
@@ -2983,8 +6485,24 @@
           "q": "John Wayne",
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b167.flac",
+      "vo_dur": 4.16,
+      "words": [
+        0.08,
+        0.48,
+        0.72,
+        1.04,
+        1.52,
+        1.76,
+        1.92,
+        2.08,
+        2.56,
+        2.96,
+        3.2
       ]
     },
     {
@@ -2999,8 +6517,32 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b168-0.jpg",
+          "credit": "The Shootist (1976) / TMDB",
+          "source": "https://www.themoviedb.org/movie/12584#hJEXwPzyyHvk3EGYe1yAOHSkF5A.jpg",
+          "w": 1280,
+          "h": 720
         }
+      ],
+      "vo": "vo/b168.flac",
+      "vo_dur": 4.96,
+      "words": [
+        0.08,
+        0.56,
+        0.8,
+        0.96,
+        1.2,
+        1.44,
+        1.76,
+        1.92,
+        2.32,
+        2.64,
+        2.88,
+        3.04,
+        3.36,
+        3.52,
+        3.6
       ]
     },
     {
@@ -3014,7 +6556,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         },
         {
           "kind": "photo",
@@ -3025,8 +6568,30 @@
           "from": [
             "tmdb"
           ],
-          "at": 6
+          "at": 6,
+          "src": "assets/b169-1.jpg",
+          "credit": "The Shootist (1976) / TMDB",
+          "source": "https://www.themoviedb.org/movie/12584#3j8XFDQu7qDS5FTo4AJcWgWdoxc.jpg",
+          "w": 1920,
+          "h": 1080
         }
+      ],
+      "vo": "vo/b169.flac",
+      "vo_dur": 4.225,
+      "words": [
+        0.08,
+        0.48,
+        0.8,
+        1.28,
+        1.6,
+        1.76,
+        2,
+        2.16,
+        2.48,
+        2.64,
+        2.8,
+        2.96,
+        3.28
       ]
     },
     {
@@ -3040,15 +6605,44 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b170.flac",
+      "vo_dur": 4.24,
+      "words": [
+        0.08,
+        0.48,
+        0.8,
+        1.32,
+        1.52,
+        1.76,
+        1.92,
+        2.08,
+        2.32,
+        2.56,
+        2.8,
+        3.04,
+        3.2
       ]
     },
     {
       "seg": "quote",
       "text": "I don't shoot anyone in the back.",
       "quote": "I don't shoot anyone in the back.",
-      "by": "John Wayne, on the set of The Shootist, 1976"
+      "by": "John Wayne, on the set of The Shootist, 1976",
+      "vo": "vo/b171.flac",
+      "vo_dur": 2.56,
+      "words": [
+        0.08,
+        0.32,
+        0.56,
+        0.88,
+        1.28,
+        1.44,
+        1.52
+      ]
     },
     {
       "seg": "line",
@@ -3062,8 +6656,26 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b172-0.jpg",
+          "credit": "The Shootist (1976) / TMDB",
+          "source": "https://www.themoviedb.org/movie/12584#QD6oaBQC1Z3ISRrqmxW6oZ4bR1.jpg",
+          "w": 1284,
+          "h": 722
         }
+      ],
+      "vo": "vo/b172.flac",
+      "vo_dur": 3.36,
+      "words": [
+        0.08,
+        0.48,
+        0.64,
+        0.88,
+        1.04,
+        1.44,
+        1.6,
+        2.08,
+        2.32
       ]
     },
     {
@@ -3075,7 +6687,8 @@
           "q": "John Wayne 1976",
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         },
         {
           "kind": "photo",
@@ -3085,7 +6698,12 @@
           "from": [
             "tmdb"
           ],
-          "at": 4
+          "at": 4,
+          "src": "assets/b173-1.jpg",
+          "credit": "Clint Eastwood / TMDB",
+          "source": "https://www.themoviedb.org/person/190#e0kbQQwpinfV6R4dQOsnmqqDOLe.jpg",
+          "w": 600,
+          "h": 900
         }
       ],
       "split": {
@@ -3094,7 +6712,19 @@
         "left_text": "Never in the back",
         "right_text": "Siegel's jab",
         "diagonal": true
-      }
+      },
+      "vo": "vo/b173.flac",
+      "vo_dur": 2.685,
+      "words": [
+        0.08,
+        0.24,
+        0.48,
+        0.88,
+        1.36,
+        1.6,
+        1.76,
+        1.92
+      ]
     },
     {
       "seg": "line",
@@ -3107,8 +6737,26 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b174-0.jpg",
+          "credit": "Clint Eastwood / TMDB",
+          "source": "https://www.themoviedb.org/person/190#vEV4rTA8kB27ilr7O0ldY5ec5Yd.jpg",
+          "w": 600,
+          "h": 900,
+          "unchecked": true
         }
+      ],
+      "vo": "vo/b174.flac",
+      "vo_dur": 3.92,
+      "words": [
+        0.08,
+        0.38,
+        1.02,
+        1.34,
+        1.74,
+        2.06,
+        2.46,
+        2.78
       ]
     },
     {
@@ -3120,8 +6768,22 @@
           "q": "John Wayne",
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b175.flac",
+      "vo_dur": 2.57,
+      "words": [
+        0.08,
+        0.38,
+        0.54,
+        0.7,
+        0.94,
+        1.1,
+        1.26,
+        1.5,
+        1.74
       ]
     },
     {
@@ -3133,7 +6795,8 @@
           "q": "John Wayne",
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ]
     },
@@ -3149,14 +6812,27 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b177-0.jpg",
+          "credit": "The Shootist (1976) / TMDB",
+          "source": "https://www.themoviedb.org/movie/12584#opUR5vUbFXqizJ5THuo3H4uklSG.jpg",
+          "w": 1280,
+          "h": 720
         }
       ],
       "kinetic": {
         "text": "The scene was changed."
       },
       "mode": "offair",
-      "truth": "The Shootist, 1976: / Wayne refused. / The scene was changed."
+      "truth": "The Shootist, 1976: / Wayne refused. / The scene was changed.",
+      "vo": "vo/b177.flac",
+      "vo_dur": 2.32,
+      "words": [
+        0.08,
+        0.4,
+        0.8,
+        1.12
+      ]
     },
     {
       "seg": "line",
@@ -3167,8 +6843,29 @@
           "q": "John Wayne",
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b178.flac",
+      "vo_dur": 5.585,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.64,
+        1.12,
+        1.36,
+        2,
+        2.32,
+        2.505,
+        2.905,
+        3.145,
+        3.305,
+        3.385,
+        3.785,
+        4.105,
+        4.505
       ]
     },
     {
@@ -3180,8 +6877,24 @@
           "q": "John Wayne",
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b179.flac",
+      "vo_dur": 3.96,
+      "words": [
+        0.08,
+        0.38,
+        0.68,
+        1.04,
+        1.16,
+        1.56,
+        1.8,
+        1.96,
+        2.12,
+        2.36,
+        2.68
       ]
     },
     {
@@ -3196,8 +6909,33 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b180-0.jpg",
+          "credit": "Stagecoach (1939) / TMDB",
+          "source": "https://www.themoviedb.org/movie/995#dZtUyH06oO9RkSIiKL5Me5a0YjP.jpg",
+          "w": 1280,
+          "h": 720
         }
+      ],
+      "vo": "vo/b180.flac",
+      "vo_dur": 5.12,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.56,
+        0.96,
+        1.28,
+        1.6,
+        1.84,
+        2.16,
+        2.48,
+        2.64,
+        3.04,
+        3.2,
+        3.52,
+        3.76,
+        4.08
       ]
     },
     {
@@ -3212,7 +6950,13 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b181-0.jpg",
+          "credit": "Dirty Harry (1971) / TMDB",
+          "source": "https://www.themoviedb.org/movie/984#mJjOZSaTTqG3an5MkkOX3x18lYX.jpg",
+          "w": 2800,
+          "h": 1575,
+          "unchecked": true
         },
         {
           "kind": "photo",
@@ -3223,8 +6967,39 @@
           "from": [
             "tmdb"
           ],
-          "at": 10
+          "at": 10,
+          "src": "assets/b181-1.jpg",
+          "credit": "The Shootist (1976) / TMDB",
+          "source": "https://www.themoviedb.org/movie/12584#aDrKC695XUSBaFoavJnuGxqaGEu.jpg",
+          "w": 2039,
+          "h": 1147,
+          "unchecked": true
         }
+      ],
+      "vo": "vo/b181.flac",
+      "vo_dur": 7.385,
+      "words": [
+        0.08,
+        0.32,
+        0.4,
+        0.56,
+        0.88,
+        1.36,
+        1.6,
+        1.84,
+        2.08,
+        2.905,
+        3.305,
+        3.705,
+        3.865,
+        4.105,
+        4.585,
+        4.905,
+        5.065,
+        5.225,
+        5.465,
+        5.705,
+        6.265
       ]
     },
     {
@@ -3239,10 +7014,24 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b182-0.jpg",
+          "credit": "Unforgiven (1992) / TMDB",
+          "source": "https://www.themoviedb.org/movie/33#rvRGFevvZK48onX0PYI1eQLbuJd.jpg",
+          "w": 1920,
+          "h": 1080
         }
       ],
-      "year": 1992
+      "year": 1992,
+      "vo": "vo/b182.flac",
+      "vo_dur": 3.36,
+      "words": [
+        0.08,
+        0.76,
+        1.2,
+        1.68,
+        1.92
+      ]
     },
     {
       "seg": "line",
@@ -3253,7 +7042,8 @@
           "q": "John Wayne",
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "figure": {
@@ -3261,7 +7051,19 @@
         "suffix": " years",
         "label": "Wayne gone before Unforgiven",
         "at": 4
-      }
+      },
+      "vo": "vo/b183.flac",
+      "vo_dur": 3.36,
+      "words": [
+        0.08,
+        0.32,
+        0.64,
+        0.96,
+        1.2,
+        1.36,
+        1.68,
+        2.24
+      ]
     },
     {
       "seg": "line",
@@ -3275,7 +7077,13 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b184-0.jpg",
+          "credit": "The Shootist (1976) / TMDB",
+          "source": "https://www.themoviedb.org/movie/12584#94pf30uJFkEzkPx2hlAoYqRj3E.jpg",
+          "w": 1921,
+          "h": 1081,
+          "unchecked": true
         },
         {
           "kind": "photo",
@@ -3286,7 +7094,12 @@
           "from": [
             "tmdb"
           ],
-          "at": 3
+          "at": 3,
+          "src": "assets/b184-1.jpg",
+          "credit": "Unforgiven (1992) / TMDB",
+          "source": "https://www.themoviedb.org/movie/33#7O3ocR8n2ItqIgcxE1CY8ZHTJsz.jpg",
+          "w": 1920,
+          "h": 1080
         }
       ],
       "split": {
@@ -3295,7 +7108,17 @@
         "left_text": "The Shootist",
         "right_text": "Unforgiven",
         "diagonal": true
-      }
+      },
+      "vo": "vo/b184.flac",
+      "vo_dur": 2.755,
+      "words": [
+        0.08,
+        0.32,
+        0.88,
+        1.12,
+        1.44,
+        1.6
+      ]
     },
     {
       "seg": "line",
@@ -3309,8 +7132,27 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b185.flac",
+      "vo_dur": 4.4,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        0.8,
+        0.96,
+        1.28,
+        2.08,
+        2.32,
+        2.48,
+        2.72,
+        2.88,
+        3.04,
+        3.2,
+        3.44
       ]
     },
     {
@@ -3322,8 +7164,27 @@
           "q": "John Wayne",
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b186.flac",
+      "vo_dur": 5.36,
+      "words": [
+        0.08,
+        0.32,
+        0.64,
+        0.96,
+        1.52,
+        1.6,
+        1.76,
+        2,
+        2.4,
+        2.8,
+        3.04,
+        3.2,
+        3.44,
+        4
       ]
     },
     {
@@ -3335,8 +7196,20 @@
           "q": "John Wayne",
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b187.flac",
+      "vo_dur": 3.855,
+      "words": [
+        0.08,
+        0.56,
+        1.12,
+        1.44,
+        2.16,
+        2.48,
+        2.72
       ]
     },
     {
@@ -3348,7 +7221,8 @@
           "q": "John Wayne",
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         },
         {
           "kind": "photo",
@@ -3359,7 +7233,12 @@
           "from": [
             "tmdb"
           ],
-          "at": 8
+          "at": 8,
+          "src": "assets/b188-1.jpg",
+          "credit": "Big Jake (1971) / TMDB",
+          "source": "https://www.themoviedb.org/movie/21717#n5ajL8GUn8QHLWiOmVU0LwMfYDI.jpg",
+          "w": 1920,
+          "h": 1080
         }
       ],
       "file": {
@@ -3371,7 +7250,28 @@
           "SOURCE:  his own words"
         ],
         "stamp": "ON THE RECORD"
-      }
+      },
+      "vo": "vo/b188.flac",
+      "vo_dur": 6.72,
+      "words": [
+        0.08,
+        0.88,
+        1.28,
+        1.76,
+        2.16,
+        2.56,
+        2.72,
+        3.04,
+        3.2,
+        3.44,
+        3.92,
+        4.08,
+        4.24,
+        4.56,
+        4.88,
+        5.04,
+        5.36
+      ]
     },
     {
       "seg": "line",
@@ -3382,8 +7282,20 @@
           "q": "John Wayne",
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b189.flac",
+      "vo_dur": 2.56,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.8,
+        1.04,
+        1.2,
+        1.44
       ]
     },
     {
@@ -3395,8 +7307,24 @@
           "q": "John Wayne",
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b190.flac",
+      "vo_dur": 4.025,
+      "words": [
+        0.08,
+        0.56,
+        0.8,
+        0.96,
+        1.2,
+        1.44,
+        1.68,
+        1.92,
+        2.08,
+        2.32,
+        2.56
       ]
     },
     {
@@ -3411,7 +7339,13 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b191-0.jpg",
+          "credit": "The Searchers (1956) / TMDB",
+          "source": "https://www.themoviedb.org/movie/3114#hsH9m1OBIXO6dIVM2rVKyGYLgqB.jpg",
+          "w": 800,
+          "h": 1200,
+          "unchecked": true
         },
         {
           "kind": "photo",
@@ -3421,8 +7355,38 @@
           "from": [
             "tmdb"
           ],
-          "at": 10
+          "at": 10,
+          "src": "assets/b191-1.jpg",
+          "credit": "Clint Eastwood / TMDB",
+          "source": "https://www.themoviedb.org/person/190#558etizblWNXDZlmPvpyaIy9dJT.jpg",
+          "w": 1867,
+          "h": 2800,
+          "unchecked": true
         }
+      ],
+      "vo": "vo/b191.flac",
+      "vo_dur": 6.72,
+      "words": [
+        0.08,
+        0.4,
+        0.64,
+        0.96,
+        1.2,
+        1.52,
+        1.68,
+        1.76,
+        1.92,
+        2.16,
+        2.88,
+        2.96,
+        3.36,
+        3.6,
+        3.76,
+        4.24,
+        4.72,
+        5.12,
+        5.36,
+        5.68
       ]
     },
     {
@@ -3436,8 +7400,23 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b192-0.jpg",
+          "credit": "Lauren Bacall / TMDB",
+          "source": "https://www.themoviedb.org/person/7570#iCOzbSzCSUC6D9EcyXtVb2FRNu0.jpg",
+          "w": 1000,
+          "h": 1500
         }
+      ],
+      "vo": "vo/b192.flac",
+      "vo_dur": 3.2,
+      "words": [
+        0.08,
+        0.32,
+        0.64,
+        1.04,
+        1.6,
+        1.92
       ]
     },
     {
@@ -3451,7 +7430,12 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b193-0.jpg",
+          "credit": "Lauren Bacall / TMDB",
+          "source": "https://www.themoviedb.org/person/7570#oULHv4oWUijpB1lV96poM2cSXgy.jpg",
+          "w": 543,
+          "h": 814
         },
         {
           "kind": "photo",
@@ -3459,13 +7443,36 @@
           "from": [
             "tmdb"
           ],
-          "at": 9
+          "at": 9,
+          "tries": 1
         }
       ],
       "lower": {
         "name": "Lauren Bacall",
         "role": "Actress, 1924-2014"
-      }
+      },
+      "vo": "vo/b193.flac",
+      "vo_dur": 5.155,
+      "words": [
+        0.08,
+        0.48,
+        0.64,
+        0.8,
+        1.28,
+        1.68,
+        1.76,
+        2.12,
+        2.24,
+        2.4,
+        2.56,
+        2.64,
+        2.72,
+        2.96,
+        3.28,
+        3.84,
+        4,
+        4.08
+      ]
     },
     {
       "seg": "line",
@@ -3479,10 +7486,28 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b194-0.jpg",
+          "credit": "Blood Alley (1955) / TMDB",
+          "source": "https://www.themoviedb.org/movie/29377#gRnYl1CfdQereEqR3R26WOukEnH.jpg",
+          "w": 1368,
+          "h": 768
         }
       ],
-      "year": 1955
+      "year": 1955,
+      "vo": "vo/b194.flac",
+      "vo_dur": 4.64,
+      "words": [
+        0.08,
+        0.4,
+        0.64,
+        0.88,
+        1.2,
+        1.44,
+        1.68,
+        2.48,
+        3.18
+      ]
     },
     {
       "seg": "line",
@@ -3496,7 +7521,13 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b195-0.jpg",
+          "credit": "The Shootist (1976) / TMDB",
+          "source": "https://www.themoviedb.org/movie/12584#jFRDvIleui02VixNLo8NIj4ODVx.jpg",
+          "w": 880,
+          "h": 1320,
+          "unchecked": true
         }
       ],
       "figure": {
@@ -3504,7 +7535,24 @@
         "suffix": " years",
         "label": "Blood Alley to The Shootist",
         "at": 2
-      }
+      },
+      "vo": "vo/b195.flac",
+      "vo_dur": 3.92,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        0.88,
+        1.04,
+        1.44,
+        1.52,
+        1.68,
+        1.92,
+        2.24,
+        2.48,
+        2.56,
+        3.02
+      ]
     },
     {
       "seg": "line",
@@ -3517,8 +7565,23 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b196-0.jpg",
+          "credit": "Lauren Bacall / TMDB",
+          "source": "https://www.themoviedb.org/person/7570#8xX1tVrshk0CG6NSJsFJQJF5vHx.jpg",
+          "w": 800,
+          "h": 1200
         }
+      ],
+      "vo": "vo/b196.flac",
+      "vo_dur": 2.34,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.64,
+        0.88,
+        1.04
       ]
     },
     {
@@ -3532,8 +7595,25 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b197-0.jpg",
+          "credit": "Lauren Bacall / TMDB",
+          "source": "https://www.themoviedb.org/person/7570#dsss3Er3ioIq2cppG7uAPBj2Q6F.jpg",
+          "w": 1290,
+          "h": 1847
         }
+      ],
+      "vo": "vo/b197.flac",
+      "vo_dur": 3.475,
+      "words": [
+        0.08,
+        0.38,
+        0.86,
+        1.26,
+        1.5,
+        1.9,
+        2.14,
+        2.38
       ]
     },
     {
@@ -3547,7 +7627,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         },
         {
           "kind": "photo",
@@ -3558,8 +7639,32 @@
           "from": [
             "tmdb"
           ],
-          "at": 10
+          "at": 10,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b198.flac",
+      "vo_dur": 5.92,
+      "words": [
+        0.08,
+        0.4,
+        0.72,
+        1.12,
+        1.28,
+        1.44,
+        1.6,
+        1.76,
+        2,
+        2.24,
+        2.64,
+        2.88,
+        3.76,
+        3.84,
+        4.08,
+        4.32,
+        4.48,
+        4.8,
+        4.96
       ]
     },
     {
@@ -3574,8 +7679,21 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b199.flac",
+      "vo_dur": 2.48,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.64,
+        0.8,
+        1.04,
+        1.2,
+        1.44
       ]
     },
     {
@@ -3590,8 +7708,29 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b200.flac",
+      "vo_dur": 6.455,
+      "words": [
+        0.08,
+        0.32,
+        0.72,
+        1.28,
+        1.808,
+        2.016,
+        2.224,
+        2.432,
+        2.64,
+        3.68,
+        3.92,
+        4.24,
+        4.88,
+        5.28,
+        5.44,
+        5.6
       ]
     },
     {
@@ -3605,8 +7744,25 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b201.flac",
+      "vo_dur": 3.44,
+      "words": [
+        0.08,
+        0.4,
+        0.64,
+        0.8,
+        0.96,
+        1.12,
+        1.28,
+        1.44,
+        1.68,
+        2,
+        2.08,
+        2.24
       ]
     },
     {
@@ -3618,8 +7774,24 @@
           "q": "John Wayne",
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b202.flac",
+      "vo_dur": 3.36,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.72,
+        0.8,
+        0.88,
+        1.12,
+        1.44,
+        1.76,
+        2.08,
+        2.4
       ]
     },
     {
@@ -3633,13 +7805,33 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b203-0.jpg",
+          "credit": "Katharine Hepburn / TMDB",
+          "source": "https://www.themoviedb.org/person/6598#hzBSOe6bburyMeeCqD9kR9tRfdD.jpg",
+          "w": 983,
+          "h": 1475
         }
       ],
       "lower": {
         "name": "Katharine Hepburn",
         "role": "Actress, 1907-2003"
-      }
+      },
+      "vo": "vo/b203.flac",
+      "vo_dur": 3.28,
+      "words": [
+        0.08,
+        0.48,
+        0.96,
+        1.12,
+        1.28,
+        1.44,
+        1.6,
+        1.84,
+        1.92,
+        2.08,
+        2.32
+      ]
     },
     {
       "seg": "line",
@@ -3653,10 +7845,32 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b204-0.jpg",
+          "credit": "Rooster Cogburn (1975) / TMDB",
+          "source": "https://www.themoviedb.org/movie/17538#gswGHqD14zzAR00qXUCeu6q9dod.jpg",
+          "w": 2560,
+          "h": 1440
         }
       ],
-      "year": 1975
+      "year": 1975,
+      "vo": "vo/b204.flac",
+      "vo_dur": 5.435,
+      "words": [
+        0.08,
+        0.56,
+        1.04,
+        2.32,
+        2.8,
+        3.04,
+        3.2,
+        3.36,
+        3.52,
+        3.68,
+        3.84,
+        4.08,
+        4.32
+      ]
     },
     {
       "seg": "line",
@@ -3670,8 +7884,24 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b205-0.jpg",
+          "credit": "Rooster Cogburn (1975) / TMDB",
+          "source": "https://www.themoviedb.org/movie/17538#fcyDY1fKEca6wgy81jMQzzXep9l.jpg",
+          "w": 1920,
+          "h": 1080,
+          "unchecked": true
         }
+      ],
+      "vo": "vo/b205.flac",
+      "vo_dur": 3.22,
+      "words": [
+        0.08,
+        0.64,
+        0.88,
+        1.28,
+        1.6,
+        1.92
       ]
     },
     {
@@ -3683,14 +7913,29 @@
           "q": "John Wayne",
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "figure": {
         "value": 1964,
         "label": "Wayne loses a lung",
         "at": 8
-      }
+      },
+      "vo": "vo/b206.flac",
+      "vo_dur": 3.72,
+      "words": [
+        0.08,
+        0.38,
+        0.54,
+        0.86,
+        0.94,
+        1.1,
+        1.34,
+        1.74,
+        1.98,
+        2.52
+      ]
     },
     {
       "seg": "line",
@@ -3702,7 +7947,8 @@
           "star": false,
           "from": [
             "commons"
-          ]
+          ],
+          "tries": 1
         },
         {
           "kind": "photo",
@@ -3713,8 +7959,39 @@
           "from": [
             "tmdb"
           ],
-          "at": 10
+          "at": 10,
+          "src": "assets/b207-1.jpg",
+          "credit": "Rooster Cogburn (1975) / TMDB",
+          "source": "https://www.themoviedb.org/movie/17538#2V0gx06LhcDnnhCD3lPMbKmSPJF.jpg",
+          "w": 1920,
+          "h": 1080,
+          "unchecked": true
         }
+      ],
+      "vo": "vo/b207.flac",
+      "vo_dur": 7.395,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        0.72,
+        0.96,
+        1.12,
+        1.28,
+        1.6,
+        1.84,
+        2,
+        2.24,
+        2.56,
+        3.24,
+        3.76,
+        4.16,
+        4.32,
+        4.48,
+        4.88,
+        5.28,
+        5.52,
+        6
       ]
     },
     {
@@ -3729,8 +8006,33 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b208-0.jpg",
+          "credit": "Rooster Cogburn (1975) / TMDB",
+          "source": "https://www.themoviedb.org/movie/17538#rXHIkHJvbVqphr8MDWYumntKWiU.jpg",
+          "w": 2048,
+          "h": 1152,
+          "unchecked": true
         }
+      ],
+      "vo": "vo/b208.flac",
+      "vo_dur": 6.16,
+      "words": [
+        0.08,
+        0.48,
+        0.72,
+        1.12,
+        2.08,
+        2.24,
+        2.48,
+        2.8,
+        3.2,
+        3.36,
+        3.76,
+        4.08,
+        4.32,
+        4.56,
+        4.96
       ]
     },
     {
@@ -3744,8 +8046,32 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b209-0.jpg",
+          "credit": "Katharine Hepburn / TMDB",
+          "source": "https://www.themoviedb.org/person/6598#yoi8kYHJ9LMGfKBrjD15OJqc9to.jpg",
+          "w": 720,
+          "h": 1080,
+          "unchecked": true
         }
+      ],
+      "vo": "vo/b209.flac",
+      "vo_dur": 4.8,
+      "words": [
+        0.08,
+        0.24,
+        0.48,
+        0.8,
+        0.96,
+        1.28,
+        1.44,
+        2,
+        2.4,
+        2.56,
+        2.8,
+        3.2,
+        3.44,
+        3.68
       ]
     },
     {
@@ -3759,7 +8085,13 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b210-0.jpg",
+          "credit": "Ron Howard / TMDB",
+          "source": "https://www.themoviedb.org/person/6159#qlRZ5McPKKPtmiaxwpcybvJ1PnS.jpg",
+          "w": 796,
+          "h": 1194,
+          "unchecked": true
         },
         {
           "kind": "photo",
@@ -3768,8 +8100,31 @@
           "from": [
             "commons"
           ],
-          "at": 9
+          "at": 9,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b210.flac",
+      "vo_dur": 5.655,
+      "words": [
+        0.08,
+        0.32,
+        0.665,
+        0.825,
+        1.065,
+        1.145,
+        1.305,
+        1.545,
+        1.785,
+        2.105,
+        2.345,
+        2.785,
+        2.985,
+        3.385,
+        3.625,
+        3.785,
+        3.945,
+        4.425
       ]
     },
     {
@@ -3789,8 +8144,27 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b212.flac",
+      "vo_dur": 5.92,
+      "words": [
+        0.08,
+        0.4,
+        0.72,
+        1.2,
+        1.68,
+        2.24,
+        2.4,
+        2.56,
+        2.8,
+        3.04,
+        3.28,
+        3.52,
+        3.92,
+        4.48
       ]
     },
     {
@@ -3804,8 +8178,26 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b213-0.jpg",
+          "credit": "Ron Howard / TMDB",
+          "source": "https://www.themoviedb.org/person/6159#fPq4saTeRChmx1uOTMkeMOalfTt.jpg",
+          "w": 1868,
+          "h": 2800,
+          "unchecked": true
         }
+      ],
+      "vo": "vo/b213.flac",
+      "vo_dur": 2.735,
+      "words": [
+        0.08,
+        0.24,
+        0.56,
+        0.72,
+        0.88,
+        1.04,
+        1.28,
+        1.6
       ]
     },
     {
@@ -3820,8 +8212,18 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b214.flac",
+      "vo_dur": 2.4,
+      "words": [
+        0.08,
+        0.56,
+        0.8,
+        1.04,
+        1.36
       ]
     },
     {
@@ -3835,8 +8237,28 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b215-0.jpg",
+          "credit": "Ron Howard / TMDB",
+          "source": "https://www.themoviedb.org/person/6159#i6XuBoPvmzYjw1ETWYrcONzbtCj.jpg",
+          "w": 624,
+          "h": 936,
+          "unchecked": true
         }
+      ],
+      "vo": "vo/b215.flac",
+      "vo_dur": 3.12,
+      "words": [
+        0.08,
+        0.32,
+        0.72,
+        0.96,
+        1.12,
+        1.28,
+        1.44,
+        1.68,
+        1.76,
+        2
       ]
     },
     {
@@ -3850,8 +8272,21 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b216-0.jpg",
+          "credit": "Ron Howard / TMDB",
+          "source": "https://www.themoviedb.org/person/6159#omMmF7uKzA8f7yds7CVR4Domb9p.jpg",
+          "w": 544,
+          "h": 816,
+          "unchecked": true
         }
+      ],
+      "vo": "vo/b216.flac",
+      "vo_dur": 1.76,
+      "words": [
+        0.08,
+        0.4,
+        0.64
       ]
     },
     {
@@ -3866,7 +8301,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         },
         {
           "kind": "photo",
@@ -3876,8 +8312,47 @@
           "from": [
             "tmdb"
           ],
-          "at": 14
+          "at": 14,
+          "src": "assets/b217-1.jpg",
+          "credit": "Ron Howard / TMDB",
+          "source": "https://www.themoviedb.org/person/6159#tDKn6gAgvARdQRfuem2JwyNcP3B.jpg",
+          "w": 520,
+          "h": 780,
+          "unchecked": true
         }
+      ],
+      "vo": "vo/b217.flac",
+      "vo_dur": 9.065,
+      "words": [
+        0.08,
+        0.24,
+        0.48,
+        0.56,
+        0.72,
+        0.8,
+        1.12,
+        1.6,
+        1.92,
+        2.48,
+        2.56,
+        2.88,
+        3.12,
+        3.28,
+        3.44,
+        4,
+        4.16,
+        4.4,
+        5.36,
+        5.68,
+        5.92,
+        6.08,
+        6.32,
+        6.56,
+        6.72,
+        6.96,
+        7.12,
+        7.36,
+        7.68
       ]
     },
     {
@@ -3891,8 +8366,31 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b218-0.jpg",
+          "credit": "Ron Howard / TMDB",
+          "source": "https://www.themoviedb.org/person/6159#yr8xgetSMHiM2jnPVm55R3MIcyt.jpg",
+          "w": 1867,
+          "h": 2800,
+          "unchecked": true
         }
+      ],
+      "vo": "vo/b218.flac",
+      "vo_dur": 5.28,
+      "words": [
+        0.08,
+        0.4,
+        0.96,
+        1.28,
+        1.52,
+        1.92,
+        2.24,
+        2.48,
+        2.64,
+        3.12,
+        3.76,
+        4,
+        4.16
       ]
     },
     {
@@ -3904,8 +8402,23 @@
           "q": "John Wayne",
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b219.flac",
+      "vo_dur": 2.72,
+      "words": [
+        0.08,
+        0.24,
+        0.4,
+        0.56,
+        0.8,
+        1.12,
+        1.2,
+        1.36,
+        1.52,
+        1.76
       ]
     },
     {
@@ -3920,8 +8433,27 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b220.flac",
+      "vo_dur": 4.345,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        1.04,
+        1.28,
+        1.52,
+        1.84,
+        2,
+        2.32,
+        2.4,
+        2.56,
+        2.96,
+        3.28,
+        3.44
       ]
     },
     {
@@ -3936,8 +8468,17 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b221.flac",
+      "vo_dur": 2.32,
+      "words": [
+        0.08,
+        0.4,
+        0.8,
+        1.2
       ]
     },
     {
@@ -3952,10 +8493,29 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b222-0.jpg",
+          "credit": "The Deer Hunter (1978) / TMDB",
+          "source": "https://www.themoviedb.org/movie/11778#a5zBQfXmLk3qqRYF7AioWpiAxk2.jpg",
+          "w": 2800,
+          "h": 1575
         }
       ],
-      "year": 1979
+      "year": 1979,
+      "vo": "vo/b222.flac",
+      "vo_dur": 5.44,
+      "words": [
+        0.08,
+        0.4,
+        1.227,
+        1.733,
+        2.24,
+        2.72,
+        3.12,
+        3.36,
+        3.52,
+        4.16
+      ]
     },
     {
       "seg": "line",
@@ -3967,10 +8527,23 @@
           "star": false,
           "from": [
             "commons"
-          ]
+          ],
+          "tries": 1
         }
       ],
-      "mode": "onair"
+      "mode": "onair",
+      "vo": "vo/b223.flac",
+      "vo_dur": 3.44,
+      "words": [
+        0.08,
+        0.32,
+        0.64,
+        1.2,
+        1.44,
+        1.68,
+        2,
+        2.32
+      ]
     },
     {
       "seg": "line",
@@ -3981,8 +8554,24 @@
           "q": "John Wayne",
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b224.flac",
+      "vo_dur": 4.675,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        1.2,
+        2,
+        2.16,
+        2.4,
+        2.88,
+        3.2,
+        3.44,
+        3.68
       ]
     },
     {
@@ -3994,15 +8583,49 @@
           "q": "John Wayne",
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b225.flac",
+      "vo_dur": 3.76,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        0.8,
+        1.04,
+        1.12,
+        1.36,
+        1.68,
+        2,
+        2.16,
+        2.32,
+        2.48,
+        2.64
       ]
     },
     {
       "seg": "quote",
       "text": "That's just about the only medicine a fella would ever really need.",
       "quote": "That's just about the only medicine a fella would ever really need.",
-      "by": "John Wayne, 1979 Academy Awards"
+      "by": "John Wayne, 1979 Academy Awards",
+      "vo": "vo/b226.flac",
+      "vo_dur": 4,
+      "words": [
+        0.08,
+        0.4,
+        0.64,
+        0.88,
+        1.04,
+        1.28,
+        1.76,
+        2.08,
+        2.16,
+        2.4,
+        2.64,
+        2.96
+      ]
     },
     {
       "seg": "line",
@@ -4015,7 +8638,12 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b227-0.jpg",
+          "credit": "Maureen O'Hara / TMDB",
+          "source": "https://www.themoviedb.org/person/70035#oHkHK1hLgK5M6Cox00LUie5GsgO.jpg",
+          "w": 1508,
+          "h": 2262
         },
         {
           "kind": "photo",
@@ -4024,7 +8652,8 @@
           "from": [
             "commons"
           ],
-          "at": 10
+          "at": 10,
+          "tries": 1
         }
       ],
       "file": {
@@ -4036,7 +8665,30 @@
           "WORDS:  John Wayne, American"
         ],
         "stamp": "LAW OF THE LAND"
-      }
+      },
+      "vo": "vo/b227.flac",
+      "vo_dur": 6.315,
+      "words": [
+        0.08,
+        0.32,
+        0.88,
+        1.2,
+        1.52,
+        2,
+        2.4,
+        2.64,
+        2.8,
+        3.04,
+        3.6,
+        3.92,
+        4.16,
+        4.32,
+        4.48,
+        4.72,
+        5.04,
+        5.2,
+        5.44
+      ]
     },
     {
       "seg": "line",
@@ -4048,8 +8700,24 @@
           "star": false,
           "from": [
             "commons"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b228.flac",
+      "vo_dur": 4.48,
+      "words": [
+        0.08,
+        0.4,
+        0.693,
+        0.747,
+        0.8,
+        1.12,
+        1.44,
+        1.6,
+        2,
+        2.24,
+        3.12
       ]
     },
     {
@@ -4062,7 +8730,8 @@
           "star": false,
           "from": [
             "commons"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "figure": {
@@ -4071,7 +8740,21 @@
         "at": 5
       },
       "mode": "offair",
-      "truth": "May 26, 1979: / Public Law 96-15."
+      "truth": "May 26, 1979: / Public Law 96-15.",
+      "vo": "vo/b229.flac",
+      "vo_dur": 4.08,
+      "words": [
+        0.08,
+        0.32,
+        0.88,
+        1.2,
+        1.36,
+        1.92,
+        2.4,
+        2.48,
+        2.72,
+        3.04
+      ]
     },
     {
       "seg": "line",
@@ -4082,12 +8765,22 @@
           "q": "John Wayne",
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "kinetic": {
         "text": "He died on June 11."
-      }
+      },
+      "vo": "vo/b230.flac",
+      "vo_dur": 2.32,
+      "words": [
+        0.08,
+        0.4,
+        0.64,
+        0.8,
+        1.42
+      ]
     },
     {
       "seg": "line",
@@ -4098,8 +8791,25 @@
           "q": "John Wayne",
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b231.flac",
+      "vo_dur": 4.805,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        0.72,
+        1.12,
+        1.44,
+        1.68,
+        2.08,
+        2.32,
+        2.8,
+        3.28,
+        3.84
       ]
     },
     {
@@ -4111,8 +8821,22 @@
           "q": "John Wayne",
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b232.flac",
+      "vo_dur": 3.04,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        0.88,
+        1.04,
+        1.2,
+        1.44,
+        1.68,
+        1.84
       ]
     },
     {
@@ -4124,8 +8848,18 @@
           "q": "John Wayne",
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b233.flac",
+      "vo_dur": 2,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.64,
+        0.96
       ]
     },
     {
@@ -4137,8 +8871,17 @@
           "q": "John Wayne",
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b234.flac",
+      "vo_dur": 1.76,
+      "words": [
+        0.08,
+        0.32,
+        0.56,
+        0.8
       ]
     },
     {
@@ -4153,8 +8896,25 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b235-0.jpg",
+          "credit": "The Deer Hunter (1978) / TMDB",
+          "source": "https://www.themoviedb.org/movie/11778#pCClmlbgfg4cEmn5aERxHRqhbpw.jpg",
+          "w": 1920,
+          "h": 1080
         }
+      ],
+      "vo": "vo/b235.flac",
+      "vo_dur": 2.88,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        0.8,
+        1.04,
+        1.28,
+        1.44,
+        1.6
       ]
     },
     {
@@ -4166,8 +8926,20 @@
           "q": "John Wayne",
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b236.flac",
+      "vo_dur": 2.555,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.72,
+        0.96,
+        1.28,
+        1.52
       ]
     },
     {
@@ -4181,8 +8953,28 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b237-0.jpg",
+          "credit": "Maureen O'Hara / TMDB",
+          "source": "https://www.themoviedb.org/person/70035#oSIN61tiiOS8LvlRtkvNMGu6QiS.jpg",
+          "w": 946,
+          "h": 1420
         }
+      ],
+      "vo": "vo/b237.flac",
+      "vo_dur": 4.24,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        1.24,
+        1.44,
+        1.6,
+        1.76,
+        2.4,
+        2.64,
+        2.8,
+        2.96
       ]
     },
     {
@@ -4196,8 +8988,26 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b238.flac",
+      "vo_dur": 3.92,
+      "words": [
+        0.08,
+        0.32,
+        0.56,
+        0.88,
+        1.44,
+        1.52,
+        1.68,
+        1.84,
+        2.08,
+        2.24,
+        2.56,
+        2.72,
+        2.88
       ]
     },
     {
@@ -4211,7 +9021,13 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b239-0.jpg",
+          "credit": "Bruce Dern / TMDB",
+          "source": "https://www.themoviedb.org/person/6905#lb6tSFFYvNgRG0CEq6jml9v9S02.jpg",
+          "w": 745,
+          "h": 1118,
+          "unchecked": true
         },
         {
           "kind": "photo",
@@ -4221,8 +9037,33 @@
           "from": [
             "tmdb"
           ],
-          "at": 10
+          "at": 10,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b239.flac",
+      "vo_dur": 7.025,
+      "words": [
+        0.08,
+        0.32,
+        0.56,
+        0.96,
+        1.52,
+        1.68,
+        1.84,
+        2.08,
+        2.56,
+        2.96,
+        3.12,
+        3.44,
+        4.16,
+        4.32,
+        4.64,
+        4.96,
+        5.2,
+        5.36,
+        5.6,
+        5.92
       ]
     },
     {
@@ -4236,8 +9077,25 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b240-0.jpg",
+          "credit": "Ron Howard / TMDB",
+          "source": "https://www.themoviedb.org/person/6159#g3n8qduLaPO2l4kJZsV6xNMXozn.jpg",
+          "w": 1035,
+          "h": 1553,
+          "unchecked": true
         }
+      ],
+      "vo": "vo/b240.flac",
+      "vo_dur": 2.8,
+      "words": [
+        0.08,
+        0.32,
+        0.72,
+        1.04,
+        1.12,
+        1.44,
+        1.68
       ]
     },
     {
@@ -4252,7 +9110,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         },
         {
           "kind": "photo",
@@ -4262,8 +9121,40 @@
           "from": [
             "tmdb"
           ],
-          "at": 11
+          "at": 11,
+          "src": "assets/b241-1.jpg",
+          "credit": "Ron Howard / TMDB",
+          "source": "https://www.themoviedb.org/person/6159#d1ck7ozfWCXtXE5SqSUXJZMz49y.jpg",
+          "w": 589,
+          "h": 884,
+          "unchecked": true
         }
+      ],
+      "vo": "vo/b241.flac",
+      "vo_dur": 6.72,
+      "words": [
+        0.08,
+        0.32,
+        0.56,
+        0.88,
+        1.12,
+        1.28,
+        1.44,
+        1.76,
+        2.16,
+        2.48,
+        2.8,
+        2.96,
+        3.28,
+        3.44,
+        3.76,
+        3.92,
+        4.24,
+        4.48,
+        4.8,
+        5.04,
+        5.36,
+        5.52
       ]
     },
     {
@@ -4277,8 +9168,32 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b242-0.jpg",
+          "credit": "Michael Caine / TMDB",
+          "source": "https://www.themoviedb.org/person/3895#u58YspYsJiOsolmmWDrHQSwCyMS.jpg",
+          "w": 1200,
+          "h": 1800,
+          "unchecked": true
         }
+      ],
+      "vo": "vo/b242.flac",
+      "vo_dur": 5.312,
+      "words": [
+        0.08,
+        0.48,
+        0.8,
+        0.96,
+        1.12,
+        1.36,
+        1.52,
+        1.84,
+        2.72,
+        3.04,
+        3.6,
+        3.68,
+        3.92,
+        4.24
       ]
     },
     {
@@ -4290,8 +9205,23 @@
           "q": "John Wayne",
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b243.flac",
+      "vo_dur": 3.42,
+      "words": [
+        0.08,
+        0.38,
+        0.78,
+        1.02,
+        1.18,
+        1.5,
+        1.74,
+        1.9,
+        2.22,
+        2.46
       ]
     },
     {
@@ -4303,12 +9233,32 @@
           "q": "John Wayne",
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "kinetic": {
         "text": "What he left unsaid."
-      }
+      },
+      "vo": "vo/b244.flac",
+      "vo_dur": 4.11,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.72,
+        0.88,
+        1.12,
+        1.36,
+        1.76,
+        2,
+        2.16,
+        2.32,
+        2.48,
+        2.64,
+        2.8,
+        3.12
+      ]
     }
   ],
   "style": "broadcast",
@@ -4333,5 +9283,6 @@
       "Meditation Impromptu 01 Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/",
       "Touching Moments Two - Higher Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/"
     ]
-  }
+  },
+  "rejected": []
 }
