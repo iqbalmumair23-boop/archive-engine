@@ -1,0 +1,4337 @@
+{
+  "title": "What Hollywood Legends Really Said About John Wayne",
+  "star": {
+    "name": "John Wayne",
+    "era": [
+      1930,
+      1979
+    ],
+    "tmdb": 4165
+  },
+  "look": {
+    "grain": 0.06,
+    "vignette": 0.45
+  },
+  "beats": [
+    {
+      "seg": "hook",
+      "text": "The last thing Ron Howard wanted to bring to his first meeting with John Wayne was a copy of TV Guide.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Ron Howard",
+          "who": "Ron Howard",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "John Wayne",
+          "from": [
+            "tmdb"
+          ],
+          "at": 12
+        }
+      ],
+      "lower": {
+        "name": "Ron Howard",
+        "role": "Actor, The Shootist"
+      }
+    },
+    {
+      "seg": "hook",
+      "text": "It was 1976.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "John Wayne",
+          "from": [
+            "tmdb"
+          ]
+        }
+      ],
+      "year": 1976
+    },
+    {
+      "seg": "hook",
+      "text": "Happy Days was one of the hottest shows on television, and that week's TV Guide had Howard and Henry Winkler on the cover.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Henry Winkler",
+          "who": "Henry Winkler",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "The Shootist 1976",
+          "film": "The Shootist",
+          "year": 1976,
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 12
+        }
+      ],
+      "mode": "onair"
+    },
+    {
+      "seg": "hook",
+      "text": "Howard was in Carson City, Nevada, to make The Shootist.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Don Siegel",
+          "who": "Don Siegel",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "hook",
+      "text": "Director Don Siegel took him up to Wayne's hotel room.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "The Shootist 1976",
+          "film": "The Shootist",
+          "year": 1976,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ],
+      "lower": {
+        "name": "Don Siegel",
+        "role": "Director, 1912-1991"
+      }
+    },
+    {
+      "seg": "hook",
+      "text": "Howard remembered a giant of a man whose hand swallowed his own.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Ron Howard",
+          "who": "Ron Howard",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "hook",
+      "text": "Then Siegel handed Wayne the magazine.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Don Siegel",
+          "who": "Don Siegel",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "hook",
+      "text": "Wayne looked at the cover, and said:",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "The Shootist 1976",
+          "film": "The Shootist",
+          "year": 1976,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "quote",
+      "text": "Ah, big shot, huh?",
+      "quote": "Ah, big shot, huh?",
+      "by": "John Wayne, to Ron Howard, 1976"
+    },
+    {
+      "seg": "hook",
+      "text": "Howard thought he had just wrecked his chances of getting along with the biggest Western star in the world.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "The Shootist 1976",
+          "film": "The Shootist",
+          "year": 1976,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Stagecoach 1939",
+          "film": "Stagecoach",
+          "year": 1939,
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 10
+        }
+      ]
+    },
+    {
+      "seg": "hook",
+      "text": "He hadn't. Before the picture was finished, John Wayne was running lines with him between takes.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Ron Howard",
+          "who": "Ron Howard",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "hook",
+      "text": "And the two men talked about making another picture together.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "John Wayne",
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "hook",
+      "text": "One that never got made.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "John Wayne",
+          "from": [
+            "tmdb"
+          ]
+        }
+      ],
+      "kinetic": {
+        "text": "One that never got made."
+      }
+    },
+    {
+      "seg": "hook",
+      "text": "Everybody knew John Wayne was intimidating.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "The Shootist 1976",
+          "film": "The Shootist",
+          "year": 1976,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ],
+      "kinetic": {
+        "text": "What Hollywood Legends Really Said About John Wayne",
+        "kind": "title",
+        "dur": 4.5
+      }
+    },
+    {
+      "seg": "hook",
+      "text": "What interests me is what happened when another actor got close enough to see how the whole thing worked.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Stagecoach 1939",
+          "film": "Stagecoach",
+          "year": 1939,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "The Searchers 1956",
+          "film": "The Searchers",
+          "year": 1956,
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 10
+        }
+      ]
+    },
+    {
+      "seg": "hook",
+      "text": "Some of the greatest actors of the twentieth century spent years trying to make sense of him.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "John Wayne",
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "The Shootist 1976",
+          "film": "The Shootist",
+          "year": 1976,
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 8
+        }
+      ]
+    },
+    {
+      "seg": "hook",
+      "text": "Kirk Douglas tried to tell him it was all make-believe.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Kirk Douglas",
+          "who": "Kirk Douglas",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ],
+      "lower": {
+        "name": "Kirk Douglas",
+        "role": "Actor, 1916-2020"
+      }
+    },
+    {
+      "seg": "hook",
+      "text": "Dennis Hopper said Wayne gave him a second chance.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Dennis Hopper",
+          "who": "Dennis Hopper",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ],
+      "lower": {
+        "name": "Dennis Hopper",
+        "role": "Actor, 1936-2010"
+      }
+    },
+    {
+      "seg": "hook",
+      "text": "Maureen O'Hara loved him enough to go to Washington on his behalf.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Maureen O'Hara",
+          "who": "Maureen O'Hara",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ],
+      "lower": {
+        "name": "Maureen O'Hara",
+        "role": "Actress, 1920-2015"
+      }
+    },
+    {
+      "seg": "hook",
+      "text": "Clint Eastwood made a kind of Western Wayne disliked.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Clint Eastwood",
+          "who": "Clint Eastwood",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ],
+      "lower": {
+        "name": "Clint Eastwood",
+        "role": "Actor and director"
+      }
+    },
+    {
+      "seg": "hook",
+      "text": "They were all talking about the same man.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "John Wayne",
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "hook",
+      "text": "Let me take you back to the days when John Wayne was still learning how to be John Wayne.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "The Searchers 1956",
+          "film": "The Searchers",
+          "year": 1956,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "John Wayne",
+          "from": [
+            "tmdb"
+          ],
+          "at": 10
+        }
+      ]
+    },
+    {
+      "seg": "chapter",
+      "title": "Marion Morrison Learns The Trade",
+      "year": "1930"
+    },
+    {
+      "seg": "line",
+      "text": "Before Stagecoach, he was Marion Morrison, a young man who worked on the Fox studio lot.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "The Big Trail 1930",
+          "film": "The Big Trail",
+          "year": 1930,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "His first big chance, The Big Trail in 1930, did not make him a star.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "The Big Trail 1930",
+          "film": "The Big Trail",
+          "year": 1930,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ],
+      "year": 1930
+    },
+    {
+      "seg": "line",
+      "text": "He spent much of the thirties making cheap Westerns.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "John Wayne 1930s",
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "If you have ever watched one of those old pictures on a weekday afternoon, you know the sort I mean.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Stagecoach 1939",
+          "film": "Stagecoach",
+          "year": 1939,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "John Wayne",
+          "from": [
+            "tmdb"
+          ],
+          "at": 10
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "The towns look like painted plywood, the same faces keep turning up as villains, and the whole thing is over before dinner.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "John Wayne 1930s",
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "The Big Trail 1930",
+          "film": "The Big Trail",
+          "year": 1930,
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 11
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Those pictures were his education.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "The Big Trail 1930",
+          "film": "The Big Trail",
+          "year": 1930,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "In 1939, John Ford cast him in Stagecoach.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Stagecoach 1939",
+          "film": "Stagecoach",
+          "year": 1939,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ],
+      "lower": {
+        "name": "John Ford",
+        "role": "Director, 1894-1973"
+      },
+      "year": 1939
+    },
+    {
+      "seg": "line",
+      "text": "That famous introduction, the Ringo Kid standing in the road while the camera rushes toward his face, is about the moment Hollywood found out what it could do with him.",
+      "shots": [
+        {
+          "kind": "poster",
+          "q": "Stagecoach 1939",
+          "film": "Stagecoach",
+          "year": 1939,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Stagecoach 1939",
+          "film": "Stagecoach",
+          "year": 1939,
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 15
+        }
+      ],
+      "mode": "onair"
+    },
+    {
+      "seg": "line",
+      "text": "Ford and Wayne made some extraordinary pictures together.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "John Ford",
+          "who": "John Ford",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "The funny thing is that another director may have been the one to show Ford how much Wayne could do as an actor.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Red River 1948",
+          "film": "Red River",
+          "year": 1948,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Howard Hawks",
+          "who": "Howard Hawks",
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 12
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Howard Hawks.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Howard Hawks",
+          "who": "Howard Hawks",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ],
+      "lower": {
+        "name": "Howard Hawks",
+        "role": "Director, 1896-1977"
+      }
+    },
+    {
+      "seg": "line",
+      "text": "Hawks was making Red River, the story of a cattle drive led by a stubborn rancher called Thomas Dunson.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Howard Hawks",
+          "who": "Howard Hawks",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "John Wayne",
+          "from": [
+            "tmdb"
+          ],
+          "at": 10
+        }
+      ],
+      "year": 1948
+    },
+    {
+      "seg": "line",
+      "text": "The part called for Wayne to age into a hard, driven old man.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Red River 1948",
+          "film": "Red River",
+          "year": 1948,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Wayne was just forty, and he did not want to play one.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Red River 1948",
+          "film": "Red River",
+          "year": 1948,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ],
+      "figure": {
+        "value": 40,
+        "label": "Wayne's age in Red River",
+        "at": 3
+      }
+    },
+    {
+      "seg": "line",
+      "text": "Hawks told him he would be an old man pretty soon, so he might as well get some practice.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Howard Hawks",
+          "who": "Howard Hawks",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Red River 1948",
+          "film": "Red River",
+          "year": 1948,
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 10
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "He even sent Wayne to Walter Brennan for lessons in how an old man moves.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Walter Brennan",
+          "who": "Walter Brennan",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Wayne thought Brennan's version, all shuffling and mumbling, made no sense for a man like Dunson.",
+      "shots": [
+        {
+          "kind": "poster",
+          "q": "Red River 1948",
+          "film": "Red River",
+          "year": 1948,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "He played it his own way, stiff and domineering.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "The Searchers 1956",
+          "film": "The Searchers",
+          "year": 1956,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "When John Ford saw Red River, his reaction went down in Hollywood history.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "John Ford",
+          "who": "John Ford",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "quote",
+      "text": "I didn't know the big son of a bitch could act.",
+      "quote": "I didn't know the big son of a bitch could act.",
+      "by": "John Ford, on seeing Red River"
+    },
+    {
+      "seg": "line",
+      "text": "There is a lovely insult buried inside that compliment.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Red River 1948",
+          "film": "Red River",
+          "year": 1948,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "If somebody tells you John Wayne always played John Wayne, show them Red River.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Red River 1948",
+          "film": "Red River",
+          "year": 1948,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Then show them The Searchers.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "The Searchers 1956",
+          "film": "The Searchers",
+          "year": 1956,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "You might see the same walk, but I defy anybody to watch Ethan Edwards and come away thinking he is a decent fellow in a cowboy hat.",
+      "shots": [
+        {
+          "kind": "poster",
+          "q": "The Searchers 1956",
+          "film": "The Searchers",
+          "year": 1956,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "The Shootist 1976",
+          "film": "The Shootist",
+          "year": 1976,
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 14
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "The man is consumed by something ugly.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "The Searchers 1956",
+          "film": "The Searchers",
+          "year": 1956,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Part of what makes that film so unsettling is that the audience has been trained to trust the face on the screen.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "John Ford",
+          "who": "John Ford",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "The Searchers 1956",
+          "film": "The Searchers",
+          "year": 1956,
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 11
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Ford uses that trust against us.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "The Searchers 1956",
+          "film": "The Searchers",
+          "year": 1956,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "At the end, everybody else has a place inside the house.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "The Searchers 1956",
+          "film": "The Searchers",
+          "year": 1956,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Ethan stands outside.",
+      "shots": [
+        {
+          "kind": "poster",
+          "q": "The Searchers 1956",
+          "film": "The Searchers",
+          "year": 1956,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "He turns and walks away.",
+      "shots": [
+        {
+          "kind": "poster",
+          "q": "The Searchers 1956",
+          "film": "The Searchers",
+          "year": 1956,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Wayne could say an enormous amount without saying a word.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "John Wayne",
+          "from": [
+            "tmdb"
+          ]
+        }
+      ],
+      "kinetic": {
+        "text": "Without saying a word."
+      }
+    },
+    {
+      "seg": "chapter",
+      "title": "Kirk Douglas And The Weak Man",
+      "year": "1956"
+    },
+    {
+      "seg": "line",
+      "text": "There was a risk in becoming so good at playing strong men.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Kirk Douglas",
+          "who": "Kirk Douglas",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Kirk Douglas found out how seriously Wayne took it after a screening of a very different kind of movie.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Lust for Life 1956",
+          "film": "Lust for Life",
+          "year": 1956,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Lust for Life 1956",
+          "film": "Lust for Life",
+          "year": 1956,
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 10
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "In 1956, Douglas played Vincent van Gogh in Lust for Life.",
+      "shots": [
+        {
+          "kind": "poster",
+          "q": "Lust for Life 1956",
+          "film": "Lust for Life",
+          "year": 1956,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ],
+      "year": 1956
+    },
+    {
+      "seg": "line",
+      "text": "Douglas had a reputation for tough men.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Kirk Douglas",
+          "who": "Kirk Douglas",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Here he was playing someone frightened, lonely and enormously gifted.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Lust for Life 1956",
+          "film": "Lust for Life",
+          "year": 1956,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "After a private showing, Wayne had a few drinks and took Douglas out onto the veranda.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Lust for Life 1956",
+          "film": "Lust for Life",
+          "year": 1956,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Douglas told the story for the rest of his life.",
+      "shots": [
+        {
+          "kind": "poster",
+          "q": "Lust for Life 1956",
+          "film": "Lust for Life",
+          "year": 1956,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Wayne was angry that he had played such a weak, sniveling character.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Kirk Douglas",
+          "who": "Kirk Douglas",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "In Douglas's telling, Wayne believed men like them had an image to protect.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Kirk Douglas",
+          "who": "Kirk Douglas",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "John Wayne",
+          "from": [
+            "tmdb"
+          ],
+          "at": 6
+        }
+      ],
+      "split": {
+        "left": "KIRK DOUGLAS",
+        "right": "JOHN WAYNE",
+        "left_text": "Play the broken man",
+        "right_text": "Protect the image",
+        "diagonal": true
+      }
+    },
+    {
+      "seg": "line",
+      "text": "Douglas tried to explain that it was all make-believe, and that he was not really John Wayne.",
+      "shots": [
+        {
+          "kind": "poster",
+          "q": "Lust for Life 1956",
+          "film": "Lust for Life",
+          "year": 1956,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Kirk Douglas",
+          "who": "Kirk Douglas",
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 8
+        }
+      ],
+      "mode": "offair",
+      "truth": "Douglas, recalling it: / it's all make-believe."
+    },
+    {
+      "seg": "line",
+      "text": "Wayne just looked at him as if he had been betrayed.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Lust for Life 1956",
+          "film": "Lust for Life",
+          "year": 1956,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Now, imagine being Kirk Douglas.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Kirk Douglas",
+          "who": "Kirk Douglas",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "You have given everything to a performance, you have found a way to show the agony of one of history's greatest painters, and here is John Wayne asking why on earth you agreed to look so helpless.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Lust for Life 1956",
+          "film": "Lust for Life",
+          "year": 1956,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Kirk Douglas",
+          "who": "Kirk Douglas",
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 18
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "And yet they went on making pictures together.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Kirk Douglas",
+          "who": "Kirk Douglas",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Three of them: In Harm's Way, Cast a Giant Shadow, and The War Wagon.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "In Harm's Way 1965",
+          "film": "In Harm's Way",
+          "year": 1965,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "In June 1971, Douglas appeared on Dick Cavett's show.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Dick Cavett",
+          "who": "Dick Cavett",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ],
+      "lower": {
+        "name": "Dick Cavett",
+        "role": "Talk show host"
+      },
+      "year": 1971
+    },
+    {
+      "seg": "line",
+      "text": "Cavett brought up the controversy over Wayne's Playboy interview and asked Douglas what he made of his old co-star.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Kirk Douglas",
+          "who": "Kirk Douglas",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Dick Cavett",
+          "who": "Dick Cavett",
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 10
+        }
+      ],
+      "file": {
+        "title": "The Dick Cavett Show",
+        "lines": [
+          "SHOW:  The Dick Cavett Show",
+          "DATE:  June 29, 1971",
+          "GUEST:  Kirk Douglas",
+          "ON WAYNE:  very professional"
+        ],
+        "stamp": "ON THE RECORD"
+      }
+    },
+    {
+      "seg": "line",
+      "text": "Douglas clearly wanted no part of that conversation.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Kirk Douglas",
+          "who": "Kirk Douglas",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Then he began to explain what it was actually like to work with John Wayne.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Kirk Douglas",
+          "who": "Kirk Douglas",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "He called Wayne one of the most professional actors he had ever worked with.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Kirk Douglas",
+          "who": "Kirk Douglas",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "He said they rarely saw each other away from the set, maybe one dinner during a whole picture, and that they never discussed politics.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "John Wayne",
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Kirk Douglas",
+          "who": "Kirk Douglas",
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 12
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Douglas was ready to trust Wayne with a picture, even when he would not have trusted his judgment about which pictures an actor ought to make.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Kirk Douglas",
+          "who": "Kirk Douglas",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "John Wayne",
+          "from": [
+            "tmdb"
+          ],
+          "at": 13
+        }
+      ]
+    },
+    {
+      "seg": "chapter",
+      "title": "Talk Low, Talk Slow",
+      "year": "1966"
+    },
+    {
+      "seg": "line",
+      "text": "Five years before that interview, a young English actor ran into another of Wayne's ideas about stardom.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Michael Caine",
+          "who": "Michael Caine",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Michael Caine",
+          "who": "Michael Caine",
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 8
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Michael Caine had just made Alfie.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Alfie 1966",
+          "film": "Alfie",
+          "year": 1966,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ],
+      "lower": {
+        "name": "Michael Caine",
+        "role": "Actor"
+      },
+      "year": 1966
+    },
+    {
+      "seg": "line",
+      "text": "He was staying at the Beverly Hills Hotel, a stranger in town, when a helicopter landed outside and John Wayne walked in dressed like a cowboy.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Beverly Hills Hotel",
+          "star": false,
+          "from": [
+            "commons"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Michael Caine",
+          "who": "Michael Caine",
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 13
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Wayne knew Caine from the film.",
+      "shots": [
+        {
+          "kind": "poster",
+          "q": "Alfie 1966",
+          "film": "Alfie",
+          "year": 1966,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "He told him he was going to be a star, and gave him one piece of advice.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Michael Caine",
+          "who": "Michael Caine",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "John Wayne",
+          "from": [
+            "tmdb"
+          ],
+          "at": 8
+        }
+      ]
+    },
+    {
+      "seg": "quote",
+      "text": "Talk low, talk slow, and don't say too much.",
+      "quote": "Talk low, talk slow, and don't say too much.",
+      "by": "John Wayne, to Michael Caine"
+    },
+    {
+      "seg": "line",
+      "text": "It is such a John Wayne sentence.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "John Wayne",
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "You can almost hear the pauses.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Michael Caine",
+          "who": "Michael Caine",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Caine says Wayne had a second tip, about his shoes.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Alfie 1966",
+          "film": "Alfie",
+          "year": 1966,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Never wear suede.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Beverly Hills Hotel",
+          "star": false,
+          "from": [
+            "commons"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "The reasoning involved a men's room and a stranger who recognizes you at the worst possible moment.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Beverly Hills Hotel",
+          "star": false,
+          "from": [
+            "commons"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "I will leave it there.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "John Wayne",
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Caine has been telling the story for decades.",
+      "shots": [
+        {
+          "kind": "poster",
+          "q": "Alfie 1966",
+          "film": "Alfie",
+          "year": 1966,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "A star as big as Wayne could have ignored the newcomer in the lobby.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Michael Caine",
+          "who": "Michael Caine",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "He stopped and gave him advice.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Alfie 1966",
+          "film": "Alfie",
+          "year": 1966,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "That generosity is worth remembering when you hear what happened to James Caan.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "James Caan",
+          "who": "James Caan",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Before The Godfather, Caan made El Dorado with Wayne and Robert Mitchum.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "El Dorado 1966",
+          "film": "El Dorado",
+          "year": 1966,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ],
+      "lower": {
+        "name": "James Caan",
+        "role": "Actor, 1940-2022"
+      },
+      "year": 1966
+    },
+    {
+      "seg": "line",
+      "text": "It was a Howard Hawks picture, and Caan was the youngster among men who had been famous for most of his life.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "El Dorado 1966",
+          "film": "El Dorado",
+          "year": 1966,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Howard Hawks",
+          "who": "Howard Hawks",
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 11
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Caan said Wayne tried to intimidate him at first, and it took a while before they got along.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "James Caan",
+          "who": "James Caan",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "John Wayne",
+          "from": [
+            "tmdb"
+          ],
+          "at": 9
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Wayne taught him chess between scenes.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "James Caan",
+          "who": "James Caan",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Caan told The Guardian that the son of a bitch always cheated.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "El Dorado 1966",
+          "film": "El Dorado",
+          "year": 1966,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ],
+      "mode": "offair",
+      "truth": "Caan, 1999: / Wayne always cheated at chess."
+    },
+    {
+      "seg": "line",
+      "text": "On the David Letterman show, he said one of those games nearly ended in a fist fight, until Robert Mitchum stepped in.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Robert Mitchum",
+          "who": "Robert Mitchum",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "James Caan",
+          "who": "James Caan",
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 11
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Hawks once said Wayne was a hell of a lot better than most people thought.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Howard Hawks",
+          "who": "Howard Hawks",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ],
+      "mode": "onair"
+    },
+    {
+      "seg": "line",
+      "text": "I think I know why that worked with Caan and Mitchum around.",
+      "shots": [
+        {
+          "kind": "poster",
+          "q": "El Dorado 1966",
+          "film": "El Dorado",
+          "year": 1966,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Put somebody unconvincing beside Wayne, and his presence can swallow them.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "El Dorado 1966",
+          "film": "El Dorado",
+          "year": 1966,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Put somebody good beside him, somebody who does not retreat every time he speaks, and suddenly you have a picture worth watching.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Robert Mitchum",
+          "who": "Robert Mitchum",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "John Wayne",
+          "from": [
+            "tmdb"
+          ],
+          "at": 11
+        }
+      ]
+    },
+    {
+      "seg": "chapter",
+      "title": "The Quiet Man",
+      "year": "1952"
+    },
+    {
+      "seg": "line",
+      "text": "Maureen O'Hara understood this too.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "The Quiet Man 1952",
+          "film": "The Quiet Man",
+          "year": 1952,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "She never needed to imitate his toughness.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Maureen O'Hara",
+          "who": "Maureen O'Hara",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "When she and Wayne play a scene together in The Quiet Man, watch her face while he talks.",
+      "shots": [
+        {
+          "kind": "poster",
+          "q": "The Quiet Man 1952",
+          "film": "The Quiet Man",
+          "year": 1952,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "The Quiet Man 1952",
+          "film": "The Quiet Man",
+          "year": 1952,
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 9
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "She can undercut a whole John Wayne speech with one look.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "John Wayne",
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "He may be the bigger person physically, but her presence holds its own.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Maureen O'Hara",
+          "who": "Maureen O'Hara",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "The filming could be rough.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "The Quiet Man 1952",
+          "film": "The Quiet Man",
+          "year": 1952,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "At a screening in Chicago in 1991, O'Hara said she injured several vertebrae in the physical scenes, even though she and Wayne had rehearsed them.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Maureen O'Hara",
+          "who": "Maureen O'Hara",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "John Wayne",
+          "from": [
+            "tmdb"
+          ],
+          "at": 12
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "She still called The Quiet Man her favorite film, and Wayne her favorite leading man.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "The Quiet Man 1952",
+          "film": "The Quiet Man",
+          "year": 1952,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "And there is a little moment at the end of that movie that filmmakers would spend ages explaining today.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Maureen O'Hara",
+          "who": "Maureen O'Hara",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "The Quiet Man 1952",
+          "film": "The Quiet Man",
+          "year": 1952,
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 10
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "O'Hara whispers something to Wayne, and the expression on his face changes.",
+      "shots": [
+        {
+          "kind": "poster",
+          "q": "The Quiet Man 1952",
+          "film": "The Quiet Man",
+          "year": 1952,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "She never told anybody what she said.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "John Wayne",
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "If you have ever wondered what it was, you are in good company.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Maureen O'Hara",
+          "who": "Maureen O'Hara",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "People have been trying to find out for decades.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "The Quiet Man 1952",
+          "film": "The Quiet Man",
+          "year": 1952,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Thank goodness she never settled it.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "John Wayne",
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "I prefer the look on Wayne's face.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Maureen O'Hara",
+          "who": "Maureen O'Hara",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "chapter",
+      "title": "Dennis Hopper's Second Chance",
+      "year": "1965"
+    },
+    {
+      "seg": "line",
+      "text": "By the sixties, younger actors like James Dean had changed what a man on screen could look like.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "James Dean",
+          "who": "James Dean",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Rebel Without a Cause 1955",
+          "film": "Rebel Without a Cause",
+          "year": 1955,
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 9
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "They talked about emotional truth and the Method.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Rebel Without a Cause 1955",
+          "film": "Rebel Without a Cause",
+          "year": 1955,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Dennis Hopper was one of them.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Dennis Hopper",
+          "who": "Dennis Hopper",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "In 1958, Hopper clashed with director Henry Hathaway on From Hell to Texas.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "From Hell to Texas 1958",
+          "film": "From Hell to Texas",
+          "year": 1958,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ],
+      "lower": {
+        "name": "Henry Hathaway",
+        "role": "Director, 1898-1985"
+      },
+      "year": 1958
+    },
+    {
+      "seg": "line",
+      "text": "By most accounts, they went past eighty takes of a single scene, because Hopper refused to play it Hathaway's way.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Dennis Hopper",
+          "who": "Dennis Hopper",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Henry Hathaway",
+          "who": "Henry Hathaway",
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 10
+        }
+      ],
+      "figure": {
+        "value": 80,
+        "suffix": "+",
+        "label": "takes of one scene",
+        "at": 5
+      }
+    },
+    {
+      "seg": "line",
+      "text": "Hopper found it very hard to get work in major Hollywood films afterward.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Dennis Hopper",
+          "who": "Dennis Hopper",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Then came The Sons of Katie Elder, shot in Mexico.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "The Sons of Katie Elder 1965",
+          "film": "The Sons of Katie Elder",
+          "year": 1965,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ],
+      "year": 1965
+    },
+    {
+      "seg": "line",
+      "text": "The director was the same Henry Hathaway.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Henry Hathaway",
+          "who": "Henry Hathaway",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "The star was John Wayne.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "John Wayne",
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Hopper said Wayne gave him the part, and it restarted his film career.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "The Sons of Katie Elder 1965",
+          "film": "The Sons of Katie Elder",
+          "year": 1965,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "He worked with both men again on True Grit.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "True Grit 1969",
+          "film": "True Grit",
+          "year": 1969,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Wayne had little time for the Method, and the two were never close.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "John Wayne",
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "But the work went to Hopper anyway.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Dennis Hopper",
+          "who": "Dennis Hopper",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "This is the Dennis Hopper who would become a symbol of the counterculture with Easy Rider.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Easy Rider 1969",
+          "film": "Easy Rider",
+          "year": 1969,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "It is quite a thing that two men from the old Hollywood he was fighting against helped him get another foothold in the business.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Dennis Hopper",
+          "who": "Dennis Hopper",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "The Sons of Katie Elder 1965",
+          "film": "The Sons of Katie Elder",
+          "year": 1965,
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 12
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Wayne could recognize talent in somebody whose approach to almost everything was different from his own.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "John Wayne",
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "And sometimes he did considerably more than recognize it.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Dennis Hopper",
+          "who": "Dennis Hopper",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "chapter",
+      "title": "The Man Who Killed John Wayne",
+      "year": "1972"
+    },
+    {
+      "seg": "line",
+      "text": "Another young actor discovered what it could cost him to do a good job in a John Wayne picture.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Bruce Dern",
+          "who": "Bruce Dern",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "The Cowboys 1972",
+          "film": "The Cowboys",
+          "year": 1972,
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 10
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Bruce Dern played the villain in The Cowboys.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "The Cowboys 1972",
+          "film": "The Cowboys",
+          "year": 1972,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ],
+      "lower": {
+        "name": "Bruce Dern",
+        "role": "Actor"
+      },
+      "year": 1972
+    },
+    {
+      "seg": "line",
+      "text": "On his first day, Dern said, Wayne asked him to do them both a favor.",
+      "shots": [
+        {
+          "kind": "poster",
+          "q": "The Cowboys 1972",
+          "film": "The Cowboys",
+          "year": 1972,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "He wanted Dern to be so mean on the set that the boys in the cast would be scared of him.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "The Cowboys 1972",
+          "film": "The Cowboys",
+          "year": 1972,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Bruce Dern",
+          "who": "Bruce Dern",
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 10
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "If you have seen the film, you know the scene.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Bruce Dern",
+          "who": "Bruce Dern",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Dern's character kills Wayne's character.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Bruce Dern",
+          "who": "Bruce Dern",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "On the day they shot it, Dern said Wayne warned him.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "The Cowboys 1972",
+          "film": "The Cowboys",
+          "year": 1972,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "quote",
+      "text": "They're going to hate you for this.",
+      "quote": "They're going to hate you for this.",
+      "by": "John Wayne, to Bruce Dern, 1972"
+    },
+    {
+      "seg": "line",
+      "text": "Dern came back with a joke.",
+      "shots": [
+        {
+          "kind": "poster",
+          "q": "The Cowboys 1972",
+          "film": "The Cowboys",
+          "year": 1972,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Maybe, he said, but in Berkeley he would be a hero.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Bruce Dern",
+          "who": "Bruce Dern",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "The Cowboys 1972",
+          "film": "The Cowboys",
+          "year": 1972,
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 5
+        }
+      ],
+      "split": {
+        "left": "AMERICA",
+        "right": "BERKELEY",
+        "left_text": "They will hate you",
+        "right_text": "I will be a hero",
+        "diagonal": true
+      }
+    },
+    {
+      "seg": "line",
+      "text": "Wayne loved the answer.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "The Cowboys 1972",
+          "film": "The Cowboys",
+          "year": 1972,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Dern remembered him putting a hand on his shoulder and praising him in front of the whole crew.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Bruce Dern",
+          "who": "Bruce Dern",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "John Wayne",
+          "from": [
+            "tmdb"
+          ],
+          "at": 9
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "And the warning proved accurate.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Bruce Dern",
+          "who": "Bruce Dern",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Decades later, Dern was still hearing from viewers who could not forgive him for that scene.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "The Cowboys 1972",
+          "film": "The Cowboys",
+          "year": 1972,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "But consider the choice Wayne made in agreeing to play the part.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "The Cowboys 1972",
+          "film": "The Cowboys",
+          "year": 1972,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "His character does not live to see the boys he has been teaching finish the cattle drive.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "The Cowboys 1972",
+          "film": "The Cowboys",
+          "year": 1972,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "John Wayne",
+          "from": [
+            "tmdb"
+          ],
+          "at": 8
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "He has to leave the rest of the story to them.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "John Wayne",
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "The old man who told Kirk Douglas that tough guys ought to protect their image was now dying in his own Western and handing the film to a group of children.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Kirk Douglas",
+          "who": "Kirk Douglas",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "The Cowboys 1972",
+          "film": "The Cowboys",
+          "year": 1972,
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 16
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Two years before, he had won his Oscar playing Rooster Cogburn in True Grit.",
+      "shots": [
+        {
+          "kind": "poster",
+          "q": "True Grit 1969",
+          "film": "True Grit",
+          "year": 1969,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "A man with bad habits, an eye patch and a decidedly unimpressive figure beside the young Wayne of Stagecoach.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "True Grit 1969",
+          "film": "True Grit",
+          "year": 1969,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "John Wayne",
+          "from": [
+            "tmdb"
+          ],
+          "at": 10
+        }
+      ]
+    },
+    {
+      "seg": "chapter",
+      "title": "The Man Eastwood Never Played",
+      "year": "1976"
+    },
+    {
+      "seg": "line",
+      "text": "Meanwhile, Clint Eastwood had arrived on the other side of the genre.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "A Fistful of Dollars 1964",
+          "film": "A Fistful of Dollars",
+          "year": 1964,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Wayne and Eastwood never made a picture together.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "The Good, the Bad and the Ugly 1966",
+          "film": "The Good, the Bad and the Ugly",
+          "year": 1966,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "That is one of the great conversations we never got to see on screen.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Clint Eastwood",
+          "who": "Clint Eastwood",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "If you watch Eastwood's Westerns from Italy, you can see a different agreement being made with the audience.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "A Fistful of Dollars 1964",
+          "film": "A Fistful of Dollars",
+          "year": 1964,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Dirty Harry 1971",
+          "film": "Dirty Harry",
+          "year": 1971,
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 9
+        }
+      ],
+      "mode": "onair"
+    },
+    {
+      "seg": "line",
+      "text": "His mysterious characters might rescue somebody, or they might do something vicious.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Clint Eastwood",
+          "who": "Clint Eastwood",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "You are not always invited to approve of them.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "The Good, the Bad and the Ugly 1966",
+          "film": "The Good, the Bad and the Ugly",
+          "year": 1966,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Eastwood could make a whole scene out of leaving you uncertain.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Clint Eastwood",
+          "who": "Clint Eastwood",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Wayne had different ideas about what a Western hero should do.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "John Wayne",
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Eastwood told a story on Inside the Actors Studio about the making of The Shootist.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "The Shootist 1976",
+          "film": "The Shootist",
+          "year": 1976,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Siegel wanted Wayne's character to shoot a villain who had his back turned.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Don Siegel",
+          "who": "Don Siegel",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "The Shootist 1976",
+          "film": "The Shootist",
+          "year": 1976,
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 6
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Wayne asked whether Siegel meant he should shoot the man in the back.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Don Siegel",
+          "who": "Don Siegel",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "quote",
+      "text": "I don't shoot anyone in the back.",
+      "quote": "I don't shoot anyone in the back.",
+      "by": "John Wayne, on the set of The Shootist, 1976"
+    },
+    {
+      "seg": "line",
+      "text": "Then Siegel made what Eastwood called a terrible error.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "The Shootist 1976",
+          "film": "The Shootist",
+          "year": 1976,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "He said Clint Eastwood would have done it.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "John Wayne 1976",
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Clint Eastwood",
+          "who": "Clint Eastwood",
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 4
+        }
+      ],
+      "split": {
+        "left": "WAYNE",
+        "right": "EASTWOOD",
+        "left_text": "Never in the back",
+        "right_text": "Siegel's jab",
+        "diagonal": true
+      }
+    },
+    {
+      "seg": "line",
+      "text": "By Eastwood's telling, Wayne turned blue with anger.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Clint Eastwood",
+          "who": "Clint Eastwood",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "He did not care what that kid would do.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "John Wayne",
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "John Wayne did not shoot people in the back.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "John Wayne",
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "The scene was changed.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "The Shootist 1976",
+          "film": "The Shootist",
+          "year": 1976,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ],
+      "kinetic": {
+        "text": "The scene was changed."
+      },
+      "mode": "offair",
+      "truth": "The Shootist, 1976: / Wayne refused. / The scene was changed."
+    },
+    {
+      "seg": "line",
+      "text": "I don't think Wayne was entirely wrong to protect the kind of pictures his audience enjoyed.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "John Wayne",
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "A good man gone rotten does not make a Western better.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "John Wayne",
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Some of the finest pictures ever made work because the audience has somebody to believe in.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Stagecoach 1939",
+          "film": "Stagecoach",
+          "year": 1939,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "But I also think Eastwood was right to ask what happens to that belief when a man has done terrible things.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Dirty Harry 1971",
+          "film": "Dirty Harry",
+          "year": 1971,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "The Shootist 1976",
+          "film": "The Shootist",
+          "year": 1976,
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 10
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "In 1992, Eastwood made Unforgiven.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Unforgiven 1992",
+          "film": "Unforgiven",
+          "year": 1992,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ],
+      "year": 1992
+    },
+    {
+      "seg": "line",
+      "text": "By then, Wayne had been gone thirteen years.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "John Wayne",
+          "from": [
+            "tmdb"
+          ]
+        }
+      ],
+      "figure": {
+        "value": 13,
+        "suffix": " years",
+        "label": "Wayne gone before Unforgiven",
+        "at": 4
+      }
+    },
+    {
+      "seg": "line",
+      "text": "Watch it, then watch The Shootist.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "The Shootist 1976",
+          "film": "The Shootist",
+          "year": 1976,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Unforgiven 1992",
+          "film": "Unforgiven",
+          "year": 1992,
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 3
+        }
+      ],
+      "split": {
+        "left": "1976",
+        "right": "1992",
+        "left_text": "The Shootist",
+        "right_text": "Unforgiven",
+        "diagonal": true
+      }
+    },
+    {
+      "seg": "line",
+      "text": "Both are about an aging gunman and the cost of the life he led.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "The Shootist 1976",
+          "film": "The Shootist",
+          "year": 1976,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "They reach different answers, but they sit closer together than those old arguments suggest.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "John Wayne",
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Wayne's disagreements went considerably further than movies.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "John Wayne",
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "His 1971 Playboy interview included a defense of white supremacy and of taking land from Native Americans.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "John Wayne",
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Big Jake 1971",
+          "film": "Big Jake",
+          "year": 1971,
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 8
+        }
+      ],
+      "file": {
+        "title": "Playboy, 1971",
+        "lines": [
+          "MAGAZINE:  Playboy",
+          "YEAR:  1971",
+          "SUBJECT:  John Wayne interview",
+          "SOURCE:  his own words"
+        ],
+        "stamp": "ON THE RECORD"
+      }
+    },
+    {
+      "seg": "line",
+      "text": "It is there in his own words.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "John Wayne",
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Nobody needs to invent a story to make him sound controversial.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "John Wayne",
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "I don't share those views, and I don't believe admiring a performance in The Searchers requires anybody to share them.",
+      "shots": [
+        {
+          "kind": "poster",
+          "q": "The Searchers 1956",
+          "film": "The Searchers",
+          "year": 1956,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Clint Eastwood",
+          "who": "Clint Eastwood",
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 10
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Which makes Lauren Bacall's case interesting.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Lauren Bacall",
+          "who": "Lauren Bacall",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Bacall was an outspoken liberal, and John Wayne was one of the most famous conservatives in the country.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Lauren Bacall",
+          "who": "Lauren Bacall",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "John Wayne",
+          "from": [
+            "tmdb"
+          ],
+          "at": 9
+        }
+      ],
+      "lower": {
+        "name": "Lauren Bacall",
+        "role": "Actress, 1924-2014"
+      }
+    },
+    {
+      "seg": "line",
+      "text": "They first worked together in Blood Alley, in 1955.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Blood Alley 1955",
+          "film": "Blood Alley",
+          "year": 1955,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ],
+      "year": 1955
+    },
+    {
+      "seg": "line",
+      "text": "More than twenty years later, she was back beside him in The Shootist.",
+      "shots": [
+        {
+          "kind": "poster",
+          "q": "The Shootist 1976",
+          "film": "The Shootist",
+          "year": 1976,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ],
+      "figure": {
+        "value": 21,
+        "suffix": " years",
+        "label": "Blood Alley to The Shootist",
+        "at": 2
+      }
+    },
+    {
+      "seg": "line",
+      "text": "She did not call him easy.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Lauren Bacall",
+          "who": "Lauren Bacall",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Bacall remembered Wayne as difficult on that set.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Lauren Bacall",
+          "who": "Lauren Bacall",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "She also remembered that he was a dying man making that movie, and she liked the picture a lot.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Lauren Bacall",
+          "who": "Lauren Bacall",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "The Shootist 1976",
+          "film": "The Shootist",
+          "year": 1976,
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 10
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "I think you can feel that on screen.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "The Shootist 1976",
+          "film": "The Shootist",
+          "year": 1976,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Her character gradually grows fond of J. B. Books, a famous gunfighter staying in her house.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "The Shootist 1976",
+          "film": "The Shootist",
+          "year": 1976,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "She has a life of her own to run, and it shows.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Lauren Bacall",
+          "who": "Lauren Bacall",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "It is one of the reasons their scenes work so well.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "John Wayne",
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Katharine Hepburn had made a picture with him the year before.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Katharine Hepburn",
+          "who": "Katharine Hepburn",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ],
+      "lower": {
+        "name": "Katharine Hepburn",
+        "role": "Actress, 1907-2003"
+      }
+    },
+    {
+      "seg": "line",
+      "text": "Rooster Cogburn, in 1975, was the only film the two ever made together.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Rooster Cogburn 1975",
+          "film": "Rooster Cogburn",
+          "year": 1975,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ],
+      "year": 1975
+    },
+    {
+      "seg": "line",
+      "text": "Hepburn was recovering from hip surgery.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Rooster Cogburn 1975",
+          "film": "Rooster Cogburn",
+          "year": 1975,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Wayne had lost a lung to cancer back in 1964.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "John Wayne",
+          "from": [
+            "tmdb"
+          ]
+        }
+      ],
+      "figure": {
+        "value": 1964,
+        "label": "Wayne loses a lung",
+        "at": 8
+      }
+    },
+    {
+      "seg": "line",
+      "text": "They went off to shoot a Western in the high desert of Oregon, with all the physical demands of location filming.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Oregon high desert",
+          "star": false,
+          "from": [
+            "commons"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Rooster Cogburn 1975",
+          "film": "Rooster Cogburn",
+          "year": 1975,
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 10
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Whatever the film's shortcomings, there is real pleasure in watching those two old stars bicker.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Rooster Cogburn 1975",
+          "film": "Rooster Cogburn",
+          "year": 1975,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "You have half a century of Hollywood between the two faces on that screen.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Katharine Hepburn",
+          "who": "Katharine Hepburn",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "That brings us back to the young man standing in John Wayne's hotel room with a television magazine.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Ron Howard",
+          "who": "Ron Howard",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Carson City Nevada",
+          "star": false,
+          "from": [
+            "commons"
+          ],
+          "at": 9
+        }
+      ]
+    },
+    {
+      "seg": "chapter",
+      "title": "The Last Oscar",
+      "year": "1979"
+    },
+    {
+      "seg": "line",
+      "text": "Ron Howard noticed that nobody on the set would talk to Wayne between setups.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "The Shootist 1976",
+          "film": "The Shootist",
+          "year": 1976,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "He described it as a closed little bubble.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Ron Howard",
+          "who": "Ron Howard",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Everybody gave the Duke room.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "The Shootist 1976",
+          "film": "The Shootist",
+          "year": 1976,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "So Howard asked him if he wanted to run lines.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Ron Howard",
+          "who": "Ron Howard",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Wayne said yes.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Ron Howard",
+          "who": "Ron Howard",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "They had a lot of scenes together, heavy dialogue, and Howard said it was fascinating to watch Wayne take a scene and shape it into a John Wayne performance.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "The Shootist 1976",
+          "film": "The Shootist",
+          "year": 1976,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Ron Howard",
+          "who": "Ron Howard",
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 14
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Howard understood something that gets lost in the enormous reputation of this man.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Ron Howard",
+          "who": "Ron Howard",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Here was an actor trying to get his work right.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "John Wayne",
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "After the picture, Wayne told Howard he wanted to make another movie with him.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "The Shootist 1976",
+          "film": "The Shootist",
+          "year": 1976,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "That project never happened.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "The Shootist 1976",
+          "film": "The Shootist",
+          "year": 1976,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "On April 9, 1979, Hollywood gathered for the Academy Awards.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "The Deer Hunter 1978",
+          "film": "The Deer Hunter",
+          "year": 1978,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ],
+      "year": 1979
+    },
+    {
+      "seg": "line",
+      "text": "John Wayne walked onstage to present Best Picture.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Dorothy Chandler Pavilion",
+          "star": false,
+          "from": [
+            "commons"
+          ]
+        }
+      ],
+      "mode": "onair"
+    },
+    {
+      "seg": "line",
+      "text": "He was noticeably thinner, and the audience rose to its feet.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "John Wayne",
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "There was no need for an introduction to tell them who he was.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "John Wayne",
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "quote",
+      "text": "That's just about the only medicine a fella would ever really need.",
+      "quote": "That's just about the only medicine a fella would ever really need.",
+      "by": "John Wayne, 1979 Academy Awards"
+    },
+    {
+      "seg": "line",
+      "text": "On May 21, Maureen O'Hara appeared before a House subcommittee in support of a gold medal for her friend.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Maureen O'Hara",
+          "who": "Maureen O'Hara",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Congressional Gold Medal",
+          "star": false,
+          "from": [
+            "commons"
+          ],
+          "at": 10
+        }
+      ],
+      "file": {
+        "title": "Public Law 96-15",
+        "lines": [
+          "LAW:  Public Law 96-15",
+          "SIGNED:  May 26, 1979",
+          "AWARD:  Congressional gold medal",
+          "WORDS:  John Wayne, American"
+        ],
+        "stamp": "LAW OF THE LAND"
+      }
+    },
+    {
+      "seg": "line",
+      "text": "She asked that it say just one thing: John Wayne, American.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "United States Capitol",
+          "star": false,
+          "from": [
+            "commons"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "On May 26, his seventy-second birthday, the bill became law.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Congressional Gold Medal",
+          "star": false,
+          "from": [
+            "commons"
+          ]
+        }
+      ],
+      "figure": {
+        "value": 72,
+        "label": "Wayne's age",
+        "at": 5
+      },
+      "mode": "offair",
+      "truth": "May 26, 1979: / Public Law 96-15."
+    },
+    {
+      "seg": "line",
+      "text": "He died on June 11.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "John Wayne",
+          "from": [
+            "tmdb"
+          ]
+        }
+      ],
+      "kinetic": {
+        "text": "He died on June 11."
+      }
+    },
+    {
+      "seg": "line",
+      "text": "There is an interesting thing about watching that last Oscar appearance now.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "John Wayne",
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "It is easy to get lost in the applause.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "John Wayne",
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "But look at Wayne himself.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "John Wayne",
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "He takes his time.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "John Wayne",
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "He makes his little joke about the ovation.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "The Deer Hunter 1978",
+          "film": "The Deer Hunter",
+          "year": 1978,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "He gets on with presenting the award.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "John Wayne",
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "I think Maureen O'Hara would have recognized him in that moment.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Maureen O'Hara",
+          "who": "Maureen O'Hara",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "So would Kirk Douglas, who knew the man who showed up and worked.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Kirk Douglas",
+          "who": "Kirk Douglas",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "So would Bruce Dern, who had made Wayne laugh, and Lauren Bacall, who stood beside him on his last picture.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Bruce Dern",
+          "who": "Bruce Dern",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Lauren Bacall",
+          "who": "Lauren Bacall",
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 10
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "And perhaps most of all, Ron Howard.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Ron Howard",
+          "who": "Ron Howard",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "The young actor who had been so nervous about meeting him, right up until they sat down together and opened the script.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "The Shootist 1976",
+          "film": "The Shootist",
+          "year": 1976,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Ron Howard",
+          "who": "Ron Howard",
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 11
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Michael Caine had been told to talk low, talk slow and say very little.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Michael Caine",
+          "who": "Michael Caine",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "John Wayne made a career out of doing just that.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "John Wayne",
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "outro",
+      "text": "It took the people who worked beside him to tell us what he left unsaid.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "John Wayne",
+          "from": [
+            "tmdb"
+          ]
+        }
+      ],
+      "kinetic": {
+        "text": "What he left unsaid."
+      }
+    }
+  ],
+  "style": "broadcast",
+  "tv": "some",
+  "show_credits": false,
+  "voice": "aura-2-zeus-en",
+  "voice_speed": 0.9,
+  "hunt_minutes": 270,
+  "music": {
+    "level": -26,
+    "lowpass": 9000,
+    "credits": [
+      "Americana Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/",
+      "Eternal Hope Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/",
+      "Heroic Age Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/",
+      "Reunited Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/",
+      "Arcadia Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/",
+      "Winter Reflections Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/",
+      "Epic Unease Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/",
+      "Dark Fog Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/",
+      "Memory Lane Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/",
+      "Meditation Impromptu 01 Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/",
+      "Touching Moments Two - Higher Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/"
+    ]
+  }
+}
