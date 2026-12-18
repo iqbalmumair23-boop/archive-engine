@@ -297,7 +297,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b13-0.jpg",
+          "credit": "The Shootist (1976) / TMDB",
+          "source": "https://www.themoviedb.org/movie/12584#e2Lgs2vQRJtGwhs0aDAAP1G51yw.jpg",
+          "w": 1280,
+          "h": 720,
+          "reused": "b13-0"
         }
       ],
       "vo": "vo/b06.flac",
@@ -429,7 +435,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b00-0.jpg",
+          "credit": "Ron Howard / TMDB",
+          "source": "https://www.themoviedb.org/person/6159#yzoH4hz895kZxLLOIKHgC67IYpF.jpg",
+          "w": 1211,
+          "h": 1816,
+          "reused": "b0-0"
         }
       ],
       "vo": "vo/b10.flac",
@@ -896,7 +908,13 @@
             "tmdb"
           ],
           "at": 10,
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b12-0.jpg",
+          "credit": "John Wayne / TMDB",
+          "source": "https://www.themoviedb.org/person/4165#qRwSDHyfUQV7YtEtYueNbV8795b.jpg",
+          "w": 539,
+          "h": 808,
+          "reused": "b12-0"
         }
       ],
       "vo": "vo/b21.flac",
@@ -1020,7 +1038,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b15-0.jpg",
+          "credit": "John Wayne / TMDB",
+          "source": "https://www.themoviedb.org/person/4165#uXlr2lfSgdC1gCAGfKvCYMNrIpL.jpg",
+          "w": 608,
+          "h": 912,
+          "reused": "b15-0"
         }
       ],
       "vo": "vo/b25.flac",
@@ -1063,7 +1087,13 @@
             "tmdb"
           ],
           "at": 10,
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b11-0.jpg",
+          "credit": "John Wayne / TMDB",
+          "source": "https://www.themoviedb.org/person/4165#qjsB9rOboU4ZphUpKf0yWC62U1u.jpg",
+          "w": 600,
+          "h": 900,
+          "reused": "b11-0"
         }
       ],
       "vo": "vo/b26.flac",
@@ -1101,7 +1131,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b20-0.jpg",
+          "credit": "John Wayne / TMDB",
+          "source": "https://www.themoviedb.org/person/4165#9W9a65A2CJAsa3RAHHS6BLsZTgr.jpg",
+          "w": 600,
+          "h": 900,
+          "reused": "b20-0"
         },
         {
           "kind": "photo",
@@ -1425,7 +1461,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b27-1.jpg",
+          "credit": "The Big Trail (1930) / TMDB",
+          "source": "https://www.themoviedb.org/movie/42640#qaKm7Gu4hcgRxR7I5HuPbLr943E.jpg",
+          "w": 1600,
+          "h": 900,
+          "reused": "b27-1"
         },
         {
           "kind": "photo",
@@ -1434,7 +1476,13 @@
             "tmdb"
           ],
           "at": 10,
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b01-0.jpg",
+          "credit": "John Wayne / TMDB",
+          "source": "https://www.themoviedb.org/person/4165#oAJdLbam4C2C4rUBVEF2z34lJEa.jpg",
+          "w": 600,
+          "h": 900,
+          "reused": "b1-0"
         }
       ],
       "year": 1948,
@@ -1554,7 +1602,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b30-0.jpg",
+          "credit": "Stagecoach (1939) / TMDB",
+          "source": "https://www.themoviedb.org/movie/995#uIWZB1lzxk6RGwzakM2lMnRah86.jpg",
+          "w": 1867,
+          "h": 2800,
+          "reused": "b30-0"
         },
         {
           "kind": "photo",
@@ -2173,7 +2227,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b00-1.jpg",
+          "credit": "John Wayne / TMDB",
+          "source": "https://www.themoviedb.org/person/4165#4VmiGmCwSnratHtYmT2AyXrdQ64.jpg",
+          "w": 700,
+          "h": 1050,
+          "reused": "b0-1"
         }
       ],
       "kinetic": {
@@ -2535,7 +2595,13 @@
             "tmdb"
           ],
           "at": 6,
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b20-0.jpg",
+          "credit": "John Wayne / TMDB",
+          "source": "https://www.themoviedb.org/person/4165#9W9a65A2CJAsa3RAHHS6BLsZTgr.jpg",
+          "w": 600,
+          "h": 900,
+          "reused": "b20-0"
         }
       ],
       "split": {
@@ -2591,7 +2657,13 @@
             "tmdb"
           ],
           "at": 8,
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b71-0.jpg",
+          "credit": "Kirk Douglas / TMDB",
+          "source": "https://www.themoviedb.org/person/2090#sv7g1XTHDnzO8A7wCQXsxXRfMt9.jpg",
+          "w": 1867,
+          "h": 2800,
+          "reused": "b71-0"
         }
       ],
       "mode": "offair",
@@ -2666,7 +2738,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b58-0.jpg",
+          "credit": "Kirk Douglas / TMDB",
+          "source": "https://www.themoviedb.org/person/2090#fW2XItxuG9wsdy4naTzpv6vc9Mi.jpg",
+          "w": 768,
+          "h": 1151,
+          "reused": "b58-0"
         }
       ],
       "vo": "vo/b66.flac",
@@ -2707,7 +2785,13 @@
             "tmdb"
           ],
           "at": 18,
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b55-0.jpg",
+          "credit": "Kirk Douglas / TMDB",
+          "source": "https://www.themoviedb.org/person/2090#yvunzQgnILw6uNBFMyld5nhkBCX.jpg",
+          "w": 1067,
+          "h": 1599,
+          "reused": "b55-0"
         }
       ],
       "vo": "vo/b67.flac",
@@ -2764,7 +2848,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b16-0.jpg",
+          "credit": "Kirk Douglas / TMDB",
+          "source": "https://www.themoviedb.org/person/2090#t94It9bPI6uBvNuuQlQipyYyURC.jpg",
+          "w": 1000,
+          "h": 1500,
+          "reused": "b16-0"
         }
       ],
       "vo": "vo/b68.flac",
@@ -2831,7 +2921,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b52-0.jpg",
+          "credit": "The Searchers (1956) / TMDB",
+          "source": "https://www.themoviedb.org/movie/3114#twZSX3J7K1QTcxd3DzNW10l2cp5.jpg",
+          "w": 1867,
+          "h": 2800,
+          "reused": "b52-0"
         }
       ],
       "lower": {
@@ -2881,7 +2977,13 @@
             "tmdb"
           ],
           "at": 10,
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b51-0.jpg",
+          "credit": "The Searchers (1956) / TMDB",
+          "source": "https://www.themoviedb.org/movie/3114#dX31RJfIvAMx0Mz4N7QPtZTYIpK.jpg",
+          "w": 1831,
+          "h": 2800,
+          "reused": "b51-0"
         }
       ],
       "file": {
@@ -2930,7 +3032,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b63-0.jpg",
+          "credit": "Kirk Douglas / TMDB",
+          "source": "https://www.themoviedb.org/person/2090#yFgF88ZDohVsCgYr1uNCk54lwnm.jpg",
+          "w": 800,
+          "h": 1200,
+          "reused": "b63-0"
         }
       ],
       "vo": "vo/b72.flac",
@@ -2958,7 +3066,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b62-0.jpg",
+          "credit": "Kirk Douglas / TMDB",
+          "source": "https://www.themoviedb.org/person/2090#v3fiaCblKy1rmRwpWSCJ1hn2WhX.jpg",
+          "w": 1000,
+          "h": 1500,
+          "reused": "b62-0"
         }
       ],
       "vo": "vo/b73.flac",
@@ -2993,7 +3107,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b58-0.jpg",
+          "credit": "Kirk Douglas / TMDB",
+          "source": "https://www.themoviedb.org/person/2090#fW2XItxuG9wsdy4naTzpv6vc9Mi.jpg",
+          "w": 768,
+          "h": 1151,
+          "reused": "b58-0"
         }
       ],
       "vo": "vo/b74.flac",
@@ -3025,7 +3145,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b15-0.jpg",
+          "credit": "John Wayne / TMDB",
+          "source": "https://www.themoviedb.org/person/4165#uXlr2lfSgdC1gCAGfKvCYMNrIpL.jpg",
+          "w": 608,
+          "h": 912,
+          "reused": "b15-0"
         },
         {
           "kind": "photo",
@@ -3036,7 +3162,13 @@
             "tmdb"
           ],
           "at": 12,
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b55-0.jpg",
+          "credit": "Kirk Douglas / TMDB",
+          "source": "https://www.themoviedb.org/person/2090#yvunzQgnILw6uNBFMyld5nhkBCX.jpg",
+          "w": 1067,
+          "h": 1599,
+          "reused": "b55-0"
         }
       ],
       "vo": "vo/b75.flac",
@@ -3080,7 +3212,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b16-0.jpg",
+          "credit": "Kirk Douglas / TMDB",
+          "source": "https://www.themoviedb.org/person/2090#t94It9bPI6uBvNuuQlQipyYyURC.jpg",
+          "w": 1000,
+          "h": 1500,
+          "reused": "b16-0"
         },
         {
           "kind": "photo",
@@ -3089,7 +3227,13 @@
             "tmdb"
           ],
           "at": 13,
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b12-0.jpg",
+          "credit": "John Wayne / TMDB",
+          "source": "https://www.themoviedb.org/person/4165#qRwSDHyfUQV7YtEtYueNbV8795b.jpg",
+          "w": 539,
+          "h": 808,
+          "reused": "b12-0"
         }
       ],
       "vo": "vo/b76.flac",
@@ -3155,7 +3299,13 @@
             "tmdb"
           ],
           "at": 8,
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b91-0.jpg",
+          "credit": "Michael Caine / TMDB",
+          "source": "https://www.themoviedb.org/person/3895#18KBkrB7QTk7kRLhcvvllCYI6cX.jpg",
+          "w": 640,
+          "h": 960,
+          "reused": "b91-0"
         }
       ],
       "vo": "vo/b78.flac",
@@ -3227,7 +3377,13 @@
           "from": [
             "commons"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b11-0.jpg",
+          "credit": "John Wayne / TMDB",
+          "source": "https://www.themoviedb.org/person/4165#qjsB9rOboU4ZphUpKf0yWC62U1u.jpg",
+          "w": 600,
+          "h": 900,
+          "reused": "b11-0"
         },
         {
           "kind": "photo",
@@ -3238,7 +3394,13 @@
             "tmdb"
           ],
           "at": 13,
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b242-0.jpg",
+          "credit": "Michael Caine / TMDB",
+          "source": "https://www.themoviedb.org/person/3895#u58YspYsJiOsolmmWDrHQSwCyMS.jpg",
+          "w": 1200,
+          "h": 1800,
+          "reused": "b242-0"
         }
       ],
       "vo": "vo/b80.flac",
@@ -3315,7 +3477,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b94-0.jpg",
+          "credit": "El Dorado (1966) / TMDB",
+          "source": "https://www.themoviedb.org/movie/6644#ysMN7eVMqFIE3GXU5ctPdLTF7CN.jpg",
+          "w": 1920,
+          "h": 1080,
+          "reused": "b94-0"
         },
         {
           "kind": "photo",
@@ -3324,7 +3492,13 @@
             "tmdb"
           ],
           "at": 8,
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b01-0.jpg",
+          "credit": "John Wayne / TMDB",
+          "source": "https://www.themoviedb.org/person/4165#oAJdLbam4C2C4rUBVEF2z34lJEa.jpg",
+          "w": 600,
+          "h": 900,
+          "reused": "b1-0"
         }
       ],
       "vo": "vo/b82.flac",
@@ -3378,7 +3552,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b00-1.jpg",
+          "credit": "John Wayne / TMDB",
+          "source": "https://www.themoviedb.org/person/4165#4VmiGmCwSnratHtYmT2AyXrdQ64.jpg",
+          "w": 700,
+          "h": 1050,
+          "reused": "b0-1"
         }
       ],
       "vo": "vo/b84.flac",
@@ -3405,7 +3585,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b78-0.jpg",
+          "credit": "Michael Caine / TMDB",
+          "source": "https://www.themoviedb.org/person/3895#hFyjoAH6Lxcc0nZo3w1fZe1uf1X.jpg",
+          "w": 905,
+          "h": 1358,
+          "reused": "b78-0"
         }
       ],
       "vo": "vo/b85.flac",
@@ -3465,7 +3651,13 @@
           "from": [
             "commons"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b20-0.jpg",
+          "credit": "John Wayne / TMDB",
+          "source": "https://www.themoviedb.org/person/4165#9W9a65A2CJAsa3RAHHS6BLsZTgr.jpg",
+          "w": 600,
+          "h": 900,
+          "reused": "b20-0"
         }
       ],
       "vo": "vo/b87.flac",
@@ -3487,7 +3679,13 @@
           "from": [
             "commons"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b15-0.jpg",
+          "credit": "John Wayne / TMDB",
+          "source": "https://www.themoviedb.org/person/4165#uXlr2lfSgdC1gCAGfKvCYMNrIpL.jpg",
+          "w": 608,
+          "h": 912,
+          "reused": "b15-0"
         }
       ],
       "vo": "vo/b88.flac",
@@ -3522,7 +3720,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b12-0.jpg",
+          "credit": "John Wayne / TMDB",
+          "source": "https://www.themoviedb.org/person/4165#qRwSDHyfUQV7YtEtYueNbV8795b.jpg",
+          "w": 539,
+          "h": 808,
+          "reused": "b12-0"
         }
       ],
       "vo": "vo/b89.flac",
@@ -3747,7 +3951,13 @@
             "tmdb"
           ],
           "at": 11,
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b33-0.jpg",
+          "credit": "Howard Hawks / TMDB",
+          "source": "https://www.themoviedb.org/person/11435#qIckyax6e9dp0Ic4wj7oG4UY4Oc.jpg",
+          "w": 667,
+          "h": 1000,
+          "reused": "b33-0"
         }
       ],
       "vo": "vo/b95.flac",
@@ -3802,7 +4012,13 @@
             "tmdb"
           ],
           "at": 9,
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b11-0.jpg",
+          "credit": "John Wayne / TMDB",
+          "source": "https://www.themoviedb.org/person/4165#qjsB9rOboU4ZphUpKf0yWC62U1u.jpg",
+          "w": 600,
+          "h": 900,
+          "reused": "b11-0"
         }
       ],
       "vo": "vo/b96.flac",
@@ -3971,7 +4187,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b32-1.jpg",
+          "credit": "Howard Hawks / TMDB",
+          "source": "https://www.themoviedb.org/person/11435#hG2oF9wZlqwGqP6EhG0qaN9Afg7.jpg",
+          "w": 560,
+          "h": 840,
+          "reused": "b32-1"
         }
       ],
       "mode": "onair",
@@ -4095,7 +4317,13 @@
             "tmdb"
           ],
           "at": 11,
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b01-0.jpg",
+          "credit": "John Wayne / TMDB",
+          "source": "https://www.themoviedb.org/person/4165#oAJdLbam4C2C4rUBVEF2z34lJEa.jpg",
+          "w": 600,
+          "h": 900,
+          "reused": "b1-0"
         }
       ],
       "vo": "vo/b103.flac",
@@ -4262,7 +4490,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b00-1.jpg",
+          "credit": "John Wayne / TMDB",
+          "source": "https://www.themoviedb.org/person/4165#4VmiGmCwSnratHtYmT2AyXrdQ64.jpg",
+          "w": 700,
+          "h": 1050,
+          "reused": "b0-1"
         }
       ],
       "vo": "vo/b108.flac",
@@ -4373,7 +4607,13 @@
             "tmdb"
           ],
           "at": 12,
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b20-0.jpg",
+          "credit": "John Wayne / TMDB",
+          "source": "https://www.themoviedb.org/person/4165#9W9a65A2CJAsa3RAHHS6BLsZTgr.jpg",
+          "w": 600,
+          "h": 900,
+          "reused": "b20-0"
         }
       ],
       "vo": "vo/b111.flac",
@@ -4553,7 +4793,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b15-0.jpg",
+          "credit": "John Wayne / TMDB",
+          "source": "https://www.themoviedb.org/person/4165#uXlr2lfSgdC1gCAGfKvCYMNrIpL.jpg",
+          "w": 608,
+          "h": 912,
+          "reused": "b15-0"
         }
       ],
       "vo": "vo/b115.flac",
@@ -4649,7 +4895,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b12-0.jpg",
+          "credit": "John Wayne / TMDB",
+          "source": "https://www.themoviedb.org/person/4165#qRwSDHyfUQV7YtEtYueNbV8795b.jpg",
+          "w": 539,
+          "h": 808,
+          "reused": "b12-0"
         }
       ],
       "vo": "vo/b118.flac",
@@ -5014,7 +5266,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b135-1.jpg",
+          "credit": "The Sons of Katie Elder (1965) / TMDB",
+          "source": "https://www.themoviedb.org/movie/16211#gFncivLXExVdUvnH6EGM8uFnzEW.jpg",
+          "w": 2800,
+          "h": 1575,
+          "reused": "b135-1"
         }
       ],
       "vo": "vo/b128.flac",
@@ -5039,7 +5297,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b11-0.jpg",
+          "credit": "John Wayne / TMDB",
+          "source": "https://www.themoviedb.org/person/4165#qjsB9rOboU4ZphUpKf0yWC62U1u.jpg",
+          "w": 600,
+          "h": 900,
+          "reused": "b11-0"
         }
       ],
       "vo": "vo/b129.flac",
@@ -5134,7 +5398,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b01-0.jpg",
+          "credit": "John Wayne / TMDB",
+          "source": "https://www.themoviedb.org/person/4165#oAJdLbam4C2C4rUBVEF2z34lJEa.jpg",
+          "w": 600,
+          "h": 900,
+          "reused": "b1-0"
         }
       ],
       "vo": "vo/b132.flac",
@@ -5167,7 +5437,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b126-0.jpg",
+          "credit": "Dennis Hopper / TMDB",
+          "source": "https://www.themoviedb.org/person/2778#l02PF4BuSnqHvOhIaqJbBK8KNe1.jpg",
+          "w": 1000,
+          "h": 1500,
+          "reused": "b126-0"
         }
       ],
       "vo": "vo/b133.flac",
@@ -5235,7 +5511,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b125-0.jpg",
+          "credit": "Dennis Hopper / TMDB",
+          "source": "https://www.themoviedb.org/person/2778#22ktwOCaxnyF5S1arcWZ2JceusP.jpg",
+          "w": 1365,
+          "h": 2048,
+          "reused": "b125-0"
         },
         {
           "kind": "photo",
@@ -5293,7 +5575,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b00-1.jpg",
+          "credit": "John Wayne / TMDB",
+          "source": "https://www.themoviedb.org/person/4165#4VmiGmCwSnratHtYmT2AyXrdQ64.jpg",
+          "w": 700,
+          "h": 1050,
+          "reused": "b0-1"
         }
       ],
       "vo": "vo/b136.flac",
@@ -5819,7 +6107,13 @@
             "tmdb"
           ],
           "at": 9,
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b20-0.jpg",
+          "credit": "John Wayne / TMDB",
+          "source": "https://www.themoviedb.org/person/4165#9W9a65A2CJAsa3RAHHS6BLsZTgr.jpg",
+          "w": 600,
+          "h": 900,
+          "reused": "b20-0"
         }
       ],
       "vo": "vo/b150.flac",
@@ -5982,7 +6276,13 @@
             "tmdb"
           ],
           "at": 8,
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b15-0.jpg",
+          "credit": "John Wayne / TMDB",
+          "source": "https://www.themoviedb.org/person/4165#uXlr2lfSgdC1gCAGfKvCYMNrIpL.jpg",
+          "w": 608,
+          "h": 912,
+          "reused": "b15-0"
         }
       ],
       "vo": "vo/b154.flac",
@@ -6017,7 +6317,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b12-0.jpg",
+          "credit": "John Wayne / TMDB",
+          "source": "https://www.themoviedb.org/person/4165#qRwSDHyfUQV7YtEtYueNbV8795b.jpg",
+          "w": 539,
+          "h": 808,
+          "reused": "b12-0"
         }
       ],
       "vo": "vo/b155.flac",
@@ -6048,7 +6354,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b71-0.jpg",
+          "credit": "Kirk Douglas / TMDB",
+          "source": "https://www.themoviedb.org/person/2090#sv7g1XTHDnzO8A7wCQXsxXRfMt9.jpg",
+          "w": 1867,
+          "h": 2800,
+          "reused": "b71-0"
         },
         {
           "kind": "photo",
@@ -6169,7 +6481,13 @@
             "tmdb"
           ],
           "at": 10,
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b11-0.jpg",
+          "credit": "John Wayne / TMDB",
+          "source": "https://www.themoviedb.org/person/4165#qjsB9rOboU4ZphUpKf0yWC62U1u.jpg",
+          "w": 600,
+          "h": 900,
+          "reused": "b11-0"
         }
       ],
       "vo": "vo/b158.flac",
@@ -6486,7 +6804,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b01-0.jpg",
+          "credit": "John Wayne / TMDB",
+          "source": "https://www.themoviedb.org/person/4165#oAJdLbam4C2C4rUBVEF2z34lJEa.jpg",
+          "w": 600,
+          "h": 900,
+          "reused": "b1-0"
         }
       ],
       "vo": "vo/b167.flac",
@@ -6557,7 +6881,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b03-0.jpg",
+          "credit": "Don Siegel / TMDB",
+          "source": "https://www.themoviedb.org/person/14773#wjhr8oJr3fVfOphN7lIlr0R6nF9.jpg",
+          "w": 1400,
+          "h": 2100,
+          "reused": "b3-0"
         },
         {
           "kind": "photo",
@@ -6606,7 +6936,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b177-0.jpg",
+          "credit": "The Shootist (1976) / TMDB",
+          "source": "https://www.themoviedb.org/movie/12584#opUR5vUbFXqizJ5THuo3H4uklSG.jpg",
+          "w": 1280,
+          "h": 720,
+          "reused": "b177-0"
         }
       ],
       "vo": "vo/b170.flac",
@@ -6688,7 +7024,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b00-1.jpg",
+          "credit": "John Wayne / TMDB",
+          "source": "https://www.themoviedb.org/person/4165#4VmiGmCwSnratHtYmT2AyXrdQ64.jpg",
+          "w": 700,
+          "h": 1050,
+          "reused": "b0-1"
         },
         {
           "kind": "photo",
@@ -6769,7 +7111,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b168-0.jpg",
+          "credit": "The Shootist (1976) / TMDB",
+          "source": "https://www.themoviedb.org/movie/12584#hJEXwPzyyHvk3EGYe1yAOHSkF5A.jpg",
+          "w": 1280,
+          "h": 720,
+          "reused": "b168-0"
         }
       ],
       "vo": "vo/b175.flac",
@@ -6796,7 +7144,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b169-1.jpg",
+          "credit": "The Shootist (1976) / TMDB",
+          "source": "https://www.themoviedb.org/movie/12584#3j8XFDQu7qDS5FTo4AJcWgWdoxc.jpg",
+          "w": 1920,
+          "h": 1080,
+          "reused": "b169-1"
         }
       ]
     },
@@ -6844,7 +7198,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b188-1.jpg",
+          "credit": "Big Jake (1971) / TMDB",
+          "source": "https://www.themoviedb.org/movie/21717#n5ajL8GUn8QHLWiOmVU0LwMfYDI.jpg",
+          "w": 1920,
+          "h": 1080,
+          "reused": "b188-1"
         }
       ],
       "vo": "vo/b178.flac",
@@ -6878,7 +7238,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b172-0.jpg",
+          "credit": "The Shootist (1976) / TMDB",
+          "source": "https://www.themoviedb.org/movie/12584#QD6oaBQC1Z3ISRrqmxW6oZ4bR1.jpg",
+          "w": 1284,
+          "h": 722,
+          "reused": "b172-0"
         }
       ],
       "vo": "vo/b179.flac",
@@ -7043,7 +7409,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b191-0.jpg",
+          "credit": "The Searchers (1956) / TMDB",
+          "source": "https://www.themoviedb.org/movie/3114#hsH9m1OBIXO6dIVM2rVKyGYLgqB.jpg",
+          "w": 800,
+          "h": 1200,
+          "reused": "b191-0"
         }
       ],
       "figure": {
@@ -7133,7 +7505,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b195-0.jpg",
+          "credit": "The Shootist (1976) / TMDB",
+          "source": "https://www.themoviedb.org/movie/12584#jFRDvIleui02VixNLo8NIj4ODVx.jpg",
+          "w": 880,
+          "h": 1320,
+          "reused": "b195-0"
         }
       ],
       "vo": "vo/b185.flac",
@@ -7165,7 +7543,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b204-0.jpg",
+          "credit": "Rooster Cogburn (1975) / TMDB",
+          "source": "https://www.themoviedb.org/movie/17538#gswGHqD14zzAR00qXUCeu6q9dod.jpg",
+          "w": 2560,
+          "h": 1440,
+          "reused": "b204-0"
         }
       ],
       "vo": "vo/b186.flac",
@@ -7197,7 +7581,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b180-0.jpg",
+          "credit": "Stagecoach (1939) / TMDB",
+          "source": "https://www.themoviedb.org/movie/995#dZtUyH06oO9RkSIiKL5Me5a0YjP.jpg",
+          "w": 1280,
+          "h": 720,
+          "reused": "b180-0"
         }
       ],
       "vo": "vo/b187.flac",
@@ -7222,7 +7612,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b181-1.jpg",
+          "credit": "The Shootist (1976) / TMDB",
+          "source": "https://www.themoviedb.org/movie/12584#aDrKC695XUSBaFoavJnuGxqaGEu.jpg",
+          "w": 2039,
+          "h": 1147,
+          "reused": "b181-1"
         },
         {
           "kind": "photo",
@@ -7283,7 +7679,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b205-0.jpg",
+          "credit": "Rooster Cogburn (1975) / TMDB",
+          "source": "https://www.themoviedb.org/movie/17538#fcyDY1fKEca6wgy81jMQzzXep9l.jpg",
+          "w": 1920,
+          "h": 1080,
+          "reused": "b205-0"
         }
       ],
       "vo": "vo/b189.flac",
@@ -7308,7 +7710,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b207-1.jpg",
+          "credit": "Rooster Cogburn (1975) / TMDB",
+          "source": "https://www.themoviedb.org/movie/17538#2V0gx06LhcDnnhCD3lPMbKmSPJF.jpg",
+          "w": 1920,
+          "h": 1080,
+          "reused": "b207-1"
         }
       ],
       "vo": "vo/b190.flac",
@@ -7444,7 +7852,13 @@
             "tmdb"
           ],
           "at": 9,
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b184-0.jpg",
+          "credit": "The Shootist (1976) / TMDB",
+          "source": "https://www.themoviedb.org/movie/12584#94pf30uJFkEzkPx2hlAoYqRj3E.jpg",
+          "w": 1921,
+          "h": 1081,
+          "reused": "b184-0"
         }
       ],
       "lower": {
@@ -7628,7 +8042,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b208-0.jpg",
+          "credit": "Rooster Cogburn (1975) / TMDB",
+          "source": "https://www.themoviedb.org/movie/17538#rXHIkHJvbVqphr8MDWYumntKWiU.jpg",
+          "w": 2048,
+          "h": 1152,
+          "reused": "b208-0"
         },
         {
           "kind": "photo",
@@ -7640,7 +8060,13 @@
             "tmdb"
           ],
           "at": 10,
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b46-1.jpg",
+          "credit": "The Shootist (1976) / TMDB",
+          "source": "https://www.themoviedb.org/movie/12584#uq3eZGzCPHnr4gl5p46r1NuTvwA.jpg",
+          "w": 1845,
+          "h": 1038,
+          "reused": "b46-1"
         }
       ],
       "vo": "vo/b198.flac",
@@ -7680,7 +8106,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b15-1.jpg",
+          "credit": "The Shootist (1976) / TMDB",
+          "source": "https://www.themoviedb.org/movie/12584#bI7YiWisDbd4uOaZqE6tYXMKUkX.jpg",
+          "w": 1892,
+          "h": 1064,
+          "reused": "b15-1"
         }
       ],
       "vo": "vo/b199.flac",
@@ -7709,7 +8141,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b09-0.jpg",
+          "credit": "The Shootist (1976) / TMDB",
+          "source": "https://www.themoviedb.org/movie/12584#g3wLYbY699Uq3s49VLOp1FE7tws.jpg",
+          "w": 1291,
+          "h": 726,
+          "reused": "b9-0"
         }
       ],
       "vo": "vo/b200.flac",
@@ -7745,7 +8183,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b193-0.jpg",
+          "credit": "Lauren Bacall / TMDB",
+          "source": "https://www.themoviedb.org/person/7570#oULHv4oWUijpB1lV96poM2cSXgy.jpg",
+          "w": 543,
+          "h": 814,
+          "reused": "b193-0"
         }
       ],
       "vo": "vo/b201.flac",
@@ -7775,7 +8219,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b158-0.jpg",
+          "credit": "True Grit (1969) / TMDB",
+          "source": "https://www.themoviedb.org/movie/17529#oejOWx7dtW35LlaLYzm0sBVpSbw.jpg",
+          "w": 1920,
+          "h": 1080,
+          "reused": "b158-0"
         }
       ],
       "vo": "vo/b202.flac",
@@ -7914,7 +8364,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b157-0.jpg",
+          "credit": "True Grit (1969) / TMDB",
+          "source": "https://www.themoviedb.org/movie/17529#lmexRC57l39elaIcnxhaHpcaIW2.jpg",
+          "w": 1867,
+          "h": 2800,
+          "reused": "b157-0"
         }
       ],
       "figure": {
@@ -7948,7 +8404,13 @@
           "from": [
             "commons"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b156-1.jpg",
+          "credit": "The Cowboys (1972) / TMDB",
+          "source": "https://www.themoviedb.org/movie/15573#lmPhRWKJwMoRDUei6rmY30YwruK.jpg",
+          "w": 2800,
+          "h": 1575,
+          "reused": "b156-1"
         },
         {
           "kind": "photo",
@@ -8101,7 +8563,13 @@
             "commons"
           ],
           "at": 9,
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b154-0.jpg",
+          "credit": "The Cowboys (1972) / TMDB",
+          "source": "https://www.themoviedb.org/movie/15573#obayaCBQUSCP6kBNPUOpwZwwjQ7.jpg",
+          "w": 1920,
+          "h": 1080,
+          "reused": "b154-0"
         }
       ],
       "vo": "vo/b210.flac",
@@ -8145,7 +8613,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b07-0.jpg",
+          "credit": "The Shootist (1976) / TMDB",
+          "source": "https://www.themoviedb.org/movie/12584#r4hrvxb7qVlNtNpkK9QWfDzypKh.jpg",
+          "w": 1920,
+          "h": 1080,
+          "reused": "b7-0"
         }
       ],
       "vo": "vo/b212.flac",
@@ -8213,7 +8687,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b04-0.jpg",
+          "credit": "The Shootist (1976) / TMDB",
+          "source": "https://www.themoviedb.org/movie/12584#30uoQ0AHiAfDm7GdtUrTUntfS02.jpg",
+          "w": 1365,
+          "h": 768,
+          "reused": "b4-0"
         }
       ],
       "vo": "vo/b214.flac",
@@ -8302,7 +8782,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b02-1.jpg",
+          "credit": "The Shootist (1976) / TMDB",
+          "source": "https://www.themoviedb.org/movie/12584#qQScTWYSFIeMbywR2qZpbZtzkum.jpg",
+          "w": 1920,
+          "h": 1080,
+          "reused": "b2-1"
         },
         {
           "kind": "photo",
@@ -8367,12 +8853,13 @@
           "from": [
             "tmdb"
           ],
-          "src": "assets/b218-0.jpg",
+          "src": "assets/b213-0.jpg",
           "credit": "Ron Howard / TMDB",
-          "source": "https://www.themoviedb.org/person/6159#yr8xgetSMHiM2jnPVm55R3MIcyt.jpg",
-          "w": 1867,
+          "source": "https://www.themoviedb.org/person/6159#fPq4saTeRChmx1uOTMkeMOalfTt.jpg",
+          "w": 1868,
           "h": 2800,
-          "unchecked": true
+          "unchecked": true,
+          "reused": "b213-0"
         }
       ],
       "vo": "vo/b218.flac",
@@ -8403,7 +8890,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b153-0.jpg",
+          "credit": "The Cowboys (1972) / TMDB",
+          "source": "https://www.themoviedb.org/movie/15573#t601a9dYiGx5cTdRYIBPkJzquy5.jpg",
+          "w": 1920,
+          "h": 1080,
+          "reused": "b153-0"
         }
       ],
       "vo": "vo/b219.flac",
@@ -8434,7 +8927,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b195-0.jpg",
+          "credit": "The Shootist (1976) / TMDB",
+          "source": "https://www.themoviedb.org/movie/12584#jFRDvIleui02VixNLo8NIj4ODVx.jpg",
+          "w": 880,
+          "h": 1320,
+          "reused": "b195-0"
         }
       ],
       "vo": "vo/b220.flac",
@@ -8469,7 +8968,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b184-0.jpg",
+          "credit": "The Shootist (1976) / TMDB",
+          "source": "https://www.themoviedb.org/movie/12584#94pf30uJFkEzkPx2hlAoYqRj3E.jpg",
+          "w": 1921,
+          "h": 1081,
+          "reused": "b184-0"
         }
       ],
       "vo": "vo/b221.flac",
@@ -8528,7 +9033,13 @@
           "from": [
             "commons"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b152-0.jpg",
+          "credit": "The Cowboys (1972) / TMDB",
+          "source": "https://www.themoviedb.org/movie/15573#szgocBXyeSb0g89FLGpDpYsIPt0.jpg",
+          "w": 1280,
+          "h": 720,
+          "reused": "b152-0"
         }
       ],
       "mode": "onair",
@@ -8555,7 +9066,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b149-0.jpg",
+          "credit": "The Cowboys (1972) / TMDB",
+          "source": "https://www.themoviedb.org/movie/15573#cnoL9qkrXRLFkDvXiQjxx1eYeyB.jpg",
+          "w": 1280,
+          "h": 720,
+          "reused": "b149-0"
         }
       ],
       "vo": "vo/b224.flac",
@@ -8584,7 +9101,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b148-1.jpg",
+          "credit": "The Cowboys (1972) / TMDB",
+          "source": "https://www.themoviedb.org/movie/15573#hL1ONpktoqw0W6kQ2K2DsR0LXOu.jpg",
+          "w": 1600,
+          "h": 900,
+          "reused": "b148-1"
         }
       ],
       "vo": "vo/b225.flac",
@@ -8653,7 +9176,13 @@
             "commons"
           ],
           "at": 10,
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b147-0.jpg",
+          "credit": "The Cowboys (1972) / TMDB",
+          "source": "https://www.themoviedb.org/movie/15573#lzzbIXOlWKFdHuNP5atmMydtiH2.jpg",
+          "w": 1867,
+          "h": 2800,
+          "reused": "b147-0"
         }
       ],
       "file": {
@@ -8701,7 +9230,13 @@
           "from": [
             "commons"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b145-0.jpg",
+          "credit": "The Cowboys (1972) / TMDB",
+          "source": "https://www.themoviedb.org/movie/15573#g4hcqj3xgEIpvdLDQcCe3rnIiQn.jpg",
+          "w": 1920,
+          "h": 1080,
+          "reused": "b145-0"
         }
       ],
       "vo": "vo/b228.flac",
@@ -8731,7 +9266,13 @@
           "from": [
             "commons"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b142-0.jpg",
+          "credit": "The Cowboys (1972) / TMDB",
+          "source": "https://www.themoviedb.org/movie/15573#xGdRDYcqnN8W6mr8IC1b7BJHSCq.jpg",
+          "w": 1436,
+          "h": 807,
+          "reused": "b142-0"
         }
       ],
       "figure": {
@@ -8766,7 +9307,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b141-0.jpg",
+          "credit": "The Cowboys (1972) / TMDB",
+          "source": "https://www.themoviedb.org/movie/15573#wwuKIvXzXnohnNG2DHs6N3CUWbL.jpg",
+          "w": 1000,
+          "h": 1500,
+          "reused": "b141-0"
         }
       ],
       "kinetic": {
@@ -8792,7 +9339,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b140-0.jpg",
+          "credit": "The Cowboys (1972) / TMDB",
+          "source": "https://www.themoviedb.org/movie/15573#dhZ0wrnc9f1fMLGn9N7CO2VQg1c.jpg",
+          "w": 2800,
+          "h": 1575,
+          "reused": "b140-0"
         }
       ],
       "vo": "vo/b231.flac",
@@ -8822,7 +9375,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b139-1.jpg",
+          "credit": "The Cowboys (1972) / TMDB",
+          "source": "https://www.themoviedb.org/movie/15573#pzWkw7Acgn7OyAwMHTlrB6PGnNa.jpg",
+          "w": 1920,
+          "h": 1080,
+          "reused": "b139-1"
         }
       ],
       "vo": "vo/b232.flac",
@@ -8849,7 +9408,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b131-0.jpg",
+          "credit": "True Grit (1969) / TMDB",
+          "source": "https://www.themoviedb.org/movie/17529#i7n9u1SppzXcSO2EVgwEehzABzm.jpg",
+          "w": 1920,
+          "h": 1080,
+          "reused": "b131-0"
         }
       ],
       "vo": "vo/b233.flac",
@@ -8872,7 +9437,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b130-0.jpg",
+          "credit": "The Sons of Katie Elder (1965) / TMDB",
+          "source": "https://www.themoviedb.org/movie/16211#baMPR0ePNEjfAAZsBubzRmH15uM.jpg",
+          "w": 1280,
+          "h": 720,
+          "reused": "b130-0"
         }
       ],
       "vo": "vo/b234.flac",
@@ -8927,7 +9498,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b127-0.jpg",
+          "credit": "The Sons of Katie Elder (1965) / TMDB",
+          "source": "https://www.themoviedb.org/movie/16211#u9Yrx1ZYMSvtujeCRlLbNON8hR2.jpg",
+          "w": 1920,
+          "h": 1080,
+          "reused": "b127-0"
         }
       ],
       "vo": "vo/b236.flac",
@@ -8989,7 +9566,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b63-0.jpg",
+          "credit": "Kirk Douglas / TMDB",
+          "source": "https://www.themoviedb.org/person/2090#yFgF88ZDohVsCgYr1uNCk54lwnm.jpg",
+          "w": 800,
+          "h": 1200,
+          "reused": "b63-0"
         }
       ],
       "vo": "vo/b238.flac",
@@ -9038,7 +9621,13 @@
             "tmdb"
           ],
           "at": 10,
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b197-0.jpg",
+          "credit": "Lauren Bacall / TMDB",
+          "source": "https://www.themoviedb.org/person/7570#dsss3Er3ioIq2cppG7uAPBj2Q6F.jpg",
+          "w": 1290,
+          "h": 1847,
+          "reused": "b197-0"
         }
       ],
       "vo": "vo/b239.flac",
@@ -9111,7 +9700,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b181-1.jpg",
+          "credit": "The Shootist (1976) / TMDB",
+          "source": "https://www.themoviedb.org/movie/12584#aDrKC695XUSBaFoavJnuGxqaGEu.jpg",
+          "w": 2039,
+          "h": 1147,
+          "reused": "b181-1"
         },
         {
           "kind": "photo",
@@ -9206,7 +9801,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b117-0.jpg",
+          "credit": "The Quiet Man (1952) / TMDB",
+          "source": "https://www.themoviedb.org/movie/3109#esqaOzLU2DCSjVpe2M3oxA3dz8M.jpg",
+          "w": 1920,
+          "h": 1080,
+          "reused": "b117-0"
         }
       ],
       "vo": "vo/b243.flac",
@@ -9234,7 +9835,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b114-0.jpg",
+          "credit": "The Quiet Man (1952) / TMDB",
+          "source": "https://www.themoviedb.org/movie/3109#9twLidKb0ZmPPyslgpvJI8Gbjyd.jpg",
+          "w": 1400,
+          "h": 2100,
+          "reused": "b114-0"
         }
       ],
       "kinetic": {
