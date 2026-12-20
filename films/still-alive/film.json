@@ -1,0 +1,4129 @@
+{
+  "title": "12 Classic Hollywood Legends You Might Not Know Are Still Alive",
+  "star": {
+    "name": "Classic Hollywood",
+    "era": [
+      1950,
+      2026
+    ]
+  },
+  "look": {
+    "grain": 0.06,
+    "vignette": 0.45
+  },
+  "beats": [
+    {
+      "seg": "hook",
+      "text": "On December 15th, 2026, something happened in Santa Monica that would have made a rather good photograph sixty years ago.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Santa Monica California",
+          "star": false,
+          "from": [
+            "commons"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Rita Moreno",
+          "who": "Rita Moreno",
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 10
+        }
+      ]
+    },
+    {
+      "seg": "hook",
+      "text": "Shirley MacLaine walked out to present a lifetime achievement award to Rita Moreno.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Shirley MacLaine",
+          "who": "Shirley MacLaine",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Rita Moreno",
+          "who": "Rita Moreno",
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 6
+        }
+      ],
+      "lower": {
+        "name": "Shirley MacLaine",
+        "role": "Actress, born 1934"
+      }
+    },
+    {
+      "seg": "hook",
+      "text": "One of them is ninety-two.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Shirley MacLaine",
+          "who": "Shirley MacLaine",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ],
+      "figure": {
+        "value": 92,
+        "label": "Shirley MacLaine's age",
+        "at": 3
+      }
+    },
+    {
+      "seg": "hook",
+      "text": "The other had just turned ninety-five.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Rita Moreno",
+          "who": "Rita Moreno",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ],
+      "figure": {
+        "value": 95,
+        "label": "Rita Moreno, December 2026",
+        "at": 3
+      }
+    },
+    {
+      "seg": "hook",
+      "text": "Think of the movies those two women made.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "The Apartment 1960",
+          "film": "The Apartment",
+          "year": 1960,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "West Side Story 1961",
+          "film": "West Side Story",
+          "year": 1961,
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 4
+        }
+      ],
+      "kinetic": {
+        "text": "12 Classic Hollywood Legends You Might Not Know Are Still Alive",
+        "kind": "title",
+        "dur": 4.5
+      }
+    },
+    {
+      "seg": "hook",
+      "text": "The Apartment. West Side Story.",
+      "shots": [
+        {
+          "kind": "poster",
+          "q": "The Apartment 1960",
+          "film": "The Apartment",
+          "year": 1960,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "hook",
+      "text": "Sweet Charity. And there they were, together, in December of 2026.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Sweet Charity 1969",
+          "film": "Sweet Charity",
+          "year": 1969,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Rita Moreno",
+          "who": "Rita Moreno",
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 6
+        }
+      ]
+    },
+    {
+      "seg": "hook",
+      "text": "Some of the stars on this list have been around so long that they remember Hollywood before television became its rival.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Mel Brooks",
+          "who": "Mel Brooks",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Dick Van Dyke",
+          "who": "Dick Van Dyke",
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 10
+        }
+      ]
+    },
+    {
+      "seg": "hook",
+      "text": "One of them turned a hundred this summer.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Mel Brooks",
+          "who": "Mel Brooks",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "hook",
+      "text": "Another celebrated his hundred and first birthday just a few days ago.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Dick Van Dyke",
+          "who": "Dick Van Dyke",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ],
+      "kinetic": {
+        "text": "A hundred and one."
+      }
+    },
+    {
+      "seg": "hook",
+      "text": "Let's start with a woman who could make John Wayne look decidedly uncomfortable without ever raising her voice.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "John Wayne",
+          "who": "John Wayne",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Angie Dickinson",
+          "who": "Angie Dickinson",
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 9
+        }
+      ]
+    },
+    {
+      "seg": "chapter",
+      "title": "Number Twelve: Angie Dickinson",
+      "year": "1959"
+    },
+    {
+      "seg": "line",
+      "text": "Remember that scene in Rio Bravo where John Wayne's sheriff is trying to maintain some dignity around a woman who knows precisely how much he likes her?",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Rio Bravo 1959",
+          "film": "Rio Bravo",
+          "year": 1959,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Angie Dickinson",
+          "who": "Angie Dickinson",
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 14
+        }
+      ],
+      "lower": {
+        "name": "Angie Dickinson",
+        "role": "Actress, born 1931"
+      },
+      "year": 1959
+    },
+    {
+      "seg": "line",
+      "text": "The woman is Feathers.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "John Wayne",
+          "who": "John Wayne",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "She has a peculiar advantage over the sheriff: she knows what she wants, and she isn't particularly interested in pretending otherwise.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Angie Dickinson",
+          "who": "Angie Dickinson",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Rio Bravo 1959",
+          "film": "Rio Bravo",
+          "year": 1959,
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 10
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Angie Dickinson was twenty-seven when Rio Bravo came out.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Rio Bravo 1959",
+          "film": "Rio Bravo",
+          "year": 1959,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ],
+      "figure": {
+        "value": 27,
+        "label": "Dickinson in Rio Bravo",
+        "at": 3
+      }
+    },
+    {
+      "seg": "line",
+      "text": "Put her beside Wayne, Dean Martin and Walter Brennan, and you might expect her to disappear among all that established talent.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Dean Martin",
+          "who": "Dean Martin",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "poster",
+          "q": "Rio Bravo 1959",
+          "film": "Rio Bravo",
+          "year": 1959,
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 10
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "She holds her own beautifully.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Dean Martin",
+          "who": "Dean Martin",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "She's funny, and Wayne is a good deal funnier in those scenes because of her.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Walter Brennan",
+          "who": "Walter Brennan",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "In 1974, Police Woman made her Sergeant Pepper Anderson.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Angie Dickinson",
+          "who": "Angie Dickinson",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ],
+      "mode": "onair"
+    },
+    {
+      "seg": "line",
+      "text": "Here was a former Western leading lady carrying a prime-time crime series.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Ocean's 11 1960",
+          "film": "Ocean's 11",
+          "year": 1960,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Dickinson won a Golden Globe for it.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Point Blank 1967",
+          "film": "Point Blank",
+          "year": 1967,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "If you were watching those episodes when they were new, you might find this hard to believe.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Dressed to Kill 1980",
+          "film": "Dressed to Kill",
+          "year": 1980,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "The Killers 1964",
+          "film": "The Killers",
+          "year": 1964,
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 8
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "By the calendar, she turned ninety-five in September.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Howard Hawks",
+          "who": "Howard Hawks",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "I suspect there are plenty of viewers who still think of her as Feathers whenever they hear her name.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "John Wayne",
+          "who": "John Wayne",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Angie Dickinson",
+          "who": "Angie Dickinson",
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 10
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "I'd put Rio Bravo on again for her alone.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Angie Dickinson",
+          "who": "Angie Dickinson",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "chapter",
+      "title": "Number Eleven: Leslie Caron",
+      "year": "1951"
+    },
+    {
+      "seg": "line",
+      "text": "Gene Kelly is one of those names you can hardly mention without somebody thinking of an umbrella.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Gene Kelly",
+          "who": "Gene Kelly",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Leslie Caron",
+          "who": "Leslie Caron",
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 8
+        }
+      ],
+      "lower": {
+        "name": "Leslie Caron",
+        "role": "Actress and dancer, born 1931"
+      },
+      "year": 1951
+    },
+    {
+      "seg": "line",
+      "text": "But before Singin' in the Rain, Kelly was rehearsing with a young French ballerina who hadn't seen his movies.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Singin' in the Rain 1952",
+          "film": "Singin' in the Rain",
+          "year": 1952,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Singin' in the Rain 1952",
+          "film": "Singin' in the Rain",
+          "year": 1952,
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 10
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Leslie Caron talked about this in a 2021 interview that the Library of Congress published two years later.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Steven Spielberg",
+          "who": "Steven Spielberg",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "An American in Paris 1951",
+          "film": "An American in Paris",
+          "year": 1951,
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 9
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "In postwar Paris, she knew classical music and ballet, and she knew who Fred Astaire was.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "An American in Paris 1951",
+          "film": "An American in Paris",
+          "year": 1951,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ],
+      "year": 1951
+    },
+    {
+      "seg": "line",
+      "text": "Gene Kelly was another matter.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Gene Kelly",
+          "who": "Gene Kelly",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Even the world of American jazz was unfamiliar to her.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Gene Kelly",
+          "who": "Gene Kelly",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "He wanted to try her for An American in Paris.",
+      "shots": [
+        {
+          "kind": "poster",
+          "q": "An American in Paris 1951",
+          "film": "An American in Paris",
+          "year": 1951,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "The dancing was the easy part, relatively speaking.",
+      "shots": [
+        {
+          "kind": "poster",
+          "q": "An American in Paris 1951",
+          "film": "An American in Paris",
+          "year": 1951,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Caron had never had to speak on a stage.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Lili 1953",
+          "film": "Lili",
+          "year": 1953,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Imagine making your first film opposite one of Hollywood's great musical stars and being nervous about saying a few words.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Gigi 1958",
+          "film": "Gigi",
+          "year": 1958,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Fred Astaire",
+          "who": "Fred Astaire",
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 10
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Then there was the extraordinary ballet at the end of the picture.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "An American in Paris 1951",
+          "film": "An American in Paris",
+          "year": 1951,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Seventeen minutes of dancing and scenery, with barely a thought given to the conventions of a normal movie ending.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Daddy Long Legs 1955",
+          "film": "Daddy Long Legs",
+          "year": 1955,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Father Goose 1964",
+          "film": "Father Goose",
+          "year": 1964,
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 10
+        }
+      ],
+      "figure": {
+        "value": 17,
+        "label": "The ballet in An American in Paris",
+        "at": 2,
+        "suffix": " min"
+      }
+    },
+    {
+      "seg": "line",
+      "text": "Caron remembered the sets being dismantled and rebuilt between the different sequences.",
+      "shots": [
+        {
+          "kind": "poster",
+          "q": "An American in Paris 1951",
+          "film": "An American in Paris",
+          "year": 1951,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "It took about a month to shoot.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Vincente Minnelli",
+          "who": "Vincente Minnelli",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ],
+      "figure": {
+        "value": 1,
+        "label": "To shoot the ballet",
+        "at": 4,
+        "suffix": " month"
+      }
+    },
+    {
+      "seg": "line",
+      "text": "The film went on to win Best Picture.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Paris France",
+          "star": false,
+          "from": [
+            "commons"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Caron went on to earn two Academy Award nominations, for Lili and The L-Shaped Room, and starred in Gigi, another Best Picture winner.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Lili 1953",
+          "film": "Lili",
+          "year": 1953,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Gigi 1958",
+          "film": "Gigi",
+          "year": 1958,
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 12
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "She danced with Astaire in Daddy Long Legs and shared the screen with Cary Grant in Father Goose.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Fred Astaire",
+          "who": "Fred Astaire",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Father Goose 1964",
+          "film": "Father Goose",
+          "year": 1964,
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 9
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "She turned ninety-five on July 1st, 2026.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Leslie Caron",
+          "who": "Leslie Caron",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Seventy-five years after An American in Paris, the woman in the picture is still here.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "An American in Paris 1951",
+          "film": "An American in Paris",
+          "year": 1951,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ],
+      "figure": {
+        "value": 75,
+        "label": "An American in Paris, 1951",
+        "at": 2,
+        "suffix": " years"
+      }
+    },
+    {
+      "seg": "chapter",
+      "title": "Number Ten: Robert Wagner",
+      "year": "1979"
+    },
+    {
+      "seg": "line",
+      "text": "Here's somebody who managed to become a familiar face to three quite different generations.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Robert Wagner",
+          "who": "Robert Wagner",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ],
+      "lower": {
+        "name": "Robert Wagner",
+        "role": "Actor, born 1930"
+      }
+    },
+    {
+      "seg": "line",
+      "text": "The first knew Robert Wagner as a handsome young contract player in the fifties.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Broken Lance 1954",
+          "film": "Broken Lance",
+          "year": 1954,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "The second knew him as Jonathan Hart, forever turning up at some fabulous party with Stefanie Powers.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Stefanie Powers",
+          "who": "Stefanie Powers",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Spencer Tracy",
+          "who": "Spencer Tracy",
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 8
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "And the third probably recognized him as Number Two from the Austin Powers films.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Austin Powers in Goldmember 2002",
+          "film": "Austin Powers in Goldmember",
+          "year": 2002,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "The young Wagner worked alongside Spencer Tracy in Broken Lance, played Jesse James and took a surprisingly nasty part in A Kiss Before Dying.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Broken Lance 1954",
+          "film": "Broken Lance",
+          "year": 1954,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "A Kiss Before Dying 1956",
+          "film": "A Kiss Before Dying",
+          "year": 1956,
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 12
+        }
+      ],
+      "year": 1954
+    },
+    {
+      "seg": "line",
+      "text": "That last picture is worth discovering if all you know of him is Hart to Hart.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Robert Wagner",
+          "who": "Robert Wagner",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "The charming face is used to rather unsettling effect.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "A Kiss Before Dying 1956",
+          "film": "A Kiss Before Dying",
+          "year": 1956,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "It Takes a Thief gave him a suave criminal working for the government.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Robert Wagner",
+          "who": "Robert Wagner",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ],
+      "year": 1968
+    },
+    {
+      "seg": "line",
+      "text": "Fred Astaire appeared as his father.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Daddy Long Legs 1955",
+          "film": "Daddy Long Legs",
+          "year": 1955,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Then came Switch, with Eddie Albert, and eventually Hart to Hart, which ran from 1979 to 1984.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Stefanie Powers",
+          "who": "Stefanie Powers",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "The True Story of Jesse James 1957",
+          "film": "The True Story of Jesse James",
+          "year": 1957,
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 8
+        }
+      ],
+      "year": 1979,
+      "mode": "onair"
+    },
+    {
+      "seg": "line",
+      "text": "That show understood a very simple pleasure.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Austin Powers in Goldmember 2002",
+          "film": "Austin Powers in Goldmember",
+          "year": 2002,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "People enjoyed spending an hour with those characters.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Stefanie Powers",
+          "who": "Stefanie Powers",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "The murders were almost incidental to the appeal of the marriage.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Fred Astaire",
+          "who": "Fred Astaire",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Wagner married actress Jill St. John in 1990.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Jill St. John",
+          "who": "Jill St. John",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "He turned ninety-six in February 2026, and in September he shared a birthday tribute to his daughter Natasha, Natalie Wood's daughter whom he helped raise.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Natalie Wood",
+          "who": "Natalie Wood",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Jill St. John",
+          "who": "Jill St. John",
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 12
+        }
+      ]
+    },
+    {
+      "seg": "chapter",
+      "title": "Number Nine: Kim Novak",
+      "year": "1958"
+    },
+    {
+      "seg": "line",
+      "text": "There's a moment in Alfred Hitchcock's Vertigo when James Stewart looks at a woman who's been dressed and styled to resemble somebody he's lost.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Vertigo 1958",
+          "film": "Vertigo",
+          "year": 1958,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Kim Novak",
+          "who": "Kim Novak",
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 12
+        }
+      ],
+      "lower": {
+        "name": "Kim Novak",
+        "role": "Actress, born 1933"
+      },
+      "year": 1958
+    },
+    {
+      "seg": "line",
+      "text": "That was Kim Novak.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Vertigo 1958",
+          "film": "Vertigo",
+          "year": 1958,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "What she brings to it is the difficult business of playing a woman who knows that the man she's in love with would rather she were somebody else.",
+      "shots": [
+        {
+          "kind": "poster",
+          "q": "Vertigo 1958",
+          "film": "Vertigo",
+          "year": 1958,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Alfred Hitchcock",
+          "who": "Alfred Hitchcock",
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 14
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Novak was a tremendous star in the fifties.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "James Stewart",
+          "who": "James Stewart",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Picnic, The Man with the Golden Arm, Pal Joey.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Picnic 1955",
+          "film": "Picnic",
+          "year": 1955,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "For a while, it seemed as if Hollywood had discovered somebody it could sell forever.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Picnic 1955",
+          "film": "Picnic",
+          "year": 1955,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "She fell in love with Sammy Davis Jr. in the late fifties, at a time when an interracial relationship could provoke vicious treatment from the public and the industry.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Sammy Davis Jr.",
+          "who": "Sammy Davis Jr.",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "The Man with the Golden Arm 1955",
+          "film": "The Man with the Golden Arm",
+          "year": 1955,
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 14
+        }
+      ],
+      "year": 1958
+    },
+    {
+      "seg": "line",
+      "text": "Nearly seven decades later, she is still talking about what their relationship meant to her.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Pal Joey 1957",
+          "film": "Pal Joey",
+          "year": 1957,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "In an interview with People this month, Novak talked about a proposed film on their romance.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Sammy Davis Jr.",
+          "who": "Sammy Davis Jr.",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "She told the magazine a film about the two of them would be wonderful.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Bell Book and Candle 1958",
+          "film": "Bell Book and Candle",
+          "year": 1958,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "She is ninety-three.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Venice Italy",
+          "star": false,
+          "from": [
+            "commons"
+          ]
+        }
+      ],
+      "kinetic": {
+        "text": "Ninety-three."
+      }
+    },
+    {
+      "seg": "line",
+      "text": "In 2025, a documentary called Kim Novak's Vertigo premiered at Venice, examining the actress's life and her relationship with the movie that made her an enduring icon.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "James Stewart",
+          "who": "James Stewart",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Venice Italy",
+          "star": false,
+          "from": [
+            "commons"
+          ],
+          "at": 14
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Hitchcock could tell her where to stand in a picture.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Kim Novak",
+          "who": "Kim Novak",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ],
+      "split": {
+        "left": "HITCHCOCK",
+        "right": "KIM NOVAK",
+        "left_text": "Where to stand",
+        "right_text": "What to think",
+        "diagonal": true
+      }
+    },
+    {
+      "seg": "line",
+      "text": "He can't tell her what to think about it now.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Vertigo 1958",
+          "film": "Vertigo",
+          "year": 1958,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "chapter",
+      "title": "Number Eight: James Hong",
+      "year": "1974"
+    },
+    {
+      "seg": "line",
+      "text": "If I showed you James Hong without telling you his name, there's a good chance you'd spend about five seconds trying to remember the last thing you saw him in.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "James Hong",
+          "who": "James Hong",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Chinatown 1974",
+          "film": "Chinatown",
+          "year": 1974,
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 15
+        }
+      ],
+      "lower": {
+        "name": "James Hong",
+        "role": "Actor, born 1929"
+      }
+    },
+    {
+      "seg": "line",
+      "text": "He started acting in the fifties, when Hollywood offered Asian American actors a painfully narrow range of opportunities.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Blade Runner 1982",
+          "film": "Blade Runner",
+          "year": 1982,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Big Trouble in Little China 1986",
+          "film": "Big Trouble in Little China",
+          "year": 1986,
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 9
+        }
+      ],
+      "year": 1950
+    },
+    {
+      "seg": "line",
+      "text": "Hong kept finding work while helping to create new opportunities.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Kung Fu Panda 2008",
+          "film": "Kung Fu Panda",
+          "year": 2008,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "He was among the founders of the East West Players theater company in Los Angeles.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "James Hong",
+          "who": "James Hong",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "In Chinatown, he's part of the household of the wealthy Mrs. Mulwray.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Chinatown 1974",
+          "film": "Chinatown",
+          "year": 1974,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ],
+      "year": 1974
+    },
+    {
+      "seg": "line",
+      "text": "In Blade Runner, he makes artificial eyes for a living.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Blade Runner 1982",
+          "film": "Blade Runner",
+          "year": 1982,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ],
+      "year": 1982
+    },
+    {
+      "seg": "line",
+      "text": "In Big Trouble in Little China, he gets to have a glorious time as the villain Lo Pan.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Big Trouble in Little China 1986",
+          "film": "Big Trouble in Little China",
+          "year": 1986,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "John Carpenter",
+          "who": "John Carpenter",
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 9
+        }
+      ],
+      "year": 1986
+    },
+    {
+      "seg": "line",
+      "text": "The same actor is the voice of the noodle shop owner Mr. Ping in Kung Fu Panda.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Kung Fu Panda 2008",
+          "film": "Kung Fu Panda",
+          "year": 2008,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Hollywood Walk of Fame",
+          "star": false,
+          "from": [
+            "commons"
+          ],
+          "at": 8
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "If your grandchildren know that voice, you have something in common with them that you might not have realized.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "TCL Chinese Theatre Hollywood",
+          "star": false,
+          "from": [
+            "commons"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Jack Nicholson",
+          "who": "Jack Nicholson",
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 10
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "At ninety-three, he received his star on the Hollywood Walk of Fame.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Hollywood Walk of Fame",
+          "star": false,
+          "from": [
+            "commons"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "At ninety-five, his handprints and footprints were placed outside the Chinese Theatre.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "TCL Chinese Theatre Hollywood",
+          "star": false,
+          "from": [
+            "commons"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "And in September 2026, at ninety-seven, he published a memoir with what may be the most appropriate title any actor has ever given a book: You've Seen Me Before.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Roman Polanski",
+          "who": "Roman Polanski",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Harrison Ford",
+          "who": "Harrison Ford",
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 14
+        }
+      ],
+      "mode": "offair",
+      "truth": "September 2026: / James Hong's memoir, You've Seen Me Before."
+    },
+    {
+      "seg": "line",
+      "text": "Hundreds of roles, and now he gets to tell the story himself.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "James Hong",
+          "who": "James Hong",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ],
+      "kinetic": {
+        "text": "You've Seen Me Before."
+      }
+    },
+    {
+      "seg": "line",
+      "text": "I like that.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Chinatown 1974",
+          "film": "Chinatown",
+          "year": 1974,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ],
+      "kinetic": {
+        "text": "In his own words."
+      }
+    },
+    {
+      "seg": "chapter",
+      "title": "Number Seven: Tippi Hedren",
+      "year": "1963"
+    },
+    {
+      "seg": "line",
+      "text": "A film comes out in 1963, and suddenly a perfectly ordinary gathering of birds on a telephone wire seems a little sinister.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "The Birds 1963",
+          "film": "The Birds",
+          "year": 1963,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Tippi Hedren",
+          "who": "Tippi Hedren",
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 11
+        }
+      ],
+      "lower": {
+        "name": "Tippi Hedren",
+        "role": "Actress, born 1930"
+      },
+      "year": 1963
+    },
+    {
+      "seg": "line",
+      "text": "The woman trying to make sense of all this is Melanie Daniels, played by a former fashion model named Tippi Hedren.",
+      "shots": [
+        {
+          "kind": "poster",
+          "q": "The Birds 1963",
+          "film": "The Birds",
+          "year": 1963,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "The Birds 1963",
+          "film": "The Birds",
+          "year": 1963,
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 10
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Alfred Hitchcock brought Hedren to international fame with The Birds and Marnie.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "The Birds 1963",
+          "film": "The Birds",
+          "year": 1963,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "He put her at the center of his pictures when she was still comparatively new to movie acting.",
+      "shots": [
+        {
+          "kind": "poster",
+          "q": "The Birds 1963",
+          "film": "The Birds",
+          "year": 1963,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Marnie 1964",
+          "film": "Marnie",
+          "year": 1964,
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 9
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Hedren later spoke publicly about the harassment and mistreatment she said she experienced at his hands.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Alfred Hitchcock",
+          "who": "Alfred Hitchcock",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "The accounts cast a very different light on those elegant publicity photographs of the director standing next to his new leading lady.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Melanie Griffith",
+          "who": "Melanie Griffith",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Dakota Johnson",
+          "who": "Dakota Johnson",
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 11
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Hedren found something to devote herself to outside the industry, of all things, big cats.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "lion big cat",
+          "star": false,
+          "from": [
+            "commons"
+          ]
+        }
+      ],
+      "split": {
+        "left": "1963",
+        "right": "TODAY",
+        "left_text": "The Birds",
+        "right_text": "Big cats",
+        "diagonal": true
+      }
+    },
+    {
+      "seg": "line",
+      "text": "She established the Shambala sanctuary in Southern California, where rescued animals could be cared for.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Southern California desert",
+          "star": false,
+          "from": [
+            "commons"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "She spent years campaigning on their behalf.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Working Girl 1988",
+          "film": "Working Girl",
+          "year": 1988,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Her daughter is Melanie Griffith, the star of Working Girl.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Melanie Griffith",
+          "who": "Melanie Griffith",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Her granddaughter is Dakota Johnson.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Dakota Johnson",
+          "who": "Dakota Johnson",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Three generations of actresses, all with their own very different careers.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Sean Connery",
+          "who": "Sean Connery",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Tippi Hedren turned ninety-six on January 19th.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "lion big cat",
+          "star": false,
+          "from": [
+            "commons"
+          ]
+        }
+      ],
+      "figure": {
+        "value": 96,
+        "label": "Tippi Hedren's age",
+        "at": 4
+      }
+    },
+    {
+      "seg": "line",
+      "text": "She lives much more privately than she did during the Hitchcock years.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Southern California desert",
+          "star": false,
+          "from": [
+            "commons"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "The part of her life after The Birds is nearly twice as long as the one that came before it.",
+      "shots": [
+        {
+          "kind": "poster",
+          "q": "The Birds 1963",
+          "film": "The Birds",
+          "year": 1963,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Tippi Hedren",
+          "who": "Tippi Hedren",
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 10
+        }
+      ],
+      "kinetic": {
+        "text": "More than sixty years."
+      }
+    },
+    {
+      "seg": "line",
+      "text": "That's worth remembering.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "The Birds 1963",
+          "film": "The Birds",
+          "year": 1963,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "chapter",
+      "title": "Number Six: Sophia Loren",
+      "year": "1961"
+    },
+    {
+      "seg": "line",
+      "text": "Go and watch Two Women before you have another conversation about how beautiful Sophia Loren was.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Two Women 1960",
+          "film": "Two Women",
+          "year": 1960,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ],
+      "lower": {
+        "name": "Sophia Loren",
+        "role": "Actress, born 1934"
+      }
+    },
+    {
+      "seg": "line",
+      "text": "Loren plays Cesira, a mother struggling to protect her daughter in wartime Italy.",
+      "shots": [
+        {
+          "kind": "poster",
+          "q": "Two Women 1960",
+          "film": "Two Women",
+          "year": 1960,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "There's a great deal of suffering in that film.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Sophia Loren",
+          "who": "Sophia Loren",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "She never gives the impression of a movie star waiting for the audience to admire her.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Two Women 1960",
+          "film": "Two Women",
+          "year": 1960,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "She was only in her twenties.",
+      "shots": [
+        {
+          "kind": "poster",
+          "q": "Two Women 1960",
+          "film": "Two Women",
+          "year": 1960,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "At the 1962 Academy Awards, Loren won Best Actress for the performance, becoming the first person to win an acting Oscar for a role performed in a language other than English.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "El Cid 1961",
+          "film": "El Cid",
+          "year": 1961,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Houseboat 1958",
+          "film": "Houseboat",
+          "year": 1958,
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 16
+        }
+      ],
+      "year": 1962
+    },
+    {
+      "seg": "line",
+      "text": "She was wonderful in Hollywood films, too.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Cary Grant",
+          "who": "Cary Grant",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Houseboat with Cary Grant, El Cid with Charlton Heston and The Fall of the Roman Empire.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Cary Grant",
+          "who": "Cary Grant",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "But some of my favorite Loren performances are the Italian pictures she made with Marcello Mastroianni.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Marcello Mastroianni",
+          "who": "Marcello Mastroianni",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "In 2020, she appeared in The Life Ahead, directed by her son Edoardo Ponti.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "The Life Ahead 2020",
+          "film": "The Life Ahead",
+          "year": 2020,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ],
+      "year": 2020
+    },
+    {
+      "seg": "line",
+      "text": "She played an older woman looking after a boy who needed somebody in his corner.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Charlton Heston",
+          "who": "Charlton Heston",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Sixty years after Two Women, motherhood and responsibility were still giving her material she could do something with.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Two Women 1960",
+          "film": "Two Women",
+          "year": 1960,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "The Fall of the Roman Empire 1964",
+          "film": "The Fall of the Roman Empire",
+          "year": 1964,
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 9
+        }
+      ],
+      "figure": {
+        "value": 60,
+        "label": "Two Women to The Life Ahead",
+        "at": 2,
+        "suffix": " years"
+      }
+    },
+    {
+      "seg": "line",
+      "text": "Sophia Loren celebrated her ninety-second birthday on September 20th, 2026.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Marcello Mastroianni",
+          "who": "Marcello Mastroianni",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Her granddaughter marked the day with a tribute.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Yesterday, Today and Tomorrow 1963",
+          "film": "Yesterday, Today and Tomorrow",
+          "year": 1963,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "chapter",
+      "title": "Number Five: Julie Andrews",
+      "year": "1964"
+    },
+    {
+      "seg": "line",
+      "text": "Here's an interesting piece of Hollywood history.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Julie Andrews",
+          "who": "Julie Andrews",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "The first year that Julie Andrews was eligible for an Academy Award as a movie actress, she won it.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Mary Poppins 1964",
+          "film": "Mary Poppins",
+          "year": 1964,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "poster",
+          "q": "Mary Poppins 1964",
+          "film": "Mary Poppins",
+          "year": 1964,
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 10
+        }
+      ],
+      "lower": {
+        "name": "Julie Andrews",
+        "role": "Actress and singer, born 1935"
+      }
+    },
+    {
+      "seg": "line",
+      "text": "Before Mary Poppins, she had already been a big success on Broadway.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Mary Poppins 1964",
+          "film": "Mary Poppins",
+          "year": 1964,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ],
+      "year": 1964
+    },
+    {
+      "seg": "line",
+      "text": "She originated Eliza Doolittle in My Fair Lady, but when Warner Brothers made the film, the part went to Audrey Hepburn.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "My Fair Lady 1964",
+          "film": "My Fair Lady",
+          "year": 1964,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "The Sound of Music 1965",
+          "film": "The Sound of Music",
+          "year": 1965,
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 10
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "There's a quality Andrews brought to Mary Poppins that I think gets overlooked.",
+      "shots": [
+        {
+          "kind": "poster",
+          "q": "Mary Poppins 1964",
+          "film": "Mary Poppins",
+          "year": 1964,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "She's quite stern.",
+      "shots": [
+        {
+          "kind": "poster",
+          "q": "The Sound of Music 1965",
+          "film": "The Sound of Music",
+          "year": 1965,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "There are moments when the children have no business arguing with her, and you believe she's perfectly capable of sending them straight upstairs.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "My Fair Lady 1964",
+          "film": "My Fair Lady",
+          "year": 1964,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Audrey Hepburn",
+          "who": "Audrey Hepburn",
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 12
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "When she allows herself to be delighted by something, it's all the more enjoyable.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Dick Van Dyke",
+          "who": "Dick Van Dyke",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "The following year, The Sound of Music turned her into one of the most famous women in the world.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "The Sound of Music 1965",
+          "film": "The Sound of Music",
+          "year": 1965,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Thoroughly Modern Millie 1967",
+          "film": "Thoroughly Modern Millie",
+          "year": 1967,
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 10
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "If she had made just those two films, people would still be watching her today.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Victor/Victoria 1982",
+          "film": "Victor/Victoria",
+          "year": 1982,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "But she went on to make Thoroughly Modern Millie and Victor/Victoria, among others.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Thoroughly Modern Millie 1967",
+          "film": "Thoroughly Modern Millie",
+          "year": 1967,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "She had a far broader range than the wholesome roles might suggest.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "The Princess Diaries 2001",
+          "film": "The Princess Diaries",
+          "year": 2001,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "And in more recent years she found an entirely different audience as the queen in The Princess Diaries, and as the voice of Lady Whistledown in Bridgerton.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "The Princess Diaries 2001",
+          "film": "The Princess Diaries",
+          "year": 2001,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Christopher Plummer",
+          "who": "Christopher Plummer",
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 14
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Andrews turned ninety-one on October 1st, 2026.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Broadway New York",
+          "star": false,
+          "from": [
+            "commons"
+          ]
+        }
+      ],
+      "figure": {
+        "value": 91,
+        "label": "Julie Andrews' age",
+        "at": 2
+      }
+    },
+    {
+      "seg": "line",
+      "text": "The little boy or girl who saw The Sound of Music in 1965 might have grandchildren of their own now.",
+      "shots": [
+        {
+          "kind": "poster",
+          "q": "The Sound of Music 1965",
+          "film": "The Sound of Music",
+          "year": 1965,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Julie Andrews",
+          "who": "Julie Andrews",
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 10
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "How lovely that the lady who played Maria can still entertain their families.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "The Sound of Music 1965",
+          "film": "The Sound of Music",
+          "year": 1965,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "chapter",
+      "title": "Number Four: Shirley MacLaine",
+      "year": "1960"
+    },
+    {
+      "seg": "line",
+      "text": "Jack Lemmon plays a lonely insurance clerk who lends his apartment to the executives at his company.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Jack Lemmon",
+          "who": "Jack Lemmon",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Shirley MacLaine",
+          "who": "Shirley MacLaine",
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 8
+        }
+      ],
+      "lower": {
+        "name": "Shirley MacLaine",
+        "role": "Actress, born 1934"
+      },
+      "year": 1960
+    },
+    {
+      "seg": "line",
+      "text": "MacLaine works in the same building as an elevator operator.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "The Apartment 1960",
+          "film": "The Apartment",
+          "year": 1960,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "She's involved with a married man, and both characters are unhappier than they're prepared to admit.",
+      "shots": [
+        {
+          "kind": "poster",
+          "q": "The Apartment 1960",
+          "film": "The Apartment",
+          "year": 1960,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Billy Wilder has the extraordinary ability to make you laugh at something quite silly and then, a moment later, make you feel terrible for the person you've been laughing at.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Billy Wilder",
+          "who": "Billy Wilder",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Jack Lemmon",
+          "who": "Jack Lemmon",
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 15
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "She started out as a dancer, made her film debut in Hitchcock's The Trouble with Harry and developed a career that included The Apartment, Irma la Douce and Sweet Charity.",
+      "shots": [
+        {
+          "kind": "poster",
+          "q": "Vertigo 1958",
+          "film": "Vertigo",
+          "year": 1958,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "The Trouble with Harry 1955",
+          "film": "The Trouble with Harry",
+          "year": 1955,
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 15
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "It took until Terms of Endearment for her to win the Oscar for Best Actress.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Terms of Endearment 1983",
+          "film": "Terms of Endearment",
+          "year": 1983,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ],
+      "year": 1983
+    },
+    {
+      "seg": "line",
+      "text": "By the time Steel Magnolias came along, she was playing Ouiser, one of the great cantankerous women of modern American movies.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Steel Magnolias 1989",
+          "film": "Steel Magnolias",
+          "year": 1989,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Billy Wilder",
+          "who": "Billy Wilder",
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 10
+        }
+      ],
+      "year": 1989
+    },
+    {
+      "seg": "line",
+      "text": "Her irritation is a source of tremendous pleasure to everybody except the people who have to deal with her.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "The Trouble with Harry 1955",
+          "film": "The Trouble with Harry",
+          "year": 1955,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Irma la Douce 1963",
+          "film": "Irma la Douce",
+          "year": 1963,
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 10
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "As recently as 2022, she appeared in Only Murders in the Building.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Sweet Charity 1969",
+          "film": "Sweet Charity",
+          "year": 1969,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "And on December 15th this year, MacLaine, ninety-two, appeared in Santa Monica to present an award named in her honor.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Rita Moreno",
+          "who": "Rita Moreno",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Terms of Endearment 1983",
+          "film": "Terms of Endearment",
+          "year": 1983,
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 10
+        }
+      ],
+      "split": {
+        "left": "MACLAINE, 92",
+        "right": "MORENO, 95",
+        "left_text": "Presents the award",
+        "right_text": "Receives it",
+        "diagonal": true
+      }
+    },
+    {
+      "seg": "line",
+      "text": "The woman receiving it was the next name on this list.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Steel Magnolias 1989",
+          "film": "Steel Magnolias",
+          "year": 1989,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "chapter",
+      "title": "Number Three: Rita Moreno",
+      "year": "1961"
+    },
+    {
+      "seg": "line",
+      "text": "For most of the fifties, Hollywood couldn't quite figure out what to do with Rita Moreno.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Rita Moreno",
+          "who": "Rita Moreno",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ],
+      "lower": {
+        "name": "Rita Moreno",
+        "role": "Actress and dancer, born 1931"
+      }
+    },
+    {
+      "seg": "line",
+      "text": "She danced in Singin' in the Rain and appeared in The King and I, and then came West Side Story.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Singin' in the Rain 1952",
+          "film": "Singin' in the Rain",
+          "year": 1952,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "The King and I 1956",
+          "film": "The King and I",
+          "year": 1956,
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 10
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Anita is one of those parts that requires astonishing skill.",
+      "shots": [
+        {
+          "kind": "poster",
+          "q": "West Side Story 1961",
+          "film": "West Side Story",
+          "year": 1961,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "You must be able to dance brilliantly and command an entire number, then bring an emotional weight to the scenes that follow.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "West Side Story 1961",
+          "film": "West Side Story",
+          "year": 1961,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "poster",
+          "q": "West Side Story 1961",
+          "film": "West Side Story",
+          "year": 1961,
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 11
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "There isn't much room for a performer to hide.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Singin' in the Rain 1952",
+          "film": "Singin' in the Rain",
+          "year": 1952,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Moreno won the Academy Award for Best Supporting Actress in 1962.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "The King and I 1956",
+          "film": "The King and I",
+          "year": 1956,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "She became the first Latina to win an Oscar.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "West Side Story 2021",
+          "film": "West Side Story",
+          "year": 2021,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "She didn't confine herself to movies.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Steven Spielberg",
+          "who": "Steven Spielberg",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "She won a Grammy for The Electric Company, a Tony for The Ritz and two Emmys, including one for The Muppet Show.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "The Ritz 1976",
+          "film": "The Ritz",
+          "year": 1976,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "George Chakiris",
+          "who": "George Chakiris",
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 11
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Then, in 2021, Steven Spielberg remade West Side Story.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "West Side Story 1961",
+          "film": "West Side Story",
+          "year": 1961,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ],
+      "year": 2021
+    },
+    {
+      "seg": "line",
+      "text": "Moreno returned to the picture in a new role, Valentina, and was also an executive producer on the film.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "West Side Story 2021",
+          "film": "West Side Story",
+          "year": 2021,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "The Ritz 1976",
+          "film": "The Ritz",
+          "year": 1976,
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 10
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "On December 11th, 2026, Rita Moreno reached ninety-five.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Santa Monica California",
+          "star": false,
+          "from": [
+            "commons"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Four days later, she was honored at the Dance Hall of Fame by Shirley MacLaine.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Santa Monica California",
+          "star": false,
+          "from": [
+            "commons"
+          ]
+        }
+      ],
+      "mode": "offair",
+      "truth": "December 15, 2026: / Santa Monica, Dance Hall of Fame."
+    },
+    {
+      "seg": "line",
+      "text": "We've spent years admiring those two women's younger selves.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Shirley MacLaine",
+          "who": "Shirley MacLaine",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ],
+      "split": {
+        "left": "THEN",
+        "right": "NOW",
+        "left_text": "West Side Story, 1961",
+        "right_text": "Santa Monica, 2026",
+        "diagonal": true
+      }
+    },
+    {
+      "seg": "line",
+      "text": "Seeing them together now was every bit as interesting.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Rita Moreno",
+          "who": "Rita Moreno",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "chapter",
+      "title": "Number Two: Mel Brooks",
+      "year": "1974"
+    },
+    {
+      "seg": "line",
+      "text": "Mel Brooks turned a hundred this year.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Mel Brooks",
+          "who": "Mel Brooks",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ],
+      "lower": {
+        "name": "Mel Brooks",
+        "role": "Writer and director, born 1926"
+      },
+      "figure": {
+        "value": 100,
+        "label": "Mel Brooks' age",
+        "at": 3
+      }
+    },
+    {
+      "seg": "line",
+      "text": "One of his most famous routines is about a man pretending to be two thousand years old.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "The Producers 1967",
+          "film": "The Producers",
+          "year": 1967,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Blazing Saddles 1974",
+          "film": "Blazing Saddles",
+          "year": 1974,
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 8
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Born in 1926, Brooks served in the United States Army during the Second World War.",
+      "shots": [
+        {
+          "kind": "poster",
+          "q": "Blazing Saddles 1974",
+          "film": "Blazing Saddles",
+          "year": 1974,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ],
+      "year": 1926
+    },
+    {
+      "seg": "line",
+      "text": "He wrote for Sid Caesar on Your Show of Shows and met Carl Reiner, with whom he created the 2000 Year Old Man.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Sid Caesar",
+          "who": "Sid Caesar",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Young Frankenstein 1974",
+          "film": "Young Frankenstein",
+          "year": 1974,
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 12
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "They made comedy out of the idea that a fellow had lived through virtually all of human history and hadn't necessarily paid much attention to it.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Carl Reiner",
+          "who": "Carl Reiner",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Sid Caesar",
+          "who": "Sid Caesar",
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 13
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "The Producers, Blazing Saddles, Young Frankenstein.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "The Producers 1967",
+          "film": "The Producers",
+          "year": 1967,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ],
+      "year": 1968
+    },
+    {
+      "seg": "line",
+      "text": "Three of the funniest films I can think of, and all rather different from each other.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Spaceballs 1987",
+          "film": "Spaceballs",
+          "year": 1987,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "This summer, around his hundredth birthday, the American Film Institute moved Blazing Saddles to number one on its list of the funniest American movies.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Blazing Saddles 1974",
+          "film": "Blazing Saddles",
+          "year": 1974,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Gene Wilder",
+          "who": "Gene Wilder",
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 12
+        }
+      ],
+      "mode": "offair",
+      "truth": "AFI list of funniest American movies: / Blazing Saddles moves to number one."
+    },
+    {
+      "seg": "line",
+      "text": "Brooks is also involved in a sequel to Spaceballs, due in April 2027.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Spaceballs 1987",
+          "film": "Spaceballs",
+          "year": 1987,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "In July 2026, he appeared by video at Comic-Con to promote the new film.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Spaceballs 1987",
+          "film": "Spaceballs",
+          "year": 1987,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "He's returning as Yogurt, forty years after first playing him.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Spaceballs 1987",
+          "film": "Spaceballs",
+          "year": 1987,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "So the man who wrote jokes for television in its infancy is associated with a movie scheduled for release in 2027.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Cleavon Little",
+          "who": "Cleavon Little",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Anne Bancroft",
+          "who": "Anne Bancroft",
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 10
+        }
+      ]
+    },
+    {
+      "seg": "chapter",
+      "title": "Number One: Dick Van Dyke",
+      "year": "1964"
+    },
+    {
+      "seg": "line",
+      "text": "The opening of The Dick Van Dyke Show had that wonderful bit with the living room ottoman.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Mary Tyler Moore",
+          "who": "Mary Tyler Moore",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Dick Van Dyke",
+          "who": "Dick Van Dyke",
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 8
+        }
+      ],
+      "lower": {
+        "name": "Dick Van Dyke",
+        "role": "Actor, born 1925"
+      },
+      "mode": "onair"
+    },
+    {
+      "seg": "line",
+      "text": "Sometimes Rob Petrie tripped over it.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Dick Van Dyke",
+          "who": "Dick Van Dyke",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Sometimes he managed to avoid it.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Mary Poppins 1964",
+          "film": "Mary Poppins",
+          "year": 1964,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Van Dyke was already a Broadway star from Bye Bye Birdie when he began the series in 1961.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Bye Bye Birdie 1963",
+          "film": "Bye Bye Birdie",
+          "year": 1963,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Chitty Chitty Bang Bang 1968",
+          "film": "Chitty Chitty Bang Bang",
+          "year": 1968,
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 9
+        }
+      ],
+      "year": 1961
+    },
+    {
+      "seg": "line",
+      "text": "Then he made Mary Poppins and Chitty Chitty Bang Bang.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Mary Poppins 1964",
+          "film": "Mary Poppins",
+          "year": 1964,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "For children who grew up watching those films, his face was as familiar as somebody in the family.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Bye Bye Birdie 1963",
+          "film": "Bye Bye Birdie",
+          "year": 1963,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Mary Tyler Moore",
+          "who": "Mary Tyler Moore",
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 9
+        }
+      ],
+      "mode": "onair"
+    },
+    {
+      "seg": "line",
+      "text": "Now remember Julie Andrews.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Julie Andrews",
+          "who": "Julie Andrews",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Mary Poppins 1964",
+          "film": "Mary Poppins",
+          "year": 1964,
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 2
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "When Disney made Mary Poppins Returns in 2018, Van Dyke came back, playing the elderly Mr. Dawes Junior.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Mary Poppins Returns 2018",
+          "film": "Mary Poppins Returns",
+          "year": 2018,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "poster",
+          "q": "Mary Poppins 1964",
+          "film": "Mary Poppins",
+          "year": 1964,
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 9
+        }
+      ],
+      "year": 2018
+    },
+    {
+      "seg": "line",
+      "text": "There was dancing involved.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Mary Poppins Returns 2018",
+          "film": "Mary Poppins Returns",
+          "year": 2018,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "He was already in his nineties.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Emily Blunt",
+          "who": "Emily Blunt",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "He had first appeared in the world of Mary Poppins more than half a century earlier.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Mary Poppins 1964",
+          "film": "Mary Poppins",
+          "year": 1964,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Then, in 2024, Coldplay made a music video at his home for All My Love.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Chris Martin",
+          "who": "Chris Martin",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ],
+      "year": 2024
+    },
+    {
+      "seg": "line",
+      "text": "There's something deeply touching about that footage, with Van Dyke surrounded by his family and photographs from his long life.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Chris Martin",
+          "who": "Chris Martin",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Malibu California",
+          "star": false,
+          "from": [
+            "commons"
+          ],
+          "at": 10
+        }
+      ]
+    },
+    {
+      "seg": "quote",
+      "text": "Think how lucky I am. I got to play and act silly.",
+      "quote": "Think how lucky I am. I got to play and act silly.",
+      "by": "Dick Van Dyke, in Coldplay's All My Love video, 2024"
+    },
+    {
+      "seg": "line",
+      "text": "On December 13th, 2026, his wife Arlene and his family celebrated his hundred and first birthday.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Night at the Museum 2006",
+          "film": "Night at the Museum",
+          "year": 2006,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ],
+      "figure": {
+        "value": 101,
+        "label": "Dick Van Dyke's age",
+        "at": 8
+      },
+      "mode": "offair",
+      "truth": "December 13, 2026: / Dick Van Dyke turns 101."
+    },
+    {
+      "seg": "line",
+      "text": "His great-granddaughter posted a tribute.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Dick Van Dyke",
+          "who": "Dick Van Dyke",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "A hundred and one.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Mary Poppins 1964",
+          "film": "Mary Poppins",
+          "year": 1964,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ],
+      "kinetic": {
+        "text": "A hundred and one."
+      }
+    },
+    {
+      "seg": "line",
+      "text": "He was born when the big movie stars were still making silent films.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Chitty Chitty Bang Bang 1968",
+          "film": "Chitty Chitty Bang Bang",
+          "year": 1968,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "I think the thing I like best about Dick Van Dyke is that he'll forever be associated with the kind of joy that doesn't require anybody else to be embarrassed or humiliated.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Bye Bye Birdie 1963",
+          "film": "Bye Bye Birdie",
+          "year": 1963,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Mary Tyler Moore",
+          "who": "Mary Tyler Moore",
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 16
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "He could simply stumble into a room, look embarrassed himself, and make a million people laugh with him.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Julie Andrews",
+          "who": "Julie Andrews",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Mary Poppins Returns 2018",
+          "film": "Mary Poppins Returns",
+          "year": 2018,
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 9
+        }
+      ]
+    },
+    {
+      "seg": "chapter",
+      "title": "Still Here",
+      "year": "2026"
+    },
+    {
+      "seg": "line",
+      "text": "Those old movies and television shows have a peculiar effect on our sense of time.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Rio Bravo 1959",
+          "film": "Rio Bravo",
+          "year": 1959,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ],
+      "mode": "onair"
+    },
+    {
+      "seg": "line",
+      "text": "We can put on Rio Bravo and Angie Dickinson is twenty-seven again.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Rio Bravo 1959",
+          "film": "Rio Bravo",
+          "year": 1959,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Angie Dickinson",
+          "who": "Angie Dickinson",
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 6
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "We can play An American in Paris and see Leslie Caron dancing with Gene Kelly.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "An American in Paris 1951",
+          "film": "An American in Paris",
+          "year": 1951,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Gene Kelly",
+          "who": "Gene Kelly",
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 8
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "And then we switch off the television, and it's December 2026.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Rio Bravo 1959",
+          "film": "Rio Bravo",
+          "year": 1959,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Dick Van Dyke",
+          "who": "Dick Van Dyke",
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 6
+        }
+      ],
+      "kinetic": {
+        "text": "December 2026."
+      }
+    },
+    {
+      "seg": "line",
+      "text": "For twelve of those names, there is still a life going on beyond that screen.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "An American in Paris 1951",
+          "film": "An American in Paris",
+          "year": 1951,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "If you haven't watched one of their pictures for a long while, pick one tonight.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Leslie Caron",
+          "who": "Leslie Caron",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "I think I'm going with Mary Poppins.",
+      "shots": [
+        {
+          "kind": "poster",
+          "q": "Mary Poppins 1964",
+          "film": "Mary Poppins",
+          "year": 1964,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "outro",
+      "text": "It's rather nice to know that both the woman with the umbrella and the fellow on the rooftops are still with us.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Mary Poppins 1964",
+          "film": "Mary Poppins",
+          "year": 1964,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Dick Van Dyke",
+          "who": "Dick Van Dyke",
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 11
+        }
+      ]
+    }
+  ],
+  "style": "broadcast",
+  "tv": "some",
+  "show_credits": false,
+  "voice": "aura-2-zeus-en",
+  "voice_speed": 0.9,
+  "hunt_minutes": 270,
+  "music": {
+    "level": -26,
+    "lowpass": 9000,
+    "credits": [
+      "Heartwarming Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/",
+      "Wholesome Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/",
+      "Bittersweet Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/",
+      "Carefree Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/",
+      "Pleasant Porridge Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/",
+      "Healing Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/",
+      "Gymnopedie No 1 Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/",
+      "Thinking Music Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/",
+      "Easy Lemon Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/"
+    ]
+  }
+}
