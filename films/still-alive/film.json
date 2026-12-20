@@ -22,7 +22,8 @@
           "star": false,
           "from": [
             "commons"
-          ]
+          ],
+          "tries": 1
         },
         {
           "kind": "photo",
@@ -32,8 +33,37 @@
           "from": [
             "tmdb"
           ],
-          "at": 10
+          "at": 10,
+          "src": "assets/b00-1.jpg",
+          "credit": "Rita Moreno / TMDB",
+          "source": "https://www.themoviedb.org/person/13299#zB0M77jr7tmsmWHEr2bWO2Xq66L.jpg",
+          "w": 1231,
+          "h": 1847
         }
+      ],
+      "vo": "vo/b00.flac",
+      "vo_dur": 8.12,
+      "words": [
+        0.08,
+        0.4,
+        1.333,
+        1.867,
+        2.4,
+        2.72,
+        3.04,
+        3.2,
+        3.52,
+        3.92,
+        4.16,
+        4.32,
+        4.4,
+        4.56,
+        4.8,
+        5.04,
+        5.28,
+        6,
+        6.4,
+        6.72
       ]
     },
     {
@@ -47,7 +77,12 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b01-0.jpg",
+          "credit": "Shirley MacLaine / TMDB",
+          "source": "https://www.themoviedb.org/person/4090#7hL7Mpb4JHyDeosKsdUJf0R1deA.jpg",
+          "w": 800,
+          "h": 1200
         },
         {
           "kind": "photo",
@@ -57,13 +92,35 @@
           "from": [
             "tmdb"
           ],
-          "at": 6
+          "at": 6,
+          "src": "assets/b01-1.jpg",
+          "credit": "Rita Moreno / TMDB",
+          "source": "https://www.themoviedb.org/person/13299#qEL0NLiBTgDbvcnprlvpxfZdPMW.jpg",
+          "w": 1719,
+          "h": 2578
         }
       ],
       "lower": {
         "name": "Shirley MacLaine",
         "role": "Actress, born 1934"
-      }
+      },
+      "vo": "vo/b01.flac",
+      "vo_dur": 4.705,
+      "words": [
+        0.08,
+        0.38,
+        0.68,
+        0.92,
+        1.08,
+        1.24,
+        1.56,
+        1.72,
+        2.12,
+        2.6,
+        3,
+        3.16,
+        3.48
+      ]
     },
     {
       "seg": "hook",
@@ -76,14 +133,28 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b02-0.jpg",
+          "credit": "Shirley MacLaine / TMDB",
+          "source": "https://www.themoviedb.org/person/4090#5VWkbe1nXe3dw352yl3TKoZju2Q.jpg",
+          "w": 1023,
+          "h": 1535
         }
       ],
       "figure": {
         "value": 92,
         "label": "Shirley MacLaine's age",
         "at": 3
-      }
+      },
+      "vo": "vo/b02.flac",
+      "vo_dur": 2.24,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        0.64,
+        0.88
+      ]
     },
     {
       "seg": "hook",
@@ -96,14 +167,29 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b03-0.jpg",
+          "credit": "Rita Moreno / TMDB",
+          "source": "https://www.themoviedb.org/person/13299#ekEZJuZc8lujVbhqlTP7NXLze9b.jpg",
+          "w": 823,
+          "h": 1235
         }
       ],
       "figure": {
         "value": 95,
         "label": "Rita Moreno, December 2026",
         "at": 3
-      }
+      },
+      "vo": "vo/b03.flac",
+      "vo_dur": 2.64,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.72,
+        0.96,
+        1.2
+      ]
     },
     {
       "seg": "hook",
@@ -117,7 +203,12 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b04-0.jpg",
+          "credit": "The Apartment (1960) / TMDB",
+          "source": "https://www.themoviedb.org/movie/284#vRTKNKNWLZ22fAgPa5kY8wT2b1F.jpg",
+          "w": 1280,
+          "h": 720
         },
         {
           "kind": "photo",
@@ -128,14 +219,31 @@
           "from": [
             "tmdb"
           ],
-          "at": 4
+          "at": 4,
+          "src": "assets/b04-1.jpg",
+          "credit": "West Side Story (1961) / TMDB",
+          "source": "https://www.themoviedb.org/movie/1725#swYJtp5GISfsCMZ46y2WNBBwJsq.jpg",
+          "w": 1920,
+          "h": 1080
         }
       ],
       "kinetic": {
         "text": "12 Classic Hollywood Legends You Might Not Know Are Still Alive",
         "kind": "title",
         "dur": 4.5
-      }
+      },
+      "vo": "vo/b04.flac",
+      "vo_dur": 2.72,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.64,
+        0.96,
+        1.2,
+        1.44,
+        1.76
+      ]
     },
     {
       "seg": "hook",
@@ -149,8 +257,23 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b05-0.jpg",
+          "credit": "The Apartment (1960) / TMDB",
+          "source": "https://www.themoviedb.org/movie/284#z6QlfbbORwQ2lnaCqbdEZOg3dRx.jpg",
+          "w": 1867,
+          "h": 2800,
+          "unchecked": true
         }
+      ],
+      "vo": "vo/b05.flac",
+      "vo_dur": 3.2,
+      "words": [
+        0.08,
+        0.32,
+        1.44,
+        1.76,
+        2.08
       ]
     },
     {
@@ -165,7 +288,12 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b06-0.jpg",
+          "credit": "Sweet Charity (1969) / TMDB",
+          "source": "https://www.themoviedb.org/movie/42618#6WxX5d90NVYyFUciyn4KxaCPSSg.jpg",
+          "w": 2800,
+          "h": 1575
         },
         {
           "kind": "photo",
@@ -175,8 +303,29 @@
           "from": [
             "tmdb"
           ],
-          "at": 6
+          "at": 6,
+          "src": "assets/b06-1.jpg",
+          "credit": "Rita Moreno / TMDB",
+          "source": "https://www.themoviedb.org/person/13299#rTrILcsW8kVuSqJCpJvMmFP7WPq.jpg",
+          "w": 966,
+          "h": 1448,
+          "unchecked": true
         }
+      ],
+      "vo": "vo/b06.flac",
+      "vo_dur": 6.275,
+      "words": [
+        0.08,
+        0.48,
+        1.395,
+        1.715,
+        1.955,
+        2.195,
+        2.595,
+        3.475,
+        3.795,
+        4.275,
+        4.815
       ]
     },
     {
@@ -190,7 +339,12 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b07-0.jpg",
+          "credit": "Mel Brooks / TMDB",
+          "source": "https://www.themoviedb.org/person/14639#22OFaTHE71jDzg873chxgCyvPoI.jpg",
+          "w": 1359,
+          "h": 2039
         },
         {
           "kind": "photo",
@@ -200,8 +354,38 @@
           "from": [
             "tmdb"
           ],
-          "at": 10
+          "at": 10,
+          "src": "assets/b07-1.jpg",
+          "credit": "Dick Van Dyke / TMDB",
+          "source": "https://www.themoviedb.org/person/61303#nQp1FCasDimWJL8RrNQ4ENELjat.jpg",
+          "w": 979,
+          "h": 1469
         }
+      ],
+      "vo": "vo/b07.flac",
+      "vo_dur": 7.04,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        0.64,
+        1.04,
+        1.2,
+        1.44,
+        1.6,
+        1.84,
+        2,
+        2.24,
+        2.56,
+        2.72,
+        2.96,
+        3.12,
+        3.6,
+        4.16,
+        4.56,
+        5.2,
+        5.6,
+        6.14
       ]
     },
     {
@@ -215,8 +399,25 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b08-0.jpg",
+          "credit": "Mel Brooks / TMDB",
+          "source": "https://www.themoviedb.org/person/14639#7W4V5qcJPu8LwuOob0GO1Tuhdq4.jpg",
+          "w": 500,
+          "h": 750
         }
+      ],
+      "vo": "vo/b08.flac",
+      "vo_dur": 2.725,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.56,
+        0.88,
+        1.12,
+        1.36,
+        1.68
       ]
     },
     {
@@ -230,12 +431,33 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b09-0.jpg",
+          "credit": "Dick Van Dyke / TMDB",
+          "source": "https://www.themoviedb.org/person/61303#qC352VsuULdYtHnATOSDjFbS6NC.jpg",
+          "w": 796,
+          "h": 1196
         }
       ],
       "kinetic": {
         "text": "A hundred and one."
-      }
+      },
+      "vo": "vo/b09.flac",
+      "vo_dur": 4.24,
+      "words": [
+        0.08,
+        0.56,
+        1.04,
+        1.36,
+        1.6,
+        1.76,
+        2,
+        2.4,
+        2.64,
+        2.8,
+        2.96,
+        3.2
+      ]
     },
     {
       "seg": "hook",
@@ -248,7 +470,12 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b10-0.jpg",
+          "credit": "John Wayne / TMDB",
+          "source": "https://www.themoviedb.org/person/4165#4VmiGmCwSnratHtYmT2AyXrdQ64.jpg",
+          "w": 700,
+          "h": 1050
         },
         {
           "kind": "photo",
@@ -258,8 +485,35 @@
           "from": [
             "tmdb"
           ],
-          "at": 9
+          "at": 9,
+          "src": "assets/b10-1.jpg",
+          "credit": "Angie Dickinson / TMDB",
+          "source": "https://www.themoviedb.org/person/4301#5OmGKBhCTz7nobyMOPfaxs2F9n3.jpg",
+          "w": 523,
+          "h": 784
         }
+      ],
+      "vo": "vo/b10.flac",
+      "vo_dur": 7.87,
+      "words": [
+        0.08,
+        0.48,
+        0.8,
+        0.96,
+        1.2,
+        1.44,
+        1.68,
+        1.84,
+        2.08,
+        2.4,
+        2.8,
+        3.36,
+        4.64,
+        5.52,
+        6.16,
+        6.48,
+        6.96,
+        7.2
       ]
     },
     {
@@ -279,7 +533,12 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b12-0.jpg",
+          "credit": "Rio Bravo (1959) / TMDB",
+          "source": "https://www.themoviedb.org/movie/301#38uM6QuI06znUCELfOSiVQy05CX.jpg",
+          "w": 1920,
+          "h": 1080
         },
         {
           "kind": "photo",
@@ -289,14 +548,50 @@
           "from": [
             "tmdb"
           ],
-          "at": 14
+          "at": 14,
+          "src": "assets/b12-1.jpg",
+          "credit": "Angie Dickinson / TMDB",
+          "source": "https://www.themoviedb.org/person/4301#nKRcUiYku1K7fT0qG7XlGulhqvo.jpg",
+          "w": 1705,
+          "h": 2560
         }
       ],
       "lower": {
         "name": "Angie Dickinson",
         "role": "Actress, born 1931"
       },
-      "year": 1959
+      "year": 1959,
+      "vo": "vo/b12.flac",
+      "vo_dur": 10.56,
+      "words": [
+        0.08,
+        0.88,
+        1.12,
+        1.36,
+        1.52,
+        1.84,
+        2.32,
+        2.56,
+        2.88,
+        3.36,
+        4.32,
+        4.72,
+        5.04,
+        5.2,
+        5.76,
+        6,
+        6.56,
+        7,
+        7.12,
+        7.36,
+        7.6,
+        7.92,
+        8.64,
+        8.88,
+        9.04,
+        9.28,
+        9.6
+      ]
     },
     {
       "seg": "line",
@@ -309,8 +604,21 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b13-0.jpg",
+          "credit": "John Wayne / TMDB",
+          "source": "https://www.themoviedb.org/person/4165#oAJdLbam4C2C4rUBVEF2z34lJEa.jpg",
+          "w": 600,
+          "h": 900
         }
+      ],
+      "vo": "vo/b13.flac",
+      "vo_dur": 1.895,
+      "words": [
+        0.08,
+        0.32,
+        0.56,
+        0.8
       ]
     },
     {
@@ -324,7 +632,12 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b14-0.jpg",
+          "credit": "Angie Dickinson / TMDB",
+          "source": "https://www.themoviedb.org/person/4301#uUnE1ywMthYJmyecHCfV8MCZ1XP.jpg",
+          "w": 1428,
+          "h": 2142
         },
         {
           "kind": "photo",
@@ -335,8 +648,38 @@
           "from": [
             "tmdb"
           ],
-          "at": 10
+          "at": 10,
+          "src": "assets/b14-1.jpg",
+          "credit": "Rio Bravo (1959) / TMDB",
+          "source": "https://www.themoviedb.org/movie/301#gFqlx9MJkYLrncpJVRxrfoeUecO.jpg",
+          "w": 1920,
+          "h": 1079
         }
+      ],
+      "vo": "vo/b14.flac",
+      "vo_dur": 7.68,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        0.72,
+        1.2,
+        1.68,
+        1.92,
+        2.08,
+        2.56,
+        2.64,
+        2.88,
+        3.04,
+        3.28,
+        3.68,
+        3.76,
+        3.92,
+        4.24,
+        4.96,
+        5.52,
+        5.68,
+        6.16
       ]
     },
     {
@@ -351,14 +694,32 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b15-0.jpg",
+          "credit": "Rio Bravo (1959) / TMDB",
+          "source": "https://www.themoviedb.org/movie/301#xXtr5IDPHV6bFz4vF8VU2Img5UA.jpg",
+          "w": 1924,
+          "h": 1082
         }
       ],
       "figure": {
         "value": 27,
         "label": "Dickinson in Rio Bravo",
         "at": 3
-      }
+      },
+      "vo": "vo/b15.flac",
+      "vo_dur": 3.76,
+      "words": [
+        0.08,
+        0.4,
+        0.88,
+        1.12,
+        1.6,
+        1.84,
+        2.16,
+        2.56,
+        2.8
+      ]
     },
     {
       "seg": "line",
@@ -371,7 +732,12 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b16-0.jpg",
+          "credit": "Dean Martin / TMDB",
+          "source": "https://www.themoviedb.org/person/4299#ajA5h0koo4ori5ZiwDKNhoJLLgS.jpg",
+          "w": 1540,
+          "h": 2310
         },
         {
           "kind": "poster",
@@ -382,8 +748,39 @@
           "from": [
             "tmdb"
           ],
-          "at": 10
+          "at": 10,
+          "src": "assets/b16-1.jpg",
+          "credit": "Rio Bravo (1959) / TMDB",
+          "source": "https://www.themoviedb.org/movie/301#8R4cZEhdvo3VDuN4nf5CQSpw9Et.jpg",
+          "w": 1867,
+          "h": 2800,
+          "unchecked": true
         }
+      ],
+      "vo": "vo/b16.flac",
+      "vo_dur": 7.415,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.88,
+        1.36,
+        1.6,
+        2,
+        2.08,
+        2.4,
+        3.095,
+        3.415,
+        3.575,
+        3.815,
+        4.135,
+        4.375,
+        4.535,
+        4.935,
+        5.335,
+        5.575,
+        5.735,
+        6.215
       ]
     },
     {
@@ -397,8 +794,22 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b17-0.jpg",
+          "credit": "Dean Martin / TMDB",
+          "source": "https://www.themoviedb.org/person/4299#1HQJjeZSVrwimiBVLrVKCa92sWx.jpg",
+          "w": 660,
+          "h": 990
         }
+      ],
+      "vo": "vo/b17.flac",
+      "vo_dur": 2.08,
+      "words": [
+        0.08,
+        0.32,
+        0.56,
+        0.72,
+        0.88
       ]
     },
     {
@@ -412,8 +823,32 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b18-0.jpg",
+          "credit": "Walter Brennan / TMDB",
+          "source": "https://www.themoviedb.org/person/4302#7hlZ3WbT4JQxeN3fLMongUXNHma.jpg",
+          "w": 500,
+          "h": 750
         }
+      ],
+      "vo": "vo/b18.flac",
+      "vo_dur": 4.16,
+      "words": [
+        0.08,
+        0.48,
+        0.8,
+        0.88,
+        1.12,
+        1.28,
+        1.44,
+        1.52,
+        1.76,
+        2.16,
+        2.32,
+        2.48,
+        2.72,
+        3.04,
+        3.12
       ]
     },
     {
@@ -427,10 +862,29 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b19-0.jpg",
+          "credit": "Angie Dickinson / TMDB",
+          "source": "https://www.themoviedb.org/person/4301#rSjn3AFATZOIBMyiHpcxzZSmpaU.jpg",
+          "w": 1180,
+          "h": 1770,
+          "unchecked": true
         }
       ],
-      "mode": "onair"
+      "mode": "onair",
+      "vo": "vo/b19.flac",
+      "vo_dur": 4.475,
+      "words": [
+        0.08,
+        0.84,
+        1.36,
+        2,
+        2,
+        2.24,
+        2.4,
+        2.8,
+        3.2
+      ]
     },
     {
       "seg": "line",
@@ -444,8 +898,30 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b20-0.jpg",
+          "credit": "Ocean's Eleven (1960) / TMDB",
+          "source": "https://www.themoviedb.org/movie/299#vJLSt7NvYP85nR4XJ8CxnMadf6G.jpg",
+          "w": 2800,
+          "h": 1575,
+          "unchecked": true
         }
+      ],
+      "vo": "vo/b20.flac",
+      "vo_dur": 5.2,
+      "words": [
+        0.08,
+        0.48,
+        0.64,
+        0.8,
+        1.2,
+        1.84,
+        2,
+        2.32,
+        2.8,
+        2.96,
+        3.52,
+        4
       ]
     },
     {
@@ -460,8 +936,24 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b21-0.jpg",
+          "credit": "Point Blank (1967) / TMDB",
+          "source": "https://www.themoviedb.org/movie/26039#sousyLLi3l14qho6gATKYX7pEyR.jpg",
+          "w": 1280,
+          "h": 720
         }
+      ],
+      "vo": "vo/b21.flac",
+      "vo_dur": 3.04,
+      "words": [
+        0.08,
+        0.64,
+        0.88,
+        1.04,
+        1.36,
+        1.68,
+        1.92
       ]
     },
     {
@@ -476,7 +968,12 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b22-0.jpg",
+          "credit": "Dressed to Kill (1980) / TMDB",
+          "source": "https://www.themoviedb.org/movie/11033#8UZfEjAlFq1iUiAkHMkJViq4ZO0.jpg",
+          "w": 1920,
+          "h": 1080
         },
         {
           "kind": "photo",
@@ -487,8 +984,34 @@
           "from": [
             "tmdb"
           ],
-          "at": 8
+          "at": 8,
+          "src": "assets/b22-1.jpg",
+          "credit": "The Killers (1964) / TMDB",
+          "source": "https://www.themoviedb.org/movie/24229#ijVTqtGWNnhl4LQ3CtViFtQUaF0.jpg",
+          "w": 1920,
+          "h": 1080
         }
+      ],
+      "vo": "vo/b22.flac",
+      "vo_dur": 5.095,
+      "words": [
+        0.08,
+        0.32,
+        0.4,
+        0.56,
+        0.88,
+        1.12,
+        1.52,
+        1.76,
+        1.92,
+        2.08,
+        2.96,
+        3.2,
+        3.44,
+        3.68,
+        3.84,
+        4.08,
+        4.24
       ]
     },
     {
@@ -502,8 +1025,25 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b23-0.jpg",
+          "credit": "Howard Hawks / TMDB",
+          "source": "https://www.themoviedb.org/person/11435#qIckyax6e9dp0Ic4wj7oG4UY4Oc.jpg",
+          "w": 667,
+          "h": 1000
         }
+      ],
+      "vo": "vo/b23.flac",
+      "vo_dur": 3.6,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        1.04,
+        1.12,
+        1.36,
+        2,
+        2.24
       ]
     },
     {
@@ -517,7 +1057,12 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b24-0.jpg",
+          "credit": "John Wayne / TMDB",
+          "source": "https://www.themoviedb.org/person/4165#qjsB9rOboU4ZphUpKf0yWC62U1u.jpg",
+          "w": 600,
+          "h": 900
         },
         {
           "kind": "photo",
@@ -527,8 +1072,36 @@
           "from": [
             "tmdb"
           ],
-          "at": 10
+          "at": 10,
+          "src": "assets/b24-1.jpg",
+          "credit": "Angie Dickinson / TMDB",
+          "source": "https://www.themoviedb.org/person/4301#c7tSvAXc2MtLDmvjjQf4hLZ1Fnw.jpg",
+          "w": 1612,
+          "h": 2416
         }
+      ],
+      "vo": "vo/b24.flac",
+      "vo_dur": 4.96,
+      "words": [
+        0.08,
+        0.32,
+        0.72,
+        0.88,
+        1.04,
+        1.2,
+        1.36,
+        1.6,
+        1.84,
+        2.08,
+        2.24,
+        2.4,
+        2.56,
+        2.72,
+        3.04,
+        3.44,
+        3.6,
+        3.76,
+        4
       ]
     },
     {
@@ -542,8 +1115,26 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b25-0.jpg",
+          "credit": "Angie Dickinson / TMDB",
+          "source": "https://www.themoviedb.org/person/4301#3Qqh67Rd22BV77F2w3OBXzV6Cdf.jpg",
+          "w": 1867,
+          "h": 2800
         }
+      ],
+      "vo": "vo/b25.flac",
+      "vo_dur": 2.75,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        0.88,
+        1.28,
+        1.52,
+        1.76,
+        1.92,
+        2.08
       ]
     },
     {
@@ -562,7 +1153,13 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b27-0.jpg",
+          "credit": "Gene Kelly / TMDB",
+          "source": "https://www.themoviedb.org/person/13294#2Nu8VkCURtoozDgkpT6EfGQhqH8.jpg",
+          "w": 525,
+          "h": 788,
+          "unchecked": true
         },
         {
           "kind": "photo",
@@ -572,14 +1169,40 @@
           "from": [
             "tmdb"
           ],
-          "at": 8
+          "at": 8,
+          "src": "assets/b27-1.jpg",
+          "credit": "Leslie Caron / TMDB",
+          "source": "https://www.themoviedb.org/person/5320#k3xWhOgm9r3nS0OO4nY3bDjqBne.jpg",
+          "w": 552,
+          "h": 828
         }
       ],
       "lower": {
         "name": "Leslie Caron",
         "role": "Actress and dancer, born 1931"
       },
-      "year": 1951
+      "year": 1951,
+      "vo": "vo/b27.flac",
+      "vo_dur": 5.44,
+      "words": [
+        0.08,
+        0.4,
+        0.72,
+        0.96,
+        1.04,
+        1.2,
+        1.36,
+        1.6,
+        1.76,
+        1.92,
+        2.32,
+        2.64,
+        3.04,
+        3.44,
+        3.68,
+        3.92,
+        4.16
+      ]
     },
     {
       "seg": "line",
@@ -593,7 +1216,12 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b28-0.jpg",
+          "credit": "Singin' in the Rain (1952) / TMDB",
+          "source": "https://www.themoviedb.org/movie/872#amW1YWQvcP8slDyDp1R652aVQZ7.jpg",
+          "w": 2800,
+          "h": 1575
         },
         {
           "kind": "photo",
@@ -604,8 +1232,36 @@
           "from": [
             "tmdb"
           ],
-          "at": 10
+          "at": 10,
+          "src": "assets/b28-1.jpg",
+          "credit": "Singin' in the Rain (1952) / TMDB",
+          "source": "https://www.themoviedb.org/movie/872#yO9a2FJRheWD1lcaVwa7s9ms5X5.jpg",
+          "w": 1910,
+          "h": 1075
         }
+      ],
+      "vo": "vo/b28.flac",
+      "vo_dur": 6.575,
+      "words": [
+        0.08,
+        0.32,
+        0.64,
+        1.04,
+        1.2,
+        1.36,
+        1.68,
+        2,
+        2.24,
+        2.72,
+        2.88,
+        3.04,
+        3.28,
+        3.6,
+        4.24,
+        4.56,
+        4.88,
+        5.12,
+        5.36
       ]
     },
     {
@@ -619,7 +1275,12 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b29-0.jpg",
+          "credit": "Steven Spielberg / TMDB",
+          "source": "https://www.themoviedb.org/person/488#tZxcg19YQ3e8fJ0pOs7hjlnmmr6.jpg",
+          "w": 599,
+          "h": 898
         },
         {
           "kind": "photo",
@@ -630,8 +1291,35 @@
           "from": [
             "tmdb"
           ],
-          "at": 9
+          "at": 9,
+          "src": "assets/b29-1.jpg",
+          "credit": "An American in Paris (1951) / TMDB",
+          "source": "https://www.themoviedb.org/movie/2769#hVvW015x8cD2X0KthGovw27EpF2.jpg",
+          "w": 1920,
+          "h": 1080
         }
+      ],
+      "vo": "vo/b29.flac",
+      "vo_dur": 6.64,
+      "words": [
+        0.08,
+        0.72,
+        0.96,
+        1.28,
+        1.44,
+        1.68,
+        1.84,
+        2.4,
+        2.8,
+        3.28,
+        3.52,
+        3.68,
+        4,
+        4.24,
+        4.56,
+        5.04,
+        5.28,
+        5.52
       ]
     },
     {
@@ -646,10 +1334,35 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b30-0.jpg",
+          "credit": "An American in Paris (1951) / TMDB",
+          "source": "https://www.themoviedb.org/movie/2769#qJgARRcMNQofOOQKqq8YEevoDrC.jpg",
+          "w": 2800,
+          "h": 1575
         }
       ],
-      "year": 1951
+      "year": 1951,
+      "vo": "vo/b30.flac",
+      "vo_dur": 6.125,
+      "words": [
+        0.08,
+        0.32,
+        0.88,
+        1.44,
+        1.6,
+        1.84,
+        2.48,
+        2.88,
+        3.12,
+        3.68,
+        3.76,
+        4,
+        4.16,
+        4.4,
+        4.64,
+        5.12
+      ]
     },
     {
       "seg": "line",
@@ -662,8 +1375,22 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b31-0.jpg",
+          "credit": "Gene Kelly / TMDB",
+          "source": "https://www.themoviedb.org/person/13294#qLdRdXtqTs7xQX3ZvknbOmsDUwN.jpg",
+          "w": 768,
+          "h": 1152
         }
+      ],
+      "vo": "vo/b31.flac",
+      "vo_dur": 2.46,
+      "words": [
+        0.08,
+        0.38,
+        0.78,
+        1.02,
+        1.34
       ]
     },
     {
@@ -677,8 +1404,27 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b32-0.jpg",
+          "credit": "Gene Kelly / TMDB",
+          "source": "https://www.themoviedb.org/person/13294#5Py1ll8DK8sQgtEDnzadSCnUEAV.jpg",
+          "w": 900,
+          "h": 1350
         }
+      ],
+      "vo": "vo/b32.flac",
+      "vo_dur": 3.6,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        0.8,
+        0.96,
+        1.36,
+        1.6,
+        1.84,
+        2.48,
+        2.64
       ]
     },
     {
@@ -693,8 +1439,27 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b33-0.jpg",
+          "credit": "An American in Paris (1951) / TMDB",
+          "source": "https://www.themoviedb.org/movie/2769#pCbm2r89yHk2D8XLrx5rr7ecGnd.jpg",
+          "w": 1400,
+          "h": 2100
         }
+      ],
+      "vo": "vo/b33.flac",
+      "vo_dur": 3.28,
+      "words": [
+        0.08,
+        0.32,
+        0.64,
+        0.8,
+        0.96,
+        1.12,
+        1.28,
+        1.44,
+        1.84,
+        2.08
       ]
     },
     {
@@ -709,8 +1474,25 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b34-0.jpg",
+          "credit": "An American in Paris (1951) / TMDB",
+          "source": "https://www.themoviedb.org/movie/2769#lyDXkvG53ldz6Cf7dbjJl7TaoP5.jpg",
+          "w": 1400,
+          "h": 2100
         }
+      ],
+      "vo": "vo/b34.flac",
+      "vo_dur": 3.615,
+      "words": [
+        0.08,
+        0.32,
+        0.72,
+        0.96,
+        1.12,
+        1.44,
+        1.84,
+        2.16
       ]
     },
     {
@@ -725,8 +1507,27 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b35-0.jpg",
+          "credit": "Lili (1953) / TMDB",
+          "source": "https://www.themoviedb.org/movie/43350#ybp84IEabQXA0N647JxKIchjVfv.jpg",
+          "w": 2800,
+          "h": 1575,
+          "unchecked": true
         }
+      ],
+      "vo": "vo/b35.flac",
+      "vo_dur": 3.1,
+      "words": [
+        0.08,
+        0.38,
+        0.62,
+        0.94,
+        1.1,
+        1.26,
+        1.5,
+        1.66,
+        1.82
       ]
     },
     {
@@ -741,7 +1542,12 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b36-0.jpg",
+          "credit": "Gigi (1958) / TMDB",
+          "source": "https://www.themoviedb.org/movie/17281#6aIpiwQB2qvVHSlhsXYZD3lmmSV.jpg",
+          "w": 1422,
+          "h": 800
         },
         {
           "kind": "photo",
@@ -751,8 +1557,38 @@
           "from": [
             "tmdb"
           ],
-          "at": 10
+          "at": 10,
+          "src": "assets/b36-1.jpg",
+          "credit": "Fred Astaire / TMDB",
+          "source": "https://www.themoviedb.org/person/30181#6gw9PCrKi19I5QOwjEPaOYW9uLI.jpg",
+          "w": 1066,
+          "h": 1600,
+          "unchecked": true
         }
+      ],
+      "vo": "vo/b36.flac",
+      "vo_dur": 6.72,
+      "words": [
+        0.08,
+        0.4,
+        0.8,
+        1.04,
+        1.28,
+        1.52,
+        1.92,
+        2.24,
+        2.4,
+        2.96,
+        3.2,
+        3.6,
+        3.92,
+        4.24,
+        4.4,
+        4.72,
+        5.04,
+        5.36,
+        5.52,
+        5.76
       ]
     },
     {
@@ -767,8 +1603,29 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b37-0.jpg",
+          "credit": "An American in Paris (1951) / TMDB",
+          "source": "https://www.themoviedb.org/movie/2769#195kQfF5DjzITTS3WIuRG2VyfgB.jpg",
+          "w": 2675,
+          "h": 1505
         }
+      ],
+      "vo": "vo/b37.flac",
+      "vo_dur": 3.725,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        0.72,
+        0.88,
+        1.44,
+        1.84,
+        2.08,
+        2.16,
+        2.32,
+        2.4,
+        2.56
       ]
     },
     {
@@ -783,7 +1640,12 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b38-0.jpg",
+          "credit": "Daddy Long Legs (1955) / TMDB",
+          "source": "https://www.themoviedb.org/movie/33218#bM1LjObzhzqSnt1BR3ev7WO7kpz.jpg",
+          "w": 2560,
+          "h": 1440
         },
         {
           "kind": "photo",
@@ -794,7 +1656,12 @@
           "from": [
             "tmdb"
           ],
-          "at": 10
+          "at": 10,
+          "src": "assets/b38-1.jpg",
+          "credit": "Father Goose (1964) / TMDB",
+          "source": "https://www.themoviedb.org/movie/30295#qxfuWn03LIk8FFT85gIoFQmPB3.jpg",
+          "w": 1920,
+          "h": 1080
         }
       ],
       "figure": {
@@ -802,7 +1669,30 @@
         "label": "The ballet in An American in Paris",
         "at": 2,
         "suffix": " min"
-      }
+      },
+      "vo": "vo/b38.flac",
+      "vo_dur": 7.06,
+      "words": [
+        0.08,
+        0.56,
+        0.8,
+        0.96,
+        1.28,
+        1.52,
+        2.24,
+        2.72,
+        3.12,
+        3.28,
+        3.52,
+        3.84,
+        4.08,
+        4.16,
+        4.64,
+        4.88,
+        5.04,
+        5.36,
+        5.76
+      ]
     },
     {
       "seg": "line",
@@ -816,8 +1706,29 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b39-0.jpg",
+          "credit": "An American in Paris (1951) / TMDB",
+          "source": "https://www.themoviedb.org/movie/2769#wJVwlGHMux6ksmnrUpDQvu9eYPZ.jpg",
+          "w": 1400,
+          "h": 2100
         }
+      ],
+      "vo": "vo/b39.flac",
+      "vo_dur": 5.275,
+      "words": [
+        0.08,
+        0.38,
+        0.78,
+        0.94,
+        1.26,
+        1.58,
+        2.3,
+        2.54,
+        3.02,
+        3.42,
+        3.58,
+        3.9
       ]
     },
     {
@@ -831,7 +1742,12 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b40-0.jpg",
+          "credit": "Vincente Minnelli / TMDB",
+          "source": "https://www.themoviedb.org/person/13980#fmlq7RMQdWsrPBAskIezf22e8Mv.jpg",
+          "w": 960,
+          "h": 1440
         }
       ],
       "figure": {
@@ -839,7 +1755,18 @@
         "label": "To shoot the ballet",
         "at": 4,
         "suffix": " month"
-      }
+      },
+      "vo": "vo/b40.flac",
+      "vo_dur": 2.48,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        0.88,
+        0.96,
+        1.28,
+        1.44
+      ]
     },
     {
       "seg": "line",
@@ -851,8 +1778,21 @@
           "star": false,
           "from": [
             "commons"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b41.flac",
+      "vo_dur": 2.74,
+      "words": [
+        0.08,
+        0.24,
+        0.56,
+        0.72,
+        0.88,
+        1.04,
+        1.28,
+        1.52
       ]
     },
     {
@@ -867,7 +1807,12 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b42-0.jpg",
+          "credit": "Lili (1953) / TMDB",
+          "source": "https://www.themoviedb.org/movie/43350#9sb3ZuRM7QM5ubaEk0cCJfv4JvN.jpg",
+          "w": 1280,
+          "h": 720
         },
         {
           "kind": "photo",
@@ -878,8 +1823,40 @@
           "from": [
             "tmdb"
           ],
-          "at": 12
+          "at": 12,
+          "src": "assets/b42-1.jpg",
+          "credit": "Gigi (1958) / TMDB",
+          "source": "https://www.themoviedb.org/movie/17281#391fE0ra6tl5IHGjr2buMwvssVX.jpg",
+          "w": 1422,
+          "h": 800
         }
+      ],
+      "vo": "vo/b42.flac",
+      "vo_dur": 8.945,
+      "words": [
+        0.08,
+        0.38,
+        0.62,
+        0.78,
+        0.86,
+        1.1,
+        1.34,
+        1.9,
+        2.3,
+        2.94,
+        3.367,
+        3.553,
+        3.74,
+        4.1,
+        4.38,
+        4.94,
+        5.34,
+        5.66,
+        6.3,
+        6.78,
+        7.18,
+        7.5,
+        7.9
       ]
     },
     {
@@ -893,7 +1870,12 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b43-0.jpg",
+          "credit": "Fred Astaire / TMDB",
+          "source": "https://www.themoviedb.org/person/30181#zdYM70m1EhhHaOJaN6TmrZDExoS.jpg",
+          "w": 682,
+          "h": 1024
         },
         {
           "kind": "photo",
@@ -904,8 +1886,35 @@
           "from": [
             "tmdb"
           ],
-          "at": 9
+          "at": 9,
+          "src": "assets/b43-1.jpg",
+          "credit": "Father Goose (1964) / TMDB",
+          "source": "https://www.themoviedb.org/movie/30295#rJTTeQLK2Hg5V6d5fF7FihgpVYa.jpg",
+          "w": 1920,
+          "h": 1080
         }
+      ],
+      "vo": "vo/b43.flac",
+      "vo_dur": 6.24,
+      "words": [
+        0.08,
+        0.48,
+        0.8,
+        1.04,
+        1.56,
+        1.68,
+        2.08,
+        2.32,
+        2.64,
+        2.88,
+        3.2,
+        3.44,
+        3.68,
+        3.92,
+        4.24,
+        4.64,
+        4.8,
+        5.2
       ]
     },
     {
@@ -919,8 +1928,24 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b44-0.jpg",
+          "credit": "Leslie Caron / TMDB",
+          "source": "https://www.themoviedb.org/person/5320#iZosmBcKv2GW7CCzsCVF5y1ijMx.jpg",
+          "w": 968,
+          "h": 1451
         }
+      ],
+      "vo": "vo/b44.flac",
+      "vo_dur": 3.48,
+      "words": [
+        0.08,
+        0.32,
+        0.56,
+        1.12,
+        1.36,
+        1.98,
+        2.28
       ]
     },
     {
@@ -935,7 +1960,12 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b45-0.jpg",
+          "credit": "An American in Paris (1951) / TMDB",
+          "source": "https://www.themoviedb.org/movie/2769#vCbU01mTJLhTrCgqX9VPRqoh0pT.jpg",
+          "w": 1980,
+          "h": 1114
         }
       ],
       "figure": {
@@ -943,7 +1973,26 @@
         "label": "An American in Paris, 1951",
         "at": 2,
         "suffix": " years"
-      }
+      },
+      "vo": "vo/b45.flac",
+      "vo_dur": 4.75,
+      "words": [
+        0.08,
+        0.72,
+        1.04,
+        1.28,
+        1.52,
+        1.84,
+        2.08,
+        2.56,
+        2.72,
+        2.96,
+        3.12,
+        3.28,
+        3.68,
+        3.92,
+        4.16
+      ]
     },
     {
       "seg": "chapter",
@@ -961,13 +2010,36 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b47-0.jpg",
+          "credit": "Robert Wagner / TMDB",
+          "source": "https://www.themoviedb.org/person/9208#vexWGNkl1yhO1TLFk7KSiibCvx9.jpg",
+          "w": 505,
+          "h": 757
         }
       ],
       "lower": {
         "name": "Robert Wagner",
         "role": "Actor, born 1930"
-      }
+      },
+      "vo": "vo/b47.flac",
+      "vo_dur": 5.12,
+      "words": [
+        0.08,
+        0.56,
+        0.8,
+        1.04,
+        1.36,
+        1.44,
+        1.76,
+        1.84,
+        2.32,
+        2.56,
+        2.8,
+        3.04,
+        3.36,
+        3.68
+      ]
     },
     {
       "seg": "line",
@@ -981,8 +2053,31 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b48-0.jpg",
+          "credit": "Broken Lance (1954) / TMDB",
+          "source": "https://www.themoviedb.org/movie/42328#nh2NeGSz6u7uXjtoQWl8RCdM4bi.jpg",
+          "w": 1897,
+          "h": 1068
         }
+      ],
+      "vo": "vo/b48.flac",
+      "vo_dur": 4.8,
+      "words": [
+        0.08,
+        0.32,
+        0.68,
+        0.8,
+        1.2,
+        1.68,
+        1.76,
+        1.92,
+        2.24,
+        2.56,
+        2.96,
+        3.28,
+        3.44,
+        3.6
       ]
     },
     {
@@ -996,7 +2091,12 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b49-0.jpg",
+          "credit": "Stefanie Powers / TMDB",
+          "source": "https://www.themoviedb.org/person/39762#oiTlbv7QC5qaF1BYTY6Qaij5rtq.jpg",
+          "w": 700,
+          "h": 1050
         },
         {
           "kind": "photo",
@@ -1006,8 +2106,35 @@
           "from": [
             "tmdb"
           ],
-          "at": 8
+          "at": 8,
+          "src": "assets/b49-1.jpg",
+          "credit": "Spencer Tracy / TMDB",
+          "source": "https://www.themoviedb.org/person/12147#4lsD9wJvJESjOM6wdert18klKmK.jpg",
+          "w": 800,
+          "h": 1200,
+          "unchecked": true
         }
+      ],
+      "vo": "vo/b49.flac",
+      "vo_dur": 6.875,
+      "words": [
+        0.08,
+        0.24,
+        0.68,
+        0.8,
+        1.04,
+        1.12,
+        1.52,
+        2.555,
+        2.955,
+        3.275,
+        3.515,
+        3.675,
+        3.915,
+        4.475,
+        4.875,
+        5.275,
+        5.515
       ]
     },
     {
@@ -1022,8 +2149,31 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b50-0.jpg",
+          "credit": "Austin Powers in Goldmember (2002) / TMDB",
+          "source": "https://www.themoviedb.org/movie/818#kuPpElzfYnzsCye0hF8EbJSrvwo.jpg",
+          "w": 1920,
+          "h": 1080
         }
+      ],
+      "vo": "vo/b50.flac",
+      "vo_dur": 4.88,
+      "words": [
+        0.08,
+        0.24,
+        0.4,
+        0.64,
+        0.96,
+        1.52,
+        1.76,
+        2,
+        2.24,
+        2.56,
+        2.72,
+        2.96,
+        3.28,
+        3.6
       ]
     },
     {
@@ -1038,7 +2188,12 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b51-0.jpg",
+          "credit": "Broken Lance (1954) / TMDB",
+          "source": "https://www.themoviedb.org/movie/42328#xwX1iuztJPR86EXOwa1FVCconMD.jpg",
+          "w": 1693,
+          "h": 952
         },
         {
           "kind": "photo",
@@ -1049,10 +2204,43 @@
           "from": [
             "tmdb"
           ],
-          "at": 12
+          "at": 12,
+          "src": "assets/b51-1.jpg",
+          "credit": "A Kiss Before Dying (1956) / TMDB",
+          "source": "https://www.themoviedb.org/movie/53712#eOnvnsTi7twr8yBEC2iHiAcXyv5.jpg",
+          "w": 1436,
+          "h": 808
         }
       ],
-      "year": 1954
+      "year": 1954,
+      "vo": "vo/b51.flac",
+      "vo_dur": 10.165,
+      "words": [
+        0.08,
+        0.24,
+        0.48,
+        0.88,
+        1.28,
+        2,
+        2.4,
+        2.88,
+        3.12,
+        3.44,
+        4.405,
+        4.725,
+        5.125,
+        5.605,
+        5.765,
+        5.925,
+        6.085,
+        6.805,
+        7.285,
+        7.925,
+        8.245,
+        8.405,
+        8.645,
+        9.045
+      ]
     },
     {
       "seg": "line",
@@ -1065,8 +2253,33 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b52-0.jpg",
+          "credit": "Robert Wagner / TMDB",
+          "source": "https://www.themoviedb.org/person/9208#kmhHdvSbco83MfWFLtEKYLfIoHY.jpg",
+          "w": 1500,
+          "h": 2250
         }
+      ],
+      "vo": "vo/b52.flac",
+      "vo_dur": 4,
+      "words": [
+        0.08,
+        0.4,
+        0.64,
+        0.88,
+        1.04,
+        1.28,
+        1.68,
+        1.92,
+        2.08,
+        2.24,
+        2.32,
+        2.4,
+        2.56,
+        2.8,
+        2.88,
+        3.34
       ]
     },
     {
@@ -1081,8 +2294,26 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b53-0.jpg",
+          "credit": "A Kiss Before Dying (1956) / TMDB",
+          "source": "https://www.themoviedb.org/movie/53712#t7nFdP6dVGoBShaf1CQ3OHyUVKd.jpg",
+          "w": 1434,
+          "h": 807
         }
+      ],
+      "vo": "vo/b53.flac",
+      "vo_dur": 3.825,
+      "words": [
+        0.08,
+        0.32,
+        0.72,
+        0.96,
+        1.2,
+        1.44,
+        1.6,
+        1.92,
+        2.72
       ]
     },
     {
@@ -1096,10 +2327,32 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b54-0.jpg",
+          "credit": "Robert Wagner / TMDB",
+          "source": "https://www.themoviedb.org/person/9208#zVzhqlniaxOi9ux60LtWcZL4bCu.jpg",
+          "w": 1200,
+          "h": 1800
         }
       ],
-      "year": 1968
+      "year": 1968,
+      "vo": "vo/b54.flac",
+      "vo_dur": 4,
+      "words": [
+        0.08,
+        0.4,
+        0.64,
+        0.8,
+        1.04,
+        1.2,
+        1.36,
+        1.52,
+        2.04,
+        2.24,
+        2.56,
+        2.72,
+        2.88
+      ]
     },
     {
       "seg": "line",
@@ -1113,8 +2366,23 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b55-0.jpg",
+          "credit": "Daddy Long Legs (1955) / TMDB",
+          "source": "https://www.themoviedb.org/movie/33218#tImYylyiPeGWBu2Hn3dgv0853kO.jpg",
+          "w": 1280,
+          "h": 720
         }
+      ],
+      "vo": "vo/b55.flac",
+      "vo_dur": 2.64,
+      "words": [
+        0.08,
+        0.4,
+        0.72,
+        1.04,
+        1.2,
+        1.44
       ]
     },
     {
@@ -1128,7 +2396,12 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b56-0.jpg",
+          "credit": "Stefanie Powers / TMDB",
+          "source": "https://www.themoviedb.org/person/39762#GYhZTPDbDriskfQGS1uUjm3YBa.jpg",
+          "w": 872,
+          "h": 1307
         },
         {
           "kind": "photo",
@@ -1139,11 +2412,37 @@
           "from": [
             "tmdb"
           ],
-          "at": 8
+          "at": 8,
+          "src": "assets/b56-1.jpg",
+          "credit": "The True Story of Jesse James (1957) / TMDB",
+          "source": "https://www.themoviedb.org/movie/83354#AaQQiWieKb7pwNBrwvXobaPh3pF.jpg",
+          "w": 1440,
+          "h": 810
         }
       ],
       "year": 1979,
-      "mode": "onair"
+      "mode": "onair",
+      "vo": "vo/b56.flac",
+      "vo_dur": 7.105,
+      "words": [
+        0.08,
+        0.24,
+        0.48,
+        0.88,
+        1.2,
+        1.52,
+        1.84,
+        2.08,
+        2.72,
+        2.88,
+        3.28,
+        3.52,
+        3.6,
+        3.92,
+        4.64,
+        5.12,
+        5.66
+      ]
     },
     {
       "seg": "line",
@@ -1157,8 +2456,24 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b57-0.jpg",
+          "credit": "Austin Powers in Goldmember (2002) / TMDB",
+          "source": "https://www.themoviedb.org/movie/818#2U0sF8StXUECjs02KYxnWka48WN.jpg",
+          "w": 2800,
+          "h": 1575
         }
+      ],
+      "vo": "vo/b57.flac",
+      "vo_dur": 2.96,
+      "words": [
+        0.08,
+        0.32,
+        0.64,
+        1.04,
+        1.28,
+        1.44,
+        1.76
       ]
     },
     {
@@ -1172,8 +2487,21 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b58.flac",
+      "vo_dur": 3.36,
+      "words": [
+        0.08,
+        0.4,
+        0.8,
+        1.12,
+        1.36,
+        1.6,
+        1.76,
+        2.08
       ]
     },
     {
@@ -1187,8 +2515,28 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b59-0.jpg",
+          "credit": "Fred Astaire / TMDB",
+          "source": "https://www.themoviedb.org/person/30181#UIV9CFwGjNWLPFIVrOGKepZpXr.jpg",
+          "w": 742,
+          "h": 1113
         }
+      ],
+      "vo": "vo/b59.flac",
+      "vo_dur": 3.84,
+      "words": [
+        0.08,
+        0.32,
+        0.72,
+        0.96,
+        1.2,
+        1.84,
+        2,
+        2.16,
+        2.48,
+        2.64,
+        2.72
       ]
     },
     {
@@ -1202,8 +2550,25 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b60-0.jpg",
+          "credit": "Jill St. John / TMDB",
+          "source": "https://www.themoviedb.org/person/10190#o0LKSONTaFmjuf9ntKa4oVbOLKq.jpg",
+          "w": 1193,
+          "h": 1790
         }
+      ],
+      "vo": "vo/b60.flac",
+      "vo_dur": 4.625,
+      "words": [
+        0.08,
+        0.56,
+        1.04,
+        1.6,
+        2.08,
+        2.56,
+        2.8,
+        3.42
       ]
     },
     {
@@ -1217,7 +2582,12 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b61-0.jpg",
+          "credit": "Natalie Wood / TMDB",
+          "source": "https://www.themoviedb.org/person/2769#6me9oS7GV1VjejWV61XD6y7fVA1.jpg",
+          "w": 1867,
+          "h": 2800
         },
         {
           "kind": "photo",
@@ -1227,8 +2597,42 @@
           "from": [
             "tmdb"
           ],
-          "at": 12
+          "at": 12,
+          "src": "assets/b61-1.jpg",
+          "credit": "Jill St. John / TMDB",
+          "source": "https://www.themoviedb.org/person/10190#iPucGGXtUgsAH84n58idkEmh4ej.jpg",
+          "w": 724,
+          "h": 1086
         }
+      ],
+      "vo": "vo/b61.flac",
+      "vo_dur": 9.87,
+      "words": [
+        0.08,
+        0.4,
+        0.72,
+        1.28,
+        1.52,
+        2.48,
+        2.96,
+        3.12,
+        3.28,
+        3.84,
+        4,
+        4.24,
+        4.4,
+        4.88,
+        5.28,
+        5.44,
+        5.68,
+        6,
+        6.88,
+        7.28,
+        7.76,
+        8.16,
+        8.32,
+        8.56,
+        8.8
       ]
     },
     {
@@ -1248,7 +2652,13 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b63-0.jpg",
+          "credit": "Vertigo (1958) / TMDB",
+          "source": "https://www.themoviedb.org/movie/426#rtVwkTqllcmyY4TVOycgVBHppWf.jpg",
+          "w": 2800,
+          "h": 1575,
+          "unchecked": true
         },
         {
           "kind": "photo",
@@ -1258,14 +2668,47 @@
           "from": [
             "tmdb"
           ],
-          "at": 12
+          "at": 12,
+          "src": "assets/b63-1.jpg",
+          "credit": "Kim Novak / TMDB",
+          "source": "https://www.themoviedb.org/person/5729#wQYlkzNBJkvFAY3R0FQZfwLhTDx.jpg",
+          "w": 565,
+          "h": 846
         }
       ],
       "lower": {
         "name": "Kim Novak",
         "role": "Actress, born 1933"
       },
-      "year": 1958
+      "year": 1958,
+      "vo": "vo/b63.flac",
+      "vo_dur": 7.745,
+      "words": [
+        0.08,
+        0.48,
+        0.64,
+        0.88,
+        1.04,
+        1.44,
+        2.08,
+        2.48,
+        2.72,
+        3.04,
+        3.36,
+        3.6,
+        3.76,
+        3.92,
+        4.16,
+        4.305,
+        4.625,
+        4.985,
+        5.105,
+        5.345,
+        5.585,
+        5.985,
+        6.305,
+        6.625
+      ]
     },
     {
       "seg": "line",
@@ -1279,8 +2722,21 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b64-0.jpg",
+          "credit": "Vertigo (1958) / TMDB",
+          "source": "https://www.themoviedb.org/movie/426#7wt1DA7duYtUitwZs4ChV3VYGRx.jpg",
+          "w": 1920,
+          "h": 1080
         }
+      ],
+      "vo": "vo/b64.flac",
+      "vo_dur": 2.16,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.72
       ]
     },
     {
@@ -1295,7 +2751,12 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b65-0.jpg",
+          "credit": "Vertigo (1958) / TMDB",
+          "source": "https://www.themoviedb.org/movie/426#dg9escdBIAAATxlUeTya9gurTtI.jpg",
+          "w": 1000,
+          "h": 1500
         },
         {
           "kind": "photo",
@@ -1305,8 +2766,45 @@
           "from": [
             "tmdb"
           ],
-          "at": 14
+          "at": 14,
+          "src": "assets/b65-1.jpg",
+          "credit": "Alfred Hitchcock / TMDB",
+          "source": "https://www.themoviedb.org/person/2636#osE39XteDT85B6sML8uTXFFv1sb.jpg",
+          "w": 667,
+          "h": 1000
         }
+      ],
+      "vo": "vo/b65.flac",
+      "vo_dur": 7.52,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        0.8,
+        1.04,
+        1.2,
+        1.36,
+        1.52,
+        1.92,
+        2.32,
+        2.48,
+        2.8,
+        2.96,
+        3.2,
+        3.36,
+        3.6,
+        3.84,
+        3.92,
+        4.08,
+        4.4,
+        4.56,
+        4.8,
+        4.96,
+        5.2,
+        5.52,
+        5.76,
+        6,
+        6.4
       ]
     },
     {
@@ -1320,8 +2818,25 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b66-0.jpg",
+          "credit": "James Stewart / TMDB",
+          "source": "https://www.themoviedb.org/person/854#3CU3yG3rCTlG3SwxI9iUOzfHtfX.jpg",
+          "w": 1000,
+          "h": 1500
         }
+      ],
+      "vo": "vo/b66.flac",
+      "vo_dur": 3.495,
+      "words": [
+        0.08,
+        0.48,
+        0.72,
+        0.88,
+        1.36,
+        1.76,
+        1.92,
+        2
       ]
     },
     {
@@ -1336,8 +2851,26 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b67-0.jpg",
+          "credit": "Picnic (1955) / TMDB",
+          "source": "https://www.themoviedb.org/movie/39940#pI4l6pRclnUWUSE1YGbLghvymCc.jpg",
+          "w": 1280,
+          "h": 720
         }
+      ],
+      "vo": "vo/b67.flac",
+      "vo_dur": 3.76,
+      "words": [
+        0.08,
+        0.8,
+        0.96,
+        1.2,
+        1.36,
+        1.52,
+        1.84,
+        2.16,
+        2.56
       ]
     },
     {
@@ -1352,8 +2885,32 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b68-0.jpg",
+          "credit": "Picnic (1955) / TMDB",
+          "source": "https://www.themoviedb.org/movie/39940#zfGo3ytslQ6ru6b3ADuQQvJUNyL.jpg",
+          "w": 2800,
+          "h": 1575
         }
+      ],
+      "vo": "vo/b68.flac",
+      "vo_dur": 4.56,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.72,
+        0.8,
+        1.12,
+        1.28,
+        1.44,
+        1.84,
+        2.16,
+        2.64,
+        3.26,
+        3.4,
+        3.54,
+        3.68
       ]
     },
     {
@@ -1367,7 +2924,12 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b69-0.jpg",
+          "credit": "Sammy Davis Jr. / TMDB",
+          "source": "https://www.themoviedb.org/person/20156#b6UVWbUBAR280fSC85FgyPSmxHe.jpg",
+          "w": 1334,
+          "h": 2000
         },
         {
           "kind": "photo",
@@ -1378,10 +2940,48 @@
           "from": [
             "tmdb"
           ],
-          "at": 14
+          "at": 14,
+          "src": "assets/b69-1.jpg",
+          "credit": "The Man with the Golden Arm (1955) / TMDB",
+          "source": "https://www.themoviedb.org/movie/541#3biBcohe172vLq243lFKreiEOwA.jpg",
+          "w": 1280,
+          "h": 720
         }
       ],
-      "year": 1958
+      "year": 1958,
+      "vo": "vo/b69.flac",
+      "vo_dur": 10.135,
+      "words": [
+        0.08,
+        0.4,
+        0.64,
+        0.72,
+        0.96,
+        1.12,
+        1.44,
+        2.04,
+        2.24,
+        2.4,
+        2.56,
+        2.8,
+        3.655,
+        3.975,
+        4.135,
+        4.295,
+        4.535,
+        4.695,
+        5.255,
+        5.895,
+        6.135,
+        6.775,
+        7.255,
+        7.655,
+        7.895,
+        8.055,
+        8.375,
+        8.615,
+        8.775
+      ]
     },
     {
       "seg": "line",
@@ -1395,8 +2995,32 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b70-0.jpg",
+          "credit": "Pal Joey (1957) / TMDB",
+          "source": "https://www.themoviedb.org/movie/33734#aDFQRANjuP90srmxLfxVntEAi83.jpg",
+          "w": 1811,
+          "h": 1019
         }
+      ],
+      "vo": "vo/b70.flac",
+      "vo_dur": 5.12,
+      "words": [
+        0.08,
+        0.48,
+        0.72,
+        1.12,
+        1.6,
+        1.68,
+        1.84,
+        2,
+        2.4,
+        2.64,
+        2.8,
+        3.04,
+        3.68,
+        3.92,
+        4.08
       ]
     },
     {
@@ -1410,8 +3034,33 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b71-0.jpg",
+          "credit": "Sammy Davis Jr. / TMDB",
+          "source": "https://www.themoviedb.org/person/20156#tYs0JhW8DqJxLC6s3PhHH5VPJEe.jpg",
+          "w": 1867,
+          "h": 2800
         }
+      ],
+      "vo": "vo/b71.flac",
+      "vo_dur": 5.595,
+      "words": [
+        0.08,
+        0.32,
+        0.56,
+        0.88,
+        1.12,
+        1.36,
+        1.68,
+        2.08,
+        2.48,
+        2.8,
+        2.96,
+        3.12,
+        3.675,
+        3.915,
+        4.155,
+        4.315
       ]
     },
     {
@@ -1426,8 +3075,31 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b72-0.jpg",
+          "credit": "Bell, Book and Candle (1958) / TMDB",
+          "source": "https://www.themoviedb.org/movie/2006#y5e5MTZtbMesmJ7EYgBdlceMcWq.jpg",
+          "w": 1920,
+          "h": 1080
         }
+      ],
+      "vo": "vo/b72.flac",
+      "vo_dur": 4.08,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.64,
+        1.04,
+        1.28,
+        1.52,
+        1.76,
+        1.92,
+        2.16,
+        2.32,
+        2.48,
+        2.72,
+        2.88
       ]
     },
     {
@@ -1440,12 +3112,20 @@
           "star": false,
           "from": [
             "commons"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "kinetic": {
         "text": "Ninety-three."
-      }
+      },
+      "vo": "vo/b73.flac",
+      "vo_dur": 2.08,
+      "words": [
+        0.08,
+        0.32,
+        0.56
+      ]
     },
     {
       "seg": "line",
@@ -1458,7 +3138,12 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b74-0.jpg",
+          "credit": "James Stewart / TMDB",
+          "source": "https://www.themoviedb.org/person/854#AbrpHiW4vc6mknXVDCLTO3EEHeT.jpg",
+          "w": 1360,
+          "h": 2040
         },
         {
           "kind": "photo",
@@ -1467,8 +3152,40 @@
           "from": [
             "commons"
           ],
-          "at": 14
+          "at": 14,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b74.flac",
+      "vo_dur": 11.545,
+      "words": [
+        0.08,
+        0.84,
+        1.36,
+        1.52,
+        2.08,
+        2.4,
+        2.8,
+        3.44,
+        4,
+        4.56,
+        4.72,
+        5.545,
+        6.185,
+        6.345,
+        6.905,
+        7.225,
+        7.385,
+        7.625,
+        8.185,
+        8.425,
+        8.585,
+        8.825,
+        8.985,
+        9.305,
+        9.465,
+        9.705,
+        10.185
       ]
     },
     {
@@ -1482,7 +3199,12 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b75-0.jpg",
+          "credit": "Kim Novak / TMDB",
+          "source": "https://www.themoviedb.org/person/5729#xvIOwqOD1BXkpFZEwzkb6aamaEL.jpg",
+          "w": 1287,
+          "h": 1930
         }
       ],
       "split": {
@@ -1491,7 +3213,21 @@
         "left_text": "Where to stand",
         "right_text": "What to think",
         "diagonal": true
-      }
+      },
+      "vo": "vo/b75.flac",
+      "vo_dur": 3.2,
+      "words": [
+        0.08,
+        0.56,
+        0.8,
+        0.96,
+        1.12,
+        1.36,
+        1.52,
+        1.76,
+        2,
+        2.08
+      ]
     },
     {
       "seg": "line",
@@ -1505,8 +3241,27 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b76-0.jpg",
+          "credit": "Vertigo (1958) / TMDB",
+          "source": "https://www.themoviedb.org/movie/426#77aHwg1SCy89rfvQtiruPU58qEV.jpg",
+          "w": 1920,
+          "h": 1080
         }
+      ],
+      "vo": "vo/b76.flac",
+      "vo_dur": 2.35,
+      "words": [
+        0.08,
+        0.32,
+        0.56,
+        0.72,
+        0.88,
+        1.04,
+        1.2,
+        1.44,
+        1.6,
+        1.76
       ]
     },
     {
@@ -1525,7 +3280,12 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b78-0.jpg",
+          "credit": "James Hong / TMDB",
+          "source": "https://www.themoviedb.org/person/20904#v3lfw5aHOy0paOCx6WHiSnwzbH0.jpg",
+          "w": 960,
+          "h": 1440
         },
         {
           "kind": "photo",
@@ -1536,13 +3296,52 @@
           "from": [
             "tmdb"
           ],
-          "at": 15
+          "at": 15,
+          "src": "assets/b78-1.jpg",
+          "credit": "Chinatown (1974) / TMDB",
+          "source": "https://www.themoviedb.org/movie/829#eJ6kPtua2rEvjxHdCtnIobXJZSf.jpg",
+          "w": 1920,
+          "h": 1080
         }
       ],
       "lower": {
         "name": "James Hong",
         "role": "Actor, born 1929"
-      }
+      },
+      "vo": "vo/b78.flac",
+      "vo_dur": 7.84,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        0.8,
+        0.96,
+        1.28,
+        1.52,
+        1.84,
+        2.08,
+        2.32,
+        2.48,
+        2.8,
+        3.04,
+        3.12,
+        3.28,
+        3.52,
+        3.84,
+        4.16,
+        4.48,
+        4.8,
+        5.2,
+        5.52,
+        5.68,
+        6,
+        6.16,
+        6.4,
+        6.56,
+        6.8,
+        7.04,
+        7.5
+      ]
     },
     {
       "seg": "line",
@@ -1556,7 +3355,12 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b79-0.jpg",
+          "credit": "Blade Runner (1982) / TMDB",
+          "source": "https://www.themoviedb.org/movie/78#2spEHYDcyE9r9mS7AFEscfKVDzO.jpg",
+          "w": 2800,
+          "h": 1575
         },
         {
           "kind": "photo",
@@ -1567,10 +3371,37 @@
           "from": [
             "tmdb"
           ],
-          "at": 9
+          "at": 9,
+          "src": "assets/b79-1.jpg",
+          "credit": "Big Trouble in Little China (1986) / TMDB",
+          "source": "https://www.themoviedb.org/movie/6978#mAxA5ltgqNXLXlm7PO5XrWSo9U1.jpg",
+          "w": 1920,
+          "h": 1080
         }
       ],
-      "year": 1950
+      "year": 1950,
+      "vo": "vo/b79.flac",
+      "vo_dur": 8.495,
+      "words": [
+        0.08,
+        0.4,
+        0.8,
+        1.12,
+        1.28,
+        1.44,
+        1.76,
+        2.16,
+        2.72,
+        3.12,
+        3.6,
+        4.24,
+        4.72,
+        5.135,
+        5.775,
+        6.335,
+        6.655,
+        6.975
+      ]
     },
     {
       "seg": "line",
@@ -1584,8 +3415,27 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b80-0.jpg",
+          "credit": "Kung Fu Panda (2008) / TMDB",
+          "source": "https://www.themoviedb.org/movie/9502#qdthf9WrRDSaIkGVQGhhJ9pz1hn.jpg",
+          "w": 1920,
+          "h": 1080
         }
+      ],
+      "vo": "vo/b80.flac",
+      "vo_dur": 4.08,
+      "words": [
+        0.08,
+        0.4,
+        0.72,
+        1.04,
+        1.28,
+        1.52,
+        1.84,
+        2,
+        2.32,
+        2.64
       ]
     },
     {
@@ -1599,8 +3449,32 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b81-0.jpg",
+          "credit": "Hawaii () / TMDB",
+          "source": "https://www.themoviedb.org/person/20904#q603Pqq6NCugD4K7xouYe2vs2lg.jpg",
+          "w": 1920,
+          "h": 1080
         }
+      ],
+      "vo": "vo/b81.flac",
+      "vo_dur": 5.055,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.8,
+        0.88,
+        1.2,
+        1.44,
+        1.6,
+        1.84,
+        2.16,
+        2.8,
+        3.04,
+        3.36,
+        3.6,
+        3.84
       ]
     },
     {
@@ -1615,10 +3489,31 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b82-0.jpg",
+          "credit": "Chinatown (1974) / TMDB",
+          "source": "https://www.themoviedb.org/movie/829#pyvkujOZ5qvY2NlQVC71flfgVWE.jpg",
+          "w": 1920,
+          "h": 1080
         }
       ],
-      "year": 1974
+      "year": 1974,
+      "vo": "vo/b82.flac",
+      "vo_dur": 4.48,
+      "words": [
+        0.08,
+        0.32,
+        1.04,
+        1.28,
+        1.52,
+        1.6,
+        1.76,
+        2.24,
+        2.32,
+        2.48,
+        2.88,
+        3.66
+      ]
     },
     {
       "seg": "line",
@@ -1632,10 +3527,29 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b83-0.jpg",
+          "credit": "Blade Runner (1982) / TMDB",
+          "source": "https://www.themoviedb.org/movie/78#qr7dUqleMRd0VgollazbmyP9XjI.jpg",
+          "w": 2800,
+          "h": 1575
         }
       ],
-      "year": 1982
+      "year": 1982,
+      "vo": "vo/b83.flac",
+      "vo_dur": 3.76,
+      "words": [
+        0.08,
+        0.4,
+        0.72,
+        1.04,
+        1.2,
+        1.44,
+        1.92,
+        2.4,
+        2.64,
+        2.8
+      ]
     },
     {
       "seg": "line",
@@ -1649,7 +3563,12 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b84-0.jpg",
+          "credit": "Big Trouble in Little China (1986) / TMDB",
+          "source": "https://www.themoviedb.org/movie/6978#7LK2053iOtiat3MeWM3S4MZ2mXK.jpg",
+          "w": 1921,
+          "h": 1080
         },
         {
           "kind": "photo",
@@ -1659,10 +3578,37 @@
           "from": [
             "tmdb"
           ],
-          "at": 9
+          "at": 9,
+          "src": "assets/b84-1.jpg",
+          "credit": "John Carpenter / TMDB",
+          "source": "https://www.themoviedb.org/person/11770#3Qp0mg61u1qSZNJh30BFEUZrIMG.jpg",
+          "w": 1000,
+          "h": 1500
         }
       ],
-      "year": 1986
+      "year": 1986,
+      "vo": "vo/b84.flac",
+      "vo_dur": 5.605,
+      "words": [
+        0.08,
+        0.32,
+        0.56,
+        0.88,
+        1.04,
+        1.28,
+        1.76,
+        1.92,
+        2.08,
+        2.24,
+        2.4,
+        2.48,
+        2.96,
+        3.52,
+        3.84,
+        4.08,
+        4.7,
+        5
+      ]
     },
     {
       "seg": "line",
@@ -1676,7 +3622,12 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b85-0.jpg",
+          "credit": "Kung Fu Panda (2008) / TMDB",
+          "source": "https://www.themoviedb.org/movie/9502#d1RHScaZc7I8j0lDke1c4AxI435.jpg",
+          "w": 2800,
+          "h": 1575
         },
         {
           "kind": "photo",
@@ -1685,8 +3636,30 @@
           "from": [
             "commons"
           ],
-          "at": 8
+          "at": 8,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b85.flac",
+      "vo_dur": 4.96,
+      "words": [
+        0.08,
+        0.32,
+        0.56,
+        0.8,
+        0.96,
+        1.12,
+        1.28,
+        1.44,
+        1.6,
+        1.84,
+        2.16,
+        2.56,
+        2.96,
+        3.12,
+        3.28,
+        3.6,
+        3.76
       ]
     },
     {
@@ -1699,7 +3672,8 @@
           "star": false,
           "from": [
             "commons"
-          ]
+          ],
+          "tries": 1
         },
         {
           "kind": "photo",
@@ -1709,8 +3683,36 @@
           "from": [
             "tmdb"
           ],
-          "at": 10
+          "at": 10,
+          "src": "assets/b86-1.jpg",
+          "credit": "Jack Nicholson / TMDB",
+          "source": "https://www.themoviedb.org/person/514#6h12pZsgj3WWjMtykUgfLkLEBWz.jpg",
+          "w": 897,
+          "h": 1345
         }
+      ],
+      "vo": "vo/b86.flac",
+      "vo_dur": 5.52,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        1.04,
+        1.28,
+        1.52,
+        1.92,
+        2.08,
+        2.24,
+        2.56,
+        2.72,
+        3.04,
+        3.2,
+        3.36,
+        3.6,
+        3.68,
+        3.92,
+        4.08,
+        4.24
       ]
     },
     {
@@ -1723,8 +3725,25 @@
           "star": false,
           "from": [
             "commons"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b87.flac",
+      "vo_dur": 4.445,
+      "words": [
+        0.08,
+        0.32,
+        1.04,
+        1.2,
+        1.6,
+        1.76,
+        2.08,
+        2.32,
+        2.48,
+        2.96,
+        3.28,
+        3.44
       ]
     },
     {
@@ -1737,8 +3756,25 @@
           "star": false,
           "from": [
             "commons"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b88.flac",
+      "vo_dur": 5.04,
+      "words": [
+        0.08,
+        0.4,
+        1.04,
+        1.2,
+        1.68,
+        1.84,
+        2.24,
+        2.56,
+        2.88,
+        3.28,
+        3.44,
+        4.14
       ]
     },
     {
@@ -1752,7 +3788,12 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b89-0.jpg",
+          "credit": "Roman Polanski / TMDB",
+          "source": "https://www.themoviedb.org/person/3556#yHwHSXdZatkoLgIjPeW14GKlrZs.jpg",
+          "w": 1867,
+          "h": 2800
         },
         {
           "kind": "photo",
@@ -1762,11 +3803,49 @@
           "from": [
             "tmdb"
           ],
-          "at": 14
+          "at": 14,
+          "src": "assets/b89-1.jpg",
+          "credit": "Harrison Ford / TMDB",
+          "source": "https://www.themoviedb.org/person/3#pjBMJVPpcZK23Vt1nzr1zEBTWrP.jpg",
+          "w": 727,
+          "h": 1091
         }
       ],
       "mode": "offair",
-      "truth": "September 2026: / James Hong's memoir, You've Seen Me Before."
+      "truth": "September 2026: / James Hong's memoir, You've Seen Me Before.",
+      "vo": "vo/b89.flac",
+      "vo_dur": 11.365,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        1.48,
+        1.92,
+        2.16,
+        2.96,
+        3.12,
+        3.52,
+        3.68,
+        4.08,
+        4.4,
+        4.64,
+        4.96,
+        5.28,
+        5.52,
+        5.76,
+        6.32,
+        6.72,
+        7.2,
+        7.52,
+        7.84,
+        8.08,
+        8.4,
+        8.56,
+        9.205,
+        9.685,
+        9.845,
+        10.085
+      ]
     },
     {
       "seg": "line",
@@ -1779,12 +3858,33 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b90-0.jpg",
+          "credit": "James Hong / TMDB",
+          "source": "https://www.themoviedb.org/person/20904#zk6Psj3bB7FnA6oJnCOixsaEl1I.jpg",
+          "w": 975,
+          "h": 1463
         }
       ],
       "kinetic": {
         "text": "You've Seen Me Before."
-      }
+      },
+      "vo": "vo/b90.flac",
+      "vo_dur": 3.84,
+      "words": [
+        0.08,
+        0.48,
+        0.64,
+        1.04,
+        1.2,
+        1.36,
+        1.52,
+        1.76,
+        1.92,
+        2.16,
+        2.32,
+        2.64
+      ]
     },
     {
       "seg": "line",
@@ -1798,12 +3898,24 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b91-0.jpg",
+          "credit": "Chinatown (1974) / TMDB",
+          "source": "https://www.themoviedb.org/movie/829#bsoAg22remHKL5O0xJH0m9DX6Pu.jpg",
+          "w": 2560,
+          "h": 1440
         }
       ],
       "kinetic": {
         "text": "In his own words."
-      }
+      },
+      "vo": "vo/b91.flac",
+      "vo_dur": 1.47,
+      "words": [
+        0.08,
+        0.32,
+        0.56
+      ]
     },
     {
       "seg": "chapter",
@@ -1822,7 +3934,12 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b93-0.jpg",
+          "credit": "The Birds (1963) / TMDB",
+          "source": "https://www.themoviedb.org/movie/571#98qofsLB8HwPsmlq0HczQTt8BcS.jpg",
+          "w": 2800,
+          "h": 1575
         },
         {
           "kind": "photo",
@@ -1832,14 +3949,45 @@
           "from": [
             "tmdb"
           ],
-          "at": 11
+          "at": 11,
+          "src": "assets/b93-1.jpg",
+          "credit": "Tippi Hedren / TMDB",
+          "source": "https://www.themoviedb.org/person/6929#7BrleQqFVU4d0sMDDHLbeJfyqBf.jpg",
+          "w": 1005,
+          "h": 1508
         }
       ],
       "lower": {
         "name": "Tippi Hedren",
         "role": "Actress, born 1930"
       },
-      "year": 1963
+      "year": 1963,
+      "vo": "vo/b93.flac",
+      "vo_dur": 7.795,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        0.8,
+        0.96,
+        1.6,
+        2,
+        2.4,
+        2.64,
+        2.88,
+        3.28,
+        3.84,
+        4.24,
+        4.48,
+        4.8,
+        4.96,
+        5.12,
+        5.52,
+        5.84,
+        6.16,
+        6.32,
+        6.56
+      ]
     },
     {
       "seg": "line",
@@ -1853,7 +4001,12 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b94-0.jpg",
+          "credit": "The Birds (1963) / TMDB",
+          "source": "https://www.themoviedb.org/movie/571#eClg8QPg8mwB6INIC4pyR5pAbDr.jpg",
+          "w": 1800,
+          "h": 2700
         },
         {
           "kind": "photo",
@@ -1864,8 +4017,38 @@
           "from": [
             "tmdb"
           ],
-          "at": 10
+          "at": 10,
+          "src": "assets/b94-1.jpg",
+          "credit": "The Birds (1963) / TMDB",
+          "source": "https://www.themoviedb.org/movie/571#chrEy1X4znoTlesC1o12ovrIeiz.jpg",
+          "w": 2800,
+          "h": 1575
         }
+      ],
+      "vo": "vo/b94.flac",
+      "vo_dur": 8.64,
+      "words": [
+        0.08,
+        0.44,
+        0.56,
+        0.88,
+        1.12,
+        1.36,
+        1.52,
+        1.68,
+        1.84,
+        2.08,
+        2.56,
+        2.8,
+        4.32,
+        4.56,
+        4.8,
+        4.96,
+        5.44,
+        5.84,
+        6.24,
+        7,
+        7.28
       ]
     },
     {
@@ -1880,8 +4063,29 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b95-0.jpg",
+          "credit": "The Birds (1963) / TMDB",
+          "source": "https://www.themoviedb.org/movie/571#qAw8vpFBDqkvxg2OFww1BzuUWYr.jpg",
+          "w": 2800,
+          "h": 1575
         }
+      ],
+      "vo": "vo/b95.flac",
+      "vo_dur": 4.755,
+      "words": [
+        0.08,
+        0.4,
+        0.96,
+        1.28,
+        1.68,
+        1.84,
+        2.48,
+        2.8,
+        2.96,
+        3.12,
+        3.44,
+        3.98
       ]
     },
     {
@@ -1896,7 +4100,12 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b96-0.jpg",
+          "credit": "The Birds (1963) / TMDB",
+          "source": "https://www.themoviedb.org/movie/571#hmagoYonLpb2wMTRkzWvBh9gHSq.jpg",
+          "w": 500,
+          "h": 750
         },
         {
           "kind": "photo",
@@ -1907,8 +4116,35 @@
           "from": [
             "tmdb"
           ],
-          "at": 9
+          "at": 9,
+          "src": "assets/b96-1.jpg",
+          "credit": "Marnie (1964) / TMDB",
+          "source": "https://www.themoviedb.org/movie/506#oim2SUGZfBim2GtPekS7Ii8vAdp.jpg",
+          "w": 1280,
+          "h": 720
         }
+      ],
+      "vo": "vo/b96.flac",
+      "vo_dur": 5.62,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        0.72,
+        0.88,
+        0.96,
+        1.2,
+        1.36,
+        1.52,
+        1.92,
+        2.24,
+        2.4,
+        2.56,
+        2.8,
+        3.44,
+        3.76,
+        4,
+        4.32
       ]
     },
     {
@@ -1922,8 +4158,33 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b97-0.jpg",
+          "credit": "Alfred Hitchcock / TMDB",
+          "source": "https://www.themoviedb.org/person/2636#zURkJy1gwUNuVvFN8Emr0f5T2AO.jpg",
+          "w": 1000,
+          "h": 1500
         }
+      ],
+      "vo": "vo/b97.flac",
+      "vo_dur": 6.115,
+      "words": [
+        0.08,
+        0.38,
+        0.78,
+        1.18,
+        1.66,
+        1.9,
+        2.06,
+        2.54,
+        2.86,
+        3.5,
+        3.82,
+        3.98,
+        4.22,
+        4.7,
+        4.94,
+        5.18
       ]
     },
     {
@@ -1937,7 +4198,12 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b98-0.jpg",
+          "credit": "Melanie Griffith / TMDB",
+          "source": "https://www.themoviedb.org/person/29369#mq5VpOSPlNxSHqccXXZiy0LBXgC.jpg",
+          "w": 1867,
+          "h": 2800
         },
         {
           "kind": "photo",
@@ -1947,8 +4213,39 @@
           "from": [
             "tmdb"
           ],
-          "at": 11
+          "at": 11,
+          "src": "assets/b98-1.jpg",
+          "credit": "Dakota Johnson / TMDB",
+          "source": "https://www.themoviedb.org/person/118545#bSfVBJ8S3F1MPpCmIWb8UJcUZGP.jpg",
+          "w": 1530,
+          "h": 2295
         }
+      ],
+      "vo": "vo/b98.flac",
+      "vo_dur": 7.68,
+      "words": [
+        0.08,
+        0.4,
+        0.72,
+        1.04,
+        1.28,
+        1.44,
+        1.76,
+        2.08,
+        2.24,
+        2.56,
+        2.96,
+        3.6,
+        4.08,
+        4.32,
+        4.48,
+        4.88,
+        5.28,
+        5.52,
+        5.76,
+        5.92,
+        6.16,
+        6.56
       ]
     },
     {
@@ -1961,7 +4258,8 @@
           "star": false,
           "from": [
             "commons"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "split": {
@@ -1970,7 +4268,26 @@
         "left_text": "The Birds",
         "right_text": "Big cats",
         "diagonal": true
-      }
+      },
+      "vo": "vo/b99.flac",
+      "vo_dur": 5.275,
+      "words": [
+        0.08,
+        0.56,
+        0.8,
+        1.12,
+        1.28,
+        1.68,
+        2.08,
+        2.24,
+        2.64,
+        2.88,
+        3.2,
+        3.44,
+        3.6,
+        3.92,
+        4.24
+      ]
     },
     {
       "seg": "line",
@@ -1982,8 +4299,28 @@
           "star": false,
           "from": [
             "commons"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b100.flac",
+      "vo_dur": 6.96,
+      "words": [
+        0.08,
+        0.32,
+        0.88,
+        1.4,
+        1.76,
+        2.32,
+        2.56,
+        2.88,
+        4.16,
+        4.4,
+        4.88,
+        5.36,
+        5.52,
+        5.68,
+        6
       ]
     },
     {
@@ -1998,8 +4335,24 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b101-0.jpg",
+          "credit": "Working Girl (1988) / TMDB",
+          "source": "https://www.themoviedb.org/movie/3525#lRWIiRSOMH7qQT6UGcmx8Uykix3.jpg",
+          "w": 1920,
+          "h": 1080
         }
+      ],
+      "vo": "vo/b101.flac",
+      "vo_dur": 3.44,
+      "words": [
+        0.08,
+        0.32,
+        0.72,
+        1.28,
+        1.84,
+        2,
+        2.24
       ]
     },
     {
@@ -2013,8 +4366,27 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b102-0.jpg",
+          "credit": "Melanie Griffith / TMDB",
+          "source": "https://www.themoviedb.org/person/29369#9NQDvprGlRpmSvxJ1ZmYv6oOXW7.jpg",
+          "w": 603,
+          "h": 900
         }
+      ],
+      "vo": "vo/b102.flac",
+      "vo_dur": 4.255,
+      "words": [
+        0.08,
+        0.32,
+        0.56,
+        0.72,
+        1.2,
+        2.08,
+        2.32,
+        2.64,
+        2.88,
+        3.28
       ]
     },
     {
@@ -2028,8 +4400,22 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b103-0.jpg",
+          "credit": "Dakota Johnson / TMDB",
+          "source": "https://www.themoviedb.org/person/118545#qFek0KqpaPV5mVyHHNfAapDE9Tj.jpg",
+          "w": 1867,
+          "h": 2800
         }
+      ],
+      "vo": "vo/b103.flac",
+      "vo_dur": 2.96,
+      "words": [
+        0.08,
+        0.4,
+        0.96,
+        1.2,
+        1.68
       ]
     },
     {
@@ -2043,8 +4429,28 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b104-0.jpg",
+          "credit": "Sean Connery / TMDB",
+          "source": "https://www.themoviedb.org/person/738#hbB676mW62gjsh0f51ICYE11niG.jpg",
+          "w": 789,
+          "h": 1183
         }
+      ],
+      "vo": "vo/b104.flac",
+      "vo_dur": 4.5,
+      "words": [
+        0.08,
+        0.4,
+        0.88,
+        1.2,
+        1.76,
+        1.92,
+        2.16,
+        2.32,
+        2.48,
+        2.8,
+        3.12
       ]
     },
     {
@@ -2057,14 +4463,26 @@
           "star": false,
           "from": [
             "commons"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "figure": {
         "value": 96,
         "label": "Tippi Hedren's age",
         "at": 4
-      }
+      },
+      "vo": "vo/b105.flac",
+      "vo_dur": 3.66,
+      "words": [
+        0.08,
+        0.38,
+        0.78,
+        1.02,
+        1.58,
+        1.82,
+        2.68
+      ]
     },
     {
       "seg": "line",
@@ -2076,8 +4494,25 @@
           "star": false,
           "from": [
             "commons"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b106.flac",
+      "vo_dur": 4.325,
+      "words": [
+        0.08,
+        0.32,
+        0.72,
+        0.96,
+        1.2,
+        1.6,
+        2,
+        2.16,
+        2.4,
+        2.64,
+        2.8,
+        3.36
       ]
     },
     {
@@ -2092,7 +4527,12 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b107-0.jpg",
+          "credit": "The Birds (1963) / TMDB",
+          "source": "https://www.themoviedb.org/movie/571#nNP2Eo48r0xbUQ1atHX9Sb8Q6gu.jpg",
+          "w": 1867,
+          "h": 2800
         },
         {
           "kind": "photo",
@@ -2102,12 +4542,41 @@
           "from": [
             "tmdb"
           ],
-          "at": 10
+          "at": 10,
+          "src": "assets/b107-1.jpg",
+          "credit": "Tippi Hedren / TMDB",
+          "source": "https://www.themoviedb.org/person/6929#uMhXwLMUlTQk0N8g3FaVil0qxEq.jpg",
+          "w": 760,
+          "h": 1140
         }
       ],
       "kinetic": {
         "text": "More than sixty years."
-      }
+      },
+      "vo": "vo/b107.flac",
+      "vo_dur": 5.2,
+      "words": [
+        0.08,
+        0.4,
+        0.64,
+        0.72,
+        0.88,
+        1.04,
+        1.36,
+        1.44,
+        1.76,
+        2,
+        2.32,
+        2.64,
+        2.8,
+        2.96,
+        3.2,
+        3.36,
+        3.52,
+        3.68,
+        3.92,
+        4.24
+      ]
     },
     {
       "seg": "line",
@@ -2121,8 +4590,20 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b108-0.jpg",
+          "credit": "The Birds (1963) / TMDB",
+          "source": "https://www.themoviedb.org/movie/571#il5zDHC5sGe3ZHLhVi3tNFZ9Tt5.jpg",
+          "w": 1920,
+          "h": 1080
         }
+      ],
+      "vo": "vo/b108.flac",
+      "vo_dur": 1.79,
+      "words": [
+        0.08,
+        0.4,
+        0.64
       ]
     },
     {
@@ -2142,13 +4623,38 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b110-0.jpg",
+          "credit": "Two Women (1960) / TMDB",
+          "source": "https://www.themoviedb.org/movie/24167#3TcUsPiVU0fSLX0Mk7lc3DDuzkY.jpg",
+          "w": 2800,
+          "h": 1575
         }
       ],
       "lower": {
         "name": "Sophia Loren",
         "role": "Actress, born 1934"
-      }
+      },
+      "vo": "vo/b110.flac",
+      "vo_dur": 6.365,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.72,
+        0.96,
+        1.28,
+        1.68,
+        1.84,
+        2,
+        2.4,
+        3.04,
+        3.28,
+        3.6,
+        4.08,
+        4.64,
+        5.12
+      ]
     },
     {
       "seg": "line",
@@ -2162,8 +4668,30 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b111-0.jpg",
+          "credit": "Two Women (1960) / TMDB",
+          "source": "https://www.themoviedb.org/movie/24167#wR0Mu6PHIKMgDDcsceu2bkTvqvP.jpg",
+          "w": 1698,
+          "h": 2547
         }
+      ],
+      "vo": "vo/b111.flac",
+      "vo_dur": 5.66,
+      "words": [
+        0.08,
+        0.38,
+        1.06,
+        1.42,
+        1.58,
+        1.9,
+        2.3,
+        2.62,
+        2.94,
+        3.18,
+        3.5,
+        3.74,
+        4.3
       ]
     },
     {
@@ -2177,8 +4705,26 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b112-0.jpg",
+          "credit": "Sophia Loren / TMDB",
+          "source": "https://www.themoviedb.org/person/16757#lxhkn933v8EuBHvfTWSS5SQQnJ4.jpg",
+          "w": 1291,
+          "h": 1937
         }
+      ],
+      "vo": "vo/b112.flac",
+      "vo_dur": 2.8,
+      "words": [
+        0.08,
+        0.4,
+        0.48,
+        0.72,
+        0.88,
+        1.04,
+        1.36,
+        1.6,
+        1.76
       ]
     },
     {
@@ -2193,8 +4739,33 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b113-0.jpg",
+          "credit": "Two Women (1960) / TMDB",
+          "source": "https://www.themoviedb.org/movie/24167#8a3iGbBT6LYD9A7QVfd8TExUtLq.jpg",
+          "w": 1280,
+          "h": 720
         }
+      ],
+      "vo": "vo/b113.flac",
+      "vo_dur": 5.04,
+      "words": [
+        0.08,
+        0.4,
+        0.64,
+        0.88,
+        1.04,
+        1.44,
+        1.6,
+        1.76,
+        2.08,
+        2.32,
+        2.72,
+        2.88,
+        3.04,
+        3.44,
+        3.68,
+        4.16
       ]
     },
     {
@@ -2209,8 +4780,23 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b114-0.jpg",
+          "credit": "Two Women (1960) / TMDB",
+          "source": "https://www.themoviedb.org/movie/24167#bPdqzRg4DyBAjXlFzPmtYrOMnaC.jpg",
+          "w": 1000,
+          "h": 1500
         }
+      ],
+      "vo": "vo/b114.flac",
+      "vo_dur": 2.205,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.72,
+        0.8,
+        1.04
       ]
     },
     {
@@ -2225,7 +4811,12 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b115-0.jpg",
+          "credit": "El Cid (1961) / TMDB",
+          "source": "https://www.themoviedb.org/movie/16638#7V3Ips6p93w7JhpAIm0p9PLCTLZ.jpg",
+          "w": 1920,
+          "h": 1080
         },
         {
           "kind": "photo",
@@ -2236,10 +4827,50 @@
           "from": [
             "tmdb"
           ],
-          "at": 16
+          "at": 16,
+          "src": "assets/b115-1.jpg",
+          "credit": "Houseboat (1958) / TMDB",
+          "source": "https://www.themoviedb.org/movie/1377#gm6olhE6677l4ZfuhV9I1ntvkng.jpg",
+          "w": 2560,
+          "h": 1440
         }
       ],
-      "year": 1962
+      "year": 1962,
+      "vo": "vo/b115.flac",
+      "vo_dur": 12.64,
+      "words": [
+        0.08,
+        0.4,
+        1.12,
+        1.68,
+        2.24,
+        3.52,
+        3.92,
+        4.16,
+        4.64,
+        5.04,
+        5.28,
+        5.44,
+        6.56,
+        6.96,
+        7.12,
+        7.44,
+        7.68,
+        7.92,
+        8.08,
+        8.32,
+        8.64,
+        9.04,
+        9.28,
+        9.44,
+        9.68,
+        10.2,
+        10.32,
+        10.48,
+        10.88,
+        11.2,
+        11.36
+      ]
     },
     {
       "seg": "line",
@@ -2252,8 +4883,24 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b116-0.jpg",
+          "credit": "Cary Grant / TMDB",
+          "source": "https://www.themoviedb.org/person/2638#lcNAirMFcyM7WIiCmaabjbNZVOJ.jpg",
+          "w": 1867,
+          "h": 2800
         }
+      ],
+      "vo": "vo/b116.flac",
+      "vo_dur": 2.475,
+      "words": [
+        0.08,
+        0.32,
+        0.56,
+        0.88,
+        1.04,
+        1.36,
+        1.68
       ]
     },
     {
@@ -2267,8 +4914,33 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b117-0.jpg",
+          "credit": "Cary Grant / TMDB",
+          "source": "https://www.themoviedb.org/person/2638#7wVWukDgz9lr4qbNqnRwdMMVgBs.jpg",
+          "w": 500,
+          "h": 750
         }
+      ],
+      "vo": "vo/b117.flac",
+      "vo_dur": 6.72,
+      "words": [
+        0.08,
+        0.72,
+        0.88,
+        1.28,
+        2.16,
+        2.8,
+        3.12,
+        3.36,
+        3.92,
+        4.48,
+        4.64,
+        4.72,
+        4.96,
+        5.12,
+        5.2,
+        5.52
       ]
     },
     {
@@ -2282,8 +4954,33 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b118-0.jpg",
+          "credit": "Marcello Mastroianni / TMDB",
+          "source": "https://www.themoviedb.org/person/5676#bfLnFfNfMC73Q7WW90xQy2PvRZm.jpg",
+          "w": 600,
+          "h": 900
         }
+      ],
+      "vo": "vo/b118.flac",
+      "vo_dur": 6.575,
+      "words": [
+        0.08,
+        0.32,
+        0.56,
+        0.72,
+        0.88,
+        1.44,
+        1.68,
+        2.4,
+        2.64,
+        2.8,
+        3.28,
+        3.68,
+        3.92,
+        4.16,
+        4.4,
+        5.34
       ]
     },
     {
@@ -2298,10 +4995,33 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b119-0.jpg",
+          "credit": "The Life Ahead (2020) / TMDB",
+          "source": "https://www.themoviedb.org/movie/667869#bU3dXiQ1ffO7HodBbvv3UZkbcaE.jpg",
+          "w": 2800,
+          "h": 1575
         }
       ],
-      "year": 2020
+      "year": 2020,
+      "vo": "vo/b119.flac",
+      "vo_dur": 6.12,
+      "words": [
+        0.08,
+        0.8,
+        1.12,
+        1.2,
+        1.52,
+        1.68,
+        1.84,
+        2,
+        2.96,
+        3.36,
+        3.52,
+        3.76,
+        4.62,
+        4.92
+      ]
     },
     {
       "seg": "line",
@@ -2314,8 +5034,32 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b120-0.jpg",
+          "credit": "Charlton Heston / TMDB",
+          "source": "https://www.themoviedb.org/person/10017#mJabHWZrjlFiF8U8Bbr8lSFtLX6.jpg",
+          "w": 600,
+          "h": 900
         }
+      ],
+      "vo": "vo/b120.flac",
+      "vo_dur": 4.895,
+      "words": [
+        0.08,
+        0.32,
+        0.64,
+        0.8,
+        1.12,
+        1.36,
+        1.76,
+        2,
+        2.24,
+        2.48,
+        2.72,
+        3.12,
+        3.52,
+        3.6,
+        4.06
       ]
     },
     {
@@ -2330,7 +5074,12 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b121-0.jpg",
+          "credit": "Two Women (1960) / TMDB",
+          "source": "https://www.themoviedb.org/movie/24167#aJTJnwWOYpbZOzG8bx2GT0Sqh8W.jpg",
+          "w": 2800,
+          "h": 1576
         },
         {
           "kind": "photo",
@@ -2341,7 +5090,12 @@
           "from": [
             "tmdb"
           ],
-          "at": 9
+          "at": 9,
+          "src": "assets/b121-1.jpg",
+          "credit": "The Fall of the Roman Empire (1964) / TMDB",
+          "source": "https://www.themoviedb.org/movie/17277#wpTgHZCCfM3SffZvq6tCFdkkMz0.jpg",
+          "w": 2800,
+          "h": 1576
         }
       ],
       "figure": {
@@ -2349,7 +5103,29 @@
         "label": "Two Women to The Life Ahead",
         "at": 2,
         "suffix": " years"
-      }
+      },
+      "vo": "vo/b121.flac",
+      "vo_dur": 6.4,
+      "words": [
+        0.08,
+        0.48,
+        0.72,
+        0.96,
+        1.28,
+        1.68,
+        2.08,
+        2.24,
+        2.88,
+        3.2,
+        3.44,
+        3.68,
+        3.92,
+        4.32,
+        4.64,
+        4.8,
+        5.04,
+        5.36
+      ]
     },
     {
       "seg": "line",
@@ -2362,8 +5138,27 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b122-0.jpg",
+          "credit": "Marcello Mastroianni / TMDB",
+          "source": "https://www.themoviedb.org/person/5676#soX5YvB7OOG7CwZ4zUQT0w2n1bb.jpg",
+          "w": 500,
+          "h": 750
         }
+      ],
+      "vo": "vo/b122.flac",
+      "vo_dur": 5.32,
+      "words": [
+        0.08,
+        0.56,
+        0.96,
+        1.52,
+        1.84,
+        2.4,
+        2.72,
+        2.96,
+        3.82,
+        4.12
       ]
     },
     {
@@ -2378,8 +5173,25 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b123-0.jpg",
+          "credit": "Yesterday, Today and Tomorrow (1963) / TMDB",
+          "source": "https://www.themoviedb.org/movie/42801#i7awVEzUulqDX35EDKtXijRCpzM.jpg",
+          "w": 1451,
+          "h": 816
         }
+      ],
+      "vo": "vo/b123.flac",
+      "vo_dur": 2.83,
+      "words": [
+        0.08,
+        0.32,
+        0.88,
+        1.28,
+        1.44,
+        1.68,
+        1.92,
+        2.08
       ]
     },
     {
@@ -2398,8 +5210,24 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b125-0.jpg",
+          "credit": "Julie Andrews / TMDB",
+          "source": "https://www.themoviedb.org/person/5823#a7U1F08JCJns6z7IPVdTek3LOt6.jpg",
+          "w": 1536,
+          "h": 2304
         }
+      ],
+      "vo": "vo/b125.flac",
+      "vo_dur": 3.28,
+      "words": [
+        0.08,
+        0.56,
+        0.72,
+        1.12,
+        1.36,
+        1.6,
+        2.08
       ]
     },
     {
@@ -2414,7 +5242,12 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b126-0.jpg",
+          "credit": "Mary Poppins (1964) / TMDB",
+          "source": "https://www.themoviedb.org/movie/433#nMXLizoHhVTeh3GjFyUOfNx3b7i.jpg",
+          "w": 1920,
+          "h": 1080
         },
         {
           "kind": "poster",
@@ -2425,13 +5258,41 @@
           "from": [
             "tmdb"
           ],
-          "at": 10
+          "at": 10,
+          "src": "assets/b126-1.jpg",
+          "credit": "Mary Poppins (1964) / TMDB",
+          "source": "https://www.themoviedb.org/movie/433#o4Wsby4ydIXhWmtmfvb451D5Np1.jpg",
+          "w": 1867,
+          "h": 2800
         }
       ],
       "lower": {
         "name": "Julie Andrews",
         "role": "Actress and singer, born 1935"
-      }
+      },
+      "vo": "vo/b126.flac",
+      "vo_dur": 5.76,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.72,
+        0.88,
+        1.2,
+        1.6,
+        1.92,
+        2.32,
+        2.4,
+        2.64,
+        3.04,
+        3.36,
+        3.6,
+        3.76,
+        4.24,
+        4.48,
+        4.64,
+        4.88
+      ]
     },
     {
       "seg": "line",
@@ -2445,10 +5306,31 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b127-0.jpg",
+          "credit": "Mary Poppins (1964) / TMDB",
+          "source": "https://www.themoviedb.org/movie/433#t07Pdtl3rTbE5mBdV8hAggHcGVN.jpg",
+          "w": 1920,
+          "h": 1080
         }
       ],
-      "year": 1964
+      "year": 1964,
+      "vo": "vo/b127.flac",
+      "vo_dur": 4.055,
+      "words": [
+        0.08,
+        0.48,
+        0.8,
+        1.28,
+        1.44,
+        1.6,
+        1.84,
+        2,
+        2.16,
+        2.4,
+        2.72,
+        2.96
+      ]
     },
     {
       "seg": "line",
@@ -2462,7 +5344,12 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b128-0.jpg",
+          "credit": "My Fair Lady (1964) / TMDB",
+          "source": "https://www.themoviedb.org/movie/11113#xMoQjqa3JUc2unO4nF9PmM1JTQu.jpg",
+          "w": 2800,
+          "h": 1575
         },
         {
           "kind": "photo",
@@ -2473,8 +5360,38 @@
           "from": [
             "tmdb"
           ],
-          "at": 10
+          "at": 10,
+          "src": "assets/b128-1.jpg",
+          "credit": "The Sound of Music (1965) / TMDB",
+          "source": "https://www.themoviedb.org/movie/15121#ioQYjcRnU54ir5ltgyS7k53zw5x.jpg",
+          "w": 1920,
+          "h": 1080
         }
+      ],
+      "vo": "vo/b128.flac",
+      "vo_dur": 9.28,
+      "words": [
+        0.08,
+        0.48,
+        1.28,
+        1.92,
+        2.48,
+        2.72,
+        2.96,
+        3.28,
+        3.84,
+        4,
+        4.32,
+        4.72,
+        5.2,
+        5.6,
+        5.76,
+        6.24,
+        6.4,
+        6.72,
+        7.04,
+        7.2,
+        7.76
       ]
     },
     {
@@ -2489,8 +5406,30 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b129-0.jpg",
+          "credit": "Mary Poppins (1964) / TMDB",
+          "source": "https://www.themoviedb.org/movie/433#535gaanNfYCBNrX1l2SzrmPTtKT.jpg",
+          "w": 1560,
+          "h": 2340
         }
+      ],
+      "vo": "vo/b129.flac",
+      "vo_dur": 4.435,
+      "words": [
+        0.08,
+        0.48,
+        0.56,
+        0.88,
+        1.28,
+        1.6,
+        1.84,
+        2.08,
+        2.48,
+        2.64,
+        2.8,
+        2.88,
+        3.2
       ]
     },
     {
@@ -2505,8 +5444,20 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b130-0.jpg",
+          "credit": "The Sound of Music (1965) / TMDB",
+          "source": "https://www.themoviedb.org/movie/15121#5qQTu2iGTiQ2UvyGp0beQAZ2rKx.jpg",
+          "w": 1400,
+          "h": 2100
         }
+      ],
+      "vo": "vo/b130.flac",
+      "vo_dur": 1.92,
+      "words": [
+        0.08,
+        0.48,
+        0.72
       ]
     },
     {
@@ -2521,7 +5472,12 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b131-0.jpg",
+          "credit": "My Fair Lady (1964) / TMDB",
+          "source": "https://www.themoviedb.org/movie/11113#dVoGm8DllWNW9dTlaLMOf7qpNaW.jpg",
+          "w": 1920,
+          "h": 1080
         },
         {
           "kind": "photo",
@@ -2531,8 +5487,40 @@
           "from": [
             "tmdb"
           ],
-          "at": 12
+          "at": 12,
+          "src": "assets/b131-1.jpg",
+          "credit": "Audrey Hepburn / TMDB",
+          "source": "https://www.themoviedb.org/person/1932#wg3RRHA5jV755dV0ksQ9g0Nc2xE.jpg",
+          "w": 1867,
+          "h": 2800
         }
+      ],
+      "vo": "vo/b131.flac",
+      "vo_dur": 7.46,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.8,
+        0.88,
+        1.04,
+        1.36,
+        1.6,
+        1.84,
+        2.16,
+        2.64,
+        2.88,
+        3.2,
+        3.28,
+        3.44,
+        3.68,
+        4.08,
+        4.48,
+        4.96,
+        5.12,
+        5.52,
+        5.76,
+        6
       ]
     },
     {
@@ -2546,8 +5534,31 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b132-0.jpg",
+          "credit": "Dick Van Dyke / TMDB",
+          "source": "https://www.themoviedb.org/person/61303#dAViOGl129AxICQBkI9DNf4hn7f.jpg",
+          "w": 763,
+          "h": 1145
         }
+      ],
+      "vo": "vo/b132.flac",
+      "vo_dur": 5.095,
+      "words": [
+        0.08,
+        0.38,
+        0.54,
+        0.86,
+        1.18,
+        1.5,
+        1.66,
+        2.06,
+        2.46,
+        2.94,
+        3.1,
+        3.34,
+        3.5,
+        3.74
       ]
     },
     {
@@ -2562,7 +5573,12 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b133-0.jpg",
+          "credit": "The Sound of Music (1965) / TMDB",
+          "source": "https://www.themoviedb.org/movie/15121#y9M9xO78SHf43pK5TOgfOeQRHXj.jpg",
+          "w": 1920,
+          "h": 1080
         },
         {
           "kind": "photo",
@@ -2573,8 +5589,36 @@
           "from": [
             "tmdb"
           ],
-          "at": 10
+          "at": 10,
+          "src": "assets/b133-1.jpg",
+          "credit": "Thoroughly Modern Millie (1967) / TMDB",
+          "source": "https://www.themoviedb.org/movie/32489#ufekY2p0zR41eAeKDrqpmylDa6K.jpg",
+          "w": 1920,
+          "h": 1078
         }
+      ],
+      "vo": "vo/b133.flac",
+      "vo_dur": 5.28,
+      "words": [
+        0.08,
+        0.4,
+        0.64,
+        1.04,
+        1.12,
+        1.36,
+        1.52,
+        1.84,
+        2.16,
+        2.32,
+        2.56,
+        2.72,
+        2.8,
+        2.96,
+        3.2,
+        3.6,
+        3.92,
+        4.08,
+        4.16
       ]
     },
     {
@@ -2589,8 +5633,32 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b134-0.jpg",
+          "credit": "Victor/Victoria (1982) / TMDB",
+          "source": "https://www.themoviedb.org/movie/12614#tcMG8GQ0m61PWIWkdJfOERrl1sJ.jpg",
+          "w": 2800,
+          "h": 1575
         }
+      ],
+      "vo": "vo/b134.flac",
+      "vo_dur": 4.64,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.64,
+        0.88,
+        1.12,
+        1.36,
+        1.6,
+        2.16,
+        2.32,
+        2.56,
+        2.8,
+        2.96,
+        3.2,
+        3.52
       ]
     },
     {
@@ -2605,8 +5673,30 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b135-0.jpg",
+          "credit": "Thoroughly Modern Millie (1967) / TMDB",
+          "source": "https://www.themoviedb.org/movie/32489#ktXRGCmgAdyhgblss2ajYNh223M.jpg",
+          "w": 1920,
+          "h": 1080
         }
+      ],
+      "vo": "vo/b135.flac",
+      "vo_dur": 5.315,
+      "words": [
+        0.08,
+        0.24,
+        0.48,
+        0.64,
+        0.88,
+        0.96,
+        1.2,
+        1.68,
+        2.08,
+        2.56,
+        2.8,
+        4.16,
+        4.4
       ]
     },
     {
@@ -2621,8 +5711,29 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b136-0.jpg",
+          "credit": "The Princess Diaries (2001) / TMDB",
+          "source": "https://www.themoviedb.org/movie/9880#ktPixrzD9Rbet7Co4uUWxyR9191.jpg",
+          "w": 1920,
+          "h": 1080
         }
+      ],
+      "vo": "vo/b136.flac",
+      "vo_dur": 4.48,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        0.72,
+        0.96,
+        1.44,
+        1.68,
+        1.92,
+        2.08,
+        2.56,
+        2.88,
+        3.2
       ]
     },
     {
@@ -2637,7 +5748,12 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b137-0.jpg",
+          "credit": "The Princess Diaries (2001) / TMDB",
+          "source": "https://www.themoviedb.org/movie/9880#rqzzZOhr0GNPkg9pkLR8X8GzrYb.jpg",
+          "w": 1920,
+          "h": 1080
         },
         {
           "kind": "photo",
@@ -2647,8 +5763,40 @@
           "from": [
             "tmdb"
           ],
-          "at": 14
+          "at": 14,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b137.flac",
+      "vo_dur": 10.675,
+      "words": [
+        0.08,
+        0.24,
+        0.4,
+        0.64,
+        0.96,
+        1.28,
+        1.44,
+        1.68,
+        1.92,
+        2.48,
+        2.88,
+        3.92,
+        4.32,
+        4.48,
+        4.96,
+        5.28,
+        5.52,
+        6,
+        7.04,
+        7.36,
+        7.6,
+        7.76,
+        8,
+        8.16,
+        8.48,
+        9.12,
+        9.28
       ]
     },
     {
@@ -2661,14 +5809,26 @@
           "star": false,
           "from": [
             "commons"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "figure": {
         "value": 91,
         "label": "Julie Andrews' age",
         "at": 2
-      }
+      },
+      "vo": "vo/b138.flac",
+      "vo_dur": 4.06,
+      "words": [
+        0.08,
+        0.38,
+        0.7,
+        1.26,
+        1.5,
+        2.2,
+        2.5
+      ]
     },
     {
       "seg": "line",
@@ -2682,7 +5842,12 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b139-0.jpg",
+          "credit": "The Sound of Music (1965) / TMDB",
+          "source": "https://www.themoviedb.org/movie/15121#oqiKacmJ7OwAlXIRTtxnXxdEZYx.jpg",
+          "w": 1867,
+          "h": 2800
         },
         {
           "kind": "photo",
@@ -2692,8 +5857,37 @@
           "from": [
             "tmdb"
           ],
-          "at": 10
+          "at": 10,
+          "src": "assets/b139-1.jpg",
+          "credit": "Julie Andrews / TMDB",
+          "source": "https://www.themoviedb.org/person/5823#cte10cSn1PvaqEQd0X2L6ajcFTr.jpg",
+          "w": 1068,
+          "h": 1600
         }
+      ],
+      "vo": "vo/b139.flac",
+      "vo_dur": 6.8,
+      "words": [
+        0.08,
+        0.32,
+        0.64,
+        0.88,
+        1.04,
+        1.36,
+        1.6,
+        1.76,
+        2,
+        2.24,
+        2.4,
+        2.72,
+        3.48,
+        4,
+        4.32,
+        4.56,
+        5.12,
+        5.44,
+        5.6,
+        5.76
       ]
     },
     {
@@ -2708,8 +5902,30 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b140-0.jpg",
+          "credit": "The Sound of Music (1965) / TMDB",
+          "source": "https://www.themoviedb.org/movie/15121#m5n1nguLC3pTJLPKhN5Ek0aNT6E.jpg",
+          "w": 2800,
+          "h": 1575
         }
+      ],
+      "vo": "vo/b140.flac",
+      "vo_dur": 4.11,
+      "words": [
+        0.08,
+        0.4,
+        0.64,
+        0.88,
+        1.04,
+        1.28,
+        1.52,
+        1.76,
+        2.16,
+        2.4,
+        2.72,
+        3.12,
+        3.36
       ]
     },
     {
@@ -2728,7 +5944,12 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b142-0.jpg",
+          "credit": "Jack Lemmon / TMDB",
+          "source": "https://www.themoviedb.org/person/3151#7jWVWLr1VJqQrN3d4YJaATCIHRw.jpg",
+          "w": 1000,
+          "h": 1500
         },
         {
           "kind": "photo",
@@ -2738,14 +5959,40 @@
           "from": [
             "tmdb"
           ],
-          "at": 8
+          "at": 8,
+          "src": "assets/b142-1.jpg",
+          "credit": "Shirley MacLaine / TMDB",
+          "source": "https://www.themoviedb.org/person/4090#dMEpDbS9fL1cgeJ94ne8UatqbKY.jpg",
+          "w": 1070,
+          "h": 1605
         }
       ],
       "lower": {
         "name": "Shirley MacLaine",
         "role": "Actress, born 1934"
       },
-      "year": 1960
+      "year": 1960,
+      "vo": "vo/b142.flac",
+      "vo_dur": 6.66,
+      "words": [
+        0.08,
+        0.4,
+        0.8,
+        1.04,
+        1.2,
+        1.6,
+        2.08,
+        2.8,
+        3.04,
+        3.36,
+        3.6,
+        3.84,
+        4.16,
+        4.24,
+        4.72,
+        4.96,
+        5.2
+      ]
     },
     {
       "seg": "line",
@@ -2759,8 +6006,27 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b143-0.jpg",
+          "credit": "The Apartment (1960) / TMDB",
+          "source": "https://www.themoviedb.org/movie/284#rzdQXrK37OBArogzCk7inEaW0mS.jpg",
+          "w": 1600,
+          "h": 900
         }
+      ],
+      "vo": "vo/b143.flac",
+      "vo_dur": 3.5,
+      "words": [
+        0.08,
+        0.38,
+        0.62,
+        0.78,
+        0.94,
+        1.1,
+        1.42,
+        1.58,
+        1.74,
+        2.22
       ]
     },
     {
@@ -2775,8 +6041,33 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b144-0.jpg",
+          "credit": "The Apartment (1960) / TMDB",
+          "source": "https://www.themoviedb.org/movie/284#hhSRt1KKfRT0yEhEtRW3qp31JFU.jpg",
+          "w": 1000,
+          "h": 1500
         }
+      ],
+      "vo": "vo/b144.flac",
+      "vo_dur": 6.115,
+      "words": [
+        0.08,
+        0.48,
+        0.88,
+        1.04,
+        1.2,
+        1.52,
+        2.195,
+        2.515,
+        2.835,
+        3.315,
+        3.475,
+        4.115,
+        4.275,
+        4.595,
+        4.915,
+        5.075
       ]
     },
     {
@@ -2790,7 +6081,12 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b145-0.jpg",
+          "credit": "Billy Wilder / TMDB",
+          "source": "https://www.themoviedb.org/person/3146#nWV9BDDCbRegP7etiPjl3vYnJEq.jpg",
+          "w": 1867,
+          "h": 2800
         },
         {
           "kind": "photo",
@@ -2800,8 +6096,47 @@
           "from": [
             "tmdb"
           ],
-          "at": 15
+          "at": 15,
+          "src": "assets/b145-1.jpg",
+          "credit": "Jack Lemmon / TMDB",
+          "source": "https://www.themoviedb.org/person/3151#4yowflZgO62PGTPADoFzkYSrZv.jpg",
+          "w": 960,
+          "h": 1440
         }
+      ],
+      "vo": "vo/b145.flac",
+      "vo_dur": 9.625,
+      "words": [
+        0.08,
+        0.48,
+        0.88,
+        1.04,
+        1.2,
+        1.76,
+        2.16,
+        2.32,
+        2.48,
+        2.64,
+        2.88,
+        3.12,
+        3.44,
+        3.76,
+        4.4,
+        4.72,
+        5.52,
+        5.68,
+        5.92,
+        6.32,
+        6.56,
+        6.64,
+        6.96,
+        7.36,
+        7.52,
+        7.68,
+        7.92,
+        8.24,
+        8.32,
+        8.72
       ]
     },
     {
@@ -2816,7 +6151,12 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b146-0.jpg",
+          "credit": "Vertigo (1958) / TMDB",
+          "source": "https://www.themoviedb.org/movie/426#15uOEfqBNTVtDUT7hGBVCka0rZz.jpg",
+          "w": 1000,
+          "h": 1500
         },
         {
           "kind": "photo",
@@ -2827,8 +6167,47 @@
           "from": [
             "tmdb"
           ],
-          "at": 15
+          "at": 15,
+          "src": "assets/b146-1.jpg",
+          "credit": "The Trouble with Harry (1955) / TMDB",
+          "source": "https://www.themoviedb.org/movie/11219#i5MaRm0FsJIpXVLAvrMsMt5YQ5p.jpg",
+          "w": 2800,
+          "h": 1575
         }
+      ],
+      "vo": "vo/b146.flac",
+      "vo_dur": 10.56,
+      "words": [
+        0.08,
+        0.4,
+        0.72,
+        0.96,
+        1.12,
+        1.2,
+        2.16,
+        2.4,
+        2.64,
+        2.88,
+        3.28,
+        3.44,
+        4.08,
+        4.24,
+        4.56,
+        4.56,
+        5.2,
+        5.28,
+        5.6,
+        5.76,
+        6.08,
+        6.24,
+        6.64,
+        6.88,
+        7.76,
+        8.453,
+        8.667,
+        8.88,
+        9.04,
+        9.44
       ]
     },
     {
@@ -2843,10 +6222,34 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b147-0.jpg",
+          "credit": "Terms of Endearment (1983) / TMDB",
+          "source": "https://www.themoviedb.org/movie/11050#rZXTcmx7mKysaseyWZHs6wzPAcZ.jpg",
+          "w": 2560,
+          "h": 1440
         }
       ],
-      "year": 1983
+      "year": 1983,
+      "vo": "vo/b147.flac",
+      "vo_dur": 4.855,
+      "words": [
+        0.08,
+        0.32,
+        0.56,
+        0.88,
+        1.2,
+        1.36,
+        1.92,
+        2.16,
+        2.24,
+        2.4,
+        2.56,
+        2.72,
+        3.04,
+        3.28,
+        3.6
+      ]
     },
     {
       "seg": "line",
@@ -2860,7 +6263,12 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b148-0.jpg",
+          "credit": "Steel Magnolias (1989) / TMDB",
+          "source": "https://www.themoviedb.org/movie/10860#nvrQW1NmhkQ7B4FjNik7uqMOldP.jpg",
+          "w": 1920,
+          "h": 1080
         },
         {
           "kind": "photo",
@@ -2870,10 +6278,40 @@
           "from": [
             "tmdb"
           ],
-          "at": 10
+          "at": 10,
+          "src": "assets/b148-1.jpg",
+          "credit": "Billy Wilder / TMDB",
+          "source": "https://www.themoviedb.org/person/3146#7Uuspd7KFFFCuAw3n329TpMRATm.jpg",
+          "w": 1044,
+          "h": 1567
         }
       ],
-      "year": 1989
+      "year": 1989,
+      "vo": "vo/b148.flac",
+      "vo_dur": 9.2,
+      "words": [
+        0.08,
+        0.4,
+        0.48,
+        0.8,
+        1.12,
+        1.84,
+        2.08,
+        2.48,
+        2.64,
+        2.8,
+        3.68,
+        4.24,
+        4.48,
+        4.56,
+        4.72,
+        5.04,
+        5.84,
+        6.56,
+        6.96,
+        7.44,
+        7.92
+      ]
     },
     {
       "seg": "line",
@@ -2887,7 +6325,12 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b149-0.jpg",
+          "credit": "The Trouble with Harry (1955) / TMDB",
+          "source": "https://www.themoviedb.org/movie/11219#kqNOguuCc9fQuWrzv3LE6L1I4J1.jpg",
+          "w": 1920,
+          "h": 1080
         },
         {
           "kind": "photo",
@@ -2898,8 +6341,36 @@
           "from": [
             "tmdb"
           ],
-          "at": 10
+          "at": 10,
+          "src": "assets/b149-1.jpg",
+          "credit": "Irma la Douce (1963) / TMDB",
+          "source": "https://www.themoviedb.org/movie/2690#6j1yeUhtFUVACFjLJXCFLswlcFE.jpg",
+          "w": 1410,
+          "h": 793
         }
+      ],
+      "vo": "vo/b149.flac",
+      "vo_dur": 5.705,
+      "words": [
+        0.08,
+        0.32,
+        0.8,
+        1.12,
+        1.28,
+        1.52,
+        1.68,
+        2.16,
+        2.48,
+        2.72,
+        3.12,
+        3.52,
+        3.76,
+        3.92,
+        4.16,
+        4.24,
+        4.4,
+        4.56,
+        4.72
       ]
     },
     {
@@ -2914,8 +6385,29 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b150-0.jpg",
+          "credit": "Sweet Charity (1969) / TMDB",
+          "source": "https://www.themoviedb.org/movie/42618#dGREe1TWh6R5OlHDnNBQNrmpl3t.jpg",
+          "w": 1451,
+          "h": 816
         }
+      ],
+      "vo": "vo/b150.flac",
+      "vo_dur": 5.44,
+      "words": [
+        0.08,
+        0.4,
+        0.8,
+        1.56,
+        2.08,
+        2.24,
+        2.64,
+        2.8,
+        3.2,
+        3.68,
+        3.84,
+        4
       ]
     },
     {
@@ -2929,7 +6421,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         },
         {
           "kind": "photo",
@@ -2940,7 +6433,12 @@
           "from": [
             "tmdb"
           ],
-          "at": 10
+          "at": 10,
+          "src": "assets/b151-1.jpg",
+          "credit": "Terms of Endearment (1983) / TMDB",
+          "source": "https://www.themoviedb.org/movie/11050#jUTpjuDUc4xgfO90lYC1OYjpuBP.jpg",
+          "w": 2560,
+          "h": 1440
         }
       ],
       "split": {
@@ -2949,7 +6447,31 @@
         "left_text": "Presents the award",
         "right_text": "Receives it",
         "diagonal": true
-      }
+      },
+      "vo": "vo/b151.flac",
+      "vo_dur": 6.975,
+      "words": [
+        0.08,
+        0.32,
+        0.56,
+        1.2,
+        1.44,
+        1.68,
+        2.24,
+        2.56,
+        3.12,
+        3.36,
+        3.52,
+        3.84,
+        4.24,
+        4.48,
+        4.8,
+        4.96,
+        5.28,
+        5.6,
+        5.76,
+        5.92
+      ]
     },
     {
       "seg": "line",
@@ -2963,8 +6485,28 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b152-0.jpg",
+          "credit": "Steel Magnolias (1989) / TMDB",
+          "source": "https://www.themoviedb.org/movie/10860#k2WbRn0M8K6ouYa3YPPT1Q9H6BF.jpg",
+          "w": 2800,
+          "h": 1575
         }
+      ],
+      "vo": "vo/b152.flac",
+      "vo_dur": 3.79,
+      "words": [
+        0.08,
+        0.4,
+        0.72,
+        1.28,
+        1.44,
+        1.6,
+        1.84,
+        2.08,
+        2.4,
+        2.64,
+        2.88
       ]
     },
     {
@@ -2983,13 +6525,38 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b154-0.jpg",
+          "credit": "Rita Moreno / TMDB",
+          "source": "https://www.themoviedb.org/person/13299#3G4yYDTbRXTusGBnJpXxQT9Mch5.jpg",
+          "w": 1068,
+          "h": 1603
         }
       ],
       "lower": {
         "name": "Rita Moreno",
         "role": "Actress and dancer, born 1931"
-      }
+      },
+      "vo": "vo/b154.flac",
+      "vo_dur": 4.72,
+      "words": [
+        0.08,
+        0.4,
+        0.64,
+        0.72,
+        0.88,
+        1.36,
+        1.68,
+        2.08,
+        2.32,
+        2.56,
+        2.72,
+        2.88,
+        3.04,
+        3.2,
+        3.36,
+        3.68
+      ]
     },
     {
       "seg": "line",
@@ -3003,7 +6570,12 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b155-0.jpg",
+          "credit": "Singin' in the Rain (1952) / TMDB",
+          "source": "https://www.themoviedb.org/movie/872#fMBmnI5KKHSmi2EzQXRKT14kp2c.jpg",
+          "w": 2400,
+          "h": 1350
         },
         {
           "kind": "photo",
@@ -3014,8 +6586,37 @@
           "from": [
             "tmdb"
           ],
-          "at": 10
+          "at": 10,
+          "src": "assets/b155-1.jpg",
+          "credit": "The King and I (1956) / TMDB",
+          "source": "https://www.themoviedb.org/movie/16520#gjFI54BO9f6eZ2iQyNDhgVVnUCJ.jpg",
+          "w": 1920,
+          "h": 1080
         }
+      ],
+      "vo": "vo/b155.flac",
+      "vo_dur": 6.145,
+      "words": [
+        0.08,
+        0.48,
+        0.92,
+        1.04,
+        1.44,
+        1.6,
+        1.76,
+        2,
+        2.32,
+        2.72,
+        2.88,
+        2.96,
+        3.2,
+        3.44,
+        3.6,
+        3.84,
+        4,
+        4.32,
+        4.64,
+        4.88
       ]
     },
     {
@@ -3030,8 +6631,27 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b156-0.jpg",
+          "credit": "West Side Story (1961) / TMDB",
+          "source": "https://www.themoviedb.org/movie/1725#nzCMu6D5q60i2bVrIQ0DxlRSgCZ.jpg",
+          "w": 1610,
+          "h": 2407
         }
+      ],
+      "vo": "vo/b156.flac",
+      "vo_dur": 4.24,
+      "words": [
+        0.08,
+        0.48,
+        0.72,
+        0.8,
+        0.96,
+        1.12,
+        1.44,
+        1.68,
+        2.24,
+        2.96
       ]
     },
     {
@@ -3046,7 +6666,12 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b157-0.jpg",
+          "credit": "West Side Story (1961) / TMDB",
+          "source": "https://www.themoviedb.org/movie/1725#qhRbhkw9aQMM3uqCt1F06vz5xXu.jpg",
+          "w": 2800,
+          "h": 1575
         },
         {
           "kind": "poster",
@@ -3057,8 +6682,39 @@
           "from": [
             "tmdb"
           ],
-          "at": 11
+          "at": 11,
+          "src": "assets/b157-1.jpg",
+          "credit": "West Side Story (1961) / TMDB",
+          "source": "https://www.themoviedb.org/movie/1725#pKAaLqHgpWLKKcjrLWE4qYhswwo.jpg",
+          "w": 1844,
+          "h": 2800
         }
+      ],
+      "vo": "vo/b157.flac",
+      "vo_dur": 7.695,
+      "words": [
+        0.08,
+        0.32,
+        0.56,
+        0.72,
+        0.88,
+        1.04,
+        1.44,
+        2,
+        2.24,
+        2.56,
+        2.88,
+        3.28,
+        4.24,
+        4.4,
+        4.64,
+        4.88,
+        5.28,
+        5.68,
+        5.92,
+        6,
+        6.32,
+        6.64
       ]
     },
     {
@@ -3073,8 +6729,26 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b158-0.jpg",
+          "credit": "Singin' in the Rain (1952) / TMDB",
+          "source": "https://www.themoviedb.org/movie/872#sHR4hCpvUQE3lFcvUs6K3LaVwYw.jpg",
+          "w": 2800,
+          "h": 1575
         }
+      ],
+      "vo": "vo/b158.flac",
+      "vo_dur": 3.54,
+      "words": [
+        0.08,
+        0.4,
+        0.72,
+        0.96,
+        1.2,
+        1.36,
+        1.52,
+        1.84,
+        2.16
       ]
     },
     {
@@ -3089,8 +6763,28 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b159-0.jpg",
+          "credit": "The King and I (1956) / TMDB",
+          "source": "https://www.themoviedb.org/movie/16520#s9C9dEhPN7UfEDbDaq3DtGWjSEO.jpg",
+          "w": 1920,
+          "h": 1080
         }
+      ],
+      "vo": "vo/b159.flac",
+      "vo_dur": 5.26,
+      "words": [
+        0.08,
+        0.38,
+        0.62,
+        0.78,
+        1.26,
+        1.66,
+        1.98,
+        2.22,
+        2.78,
+        3.18,
+        3.8
       ]
     },
     {
@@ -3105,8 +6799,26 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b160-0.jpg",
+          "credit": "West Side Story (2021) / TMDB",
+          "source": "https://www.themoviedb.org/movie/511809#tHnHTp50qDx7br1i9ulh74MUW0A.jpg",
+          "w": 2800,
+          "h": 1574
         }
+      ],
+      "vo": "vo/b160.flac",
+      "vo_dur": 3.315,
+      "words": [
+        0.08,
+        0.32,
+        0.72,
+        0.88,
+        1.12,
+        1.6,
+        1.84,
+        2.08,
+        2.24
       ]
     },
     {
@@ -3120,8 +6832,23 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b161-0.jpg",
+          "credit": "Steven Spielberg / TMDB",
+          "source": "https://www.themoviedb.org/person/488#4W580fEQP29mdWW9jkpvgzOLgTU.jpg",
+          "w": 861,
+          "h": 1291
         }
+      ],
+      "vo": "vo/b161.flac",
+      "vo_dur": 2.8,
+      "words": [
+        0.08,
+        0.4,
+        0.64,
+        1.04,
+        1.44,
+        1.6
       ]
     },
     {
@@ -3136,7 +6863,12 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b162-0.jpg",
+          "credit": "The Ritz (1976) / TMDB",
+          "source": "https://www.themoviedb.org/movie/63848#qDJGsJ4BBMB6fnxY9MxxIkhRaZM.jpg",
+          "w": 1280,
+          "h": 720
         },
         {
           "kind": "photo",
@@ -3146,8 +6878,39 @@
           "from": [
             "tmdb"
           ],
-          "at": 11
+          "at": 11,
+          "src": "assets/b162-1.jpg",
+          "credit": "George Chakiris / TMDB",
+          "source": "https://www.themoviedb.org/person/24880#kbKFinrEuyRFUif5izPffYiU6yB.jpg",
+          "w": 683,
+          "h": 1024
         }
+      ],
+      "vo": "vo/b162.flac",
+      "vo_dur": 7.68,
+      "words": [
+        0.08,
+        0.32,
+        0.56,
+        0.64,
+        1.04,
+        1.2,
+        1.36,
+        1.76,
+        2.72,
+        2.96,
+        3.2,
+        3.44,
+        3.6,
+        4.32,
+        4.56,
+        4.8,
+        5.44,
+        5.76,
+        6,
+        6.16,
+        6.32,
+        6.64
       ]
     },
     {
@@ -3162,10 +6925,28 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b163-0.jpg",
+          "credit": "West Side Story (1961) / TMDB",
+          "source": "https://www.themoviedb.org/movie/1725#bkahbHkwBSbIDtTm667Tu1ba2bu.jpg",
+          "w": 1581,
+          "h": 890
         }
       ],
-      "year": 2021
+      "year": 2021,
+      "vo": "vo/b163.flac",
+      "vo_dur": 5.805,
+      "words": [
+        0.08,
+        0.4,
+        1.32,
+        2,
+        2.32,
+        2.96,
+        3.44,
+        3.76,
+        4.08
+      ]
     },
     {
       "seg": "line",
@@ -3179,7 +6960,12 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b164-0.jpg",
+          "credit": "West Side Story (2021) / TMDB",
+          "source": "https://www.themoviedb.org/movie/511809#exnFsbb9c3fDutTsgtJSWcDmZm0.jpg",
+          "w": 2800,
+          "h": 1575
         },
         {
           "kind": "photo",
@@ -3190,8 +6976,36 @@
           "from": [
             "tmdb"
           ],
-          "at": 10
+          "at": 10,
+          "src": "assets/b164-1.jpg",
+          "credit": "The Ritz (1976) / TMDB",
+          "source": "https://www.themoviedb.org/movie/63848#yNQU1zksFrrkijkphcvKqP09sk6.jpg",
+          "w": 1280,
+          "h": 720
         }
+      ],
+      "vo": "vo/b164.flac",
+      "vo_dur": 6.22,
+      "words": [
+        0.08,
+        0.38,
+        0.7,
+        0.86,
+        1.02,
+        1.34,
+        1.5,
+        1.66,
+        1.82,
+        2.22,
+        2.86,
+        3.02,
+        3.18,
+        3.5,
+        3.66,
+        4.22,
+        4.7,
+        4.86,
+        5.02
       ]
     },
     {
@@ -3204,8 +7018,21 @@
           "star": false,
           "from": [
             "commons"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b165.flac",
+      "vo_dur": 4,
+      "words": [
+        0.08,
+        0.24,
+        0.933,
+        1.307,
+        1.68,
+        1.92,
+        2.32,
+        2.64
       ]
     },
     {
@@ -3218,11 +7045,31 @@
           "star": false,
           "from": [
             "commons"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "mode": "offair",
-      "truth": "December 15, 2026: / Santa Monica, Dance Hall of Fame."
+      "truth": "December 15, 2026: / Santa Monica, Dance Hall of Fame.",
+      "vo": "vo/b166.flac",
+      "vo_dur": 5.135,
+      "words": [
+        0.08,
+        0.4,
+        0.72,
+        1.12,
+        1.28,
+        1.44,
+        1.84,
+        2,
+        2.08,
+        2.48,
+        2.72,
+        2.88,
+        3.2,
+        3.44,
+        4.22
+      ]
     },
     {
       "seg": "line",
@@ -3235,7 +7082,12 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b167-0.jpg",
+          "credit": "Shirley MacLaine / TMDB",
+          "source": "https://www.themoviedb.org/person/4090#ekqxI6SLIRPUEG7ZJeIC8xtkdHh.jpg",
+          "w": 758,
+          "h": 1136
         }
       ],
       "split": {
@@ -3244,7 +7096,20 @@
         "left_text": "West Side Story, 1961",
         "right_text": "Santa Monica, 2026",
         "diagonal": true
-      }
+      },
+      "vo": "vo/b167.flac",
+      "vo_dur": 4.14,
+      "words": [
+        0.08,
+        0.38,
+        0.7,
+        1.1,
+        1.66,
+        1.9,
+        2.14,
+        2.62,
+        2.94
+      ]
     },
     {
       "seg": "line",
@@ -3257,8 +7122,26 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b168-0.jpg",
+          "credit": "Rita Moreno / TMDB",
+          "source": "https://www.themoviedb.org/person/13299#yh99NGBmJpCpeuN8CMnSCW8pkUF.jpg",
+          "w": 830,
+          "h": 1246
         }
+      ],
+      "vo": "vo/b168.flac",
+      "vo_dur": 3.47,
+      "words": [
+        0.08,
+        0.4,
+        0.72,
+        1.12,
+        1.56,
+        1.68,
+        2,
+        2.24,
+        2.4
       ]
     },
     {
@@ -3277,7 +7160,12 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b170-0.jpg",
+          "credit": "Mel Brooks / TMDB",
+          "source": "https://www.themoviedb.org/person/14639#duHz4lq4z358pkfHltUDKjZNOHo.jpg",
+          "w": 900,
+          "h": 1350
         }
       ],
       "lower": {
@@ -3288,7 +7176,18 @@
         "value": 100,
         "label": "Mel Brooks' age",
         "at": 3
-      }
+      },
+      "vo": "vo/b170.flac",
+      "vo_dur": 2.88,
+      "words": [
+        0.08,
+        0.4,
+        0.72,
+        1.04,
+        1.28,
+        1.52,
+        1.84
+      ]
     },
     {
       "seg": "line",
@@ -3302,7 +7201,12 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b171-0.jpg",
+          "credit": "The Producers (1968) / TMDB",
+          "source": "https://www.themoviedb.org/movie/30197#hQPDNRs6Zvt1pwss7DSu5Cihtim.jpg",
+          "w": 1600,
+          "h": 900
         },
         {
           "kind": "photo",
@@ -3313,8 +7217,34 @@
           "from": [
             "tmdb"
           ],
-          "at": 8
+          "at": 8,
+          "src": "assets/b171-1.jpg",
+          "credit": "Blazing Saddles (1974) / TMDB",
+          "source": "https://www.themoviedb.org/movie/11072#syUzOlwPqM8pGRhUxPOnmrcGcHb.jpg",
+          "w": 2800,
+          "h": 1575
         }
+      ],
+      "vo": "vo/b171.flac",
+      "vo_dur": 5.495,
+      "words": [
+        0.08,
+        0.4,
+        0.48,
+        0.72,
+        0.96,
+        1.36,
+        1.84,
+        2,
+        2.24,
+        2.4,
+        2.64,
+        3.2,
+        3.36,
+        3.495,
+        3.815,
+        4.135,
+        4.455
       ]
     },
     {
@@ -3329,10 +7259,34 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b172-0.jpg",
+          "credit": "Blazing Saddles (1974) / TMDB",
+          "source": "https://www.themoviedb.org/movie/11072#vNw1gOEDdYTDeNMuuq8OmiEHrfH.jpg",
+          "w": 1000,
+          "h": 1500
         }
       ],
-      "year": 1926
+      "year": 1926,
+      "vo": "vo/b172.flac",
+      "vo_dur": 5.44,
+      "words": [
+        0.08,
+        0.4,
+        1.12,
+        1.6,
+        1.92,
+        2.24,
+        2.4,
+        2.56,
+        2.8,
+        3.04,
+        3.44,
+        3.76,
+        3.92,
+        4.24,
+        4.48
+      ]
     },
     {
       "seg": "line",
@@ -3345,7 +7299,12 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b173-0.jpg",
+          "credit": "Sid Caesar / TMDB",
+          "source": "https://www.themoviedb.org/person/8902#mMSjieicMCMBK7YsQREkX7BRcB2.jpg",
+          "w": 910,
+          "h": 1365
         },
         {
           "kind": "photo",
@@ -3356,8 +7315,40 @@
           "from": [
             "tmdb"
           ],
-          "at": 12
+          "at": 12,
+          "src": "assets/b173-1.jpg",
+          "credit": "Young Frankenstein (1974) / TMDB",
+          "source": "https://www.themoviedb.org/movie/3034#nqwQwxnxX5UO2vxAyWF3N0usRS6.jpg",
+          "w": 1280,
+          "h": 720
         }
+      ],
+      "vo": "vo/b173.flac",
+      "vo_dur": 8.705,
+      "words": [
+        0.08,
+        0.4,
+        0.64,
+        0.88,
+        1.2,
+        1.68,
+        1.92,
+        2.24,
+        2.48,
+        2.64,
+        3.6,
+        3.84,
+        4.16,
+        4.56,
+        5.04,
+        5.36,
+        5.68,
+        5.92,
+        6.4,
+        6.92,
+        7.2,
+        7.44,
+        7.68
       ]
     },
     {
@@ -3371,7 +7362,12 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b174-0.jpg",
+          "credit": "Carl Reiner / TMDB",
+          "source": "https://www.themoviedb.org/person/1895#hNZNrwU2qysa2ijndIgkd6yjSCt.jpg",
+          "w": 880,
+          "h": 1320
         },
         {
           "kind": "photo",
@@ -3381,8 +7377,43 @@
           "from": [
             "tmdb"
           ],
-          "at": 13
+          "at": 13,
+          "src": "assets/b174-1.jpg",
+          "credit": "Sid Caesar / TMDB",
+          "source": "https://www.themoviedb.org/person/8902#9NzIvUspXK4FiCZYjDrMrm6LBhr.jpg",
+          "w": 1108,
+          "h": 1662
         }
+      ],
+      "vo": "vo/b174.flac",
+      "vo_dur": 8.4,
+      "words": [
+        0.08,
+        0.48,
+        0.8,
+        1.2,
+        1.44,
+        1.52,
+        1.76,
+        2.08,
+        2.24,
+        2.48,
+        2.72,
+        2.96,
+        3.2,
+        3.52,
+        3.92,
+        4.16,
+        4.32,
+        4.72,
+        4.96,
+        5.2,
+        5.6,
+        6.24,
+        6.56,
+        6.88,
+        7.28,
+        7.52
       ]
     },
     {
@@ -3397,10 +7428,25 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b175-0.jpg",
+          "credit": "The Producers (1968) / TMDB",
+          "source": "https://www.themoviedb.org/movie/30197#p7GjEe9tV2lUZWV9OYQO29OqhfX.jpg",
+          "w": 1920,
+          "h": 1080
         }
       ],
-      "year": 1968
+      "year": 1968,
+      "vo": "vo/b175.flac",
+      "vo_dur": 5.105,
+      "words": [
+        0.08,
+        0.32,
+        1.6,
+        2.08,
+        3.28,
+        3.68
+      ]
     },
     {
       "seg": "line",
@@ -3414,8 +7460,33 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b176-0.jpg",
+          "credit": "Spaceballs (1987) / TMDB",
+          "source": "https://www.themoviedb.org/movie/957#5j77rB8NRa7lXuu1Sgmm6wfgrzZ.jpg",
+          "w": 2000,
+          "h": 1125
         }
+      ],
+      "vo": "vo/b176.flac",
+      "vo_dur": 4.64,
+      "words": [
+        0.08,
+        0.4,
+        0.48,
+        0.64,
+        1.04,
+        1.28,
+        1.52,
+        1.68,
+        1.92,
+        2.08,
+        2.32,
+        2.56,
+        2.88,
+        3.28,
+        3.52,
+        3.68
       ]
     },
     {
@@ -3430,7 +7501,12 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b177-0.jpg",
+          "credit": "Blazing Saddles (1974) / TMDB",
+          "source": "https://www.themoviedb.org/movie/11072#tCitxLKMzCxexGlSg4g4IDVC3RM.jpg",
+          "w": 1920,
+          "h": 1080
         },
         {
           "kind": "photo",
@@ -3440,11 +7516,44 @@
           "from": [
             "tmdb"
           ],
-          "at": 12
+          "at": 12,
+          "src": "assets/b177-1.jpg",
+          "credit": "Gene Wilder / TMDB",
+          "source": "https://www.themoviedb.org/person/3460#mwwOSWS2m8ArpiUKnoxVVyT8fND.jpg",
+          "w": 960,
+          "h": 1440
         }
       ],
       "mode": "offair",
-      "truth": "AFI list of funniest American movies: / Blazing Saddles moves to number one."
+      "truth": "AFI list of funniest American movies: / Blazing Saddles moves to number one.",
+      "vo": "vo/b177.flac",
+      "vo_dur": 9.825,
+      "words": [
+        0.08,
+        0.4,
+        0.96,
+        1.2,
+        1.52,
+        1.92,
+        2.88,
+        3.12,
+        3.52,
+        3.92,
+        4.48,
+        4.96,
+        5.52,
+        6,
+        6.24,
+        6.56,
+        6.8,
+        7.04,
+        7.2,
+        7.44,
+        7.6,
+        7.76,
+        8.32,
+        8.64
+      ]
     },
     {
       "seg": "line",
@@ -3458,8 +7567,30 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b178-0.jpg",
+          "credit": "Spaceballs (1987) / TMDB",
+          "source": "https://www.themoviedb.org/movie/957#p50q3DO1DTFhKH5CqNLRGio6zCo.jpg",
+          "w": 1920,
+          "h": 1080
         }
+      ],
+      "vo": "vo/b178.flac",
+      "vo_dur": 5.44,
+      "words": [
+        0.08,
+        0.56,
+        0.8,
+        1.12,
+        1.44,
+        1.68,
+        1.84,
+        2.16,
+        2.32,
+        3.04,
+        3.2,
+        3.44,
+        3.98
       ]
     },
     {
@@ -3474,8 +7605,31 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b179-0.jpg",
+          "credit": "Spaceballs (1987) / TMDB",
+          "source": "https://www.themoviedb.org/movie/957#3xDkxra8YJFImNtkMWUZdCptfnF.jpg",
+          "w": 2800,
+          "h": 1575
         }
+      ],
+      "vo": "vo/b179.flac",
+      "vo_dur": 5.28,
+      "words": [
+        0.08,
+        0.32,
+        1.12,
+        1.6,
+        1.76,
+        2.08,
+        2.24,
+        2.64,
+        2.88,
+        3.44,
+        3.68,
+        3.92,
+        4.08,
+        4.32
       ]
     },
     {
@@ -3490,8 +7644,27 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b180-0.jpg",
+          "credit": "Spaceballs (1987) / TMDB",
+          "source": "https://www.themoviedb.org/movie/957#jIGvZPUHFs5ZzpQAN45YAsO3cSY.jpg",
+          "w": 2800,
+          "h": 1575
         }
+      ],
+      "vo": "vo/b180.flac",
+      "vo_dur": 4.075,
+      "words": [
+        0.08,
+        0.48,
+        0.92,
+        1.04,
+        1.52,
+        1.92,
+        2.16,
+        2.48,
+        2.8,
+        3.2
       ]
     },
     {
@@ -3505,7 +7678,12 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b181-0.jpg",
+          "credit": "Cleavon Little / TMDB",
+          "source": "https://www.themoviedb.org/person/68091#z7zbiyLGMPocD2fvD9zMSoBSJVi.jpg",
+          "w": 880,
+          "h": 1320
         },
         {
           "kind": "photo",
@@ -3515,8 +7693,38 @@
           "from": [
             "tmdb"
           ],
-          "at": 10
+          "at": 10,
+          "src": "assets/b181-1.jpg",
+          "credit": "Anne Bancroft / TMDB",
+          "source": "https://www.themoviedb.org/person/10774#ydabiabIsMBe2HsNmx43gBpqzxx.jpg",
+          "w": 667,
+          "h": 1000
         }
+      ],
+      "vo": "vo/b181.flac",
+      "vo_dur": 6.73,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        0.8,
+        0.96,
+        1.2,
+        1.6,
+        1.84,
+        2.4,
+        2.56,
+        2.8,
+        3.36,
+        3.68,
+        4.24,
+        4.4,
+        4.56,
+        4.8,
+        5.28,
+        5.52,
+        5.84,
+        6.38
       ]
     },
     {
@@ -3535,7 +7743,12 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b183-0.jpg",
+          "credit": "Mary Tyler Moore / TMDB",
+          "source": "https://www.themoviedb.org/person/21277#v4tIqWFbCcvqLrFhhHbeelR5f1l.jpg",
+          "w": 600,
+          "h": 900
         },
         {
           "kind": "photo",
@@ -3545,14 +7758,40 @@
           "from": [
             "tmdb"
           ],
-          "at": 8
+          "at": 8,
+          "src": "assets/b183-1.jpg",
+          "credit": "Dick Van Dyke / TMDB",
+          "source": "https://www.themoviedb.org/person/61303#heX91CsunNhuj4iKZjIfjg6evag.jpg",
+          "w": 1696,
+          "h": 2544
         }
       ],
       "lower": {
         "name": "Dick Van Dyke",
         "role": "Actor, born 1925"
       },
-      "mode": "onair"
+      "mode": "onair",
+      "vo": "vo/b183.flac",
+      "vo_dur": 5.805,
+      "words": [
+        0.08,
+        0.32,
+        0.72,
+        0.88,
+        1.04,
+        1.28,
+        1.52,
+        1.92,
+        2.16,
+        2.4,
+        2.64,
+        3.2,
+        3.52,
+        3.76,
+        3.92,
+        4.24,
+        4.48
+      ]
     },
     {
       "seg": "line",
@@ -3565,8 +7804,19 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b184.flac",
+      "vo_dur": 2.8,
+      "words": [
+        0.08,
+        0.48,
+        0.88,
+        1.28,
+        1.6,
+        1.76
       ]
     },
     {
@@ -3581,8 +7831,23 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b185-0.jpg",
+          "credit": "Mary Poppins (1964) / TMDB",
+          "source": "https://www.themoviedb.org/movie/433#prVH6SyQ6yDmzVxxkcr57zhLM5C.jpg",
+          "w": 1920,
+          "h": 1080
         }
+      ],
+      "vo": "vo/b185.flac",
+      "vo_dur": 2.56,
+      "words": [
+        0.08,
+        0.48,
+        0.72,
+        1.12,
+        1.28,
+        1.6
       ]
     },
     {
@@ -3597,7 +7862,12 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b186-0.jpg",
+          "credit": "Bye Bye Birdie (1963) / TMDB",
+          "source": "https://www.themoviedb.org/movie/25167#8Tt1KVGDMc7l6CgWSENruPdt6Pl.jpg",
+          "w": 1920,
+          "h": 1080
         },
         {
           "kind": "photo",
@@ -3608,10 +7878,37 @@
           "from": [
             "tmdb"
           ],
-          "at": 9
+          "at": 9,
+          "src": "assets/b186-1.jpg",
+          "credit": "Chitty Chitty Bang Bang (1968) / TMDB",
+          "source": "https://www.themoviedb.org/movie/11708#vOl8p3u3MKjACtpTn6CV3BB7HY.jpg",
+          "w": 1920,
+          "h": 1080
         }
       ],
-      "year": 1961
+      "year": 1961,
+      "vo": "vo/b186.flac",
+      "vo_dur": 6.14,
+      "words": [
+        0.08,
+        0.4,
+        0.72,
+        0.88,
+        1.2,
+        1.36,
+        1.84,
+        2.16,
+        2.4,
+        2.64,
+        2.88,
+        3.2,
+        3.44,
+        3.6,
+        3.92,
+        4.08,
+        4.4,
+        4.94
+      ]
     },
     {
       "seg": "line",
@@ -3625,8 +7922,27 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b187-0.jpg",
+          "credit": "Mary Poppins (1964) / TMDB",
+          "source": "https://www.themoviedb.org/movie/433#61V0iZ0kTDi1ai7SzQtuohwlT91.jpg",
+          "w": 1920,
+          "h": 1080
         }
+      ],
+      "vo": "vo/b187.flac",
+      "vo_dur": 3.705,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.72,
+        1.04,
+        1.52,
+        1.68,
+        2,
+        2.32,
+        2.64
       ]
     },
     {
@@ -3641,7 +7957,12 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b188-0.jpg",
+          "credit": "Bye Bye Birdie (1963) / TMDB",
+          "source": "https://www.themoviedb.org/movie/25167#5fZri2WUhE9GHiLawhmdSfRPLOZ.jpg",
+          "w": 1920,
+          "h": 1080
         },
         {
           "kind": "photo",
@@ -3651,10 +7972,37 @@
           "from": [
             "tmdb"
           ],
-          "at": 9
+          "at": 9,
+          "src": "assets/b188-1.jpg",
+          "credit": "Mary Tyler Moore / TMDB",
+          "source": "https://www.themoviedb.org/person/21277#9eUxzpAAN8jMEJdKpmlloILQ0vQ.jpg",
+          "w": 667,
+          "h": 1000
         }
       ],
-      "mode": "onair"
+      "mode": "onair",
+      "vo": "vo/b188.flac",
+      "vo_dur": 6.08,
+      "words": [
+        0.08,
+        0.32,
+        0.72,
+        0.96,
+        1.12,
+        1.36,
+        1.84,
+        2.16,
+        2.64,
+        2.88,
+        3.12,
+        3.36,
+        3.6,
+        4,
+        4.24,
+        4.64,
+        4.8,
+        4.96
+      ]
     },
     {
       "seg": "line",
@@ -3667,7 +8015,12 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b189-0.jpg",
+          "credit": "Julie Andrews / TMDB",
+          "source": "https://www.themoviedb.org/person/5823#91g4bXFAEq3l6fBxUSBVlRAfSZd.jpg",
+          "w": 1359,
+          "h": 2036
         },
         {
           "kind": "photo",
@@ -3678,8 +8031,21 @@
           "from": [
             "tmdb"
           ],
-          "at": 2
+          "at": 2,
+          "src": "assets/b189-1.jpg",
+          "credit": "Mary Poppins (1964) / TMDB",
+          "source": "https://www.themoviedb.org/movie/433#8nZiwg1elK13lfYAGGR7UrUIR33.jpg",
+          "w": 1920,
+          "h": 1080
         }
+      ],
+      "vo": "vo/b189.flac",
+      "vo_dur": 2.32,
+      "words": [
+        0.08,
+        0.4,
+        0.72,
+        1.12
       ]
     },
     {
@@ -3694,7 +8060,12 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b190-0.jpg",
+          "credit": "Mary Poppins Returns (2018) / TMDB",
+          "source": "https://www.themoviedb.org/movie/400650#oGzToOBTRdXVOrHj8r0VgK3d2sU.jpg",
+          "w": 2800,
+          "h": 1575
         },
         {
           "kind": "poster",
@@ -3705,10 +8076,37 @@
           "from": [
             "tmdb"
           ],
-          "at": 9
+          "at": 9,
+          "src": "assets/b190-1.jpg",
+          "credit": "Mary Poppins (1964) / TMDB",
+          "source": "https://www.themoviedb.org/movie/433#1DjJh0vwGwi6KugPZfDiliO25XP.jpg",
+          "w": 1500,
+          "h": 2250
         }
       ],
-      "year": 2018
+      "year": 2018,
+      "vo": "vo/b190.flac",
+      "vo_dur": 8.235,
+      "words": [
+        0.08,
+        0.32,
+        0.8,
+        1.04,
+        1.36,
+        1.84,
+        2.4,
+        3.08,
+        3.6,
+        3.84,
+        4.24,
+        4.48,
+        4.955,
+        5.435,
+        5.595,
+        5.995,
+        6.475,
+        6.955
+      ]
     },
     {
       "seg": "line",
@@ -3722,8 +8120,21 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b191-0.jpg",
+          "credit": "Mary Poppins Returns (2018) / TMDB",
+          "source": "https://www.themoviedb.org/movie/400650#cwiJQXezWz876K3jS57Sq56RYCZ.jpg",
+          "w": 2800,
+          "h": 1575
         }
+      ],
+      "vo": "vo/b191.flac",
+      "vo_dur": 2.4,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        1.04
       ]
     },
     {
@@ -3737,8 +8148,23 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b192-0.jpg",
+          "credit": "Emily Blunt / TMDB",
+          "source": "https://www.themoviedb.org/person/5081#5nCSG5TL1bP1geD8aaBfaLnLLCD.jpg",
+          "w": 1000,
+          "h": 1500
         }
+      ],
+      "vo": "vo/b192.flac",
+      "vo_dur": 2.4,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.8,
+        0.96,
+        1.2
       ]
     },
     {
@@ -3753,8 +8179,33 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b193-0.jpg",
+          "credit": "Mary Poppins (1964) / TMDB",
+          "source": "https://www.themoviedb.org/movie/433#42og4AEOuPsAsIF48O0tuZ7NEq3.jpg",
+          "w": 2800,
+          "h": 1575
         }
+      ],
+      "vo": "vo/b193.flac",
+      "vo_dur": 5.125,
+      "words": [
+        0.08,
+        0.32,
+        0.56,
+        0.8,
+        1.12,
+        1.28,
+        1.44,
+        1.6,
+        1.76,
+        2.16,
+        2.64,
+        2.96,
+        3.12,
+        3.36,
+        3.6,
+        4
       ]
     },
     {
@@ -3768,10 +8219,30 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
-      "year": 2024
+      "year": 2024,
+      "vo": "vo/b194.flac",
+      "vo_dur": 5.04,
+      "words": [
+        0.08,
+        0.4,
+        1.04,
+        1.52,
+        1.92,
+        2.16,
+        2.32,
+        2.64,
+        2.88,
+        3.04,
+        3.2,
+        3.44,
+        3.6,
+        3.84,
+        4
+      ]
     },
     {
       "seg": "line",
@@ -3784,7 +8255,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         },
         {
           "kind": "photo",
@@ -3793,15 +8265,56 @@
           "from": [
             "commons"
           ],
-          "at": 10
+          "at": 10,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b195.flac",
+      "vo_dur": 8.465,
+      "words": [
+        0.08,
+        0.48,
+        0.72,
+        1.28,
+        1.6,
+        2,
+        2.24,
+        3.04,
+        3.52,
+        3.84,
+        4.24,
+        4.88,
+        5.12,
+        5.36,
+        5.76,
+        6,
+        6.56,
+        6.88,
+        7.2,
+        7.44
       ]
     },
     {
       "seg": "quote",
       "text": "Think how lucky I am. I got to play and act silly.",
       "quote": "Think how lucky I am. I got to play and act silly.",
-      "by": "Dick Van Dyke, in Coldplay's All My Love video, 2024"
+      "by": "Dick Van Dyke, in Coldplay's All My Love video, 2024",
+      "vo": "vo/b196.flac",
+      "vo_dur": 3.36,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        0.88,
+        1.04,
+        1.32,
+        1.44,
+        1.56,
+        1.68,
+        1.84,
+        2.08,
+        2.32
+      ]
     },
     {
       "seg": "line",
@@ -3815,7 +8328,12 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b197-0.jpg",
+          "credit": "Night at the Museum (2006) / TMDB",
+          "source": "https://www.themoviedb.org/movie/1593#1ZVlzOBYCggLzvVYHK7Im6LohjC.jpg",
+          "w": 2800,
+          "h": 1575
         }
       ],
       "figure": {
@@ -3824,7 +8342,27 @@
         "at": 8
       },
       "mode": "offair",
-      "truth": "December 13, 2026: / Dick Van Dyke turns 101."
+      "truth": "December 13, 2026: / Dick Van Dyke turns 101.",
+      "vo": "vo/b197.flac",
+      "vo_dur": 7.04,
+      "words": [
+        0.08,
+        0.4,
+        1.333,
+        1.867,
+        2.4,
+        2.56,
+        2.96,
+        3.36,
+        3.52,
+        3.76,
+        4.08,
+        4.8,
+        5.04,
+        5.36,
+        5.6,
+        5.92
+      ]
     },
     {
       "seg": "line",
@@ -3837,8 +8375,18 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b198.flac",
+      "vo_dur": 2.8,
+      "words": [
+        0.08,
+        0.32,
+        1.04,
+        1.36,
+        1.6
       ]
     },
     {
@@ -3853,12 +8401,25 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b199-0.jpg",
+          "credit": "Mary Poppins (1964) / TMDB",
+          "source": "https://www.themoviedb.org/movie/433#xxrGWAfY5AQesoVF9gnE8pCW559.jpg",
+          "w": 1281,
+          "h": 720
         }
       ],
       "kinetic": {
         "text": "A hundred and one."
-      }
+      },
+      "vo": "vo/b199.flac",
+      "vo_dur": 1.555,
+      "words": [
+        0.08,
+        0.32,
+        0.56,
+        0.72
+      ]
     },
     {
       "seg": "line",
@@ -3872,8 +8433,30 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b200-0.jpg",
+          "credit": "Chitty Chitty Bang Bang (1968) / TMDB",
+          "source": "https://www.themoviedb.org/movie/11708#iYfaeF9N2YZMrfgbzxq7LF4UQ95.jpg",
+          "w": 2560,
+          "h": 1440
         }
+      ],
+      "vo": "vo/b200.flac",
+      "vo_dur": 4.88,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        0.88,
+        1.04,
+        1.2,
+        1.44,
+        1.76,
+        2.16,
+        2.4,
+        2.72,
+        3.04,
+        3.6
       ]
     },
     {
@@ -3888,7 +8471,12 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b201-0.jpg",
+          "credit": "Bye Bye Birdie (1963) / TMDB",
+          "source": "https://www.themoviedb.org/movie/25167#6RGQ7bPlJtOEw28iHDxK4MFvgDX.jpg",
+          "w": 1451,
+          "h": 816
         },
         {
           "kind": "photo",
@@ -3898,8 +8486,49 @@
           "from": [
             "tmdb"
           ],
-          "at": 16
+          "at": 16,
+          "src": "assets/b201-1.jpg",
+          "credit": "Mary Tyler Moore / TMDB",
+          "source": "https://www.themoviedb.org/person/21277#fPvvJgHlSJnkrCivIKQrFQ9Yvt3.jpg",
+          "w": 600,
+          "h": 900
         }
+      ],
+      "vo": "vo/b201.flac",
+      "vo_dur": 9.975,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.64,
+        0.8,
+        0.96,
+        1.2,
+        1.44,
+        1.68,
+        1.92,
+        2.16,
+        2.48,
+        2.72,
+        3.2,
+        3.6,
+        4.08,
+        4.32,
+        4.96,
+        5.2,
+        5.36,
+        5.52,
+        5.6,
+        5.92,
+        6.16,
+        6.48,
+        6.8,
+        7.28,
+        7.52,
+        7.68,
+        7.76,
+        8.24,
+        8.48
       ]
     },
     {
@@ -3913,7 +8542,12 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b202-0.jpg",
+          "credit": "Julie Andrews / TMDB",
+          "source": "https://www.themoviedb.org/person/5823#rUn5jeKOoSJjTMshJepQxebfT7b.jpg",
+          "w": 1600,
+          "h": 2400
         },
         {
           "kind": "photo",
@@ -3924,8 +8558,35 @@
           "from": [
             "tmdb"
           ],
-          "at": 9
+          "at": 9,
+          "src": "assets/b202-1.jpg",
+          "credit": "Mary Poppins Returns (2018) / TMDB",
+          "source": "https://www.themoviedb.org/movie/400650#n1e9uTkRTshY9M6du3OJiwioRiD.jpg",
+          "w": 2800,
+          "h": 1575
         }
+      ],
+      "vo": "vo/b202.flac",
+      "vo_dur": 6.11,
+      "words": [
+        0.08,
+        0.32,
+        0.56,
+        0.96,
+        1.36,
+        1.68,
+        1.84,
+        2.24,
+        2.48,
+        2.96,
+        3.44,
+        3.6,
+        3.76,
+        4,
+        4.32,
+        4.64,
+        5.04,
+        5.2
       ]
     },
     {
@@ -3945,10 +8606,34 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b204-0.jpg",
+          "credit": "Rio Bravo (1959) / TMDB",
+          "source": "https://www.themoviedb.org/movie/301#s9U8LQUCz6khCdiJ4yecelBYDy1.jpg",
+          "w": 2800,
+          "h": 1575
         }
       ],
-      "mode": "onair"
+      "mode": "onair",
+      "vo": "vo/b204.flac",
+      "vo_dur": 5.115,
+      "words": [
+        0.08,
+        0.4,
+        0.72,
+        1.04,
+        1.2,
+        1.76,
+        2,
+        2.24,
+        2.4,
+        2.88,
+        3.28,
+        3.44,
+        3.68,
+        3.92,
+        4.08
+      ]
     },
     {
       "seg": "line",
@@ -3962,7 +8647,12 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b205-0.jpg",
+          "credit": "Rio Bravo (1959) / TMDB",
+          "source": "https://www.themoviedb.org/movie/301#4RZm5LRJCXNbIo8dGhxMvQeYnxJ.jpg",
+          "w": 1280,
+          "h": 720
         },
         {
           "kind": "photo",
@@ -3972,8 +8662,29 @@
           "from": [
             "tmdb"
           ],
-          "at": 6
+          "at": 6,
+          "src": "assets/b205-1.jpg",
+          "credit": "Angie Dickinson / TMDB",
+          "source": "https://www.themoviedb.org/person/4301#dc4i9qovPOHftM5dPEILYVnmKHt.jpg",
+          "w": 1200,
+          "h": 1800
         }
+      ],
+      "vo": "vo/b205.flac",
+      "vo_dur": 4.72,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        0.72,
+        0.96,
+        1.28,
+        1.76,
+        1.92,
+        2.24,
+        2.92,
+        3.04,
+        3.6
       ]
     },
     {
@@ -3988,7 +8699,13 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b206-0.jpg",
+          "credit": "An American in Paris (1951) / TMDB",
+          "source": "https://www.themoviedb.org/movie/2769#k6Unnx1OCgVteDDzWJLXTw05VGZ.jpg",
+          "w": 1581,
+          "h": 890,
+          "unchecked": true
         },
         {
           "kind": "photo",
@@ -3998,8 +8715,32 @@
           "from": [
             "tmdb"
           ],
-          "at": 8
+          "at": 8,
+          "src": "assets/b206-1.jpg",
+          "credit": "Gene Kelly / TMDB",
+          "source": "https://www.themoviedb.org/person/13294#llmimFjAOTQOdlyNM5X1raMd8Sv.jpg",
+          "w": 660,
+          "h": 990
         }
+      ],
+      "vo": "vo/b206.flac",
+      "vo_dur": 6.24,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.72,
+        0.88,
+        1.28,
+        1.52,
+        2.4,
+        2.8,
+        3.04,
+        3.64,
+        3.84,
+        4.4,
+        4.56,
+        5.04
       ]
     },
     {
@@ -4014,7 +8755,12 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b207-0.jpg",
+          "credit": "Rio Bravo (1959) / TMDB",
+          "source": "https://www.themoviedb.org/movie/301#tPuy7iSV0dx4bpPcgUWZOYvXsGD.jpg",
+          "w": 1500,
+          "h": 844
         },
         {
           "kind": "photo",
@@ -4024,12 +8770,28 @@
           "from": [
             "tmdb"
           ],
-          "at": 6
+          "at": 6,
+          "tries": 1
         }
       ],
       "kinetic": {
         "text": "December 2026."
-      }
+      },
+      "vo": "vo/b207.flac",
+      "vo_dur": 5.045,
+      "words": [
+        0.08,
+        0.24,
+        0.48,
+        0.64,
+        0.96,
+        1.12,
+        1.36,
+        2.345,
+        2.585,
+        2.905,
+        3.845
+      ]
     },
     {
       "seg": "line",
@@ -4043,8 +8805,32 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b208-0.jpg",
+          "credit": "An American in Paris (1951) / TMDB",
+          "source": "https://www.themoviedb.org/movie/2769#23D41xHy0d38nMg6z2QQmf9qBBr.jpg",
+          "w": 2400,
+          "h": 1350
         }
+      ],
+      "vo": "vo/b208.flac",
+      "vo_dur": 4.88,
+      "words": [
+        0.08,
+        0.32,
+        0.64,
+        0.88,
+        1.04,
+        1.52,
+        1.6,
+        1.84,
+        2,
+        2.24,
+        2.48,
+        2.72,
+        2.96,
+        3.28,
+        3.6
       ]
     },
     {
@@ -4058,8 +8844,32 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b209-0.jpg",
+          "credit": "Leslie Caron / TMDB",
+          "source": "https://www.themoviedb.org/person/5320#djuqJbg4mH5tlsTNI3oSKfwNrIw.jpg",
+          "w": 903,
+          "h": 1355
         }
+      ],
+      "vo": "vo/b209.flac",
+      "vo_dur": 4.347,
+      "words": [
+        0.08,
+        0.24,
+        0.4,
+        0.64,
+        0.88,
+        1.12,
+        1.2,
+        1.36,
+        1.76,
+        2,
+        2.08,
+        2.24,
+        2.64,
+        2.88,
+        3.12
       ]
     },
     {
@@ -4074,8 +8884,24 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b210-0.jpg",
+          "credit": "Mary Poppins (1964) / TMDB",
+          "source": "https://www.themoviedb.org/movie/433#5pkyLjelPHXnww2OrYVKgOqynbu.jpg",
+          "w": 800,
+          "h": 1200
         }
+      ],
+      "vo": "vo/b210.flac",
+      "vo_dur": 2.72,
+      "words": [
+        0.08,
+        0.4,
+        0.693,
+        0.827,
+        0.96,
+        1.12,
+        1.36
       ]
     },
     {
@@ -4090,7 +8916,13 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b211-0.jpg",
+          "credit": "Mary Poppins (1964) / TMDB",
+          "source": "https://www.themoviedb.org/movie/433#xSLrtVLqV3FYY7cOGTJ0DZFyDxp.jpg",
+          "w": 1920,
+          "h": 1080,
+          "unchecked": true
         },
         {
           "kind": "photo",
@@ -4100,8 +8932,35 @@
           "from": [
             "tmdb"
           ],
-          "at": 11
+          "at": 11,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b211.flac",
+      "vo_dur": 6.43,
+      "words": [
+        0.08,
+        0.24,
+        0.56,
+        0.88,
+        1.04,
+        1.28,
+        1.68,
+        2.08,
+        2.32,
+        2.56,
+        2.8,
+        2.96,
+        3.44,
+        3.6,
+        3.76,
+        4.08,
+        4.32,
+        4.48,
+        5.12,
+        5.36,
+        5.6,
+        5.84
       ]
     }
   ],
@@ -4125,5 +8984,6 @@
       "Thinking Music Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/",
       "Easy Lemon Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/"
     ]
-  }
+  },
+  "rejected": []
 }
