@@ -23,7 +23,13 @@
           "from": [
             "commons"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b06-0.jpg",
+          "credit": "Sweet Charity (1969) / TMDB",
+          "source": "https://www.themoviedb.org/movie/42618#6WxX5d90NVYyFUciyn4KxaCPSSg.jpg",
+          "w": 2800,
+          "h": 1575,
+          "reused": "b6-0"
         },
         {
           "kind": "photo",
@@ -969,11 +975,12 @@
           "from": [
             "tmdb"
           ],
-          "src": "assets/b22-0.jpg",
-          "credit": "Dressed to Kill (1980) / TMDB",
-          "source": "https://www.themoviedb.org/movie/11033#8UZfEjAlFq1iUiAkHMkJViq4ZO0.jpg",
-          "w": 1920,
-          "h": 1080
+          "src": "assets/b205-1.jpg",
+          "credit": "Angie Dickinson / TMDB",
+          "source": "https://www.themoviedb.org/person/4301#dc4i9qovPOHftM5dPEILYVnmKHt.jpg",
+          "w": 1200,
+          "h": 1800,
+          "reused": "b205-1"
         },
         {
           "kind": "photo",
@@ -1276,11 +1283,12 @@
           "from": [
             "tmdb"
           ],
-          "src": "assets/b29-0.jpg",
-          "credit": "Steven Spielberg / TMDB",
-          "source": "https://www.themoviedb.org/person/488#tZxcg19YQ3e8fJ0pOs7hjlnmmr6.jpg",
-          "w": 599,
-          "h": 898
+          "src": "assets/b44-0.jpg",
+          "credit": "Leslie Caron / TMDB",
+          "source": "https://www.themoviedb.org/person/5320#iZosmBcKv2GW7CCzsCVF5y1ijMx.jpg",
+          "w": 968,
+          "h": 1451,
+          "reused": "b44-0"
         },
         {
           "kind": "photo",
@@ -1475,11 +1483,12 @@
           "from": [
             "tmdb"
           ],
-          "src": "assets/b34-0.jpg",
+          "src": "assets/b45-0.jpg",
           "credit": "An American in Paris (1951) / TMDB",
-          "source": "https://www.themoviedb.org/movie/2769#lyDXkvG53ldz6Cf7dbjJl7TaoP5.jpg",
-          "w": 1400,
-          "h": 2100
+          "source": "https://www.themoviedb.org/movie/2769#vCbU01mTJLhTrCgqX9VPRqoh0pT.jpg",
+          "w": 1980,
+          "h": 1114,
+          "reused": "b45-0"
         }
       ],
       "vo": "vo/b34.flac",
@@ -1707,11 +1716,12 @@
           "from": [
             "tmdb"
           ],
-          "src": "assets/b39-0.jpg",
+          "src": "assets/b208-0.jpg",
           "credit": "An American in Paris (1951) / TMDB",
-          "source": "https://www.themoviedb.org/movie/2769#wJVwlGHMux6ksmnrUpDQvu9eYPZ.jpg",
-          "w": 1400,
-          "h": 2100
+          "source": "https://www.themoviedb.org/movie/2769#23D41xHy0d38nMg6z2QQmf9qBBr.jpg",
+          "w": 2400,
+          "h": 1350,
+          "reused": "b208-0"
         }
       ],
       "vo": "vo/b39.flac",
@@ -1779,7 +1789,13 @@
           "from": [
             "commons"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b35-0.jpg",
+          "credit": "Lili (1953) / TMDB",
+          "source": "https://www.themoviedb.org/movie/43350#ybp84IEabQXA0N647JxKIchjVfv.jpg",
+          "w": 2800,
+          "h": 1575,
+          "reused": "b35-0"
         }
       ],
       "vo": "vo/b41.flac",
@@ -2488,7 +2504,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b52-0.jpg",
+          "credit": "Robert Wagner / TMDB",
+          "source": "https://www.themoviedb.org/person/9208#kmhHdvSbco83MfWFLtEKYLfIoHY.jpg",
+          "w": 1500,
+          "h": 2250,
+          "reused": "b52-0"
         }
       ],
       "vo": "vo/b58.flac",
@@ -3113,7 +3135,13 @@
           "from": [
             "commons"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b67-0.jpg",
+          "credit": "Picnic (1955) / TMDB",
+          "source": "https://www.themoviedb.org/movie/39940#pI4l6pRclnUWUSE1YGbLghvymCc.jpg",
+          "w": 1280,
+          "h": 720,
+          "reused": "b67-0"
         }
       ],
       "kinetic": {
@@ -3153,7 +3181,13 @@
             "commons"
           ],
           "at": 14,
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b68-0.jpg",
+          "credit": "Picnic (1955) / TMDB",
+          "source": "https://www.themoviedb.org/movie/39940#zfGo3ytslQ6ru6b3ADuQQvJUNyL.jpg",
+          "w": 2800,
+          "h": 1575,
+          "reused": "b68-0"
         }
       ],
       "vo": "vo/b74.flac",
@@ -3637,7 +3671,13 @@
             "commons"
           ],
           "at": 8,
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b79-0.jpg",
+          "credit": "Blade Runner (1982) / TMDB",
+          "source": "https://www.themoviedb.org/movie/78#2spEHYDcyE9r9mS7AFEscfKVDzO.jpg",
+          "w": 2800,
+          "h": 1575,
+          "reused": "b79-0"
         }
       ],
       "vo": "vo/b85.flac",
@@ -3673,7 +3713,13 @@
           "from": [
             "commons"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b80-0.jpg",
+          "credit": "Kung Fu Panda (2008) / TMDB",
+          "source": "https://www.themoviedb.org/movie/9502#qdthf9WrRDSaIkGVQGhhJ9pz1hn.jpg",
+          "w": 1920,
+          "h": 1080,
+          "reused": "b80-0"
         },
         {
           "kind": "photo",
@@ -3726,7 +3772,13 @@
           "from": [
             "commons"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b81-0.jpg",
+          "credit": "Hawaii () / TMDB",
+          "source": "https://www.themoviedb.org/person/20904#q603Pqq6NCugD4K7xouYe2vs2lg.jpg",
+          "w": 1920,
+          "h": 1080,
+          "reused": "b81-0"
         }
       ],
       "vo": "vo/b87.flac",
@@ -3757,7 +3809,13 @@
           "from": [
             "commons"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b82-0.jpg",
+          "credit": "Chinatown (1974) / TMDB",
+          "source": "https://www.themoviedb.org/movie/829#pyvkujOZ5qvY2NlQVC71flfgVWE.jpg",
+          "w": 1920,
+          "h": 1080,
+          "reused": "b82-0"
         }
       ],
       "vo": "vo/b88.flac",
@@ -3789,11 +3847,12 @@
           "from": [
             "tmdb"
           ],
-          "src": "assets/b89-0.jpg",
-          "credit": "Roman Polanski / TMDB",
-          "source": "https://www.themoviedb.org/person/3556#yHwHSXdZatkoLgIjPeW14GKlrZs.jpg",
-          "w": 1867,
-          "h": 2800
+          "src": "assets/b81-0.jpg",
+          "credit": "Hawaii () / TMDB",
+          "source": "https://www.themoviedb.org/person/20904#q603Pqq6NCugD4K7xouYe2vs2lg.jpg",
+          "w": 1920,
+          "h": 1080,
+          "reused": "b81-0"
         },
         {
           "kind": "photo",
@@ -3804,11 +3863,12 @@
             "tmdb"
           ],
           "at": 14,
-          "src": "assets/b89-1.jpg",
-          "credit": "Harrison Ford / TMDB",
-          "source": "https://www.themoviedb.org/person/3#pjBMJVPpcZK23Vt1nzr1zEBTWrP.jpg",
-          "w": 727,
-          "h": 1091
+          "src": "assets/b78-0.jpg",
+          "credit": "James Hong / TMDB",
+          "source": "https://www.themoviedb.org/person/20904#v3lfw5aHOy0paOCx6WHiSnwzbH0.jpg",
+          "w": 960,
+          "h": 1440,
+          "reused": "b78-0"
         }
       ],
       "mode": "offair",
@@ -4259,7 +4319,13 @@
           "from": [
             "commons"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b93-0.jpg",
+          "credit": "The Birds (1963) / TMDB",
+          "source": "https://www.themoviedb.org/movie/571#98qofsLB8HwPsmlq0HczQTt8BcS.jpg",
+          "w": 2800,
+          "h": 1575,
+          "reused": "b93-0"
         }
       ],
       "split": {
@@ -4300,7 +4366,13 @@
           "from": [
             "commons"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b94-0.jpg",
+          "credit": "The Birds (1963) / TMDB",
+          "source": "https://www.themoviedb.org/movie/571#eClg8QPg8mwB6INIC4pyR5pAbDr.jpg",
+          "w": 1800,
+          "h": 2700,
+          "reused": "b94-0"
         }
       ],
       "vo": "vo/b100.flac",
@@ -4464,7 +4536,13 @@
           "from": [
             "commons"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b98-0.jpg",
+          "credit": "Melanie Griffith / TMDB",
+          "source": "https://www.themoviedb.org/person/29369#mq5VpOSPlNxSHqccXXZiy0LBXgC.jpg",
+          "w": 1867,
+          "h": 2800,
+          "reused": "b98-0"
         }
       ],
       "figure": {
@@ -4495,7 +4573,13 @@
           "from": [
             "commons"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b98-1.jpg",
+          "credit": "Dakota Johnson / TMDB",
+          "source": "https://www.themoviedb.org/person/118545#bSfVBJ8S3F1MPpCmIWb8UJcUZGP.jpg",
+          "w": 1530,
+          "h": 2295,
+          "reused": "b98-1"
         }
       ],
       "vo": "vo/b106.flac",
@@ -4781,11 +4865,12 @@
           "from": [
             "tmdb"
           ],
-          "src": "assets/b114-0.jpg",
+          "src": "assets/b121-0.jpg",
           "credit": "Two Women (1960) / TMDB",
-          "source": "https://www.themoviedb.org/movie/24167#bPdqzRg4DyBAjXlFzPmtYrOMnaC.jpg",
-          "w": 1000,
-          "h": 1500
+          "source": "https://www.themoviedb.org/movie/24167#aJTJnwWOYpbZOzG8bx2GT0Sqh8W.jpg",
+          "w": 2800,
+          "h": 1576,
+          "reused": "b121-0"
         }
       ],
       "vo": "vo/b114.flac",
@@ -5674,11 +5759,12 @@
           "from": [
             "tmdb"
           ],
-          "src": "assets/b135-0.jpg",
-          "credit": "Thoroughly Modern Millie (1967) / TMDB",
-          "source": "https://www.themoviedb.org/movie/32489#ktXRGCmgAdyhgblss2ajYNh223M.jpg",
-          "w": 1920,
-          "h": 1080
+          "src": "assets/b125-0.jpg",
+          "credit": "Julie Andrews / TMDB",
+          "source": "https://www.themoviedb.org/person/5823#a7U1F08JCJns6z7IPVdTek3LOt6.jpg",
+          "w": 1536,
+          "h": 2304,
+          "reused": "b125-0"
         }
       ],
       "vo": "vo/b135.flac",
@@ -5764,7 +5850,13 @@
             "tmdb"
           ],
           "at": 14,
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b131-0.jpg",
+          "credit": "My Fair Lady (1964) / TMDB",
+          "source": "https://www.themoviedb.org/movie/11113#dVoGm8DllWNW9dTlaLMOf7qpNaW.jpg",
+          "w": 1920,
+          "h": 1080,
+          "reused": "b131-0"
         }
       ],
       "vo": "vo/b137.flac",
@@ -5810,7 +5902,13 @@
           "from": [
             "commons"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b132-0.jpg",
+          "credit": "Dick Van Dyke / TMDB",
+          "source": "https://www.themoviedb.org/person/61303#dAViOGl129AxICQBkI9DNf4hn7f.jpg",
+          "w": 763,
+          "h": 1145,
+          "reused": "b132-0"
         }
       ],
       "figure": {
@@ -6152,11 +6250,12 @@
           "from": [
             "tmdb"
           ],
-          "src": "assets/b146-0.jpg",
-          "credit": "Vertigo (1958) / TMDB",
-          "source": "https://www.themoviedb.org/movie/426#15uOEfqBNTVtDUT7hGBVCka0rZz.jpg",
-          "w": 1000,
-          "h": 1500
+          "src": "assets/b143-0.jpg",
+          "credit": "The Apartment (1960) / TMDB",
+          "source": "https://www.themoviedb.org/movie/284#rzdQXrK37OBArogzCk7inEaW0mS.jpg",
+          "w": 1600,
+          "h": 900,
+          "reused": "b143-0"
         },
         {
           "kind": "photo",
@@ -6422,7 +6521,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b145-0.jpg",
+          "credit": "Billy Wilder / TMDB",
+          "source": "https://www.themoviedb.org/person/3146#nWV9BDDCbRegP7etiPjl3vYnJEq.jpg",
+          "w": 1867,
+          "h": 2800,
+          "reused": "b145-0"
         },
         {
           "kind": "photo",
@@ -7019,7 +7124,13 @@
           "from": [
             "commons"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b159-0.jpg",
+          "credit": "The King and I (1956) / TMDB",
+          "source": "https://www.themoviedb.org/movie/16520#s9C9dEhPN7UfEDbDaq3DtGWjSEO.jpg",
+          "w": 1920,
+          "h": 1080,
+          "reused": "b159-0"
         }
       ],
       "vo": "vo/b165.flac",
@@ -7046,7 +7157,13 @@
           "from": [
             "commons"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b160-0.jpg",
+          "credit": "West Side Story (2021) / TMDB",
+          "source": "https://www.themoviedb.org/movie/511809#tHnHTp50qDx7br1i9ulh74MUW0A.jpg",
+          "w": 2800,
+          "h": 1574,
+          "reused": "b160-0"
         }
       ],
       "mode": "offair",
@@ -7805,7 +7922,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b190-0.jpg",
+          "credit": "Mary Poppins Returns (2018) / TMDB",
+          "source": "https://www.themoviedb.org/movie/400650#oGzToOBTRdXVOrHj8r0VgK3d2sU.jpg",
+          "w": 2800,
+          "h": 1575,
+          "reused": "b190-0"
         }
       ],
       "vo": "vo/b184.flac",
@@ -7958,11 +8081,12 @@
           "from": [
             "tmdb"
           ],
-          "src": "assets/b188-0.jpg",
-          "credit": "Bye Bye Birdie (1963) / TMDB",
-          "source": "https://www.themoviedb.org/movie/25167#5fZri2WUhE9GHiLawhmdSfRPLOZ.jpg",
-          "w": 1920,
-          "h": 1080
+          "src": "assets/b183-1.jpg",
+          "credit": "Dick Van Dyke / TMDB",
+          "source": "https://www.themoviedb.org/person/61303#heX91CsunNhuj4iKZjIfjg6evag.jpg",
+          "w": 1696,
+          "h": 2544,
+          "reused": "b183-1"
         },
         {
           "kind": "photo",
@@ -8220,7 +8344,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b188-0.jpg",
+          "credit": "Bye Bye Birdie (1963) / TMDB",
+          "source": "https://www.themoviedb.org/movie/25167#5fZri2WUhE9GHiLawhmdSfRPLOZ.jpg",
+          "w": 1920,
+          "h": 1080,
+          "reused": "b188-0"
         }
       ],
       "year": 2024,
@@ -8256,7 +8386,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b189-0.jpg",
+          "credit": "Julie Andrews / TMDB",
+          "source": "https://www.themoviedb.org/person/5823#91g4bXFAEq3l6fBxUSBVlRAfSZd.jpg",
+          "w": 1359,
+          "h": 2036,
+          "reused": "b189-0"
         },
         {
           "kind": "photo",
@@ -8266,7 +8402,13 @@
             "commons"
           ],
           "at": 10,
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b189-1.jpg",
+          "credit": "Mary Poppins (1964) / TMDB",
+          "source": "https://www.themoviedb.org/movie/433#8nZiwg1elK13lfYAGGR7UrUIR33.jpg",
+          "w": 1920,
+          "h": 1080,
+          "reused": "b189-1"
         }
       ],
       "vo": "vo/b195.flac",
@@ -8329,11 +8471,12 @@
           "from": [
             "tmdb"
           ],
-          "src": "assets/b197-0.jpg",
-          "credit": "Night at the Museum (2006) / TMDB",
-          "source": "https://www.themoviedb.org/movie/1593#1ZVlzOBYCggLzvVYHK7Im6LohjC.jpg",
-          "w": 2800,
-          "h": 1575
+          "src": "assets/b132-0.jpg",
+          "credit": "Dick Van Dyke / TMDB",
+          "source": "https://www.themoviedb.org/person/61303#dAViOGl129AxICQBkI9DNf4hn7f.jpg",
+          "w": 763,
+          "h": 1145,
+          "reused": "b132-0"
         }
       ],
       "figure": {
@@ -8376,7 +8519,13 @@
           "from": [
             "tmdb"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b192-0.jpg",
+          "credit": "Emily Blunt / TMDB",
+          "source": "https://www.themoviedb.org/person/5081#5nCSG5TL1bP1geD8aaBfaLnLLCD.jpg",
+          "w": 1000,
+          "h": 1500,
+          "reused": "b192-0"
         }
       ],
       "vo": "vo/b198.flac",
@@ -8771,7 +8920,13 @@
             "tmdb"
           ],
           "at": 6,
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b201-0.jpg",
+          "credit": "Bye Bye Birdie (1963) / TMDB",
+          "source": "https://www.themoviedb.org/movie/25167#6RGQ7bPlJtOEw28iHDxK4MFvgDX.jpg",
+          "w": 1451,
+          "h": 816,
+          "reused": "b201-0"
         }
       ],
       "kinetic": {
@@ -8933,7 +9088,13 @@
             "tmdb"
           ],
           "at": 11,
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b205-0.jpg",
+          "credit": "Rio Bravo (1959) / TMDB",
+          "source": "https://www.themoviedb.org/movie/301#4RZm5LRJCXNbIo8dGhxMvQeYnxJ.jpg",
+          "w": 1280,
+          "h": 720,
+          "reused": "b205-0"
         }
       ],
       "vo": "vo/b211.flac",
