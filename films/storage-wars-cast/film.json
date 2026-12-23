@@ -85,7 +85,13 @@
             "commons"
           ],
           "at": 4,
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b07-0.jpg",
+          "credit": "aetv.com",
+          "source": "https://www.aetv.com/shows/storage-wars/cast/barry-weiss-2",
+          "w": 900,
+          "h": 506,
+          "reused": "b7-0"
         }
       ],
       "lower": {
@@ -612,7 +618,13 @@
             "images",
             "commons"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b05-1.jpg",
+          "credit": "www.thethings.com",
+          "source": "https://www.thethings.com/storage-wars-exposed-evidence-planted-locker-items/",
+          "w": 1920,
+          "h": 1080,
+          "reused": "b5-1"
         }
       ],
       "vo": "vo/b13.flac",
@@ -864,7 +876,13 @@
             "tmdb",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b09-1.jpg",
+          "credit": "archyde.com",
+          "source": "https://www.archyde.com/storage-wars-star-darrell-sheets-dies-at-67-reports-confirm-reality-tv-legends-passing/",
+          "w": 1200,
+          "h": 630,
+          "reused": "b9-1"
         }
       ],
       "vo": "vo/b20.flac",
@@ -1037,7 +1055,13 @@
             "images",
             "commons"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b05-1.jpg",
+          "credit": "www.thethings.com",
+          "source": "https://www.thethings.com/storage-wars-exposed-evidence-planted-locker-items/",
+          "w": 1920,
+          "h": 1080,
+          "reused": "b5-1"
         }
       ],
       "vo": "vo/b24.flac",
@@ -1254,7 +1278,13 @@
             "images",
             "commons"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b41-0.jpg",
+          "credit": "www.amazon.com",
+          "source": "https://www.amazon.com/Barryd-Treasure-Season-1/dp/B0D3CR7HQT",
+          "w": 1080,
+          "h": 608,
+          "reused": "b41-0"
         }
       ],
       "vo": "vo/b31.flac",
@@ -1395,7 +1425,13 @@
             "commons"
           ],
           "at": 10,
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b42-0.jpg",
+          "credit": "axleaddict.com",
+          "source": "https://axleaddict.com/features/barry-weiss-car-collection",
+          "w": 1515,
+          "h": 1010,
+          "reused": "b42-0"
         }
       ],
       "vo": "vo/b34.flac",
@@ -1487,7 +1523,13 @@
             "commons"
           ],
           "at": 10,
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b30-0.jpg",
+          "credit": "www.yahoo.com",
+          "source": "https://www.yahoo.com/entertainment/celebrity/articles/inside-barry-weiss-storage-wars-182500664.html",
+          "w": 960,
+          "h": 768,
+          "reused": "b30-0"
         }
       ],
       "year": 2014,
@@ -1927,7 +1969,13 @@
             "images",
             "commons"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b39-0.jpg",
+          "credit": "autordee.com",
+          "source": "https://autordee.com/barry-weiss-cars/",
+          "w": 1024,
+          "h": 768,
+          "reused": "b39-0"
         }
       ],
       "figure": {
@@ -2379,7 +2427,13 @@
             "commons"
           ],
           "at": 10,
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b67-0.jpg",
+          "credit": "networthreporter.com",
+          "source": "https://networthreporter.com/storage-wars/",
+          "w": 1000,
+          "h": 562,
+          "reused": "b67-0"
         }
       ],
       "vo": "vo/b58.flac",
@@ -2868,12 +2922,12 @@
             "images",
             "commons"
           ],
-          "src": "assets/b70-0.jpg",
-          "credit": "cricinfo.com",
-          "source": "https://www.cricinfo.com/series/india-women-in-south-africa-2026-27-1543874/south-africa-women-vs-india-women-3rd-odi-1543895/match-photo",
-          "w": 960,
-          "h": 640,
-          "unchecked": true
+          "src": "assets/b58-0.jpg",
+          "credit": "grunge.com",
+          "source": "https://www.grunge.com/340347/heres-what-happened-to-the-cast-of-storage-wars/",
+          "w": 1000,
+          "h": 563,
+          "reused": "b58-0"
         },
         {
           "kind": "photo",
@@ -2884,7 +2938,13 @@
             "commons"
           ],
           "at": 10,
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b68-0.jpg",
+          "credit": "Looper",
+          "source": "https://www.looper.com/333122/the-truth-about-who-made-the-most-money-from-storage-wars/",
+          "w": 1000,
+          "h": 563,
+          "reused": "b68-0"
         }
       ],
       "split": {
@@ -2967,7 +3027,13 @@
             "images",
             "commons"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b66-0.jpg",
+          "credit": "cinemablend.com",
+          "source": "https://www.cinemablend.com/television/Storage-Wars-Dave-Hester-Sues-E-Accuses-Show-Fraud-50326.html",
+          "w": 1280,
+          "h": 720,
+          "reused": "b66-0"
         }
       ],
       "vo": "vo/b72.flac",
@@ -3189,12 +3255,12 @@
             "images",
             "commons"
           ],
-          "src": "assets/b77-0.jpg",
-          "credit": "YouTube > Bargainhuntersthrift",
-          "source": "https://www.youtube.com/watch?v=dKRLsALMbkw",
-          "w": 1280,
-          "h": 720,
-          "unchecked": true
+          "src": "assets/b78-0.jpg",
+          "credit": "Latin Times",
+          "source": "https://www.latintimes.com/storage-wars-lawsuit-update-star-dave-hester-refuses-pay-122k-ae-after-losing-court-case-135195",
+          "w": 736,
+          "h": 1104,
+          "reused": "b78-0"
         }
       ],
       "vo": "vo/b77.flac",
@@ -3288,7 +3354,13 @@
             "commons",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b67-1.jpg",
+          "credit": "www.laconservancy.org",
+          "source": "http://www.laconservancy.org/learn/designation/eligible-for-national-register/page/4/",
+          "w": 2560,
+          "h": 1654,
+          "reused": "b67-1"
         }
       ],
       "vo": "vo/b80.flac",
@@ -3354,7 +3426,13 @@
             "tmdb",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b68-0.jpg",
+          "credit": "Looper",
+          "source": "https://www.looper.com/333122/the-truth-about-who-made-the-most-money-from-storage-wars/",
+          "w": 1000,
+          "h": 563,
+          "reused": "b68-0"
         },
         {
           "kind": "photo",
@@ -3365,7 +3443,13 @@
             "commons"
           ],
           "at": 12,
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b67-0.jpg",
+          "credit": "networthreporter.com",
+          "source": "https://networthreporter.com/storage-wars/",
+          "w": 1000,
+          "h": 562,
+          "reused": "b67-0"
         }
       ],
       "vo": "vo/b82.flac",
@@ -3424,12 +3508,12 @@
             "commons"
           ],
           "at": 9,
-          "src": "assets/b83-1.jpg",
-          "credit": "screenrant.com",
-          "source": "https://screenrant.com/what-happened-dave-hester-after-storage-wars-season-16-update/",
-          "w": 1400,
-          "h": 700,
-          "unchecked": true
+          "src": "assets/b65-0.jpg",
+          "credit": "www.thelist.com",
+          "source": "https://www.thelist.com/255048/the-truth-about-the-relationship-between-storage-wars-brandi-passante-and-dave-hester/",
+          "w": 1000,
+          "h": 563,
+          "reused": "b65-0"
         }
       ],
       "vo": "vo/b83.flac",
@@ -3467,7 +3551,13 @@
             "images",
             "commons"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b78-0.jpg",
+          "credit": "Latin Times",
+          "source": "https://www.latintimes.com/storage-wars-lawsuit-update-star-dave-hester-refuses-pay-122k-ae-after-losing-court-case-135195",
+          "w": 736,
+          "h": 1104,
+          "reused": "b78-0"
         }
       ],
       "year": 2025,
@@ -3595,7 +3685,13 @@
             "images",
             "commons"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b65-0.jpg",
+          "credit": "www.thelist.com",
+          "source": "https://www.thelist.com/255048/the-truth-about-the-relationship-between-storage-wars-brandi-passante-and-dave-hester/",
+          "w": 1000,
+          "h": 563,
+          "reused": "b65-0"
         },
         {
           "kind": "photo",
@@ -3735,7 +3831,13 @@
             "tmdb",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b110-0.jpg",
+          "credit": "bestlifeonline.com",
+          "source": "https://bestlifeonline.com/brandi-passante-storage-wars-now/",
+          "w": 1200,
+          "h": 675,
+          "reused": "b110-0"
         }
       ],
       "vo": "vo/b91.flac",
@@ -3873,12 +3975,12 @@
             "images",
             "commons"
           ],
-          "src": "assets/b94-0.jpg",
-          "credit": "blogilates.com",
-          "source": "https://www.blogilates.com/blog/ube-protein-milkshake/",
-          "w": 1200,
-          "h": 1800,
-          "unchecked": true
+          "src": "assets/b102-0.jpg",
+          "credit": "rottentomatoes.com",
+          "source": "https://www.rottentomatoes.com/tv/brandi-and-jarrod-married-to-the-job/s01",
+          "w": 2100,
+          "h": 2800,
+          "reused": "b102-0"
         }
       ],
       "vo": "vo/b94.flac",
@@ -3906,7 +4008,13 @@
             "images",
             "commons"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b112-0.jpg",
+          "credit": "www.flickr.com",
+          "source": "https://www.flickr.com/photos/thisispat/8130866937/",
+          "w": 1024,
+          "h": 768,
+          "reused": "b112-0"
         }
       ],
       "vo": "vo/b95.flac",
@@ -3984,7 +4092,13 @@
             "images"
           ],
           "at": 10,
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b107-0.jpg",
+          "credit": "wondrouslavie.com",
+          "source": "https://wondrouslavie.com/thrift-store-interior-design-transforming-second-hand-spaces-into-stylish-havens/",
+          "w": 1216,
+          "h": 832,
+          "reused": "b107-0"
         }
       ],
       "vo": "vo/b97.flac",
@@ -4144,7 +4258,13 @@
             "tmdb",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b93-1.jpg",
+          "credit": "streamdiag.com",
+          "source": "https://streamdiag.com/tv-shows/brandi-passantes-after-jarrod-schulz-divorce-15760/",
+          "w": 744,
+          "h": 599,
+          "reused": "b93-1"
         },
         {
           "kind": "photo",
@@ -4155,11 +4275,12 @@
             "commons"
           ],
           "at": 8,
-          "src": "assets/b101-1.jpg",
-          "credit": "ebay.com",
-          "source": "https://www.ebay.com/itm/366202076485",
-          "w": 1204,
-          "h": 1600
+          "src": "assets/b110-1.jpg",
+          "credit": "thethings.com",
+          "source": "https://www.thethings.com/storage-wars-jarrod-schulz-alleged-assault-brandi-passante/",
+          "w": 1920,
+          "h": 1080,
+          "reused": "b110-1"
         }
       ],
       "year": 2018,
@@ -4231,7 +4352,13 @@
             "images",
             "commons"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b112-0.jpg",
+          "credit": "www.flickr.com",
+          "source": "https://www.flickr.com/photos/thisispat/8130866937/",
+          "w": 1024,
+          "h": 768,
+          "reused": "b112-0"
         }
       ],
       "vo": "vo/b103.flac",
@@ -4661,7 +4788,13 @@
             "commons",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b105-0.jpg",
+          "credit": "www.kqed.org",
+          "source": "https://www.kqed.org/news/12059464/newsom-expands-care-court-mental-health-law-to-reach-more-californians",
+          "w": 2000,
+          "h": 1333,
+          "reused": "b105-0"
         }
       ],
       "vo": "vo/b113.flac",
@@ -4799,7 +4932,13 @@
             "images",
             "commons"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b124-0.jpg",
+          "credit": "Latin Times",
+          "source": "https://www.latintimes.com/storage-wars-season-5-cast-brandi-passante-and-jarrod-schulz-are-back-bidding-tuesdays-premiere",
+          "w": 736,
+          "h": 552,
+          "reused": "b124-0"
         }
       ],
       "kinetic": {
@@ -4969,7 +5108,13 @@
             "images",
             "commons"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b127-0.jpg",
+          "credit": "thelegit.org",
+          "source": "https://thelegit.org/autoimmune-disease-lost-father-in-2020-raise-100k-how-is-brandi-passante-doing-today/",
+          "w": 1600,
+          "h": 899,
+          "reused": "b127-0"
         }
       ],
       "year": 2025,
@@ -5002,7 +5147,13 @@
             "images",
             "commons"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b128-0.jpg",
+          "credit": "www.tmz.com",
+          "source": "https://www.tmz.com/2026/04/23/storage-wars-brandi-passante-honors-darrell-sheets/",
+          "w": 2048,
+          "h": 1152,
+          "reused": "b128-0"
         }
       ],
       "vo": "vo/b122.flac",
@@ -5037,7 +5188,13 @@
             "images",
             "commons"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b00-0.jpg",
+          "credit": "nexttvseries.com",
+          "source": "https://nexttvseries.com/storage-wars-season-19-everything-about-release-timing-cast-story-plans/",
+          "w": 1024,
+          "h": 521,
+          "reused": "b0-0"
         }
       ],
       "vo": "vo/b123.flac",
@@ -5128,7 +5285,13 @@
             "tmdb",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b118-0.jpg",
+          "credit": "www.tunota.com",
+          "source": "https://www.tunota.com/entretenimiento/brandi-passante-wikipedia-quien-es-y-que-se-sabe-de-su-vida-actual-2026-03-12",
+          "w": 1280,
+          "h": 720,
+          "reused": "b118-0"
         }
       ],
       "vo": "vo/b125.flac",
@@ -5373,7 +5536,13 @@
             "images"
           ],
           "at": 10,
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b137-0.jpg",
+          "credit": "www.aetv.com",
+          "source": "https://www.aetv.com/articles/brandi-passante-interview",
+          "w": 2800,
+          "h": 1829,
+          "reused": "b137-0"
         }
       ],
       "vo": "vo/b131.flac",
@@ -5443,7 +5612,13 @@
             "images",
             "commons"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b127-0.jpg",
+          "credit": "thelegit.org",
+          "source": "https://thelegit.org/autoimmune-disease-lost-father-in-2020-raise-100k-how-is-brandi-passante-doing-today/",
+          "w": 1600,
+          "h": 899,
+          "reused": "b127-0"
         }
       ],
       "vo": "vo/b133.flac",
@@ -5467,7 +5642,13 @@
             "images",
             "commons"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b128-0.jpg",
+          "credit": "www.tmz.com",
+          "source": "https://www.tmz.com/2026/04/23/storage-wars-brandi-passante-honors-darrell-sheets/",
+          "w": 2048,
+          "h": 1152,
+          "reused": "b128-0"
         }
       ],
       "vo": "vo/b134.flac",
@@ -5639,7 +5820,13 @@
             "images"
           ],
           "at": 16,
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b132-0.jpg",
+          "credit": "screenrant.com",
+          "source": "https://screenrant.com/storage-wars-more-brandi-passante-best-revenge-outfits-jarrod-schulz-breakup-skinny/",
+          "w": 1600,
+          "h": 900,
+          "reused": "b132-0"
         }
       ],
       "vo": "vo/b138.flac",
@@ -5886,7 +6073,13 @@
             "commons"
           ],
           "at": 9,
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b161-0.jpg",
+          "credit": "pinterest.com",
+          "source": "https://www.pinterest.com/pin/714876140833291436/",
+          "w": 720,
+          "h": 1280,
+          "reused": "b161-0"
         }
       ],
       "vo": "vo/b144.flac",
@@ -6066,7 +6259,13 @@
             "images"
           ],
           "at": 10,
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b157-0.jpg",
+          "credit": "stock.adobe.com",
+          "source": "https://stock.adobe.com/images/interior-of-an-antique-store-with-old-vintage-classical-objects-and-furniture-generative-ai/607733599",
+          "w": 1000,
+          "h": 561,
+          "reused": "b157-0"
         }
       ],
       "vo": "vo/b148.flac",
@@ -6124,11 +6323,12 @@
             "images"
           ],
           "at": 9,
-          "src": "assets/b149-1.jpg",
-          "credit": "pagesix.com",
-          "source": "https://pagesix.com/2026/12/08/entertainment/storage-wars-producers-planning-cast-shake-up-after-darrell-sheets-death/",
-          "w": 1080,
-          "h": 784
+          "src": "assets/b143-0.jpg",
+          "credit": "ladbible.com",
+          "source": "https://www.ladbible.com/entertainment/tv/storage-wars-darrell-sheets-frank-gutierrez-episode-890155-20260423",
+          "w": 1298,
+          "h": 786,
+          "reused": "b143-0"
         }
       ],
       "vo": "vo/b149.flac",
@@ -6235,7 +6435,13 @@
             "images",
             "commons"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b161-0.jpg",
+          "credit": "pinterest.com",
+          "source": "https://www.pinterest.com/pin/714876140833291436/",
+          "w": 720,
+          "h": 1280,
+          "reused": "b161-0"
         },
         {
           "kind": "photo",
@@ -6289,7 +6495,13 @@
             "images",
             "commons"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b160-0.jpg",
+          "credit": "www.desertusa.com",
+          "source": "https://www.desertusa.com/desert-arizona/exploring-lake-havasu.html",
+          "w": 900,
+          "h": 600,
+          "reused": "b160-0"
         },
         {
           "kind": "photo",
@@ -6345,12 +6557,12 @@
             "images",
             "commons"
           ],
-          "src": "assets/b154-0.jpg",
-          "credit": "empocorp.com",
-          "source": "https://www.empocorp.com/entertainment/did-rene-from-storage-wars-get-divorced.html",
-          "w": 736,
-          "h": 960,
-          "unchecked": true
+          "src": "assets/b146-0.jpg",
+          "credit": "newsweek.com",
+          "source": "https://www.newsweek.com/storage-wars-season-13-first-look-casey-rene-gunter-1647358",
+          "w": 790,
+          "h": 542,
+          "reused": "b146-0"
         }
       ],
       "year": 2026,
@@ -6506,12 +6718,12 @@
             "commons"
           ],
           "at": 10,
-          "src": "assets/b158-1.jpg",
-          "credit": "rachelkeen.com",
-          "source": "https://rachelkeen.com/product/darrell-sheets-the-gambler-storage-wars-1958-2026-commemorative-coin-2979533/",
-          "w": 1050,
-          "h": 1050,
-          "unchecked": true
+          "src": "assets/b150-0.jpg",
+          "credit": "yahoo.com",
+          "source": "https://www.yahoo.com/entertainment/celebrity/articles/darrell-sheets-family-meet-storage-201240648.html",
+          "w": 960,
+          "h": 715,
+          "reused": "b150-0"
         }
       ],
       "vo": "vo/b158.flac",
@@ -6568,7 +6780,13 @@
             "commons"
           ],
           "at": 10,
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b151-0.jpg",
+          "credit": "prestastyle.com",
+          "source": "https://prestastyle.com/frank-gutierrez-chicano-artist/",
+          "w": 1273,
+          "h": 1189,
+          "reused": "b151-0"
         }
       ],
       "lower": {
@@ -6844,7 +7062,13 @@
             "tmdb",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b137-0.jpg",
+          "credit": "www.aetv.com",
+          "source": "https://www.aetv.com/articles/brandi-passante-interview",
+          "w": 2800,
+          "h": 1829,
+          "reused": "b137-0"
         },
         {
           "kind": "photo",
@@ -7107,7 +7331,13 @@
             "images"
           ],
           "at": 10,
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b160-0.jpg",
+          "credit": "www.desertusa.com",
+          "source": "https://www.desertusa.com/desert-arizona/exploring-lake-havasu.html",
+          "w": 900,
+          "h": 600,
+          "reused": "b160-0"
         }
       ],
       "vo": "vo/b172.flac",
@@ -7188,11 +7418,12 @@
             "images",
             "commons"
           ],
-          "src": "assets/b174-0.jpg",
-          "credit": "youtube.com",
-          "source": "https://www.youtube.com/watch?v=0VUeSOafs1I",
-          "w": 1280,
-          "h": 720
+          "src": "assets/b161-0.jpg",
+          "credit": "pinterest.com",
+          "source": "https://www.pinterest.com/pin/714876140833291436/",
+          "w": 720,
+          "h": 1280,
+          "reused": "b161-0"
         }
       ],
       "vo": "vo/b174.flac",
@@ -7261,7 +7492,13 @@
             "tmdb",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b170-1.jpg",
+          "credit": "www.tmz.com",
+          "source": "https://www.tmz.com/2026/12/08/darrell-sheets-son-brandon-may-be-cast-in-storage-wars/",
+          "w": 728,
+          "h": 546,
+          "reused": "b170-1"
         },
         {
           "kind": "photo",
@@ -7331,7 +7568,13 @@
             "images"
           ],
           "at": 8,
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b170-0.jpg",
+          "credit": "www.lakehavasulondonbridge.com",
+          "source": "https://www.lakehavasulondonbridge.com/photo-gallery",
+          "w": 1200,
+          "h": 630,
+          "reused": "b170-0"
         }
       ],
       "vo": "vo/b177.flac",
@@ -7440,7 +7683,13 @@
             "images",
             "commons"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b191-1.jpg",
+          "credit": "app.americanauctioneers.com",
+          "source": "https://app.americanauctioneers.com/events/detail/10472",
+          "w": 2100,
+          "h": 2800,
+          "reused": "b191-1"
         }
       ],
       "lower": {
@@ -7543,7 +7792,13 @@
             "images",
             "commons"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b190-1.jpg",
+          "credit": "countryliving.com",
+          "source": "https://www.countryliving.com/life/entertainment/a25307130/storage-wars-dan-dotson-money-hidden-unit/",
+          "w": 2800,
+          "h": 1866,
+          "reused": "b190-1"
         }
       ],
       "vo": "vo/b183.flac",
@@ -7668,7 +7923,13 @@
             "commons",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b185-0.jpg",
+          "credit": "Liberty Safe",
+          "source": "https://www.libertysafe.com/",
+          "w": 2800,
+          "h": 2286,
+          "reused": "b185-0"
         }
       ],
       "year": 2018,
@@ -7845,7 +8106,13 @@
             "commons",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b187-1.jpg",
+          "credit": "www.tvinsider.com",
+          "source": "https://www.tvinsider.com/people/dan-dotson/",
+          "w": 965,
+          "h": 643,
+          "reused": "b187-1"
         },
         {
           "kind": "photo",
@@ -8049,7 +8316,13 @@
             "tmdb",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b207-0.jpg",
+          "credit": "storage.googleapis.com",
+          "source": "https://storage.googleapis.com/dnklodeqicswce/storage-wars-cast-who-died.html",
+          "w": 688,
+          "h": 1065,
+          "reused": "b207-0"
         }
       ],
       "vo": "vo/b195.flac",
@@ -8074,12 +8347,12 @@
             "tmdb",
             "images"
           ],
-          "src": "assets/b196-0.jpg",
-          "credit": "www.aol.com",
-          "source": "https://www.aol.com/news/meet-storage-wars-dave-hester-222538603.html",
-          "w": 900,
-          "h": 506,
-          "unchecked": true
+          "src": "assets/b54-0.jpg",
+          "credit": "www.nickiswift.com",
+          "source": "https://www.nickiswift.com/1262658/what-happened-dave-hester-storage-wars/",
+          "w": 1600,
+          "h": 901,
+          "reused": "b54-0"
         }
       ],
       "vo": "vo/b196.flac",
@@ -8143,7 +8416,13 @@
             "tmdb",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b192-0.jpg",
+          "credit": "www.foxnews.com",
+          "source": "https://www.foxnews.com/entertainment/storage-wars-star-suffers-double-brain-aneurysm",
+          "w": 1862,
+          "h": 2800,
+          "reused": "b192-0"
         }
       ],
       "vo": "vo/b198.flac",
@@ -8333,7 +8612,13 @@
             "images",
             "commons"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b194-0.jpg",
+          "credit": "storage.googleapis.com",
+          "source": "https://storage.googleapis.com/dubardxvwogrie/storage-wars-years.html",
+          "w": 1200,
+          "h": 600,
+          "reused": "b194-0"
         }
       ],
       "vo": "vo/b202.flac",
@@ -8359,7 +8644,13 @@
             "tmdb",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b207-0.jpg",
+          "credit": "storage.googleapis.com",
+          "source": "https://storage.googleapis.com/dnklodeqicswce/storage-wars-cast-who-died.html",
+          "w": 688,
+          "h": 1065,
+          "reused": "b207-0"
         },
         {
           "kind": "photo",
@@ -8371,7 +8662,13 @@
             "images"
           ],
           "at": 10,
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b74-0.jpg",
+          "credit": "www.tvinsider.com",
+          "source": "https://www.tvinsider.com/swooon/1284135/",
+          "w": 1420,
+          "h": 798,
+          "reused": "b74-0"
         }
       ],
       "vo": "vo/b203.flac",
@@ -8413,7 +8710,13 @@
             "tmdb",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b02-0.jpg",
+          "credit": "Brandi Passante / TMDB",
+          "source": "https://www.themoviedb.org/person/1645019#ahfw5HtPv04oqo7tCjm7O5d3zQ.jpg",
+          "w": 1000,
+          "h": 1500,
+          "reused": "b2-0"
         },
         {
           "kind": "photo",
@@ -8425,7 +8728,13 @@
             "images"
           ],
           "at": 16,
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b01-0.jpg",
+          "credit": "Darrell Sheets / TMDB",
+          "source": "https://www.themoviedb.org/person/1645020#l8qhD7zBi36zcf78J5iFF7ddNkV.jpg",
+          "w": 900,
+          "h": 1350,
+          "reused": "b1-0"
         }
       ],
       "vo": "vo/b204.flac",
