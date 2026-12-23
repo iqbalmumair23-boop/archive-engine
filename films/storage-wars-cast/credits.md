@@ -4,6 +4,7 @@
 |---|---|---|---|---|
 | b00-0 | photo | nexttvseries.com | https://nexttvseries.com/storage-wars-season-19-everything-about-release-timing-cast-story-plans/ |  |
 | b01-0 | photo | Darrell Sheets / TMDB | https://www.themoviedb.org/person/1645020#l8qhD7zBi36zcf78J5iFF7ddNkV.jpg |  |
+| b01-1 | photo | aetv.com | https://www.aetv.com/shows/storage-wars/cast/barry-weiss-2 |  |
 | b02-0 | photo | Brandi Passante / TMDB | https://www.themoviedb.org/person/1645019#ahfw5HtPv04oqo7tCjm7O5d3zQ.jpg |  |
 | b03-0 | photo | www.aetv.com | https://www.aetv.com/shows/storage-wars/pictures/storage-wars-season-5/01-sw_s5_03252014_rj_0737 |  |
 | b04-0 | photo | wol.com | https://www.wol.com/2026/12/08/storage-wars-teases-cast-shake-up-after-darrell-sheets-death/ |  |
@@ -20,6 +21,7 @@
 | b09-1 | photo | archyde.com | https://www.archyde.com/storage-wars-star-darrell-sheets-dies-at-67-reports-confirm-reality-tv-legends-passing/ |  |
 | b10-0 | photo | tvovermind.com | https://tvovermind.com/brandi-passante-what-happened-to-her-after-storage-wars/ |  |
 | b11-0 | photo | aetv.com | https://www.aetv.com/shows/storage-wars/cast/brandi-passante |  |
+| b13-0 | photo | www.thethings.com | https://www.thethings.com/storage-wars-exposed-evidence-planted-locker-items/ |  |
 | b14-0 | photo | qc-storage.com | https://qc-storage.com/amenities/roll-up-doors/ |  |
 | b15-0 | photo | pinterest.com | https://www.pinterest.com/pin/10-x-10-storage-unit-contents--402579654202507188/ |  |
 | b16-0 | photo | tracrite.com | https://www.tracrite.com/self-storage/ |  |
@@ -27,22 +29,27 @@
 | b17-0 | photo | www.aetv.com | https://www.aetv.com/shows/storage-wars |  |
 | b18-0 | photo | storage.googleapis.com | https://storage.googleapis.com/dcqramszoezybe/furniture-antique-chest.html |  |
 | b19-0 | photo | thebiography.org | https://thebiography.org/facts-you-didnt-know-about-storage-wars/ |  |
+| b20-0 | photo | archyde.com | https://www.archyde.com/storage-wars-star-darrell-sheets-dies-at-67-reports-confirm-reality-tv-legends-passing/ |  |
 | b21-0 | photo | antiquetvshows.com | https://antiquetvshows.com/category/storage-wars-cast/ |  |
 | b22-0 | photo | glory4cars.com | https://glory4cars.com/uncover-classic-charm-vintage-car-shows-you-cant-miss/ |  |
 | b22-1 | photo | www.1stdibs.com | https://www.1stdibs.com/furniture/storage-case-pieces/commodes-chests-drawers/antique-18th-century-mahogany-tallboy-chest-on-chest-drawers-timeless-storage/id-f_42123922/ |  |
 | b23-0 | photo | tysonsstorage.com | https://www.tysonsstorage.com/common-items-in-self-storage-units |  |
 | b23-1 | photo | totallockout.com | https://www.totallockout.com/product/high-view-padlock-storage-cabinet-32-lock-capacity/ |  |
+| b24-0 | photo | www.thethings.com | https://www.thethings.com/storage-wars-exposed-evidence-planted-locker-items/ |  |
 | b25-0 | photo | davenportstoragecenter.com | https://davenportstoragecenter.com/amenities/roll-up-doors/ |  |
 | b26-0 | photo | womansworld.com | https://www.womansworld.com/entertainment/tv-shows/storage-wars-cast-then-and-now |  |
 | b28-0 | photo | movieweb.com | https://movieweb.com/storage-wars-cast-guide/ |  |
 | b29-0 | photo | meaww.com | https://meaww.com/storage-wars-season-14-barry-weiss-returns-ae-network |  |
 | b30-0 | photo | www.yahoo.com | https://www.yahoo.com/entertainment/celebrity/articles/inside-barry-weiss-storage-wars-182500664.html |  |
+| b31-0 | photo | www.amazon.com | https://www.amazon.com/Barryd-Treasure-Season-1/dp/B0D3CR7HQT |  |
 | b32-0 | photo | wegotthiscovered.com | https://wegotthiscovered.com/tv/whats-barry-weiss-from-storage-wars-up-to-now/ |  |
 | b33-0 | photo | vecteezy.com | https://www.vecteezy.com/photo/77716568-vintage-antique-shop-interior |  |
 | b33-1 | photo | ebay.co.uk | https://www.ebay.co.uk/itm/275676811439 |  |
 | b34-0 | photo | freepik.com | https://www.freepik.com/premium-ai-image/corridor-modern-hospital-hospital-interior-architecture_115414464.htm |  |
+| b34-1 | photo | axleaddict.com | https://axleaddict.com/features/barry-weiss-car-collection |  |
 | b35-0 | photo | rmsothebys.com | https://rmsothebys.com/auctions/hf18/lots/r0142-1939-lincolnzephyr-coupe/ |  |
 | b36-0 | photo | briefly.co.za | https://briefly.co.za/95973-barry-weiss-age-married-barryd-treasure-labels-cars-worth.html |  |
+| b36-1 | photo | www.yahoo.com | https://www.yahoo.com/entertainment/celebrity/articles/inside-barry-weiss-storage-wars-182500664.html |  |
 | b37-0 | photo | www.distractify.com | https://www.distractify.com/p/what-happened-barry-storage-wars |  |
 | b37-1 | photo | tvinsider.com | https://www.tvinsider.com/people/barry-weiss/ |  |
 | b38-0 | photo | amazon.co.uk | https://www.amazon.co.uk/FF353-DREAMS-Motorbike-Motorcycle-Touring/dp/B0C2CHXR6P |  |
@@ -55,6 +62,7 @@
 | b43-0 | photo | vecteezy.com | https://www.vecteezy.com/photo/54511028-bright-and-modern-hospital-corridor-with-clean-design |  |
 | b44-0 | photo | www.hotrod.com | https://www.hotrod.com/features/scraped-barry-weiss-1939-zephyr-treasure |  |
 | b45-0 | photo | mecum.com | https://www.mecum.com/lots/DA0922-521620/1939-lincoln-zephyr-coupe/ |  |
+| b46-0 | photo | autordee.com | https://autordee.com/barry-weiss-cars/ |  |
 | b47-0 | photo | screenrant.com | https://screenrant.com/storage-wars-season-16-latest-news-cast-release-date-everything-know/ |  |
 | b48-0 | photo | screenrant.com | https://screenrant.com/storage-wars-guidelines-break-follow/ |  |
 | b48-1 | photo | distractify.com | https://www.distractify.com/p/barry-weiss-net-worth-storage-wars |  |
@@ -68,6 +76,7 @@
 | b56-0 | photo | today.com | https://www.today.com/popculture/partial-storage-wars-victory-e-judge-sets-limits-rigging-lawsuit-1C8841092 |  |
 | b57-0 | photo | flickr.com | https://www.flickr.com/photos/196406308@N04/52348090452/ |  |
 | b58-0 | photo | grunge.com | https://www.grunge.com/340347/heres-what-happened-to-the-cast-of-storage-wars/ |  |
+| b58-1 | photo | networthreporter.com | https://networthreporter.com/storage-wars/ |  |
 | b59-0 | photo | www.rawpixel.com | https://www.rawpixel.com/image/17311617/judges-gavel-courtroom-scene |  |
 | b60-0 | photo | thethings.com | https://www.thethings.com/storage-wars-fake-dave-hester-lawsuit/ |  |
 | b61-0 | photo | flockoflegals.com | https://flockoflegals.com/california-court-directory/los-angeles-superior-court/stanley-mosk-courthouse/ |  |
@@ -81,38 +90,50 @@
 | b67-0 | photo | networthreporter.com | https://networthreporter.com/storage-wars/ |  |
 | b67-1 | photo | www.laconservancy.org | http://www.laconservancy.org/learn/designation/eligible-for-national-register/page/4/ |  |
 | b68-0 | photo | Looper | https://www.looper.com/333122/the-truth-about-who-made-the-most-money-from-storage-wars/ |  |
-| b70-0 | photo | cricinfo.com | https://www.cricinfo.com/series/india-women-in-south-africa-2026-27-1543874/south-africa-women-vs-india-women-3rd-odi-1543895/match-photo |  |
+| b70-0 | photo | grunge.com | https://www.grunge.com/340347/heres-what-happened-to-the-cast-of-storage-wars/ |  |
+| b70-1 | photo | Looper | https://www.looper.com/333122/the-truth-about-who-made-the-most-money-from-storage-wars/ |  |
 | b71-0 | photo | vecteezy.com | https://www.vecteezy.com/photo/46451200-close-up-of-a-judge-s-gavel-in-a-courtroom-with-blurred-background-of-people-representing-justice-and-law |  |
+| b72-0 | photo | cinemablend.com | https://www.cinemablend.com/television/Storage-Wars-Dave-Hester-Sues-E-Accuses-Show-Fraud-50326.html |  |
 | b73-0 | photo | glencove.northwell.edu | https://glencove.northwell.edu/rehabilitation-services/physical-medicine-rehabilitation |  |
 | b73-1 | photo | squabstorage.co.uk | https://squabstorage.co.uk/packing-tips-to-get-the-most-out-of-your-storage-unit |  |
 | b74-0 | photo | www.tvinsider.com | https://www.tvinsider.com/swooon/1284135/ |  |
 | b75-0 | photo | stockcake.com | https://stockcake.com/i/courtroom-gavel-closeup_183293_31693 |  |
 | b76-0 | photo | stock.adobe.com | https://stock.adobe.com/images/judge-s-gavel-in-courtroom-close-up-photo-seats-are-visible-on-the-background-justice-concept-and-judicial-system/802808651 |  |
 | b76-1 | photo | inkl.com | https://www.inkl.com/news/dave-hester-says-the-storage-wars-family-was-together-when-brandi-broke-the-very-bad-news-about-darrell-sheets-death |  |
-| b77-0 | photo | YouTube > Bargainhuntersthrift | https://www.youtube.com/watch?v=dKRLsALMbkw |  |
+| b77-0 | photo | Latin Times | https://www.latintimes.com/storage-wars-lawsuit-update-star-dave-hester-refuses-pay-122k-ae-after-losing-court-case-135195 |  |
 | b78-0 | photo | Latin Times | https://www.latintimes.com/storage-wars-lawsuit-update-star-dave-hester-refuses-pay-122k-ae-after-losing-court-case-135195 |  |
 | b79-0 | photo | freepik.com | https://www.freepik.com/premium-photo/hospital-corridor-hospital-hallway-hospital-interior_36053981.htm |  |
+| b80-0 | photo | www.laconservancy.org | http://www.laconservancy.org/learn/designation/eligible-for-national-register/page/4/ |  |
 | b81-0 | photo | www.freepik.com | https://www.freepik.com/premium-ai-image/medical-hospital-staff-performing-physical-therapy-patient-rehab-center_288069938.htm |  |
+| b82-0 | photo | Looper | https://www.looper.com/333122/the-truth-about-who-made-the-most-money-from-storage-wars/ |  |
+| b82-1 | photo | networthreporter.com | https://networthreporter.com/storage-wars/ |  |
 | b83-0 | photo | freepik.com | https://www.freepik.com/premium-ai-image/courtroom-with-scales-justice-gavel-place-ready-judge-deliver-verdict_53307653.htm |  |
-| b83-1 | photo | screenrant.com | https://screenrant.com/what-happened-dave-hester-after-storage-wars-season-16-update/ |  |
+| b83-1 | photo | www.thelist.com | https://www.thelist.com/255048/the-truth-about-the-relationship-between-storage-wars-brandi-passante-and-dave-hester/ |  |
+| b84-0 | photo | Latin Times | https://www.latintimes.com/storage-wars-lawsuit-update-star-dave-hester-refuses-pay-122k-ae-after-losing-court-case-135195 |  |
 | b85-0 | photo | jsainc.com | https://jsainc.com/portfolio-items/northeast-rehabilitation-hospital-at-pease/ |  |
 | b86-0 | photo | weaponsstorage.com.au | https://www.weaponsstorage.com.au/lockers-and-gear-cages/ta-50-gear-storage-locker/ |  |
 | b86-1 | photo | Distractify | https://www.distractify.com/p/what-happened-to-dave-hester-storage-wars |  |
+| b87-0 | photo | www.thelist.com | https://www.thelist.com/255048/the-truth-about-the-relationship-between-storage-wars-brandi-passante-and-dave-hester/ |  |
 | b87-1 | photo | pristineauction.com | https://www.pristineauction.com/a8557227-Dave-Hester-Signed-Storage-Wars-11x14-Photo-Inscribed-Yuup-PSA |  |
 | b88-0 | photo | www.ranker.com | https://www.ranker.com/list/storage-wars-staged/donn-saylor |  |
 | b90-0 | photo | screenrant.com | https://screenrant.com/storage-wars-jarrod-schulz-fired-brandi-bar-argument/ |  |
+| b91-0 | photo | bestlifeonline.com | https://bestlifeonline.com/brandi-passante-storage-wars-now/ |  |
 | b92-0 | photo | legit.ng | https://www.legit.ng/ask-legit/biographies/1658564-what-happened-jarrod-brandi-messy-details/ |  |
 | b93-0 | photo | www.craiyon.com | https://www.craiyon.com/image/VQ3kVWW9TBiGxCJxtcMgig |  |
 | b93-1 | photo | streamdiag.com | https://streamdiag.com/tv-shows/brandi-passantes-after-jarrod-schulz-divorce-15760/ |  |
-| b94-0 | photo | blogilates.com | https://www.blogilates.com/blog/ube-protein-milkshake/ |  |
+| b94-0 | photo | rottentomatoes.com | https://www.rottentomatoes.com/tv/brandi-and-jarrod-married-to-the-job/s01 |  |
+| b95-0 | photo | www.flickr.com | https://www.flickr.com/photos/thisispat/8130866937/ |  |
 | b96-0 | photo | ayto-zafra.com | https://ayto-zafra.com/vision-orange-county-superior-court/ |  |
 | b97-0 | photo | 1pinnacle.com | https://1pinnacle.com/neighborhoods/lake-forest |  |
+| b97-1 | photo | wondrouslavie.com | https://wondrouslavie.com/thrift-store-interior-design-transforming-second-hand-spaces-into-stylish-havens/ |  |
 | b98-0 | photo | thetvdb.com | https://thetvdb.com/series/brandi-and-jarrod-married-to-the-job |  |
 | b98-1 | photo | people.com | https://people.com/tv/storage-wars-brandi-passante-jarrod-schulz-quietly-split-over-2-years-ago/ |  |
 | b99-0 | photo | motorbiscuit.com | https://www.motorbiscuit.com/ohio-used-car-dealer-altered-odometer-readings/ |  |
 | b100-0 | photo | screenrant.com | https://screenrant.com/storage-wars-what-happened-jarrod-schulz-before-reboot/ |  |
-| b101-1 | photo | ebay.com | https://www.ebay.com/itm/366202076485 |  |
+| b101-0 | photo | streamdiag.com | https://streamdiag.com/tv-shows/brandi-passantes-after-jarrod-schulz-divorce-15760/ |  |
+| b101-1 | photo | thethings.com | https://www.thethings.com/storage-wars-jarrod-schulz-alleged-assault-brandi-passante/ |  |
 | b102-0 | photo | rottentomatoes.com | https://www.rottentomatoes.com/tv/brandi-and-jarrod-married-to-the-job/s01 |  |
+| b103-0 | photo | www.flickr.com | https://www.flickr.com/photos/thisispat/8130866937/ |  |
 | b104-0 | photo | storage.googleapis.com | https://storage.googleapis.com/dixxgkdrdyzfle/santa-ana-california-superior-court.html |  |
 | b105-0 | photo | www.kqed.org | https://www.kqed.org/news/12059464/newsom-expands-care-court-mental-health-law-to-reach-more-californians |  |
 | b105-1 | photo | www.realtor.com | https://www.realtor.com/realestateandhomes-search/Lake-Forest_CA |  |
@@ -125,15 +146,21 @@
 | b110-1 | photo | thethings.com | https://www.thethings.com/storage-wars-jarrod-schulz-alleged-assault-brandi-passante/ |  |
 | b111-0 | photo | www.rottentomatoes.com | https://www.rottentomatoes.com/tv/brandi-and-jarrod-married-to-the-job |  |
 | b112-0 | photo | www.flickr.com | https://www.flickr.com/photos/thisispat/8130866937/ |  |
+| b113-0 | photo | www.kqed.org | https://www.kqed.org/news/12059464/newsom-expands-care-court-mental-health-law-to-reach-more-californians |  |
 | b114-0 | photo | mattwhitcomb.com | https://mattwhitcomb.com/neighborhoods/lake-forest |  |
 | b114-1 | photo | pinterest.com | https://www.pinterest.com/pin/our-favorite-sfarea-thrift-stores-for-secondhand-gems--122300946124773781/ |  |
 | b116-0 | photo | www.distractify.com | https://www.distractify.com/t/storage-wars |  |
+| b117-0 | photo | Latin Times | https://www.latintimes.com/storage-wars-season-5-cast-brandi-passante-and-jarrod-schulz-are-back-bidding-tuesdays-premiere |  |
 | b118-0 | photo | www.tunota.com | https://www.tunota.com/entretenimiento/brandi-passante-wikipedia-quien-es-y-que-se-sabe-de-su-vida-actual-2026-03-12 |  |
 | b118-1 | photo | mismariposas.com | https://mismariposas.com/todo-lo-que-sabemos-sobre-la-vida-amorosa-de-brandi-passante/ |  |
 | b119-0 | photo | www.freepik.com | https://www.freepik.com/premium-photo/online-seller-works-home-office-packs-shipping-delivery-box-customer_8878909.htm |  |
 | b120-0 | photo | kieferauctionsupply.com | https://www.kieferauctionsupply.com/collections/reusable-paddles |  |
+| b121-0 | photo | thelegit.org | https://thelegit.org/autoimmune-disease-lost-father-in-2020-raise-100k-how-is-brandi-passante-doing-today/ |  |
+| b122-0 | photo | www.tmz.com | https://www.tmz.com/2026/04/23/storage-wars-brandi-passante-honors-darrell-sheets/ |  |
+| b123-0 | photo | nexttvseries.com | https://nexttvseries.com/storage-wars-season-19-everything-about-release-timing-cast-story-plans/ |  |
 | b124-0 | photo | Latin Times | https://www.latintimes.com/storage-wars-season-5-cast-brandi-passante-and-jarrod-schulz-are-back-bidding-tuesdays-premiere |  |
 | b124-1 | photo | www.adktaste.com | https://www.adktaste.com/adirondack-events/great-adirondack-garage-sale-2025 |  |
+| b125-0 | photo | www.tunota.com | https://www.tunota.com/entretenimiento/brandi-passante-wikipedia-quien-es-y-que-se-sabe-de-su-vida-actual-2026-03-12 |  |
 | b126-0 | photo | www.distractify.com | https://www.distractify.com/p/is-storage-wars-real |  |
 | b127-0 | photo | thelegit.org | https://thelegit.org/autoimmune-disease-lost-father-in-2020-raise-100k-how-is-brandi-passante-doing-today/ |  |
 | b128-0 | photo | www.tmz.com | https://www.tmz.com/2026/04/23/storage-wars-brandi-passante-honors-darrell-sheets/ |  |
@@ -141,36 +168,45 @@
 | b130-0 | photo | kieferauctionsupply.com | https://www.kieferauctionsupply.com/products/vustom-dxtra-bold-bid-paddles-100-per-set-volor-black |  |
 | b130-1 | photo | soapcentral.com | https://www.soapcentral.com/shows/storage-wars-season-16-meet-cast |  |
 | b131-0 | photo | storage.googleapis.com | https://storage.googleapis.com/dlmbncsfqbiwce/garage-sale-lawn-furniture.html |  |
+| b131-1 | photo | www.aetv.com | https://www.aetv.com/articles/brandi-passante-interview |  |
 | b132-0 | photo | screenrant.com | https://screenrant.com/storage-wars-more-brandi-passante-best-revenge-outfits-jarrod-schulz-breakup-skinny/ |  |
+| b133-0 | photo | thelegit.org | https://thelegit.org/autoimmune-disease-lost-father-in-2020-raise-100k-how-is-brandi-passante-doing-today/ |  |
+| b134-0 | photo | www.tmz.com | https://www.tmz.com/2026/04/23/storage-wars-brandi-passante-honors-darrell-sheets/ |  |
 | b135-0 | photo | www.vecteezy.com | https://www.vecteezy.com/photo/2595936-close-up-view-of-man-s-online-store-small-business-owner-seller-entrepreneur-packing-package-post-shipping-box-preparing-delivery-parcel-on-the-table-entrepreneurial-self-employed-business-concept |  |
 | b135-1 | photo | unsplash.com | https://unsplash.com/photos/online-seller-works-at-home-office-and-packs-shipping-delivery-box-to-customer-small-business-owner-or-entrepreneur-doing-e-commerce-business-on-the-internet-S7UGKspvQbE |  |
 | b136-0 | photo | kieferauctionsupply.com | https://www.kieferauctionsupply.com/products/stock-extra-bold-bid-paddles-black |  |
 | b137-0 | photo | www.aetv.com | https://www.aetv.com/articles/brandi-passante-interview |  |
 | b138-0 | photo | storage.googleapis.com | https://storage.googleapis.com/dljceoeflecfne/best-garage-sale-setup.html |  |
+| b138-1 | photo | screenrant.com | https://screenrant.com/storage-wars-more-brandi-passante-best-revenge-outfits-jarrod-schulz-breakup-skinny/ |  |
 | b139-0 | photo | www.buytiles.com | https://www.buytiles.com/worldnewszukineo/is-darrell-sheets-still-alive/ |  |
 | b141-0 | photo | tmz.com | https://www.tmz.com/2026/12/14/brandon-sheets-denies-storage-wars-return/ |  |
 | b142-0 | photo | www.foxnews.com | https://www.foxnews.com/entertainment/darrell-sheets-storage-wars-star-known-the-gambler-dead-67 |  |
 | b143-0 | photo | ladbible.com | https://www.ladbible.com/entertainment/tv/storage-wars-darrell-sheets-frank-gutierrez-episode-890155-20260423 |  |
 | b143-1 | photo | vegasgreatattractions.com | https://vegasgreatattractions.com/london-bridge-at-lake-havasu-arizona/ |  |
 | b144-0 | photo | ethosartsinc.com | https://ethosartsinc.com/collections/frank-gutierrez |  |
+| b144-1 | photo | pinterest.com | https://www.pinterest.com/pin/714876140833291436/ |  |
 | b145-0 | photo | unilad.com | https://www.unilad.com/film-and-tv/darrell-sheets-storage-wars-most-expensive-item-077753-20260422 |  |
 | b145-1 | photo | www.distractify.com | https://www.distractify.com/p/storage-wars-cast-where-are-they-now |  |
 | b146-0 | photo | newsweek.com | https://www.newsweek.com/storage-wars-season-13-first-look-casey-rene-gunter-1647358 |  |
 | b147-0 | photo | people.com | https://people.com/storage-wars-brandon-sheets-speaks-out-dad-darrell-sheets-death-11965036 |  |
 | b148-0 | photo | 365project.org | https://365project.org/janeandcharlie/365/2024-05-04 |  |
+| b148-1 | photo | stock.adobe.com | https://stock.adobe.com/images/interior-of-an-antique-store-with-old-vintage-classical-objects-and-furniture-generative-ai/607733599 |  |
 | b149-0 | photo | people.com | https://people.com/storage-wars-pays-tribute-darrell-sheets-after-death-11958386 |  |
-| b149-1 | photo | pagesix.com | https://pagesix.com/2026/12/08/entertainment/storage-wars-producers-planning-cast-shake-up-after-darrell-sheets-death/ |  |
+| b149-1 | photo | ladbible.com | https://www.ladbible.com/entertainment/tv/storage-wars-darrell-sheets-frank-gutierrez-episode-890155-20260423 |  |
 | b150-0 | photo | yahoo.com | https://www.yahoo.com/entertainment/celebrity/articles/darrell-sheets-family-meet-storage-201240648.html |  |
 | b151-0 | photo | prestastyle.com | https://prestastyle.com/frank-gutierrez-chicano-artist/ |  |
+| b152-0 | photo | pinterest.com | https://www.pinterest.com/pin/714876140833291436/ |  |
 | b152-1 | photo | tomatoredmotion.com | https://tomatoredmotion.com/lake-havasu-bridge-map-detailed-satellite-map-of-london-bridge-road/ |  |
+| b153-0 | photo | www.desertusa.com | https://www.desertusa.com/desert-arizona/exploring-lake-havasu.html |  |
 | b153-1 | photo | currently.att.yahoo.com | https://currently.att.yahoo.com/att/cm/storage-wars-star-gunter-nezhoda-230350068.html |  |
-| b154-0 | photo | empocorp.com | https://www.empocorp.com/entertainment/did-rene-from-storage-wars-get-divorced.html |  |
+| b154-0 | photo | newsweek.com | https://www.newsweek.com/storage-wars-season-13-first-look-casey-rene-gunter-1647358 |  |
 | b155-0 | photo | msn.com | https://www.msn.com/en-us/news/offbeat/storage-wars-darrell-sheets-seen-smiling-in-photo-just-hours-before-sudden-death/ar-AA21w264 |  |
 | b156-0 | photo | pixabay.com | https://pixabay.com/photos/london-bridge-lake-havasu-arizona-360996/ |  |
 | b157-0 | photo | stock.adobe.com | https://stock.adobe.com/images/interior-of-an-antique-store-with-old-vintage-classical-objects-and-furniture-generative-ai/607733599 |  |
 | b158-0 | photo | www.usmagazine.com | https://www.usmagazine.com/entertainment/news/storage-wars-cast-reacts-to-darrell-sheets-death-by-suicide/ |  |
-| b158-1 | photo | rachelkeen.com | https://rachelkeen.com/product/darrell-sheets-the-gambler-storage-wars-1958-2026-commemorative-coin-2979533/ |  |
+| b158-1 | photo | yahoo.com | https://www.yahoo.com/entertainment/celebrity/articles/darrell-sheets-family-meet-storage-201240648.html |  |
 | b159-0 | photo | primetimer.com | https://www.primetimer.com/features/rene-and-casey-nezhoda-share-highs-lows-and-bidding-surprises-from-storage-wars-season-16 |  |
+| b159-1 | photo | prestastyle.com | https://prestastyle.com/frank-gutierrez-chicano-artist/ |  |
 | b160-0 | photo | www.desertusa.com | https://www.desertusa.com/desert-arizona/exploring-lake-havasu.html |  |
 | b161-0 | photo | pinterest.com | https://www.pinterest.com/pin/714876140833291436/ |  |
 | b162-0 | photo | ebayinc.com | https://www.ebayinc.com/stories/news/storage-wars-stars-rene-and-casey-nezhoda-recount-27-years-of-selling-on-ebay/ |  |
@@ -178,6 +214,7 @@
 | b163-0 | photo | parade.com | https://parade.com/1284822/debrawallace/storage-wars-season-13/ |  |
 | b165-0 | photo | looper.com | https://www.looper.com/213625/what-rene-and-casey-nezhoda-from-storage-wars-are-doing-today/ |  |
 | b165-1 | photo | people.com | https://people.com/storage-wars-star-darrell-sheets-birthday-son-brandon-sheets-tribute-11968430 |  |
+| b166-0 | photo | www.aetv.com | https://www.aetv.com/articles/brandi-passante-interview |  |
 | b166-1 | photo | golakehavasu.com | https://www.golakehavasu.com/directory/london-bridge/ |  |
 | b168-0 | photo | hoteis.melhoresdestinos.com.br | https://hoteis.melhoresdestinos.com.br/article/brandon-sheets-from-storage-wars-the-truth-about-his-survival-and-legacy |  |
 | b169-0 | photo | mensjournal.com | https://www.mensjournal.com/news/darrell-sheets-tormented-by-cyberbully-before-suicide |  |
@@ -185,34 +222,48 @@
 | b170-1 | photo | www.tmz.com | https://www.tmz.com/2026/12/08/darrell-sheets-son-brandon-may-be-cast-in-storage-wars/ |  |
 | b171-0 | photo | aetv.com | https://www.aetv.com/shows/storage-wars/cast/brandon-sheets |  |
 | b172-0 | photo | usmagazine.com | https://www.usmagazine.com/celebrity-news/news/storage-wars-alum-darrell-sheets-son-reacts-to-dads-death/ |  |
+| b172-1 | photo | www.desertusa.com | https://www.desertusa.com/desert-arizona/exploring-lake-havasu.html |  |
 | b173-0 | photo | yahoo.com | https://www.yahoo.com/entertainment/celebrity/articles/darrell-sheets-family-know-storage-150534574.html |  |
-| b174-0 | photo | youtube.com | https://www.youtube.com/watch?v=0VUeSOafs1I |  |
+| b174-0 | photo | pinterest.com | https://www.pinterest.com/pin/714876140833291436/ |  |
 | b175-0 | photo | neonsign.com | https://neonsign.com/antique-shop-with-green-arc-border-neon-sign/ |  |
+| b176-0 | photo | www.tmz.com | https://www.tmz.com/2026/12/08/darrell-sheets-son-brandon-may-be-cast-in-storage-wars/ |  |
 | b176-1 | photo | looper.com | https://www.looper.com/1391998/storage-wars-why-brandon-sheets-allegedly-fired/ |  |
 | b177-0 | photo | www.yahoo.com | https://www.yahoo.com/entertainment/celebrity/articles/son-storage-wars-star-darrell-031201352.html |  |
+| b177-1 | photo | www.lakehavasulondonbridge.com | https://www.lakehavasulondonbridge.com/photo-gallery |  |
 | b179-0 | photo | Dan Dotson / TMDB | https://www.themoviedb.org/person/1645016#w0d6FauPsORBkiVCosefgBUs7zE.jpg |  |
 | b179-1 | photo | Laura Dotson / TMDB | https://www.themoviedb.org/person/1645017#hk0g72DFEFzbrn3uGaSYAHm5QAU.jpg |  |
+| b180-0 | photo | app.americanauctioneers.com | https://app.americanauctioneers.com/events/detail/10472 |  |
 | b181-0 | photo | www.aetv.com | https://www.aetv.com/shows/storage-wars/cast/dan-laura-dotson |  |
 | b182-0 | photo | thebiography.org | https://thebiography.org/why-did-storage-wars-end/ |  |
+| b183-0 | photo | countryliving.com | https://www.countryliving.com/life/entertainment/a25307130/storage-wars-dan-dotson-money-hidden-unit/ |  |
 | b184-0 | photo | nsuh.northwell.edu | https://nsuh.northwell.edu/petrocelli-surgical-pavilion |  |
 | b184-1 | photo | stockcake.com | https://stockcake.com/i/elegant-auction-gavel_2137622_1374921 |  |
 | b185-0 | photo | Liberty Safe | https://www.libertysafe.com/ |  |
+| b186-0 | photo | Liberty Safe | https://www.libertysafe.com/ |  |
 | b187-0 | photo | safefactoryoutlet.com | https://www.safefactoryoutlet.com/pages/2021-vault-doors |  |
 | b187-1 | photo | www.tvinsider.com | https://www.tvinsider.com/people/dan-dotson/ |  |
 | b188-0 | photo | paythelady.com | https://www.paythelady.com/photos.php?id=eight |  |
 | b189-0 | photo | pxhere.com | https://pxhere.com/en/photo/1135815 |  |
+| b190-0 | photo | www.tvinsider.com | https://www.tvinsider.com/people/dan-dotson/ |  |
 | b190-1 | photo | countryliving.com | https://www.countryliving.com/life/entertainment/a25307130/storage-wars-dan-dotson-money-hidden-unit/ |  |
 | b191-0 | photo | storage.googleapis.com | https://storage.googleapis.com/degrcvktlkwexe/storage-wars-cast-dan-and-laura.html |  |
 | b191-1 | photo | app.americanauctioneers.com | https://app.americanauctioneers.com/events/detail/10472 |  |
 | b192-0 | photo | www.foxnews.com | https://www.foxnews.com/entertainment/storage-wars-star-suffers-double-brain-aneurysm |  |
 | b194-0 | photo | storage.googleapis.com | https://storage.googleapis.com/dubardxvwogrie/storage-wars-years.html |  |
-| b196-0 | photo | www.aol.com | https://www.aol.com/news/meet-storage-wars-dave-hester-222538603.html |  |
+| b195-0 | photo | storage.googleapis.com | https://storage.googleapis.com/dnklodeqicswce/storage-wars-cast-who-died.html |  |
+| b196-0 | photo | www.nickiswift.com | https://www.nickiswift.com/1262658/what-happened-dave-hester-storage-wars/ |  |
 | b197-0 | photo | people.com | https://people.com/tv/storage-wars-sneak-peek-brandi-passantes-claws-come-out-during-300th-episode-auction/ |  |
+| b198-0 | photo | www.foxnews.com | https://www.foxnews.com/entertainment/storage-wars-star-suffers-double-brain-aneurysm |  |
 | b199-0 | photo | office.mercedes-benz-classic-collection.de | https://office.mercedes-benz-classic-collection.de/storage-wars-chad-sheets-storage-wars-wikipedia/ |  |
 | b200-0 | photo | www.today.com | https://www.today.com/health/news/darrell-sheets-storage-wars-cause-death-rcna341598 |  |
 | b200-1 | photo | blog.unpakt.com | https://blog.unpakt.com/tips-getting-self-storage-unit/ |  |
 | b201-0 | photo | tvinsider.com | https://www.tvinsider.com/swooon/1196692/storage-wars-dan-laura-dotson-still-together-relationship-update/ |  |
 | b201-1 | photo | www.themoviedb.org | https://www.themoviedb.org/tv/34971-storage-wars/images/backdrops |  |
+| b202-0 | photo | storage.googleapis.com | https://storage.googleapis.com/dubardxvwogrie/storage-wars-years.html |  |
+| b203-0 | photo | storage.googleapis.com | https://storage.googleapis.com/dnklodeqicswce/storage-wars-cast-who-died.html |  |
+| b203-1 | photo | www.tvinsider.com | https://www.tvinsider.com/swooon/1284135/ |  |
+| b204-0 | photo | Brandi Passante / TMDB | https://www.themoviedb.org/person/1645019#ahfw5HtPv04oqo7tCjm7O5d3zQ.jpg |  |
+| b204-1 | photo | Darrell Sheets / TMDB | https://www.themoviedb.org/person/1645020#l8qhD7zBi36zcf78J5iFF7ddNkV.jpg |  |
 | b205-0 | photo | how-to-get-rid-of-mice.com | https://how-to-get-rid-of-mice.com/keep-mice-out-of-storage-unit/ |  |
 | b205-1 | photo | www.ladbible.com | https://www.ladbible.com/news/us-news/us-storage-unit-man-finds-millions-inside-safe-dan-dotson-442877-20251111 |  |
 | b206-0 | photo | mediamikes.com | https://mediamikes.com/2011/08/dvd-review-storage-wars-season-1/ |  |
