@@ -101,6 +101,7 @@ jobs:
           DEEPGRAM_API_KEY: ${{ secrets.DEEPGRAM_API_KEY }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           HUNT_PROXY: ${{ secrets.HUNT_PROXY }}
+          HUNT_DDG: "1"  # keyless DuckDuckGo image fallback when Serper has no credits
         run: python hunt/hunt.py "films/${{ steps.pick.outputs.film }}" --minutes "$(node -p "require('./films/${{ steps.pick.outputs.film }}/film.json').hunt_minutes || 75")"
 
       - name: Page screenshots

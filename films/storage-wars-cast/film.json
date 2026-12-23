@@ -1,0 +1,3959 @@
+{
+  "title": "What Really Happened to the Original Cast of Storage Wars?",
+  "star": {
+    "name": "Storage Wars Cast",
+    "era": [
+      2010,
+      2026
+    ]
+  },
+  "look": {
+    "grain": 0.06,
+    "vignette": 0.45
+  },
+  "beats": [
+    {
+      "seg": "hook",
+      "text": "In November 2026, Brandi Passante sat down to talk about Season 19 of Storage Wars.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Storage Wars Season 19 A&E 2026",
+          "star": false,
+          "from": [
+            "images",
+            "commons"
+          ]
+        }
+      ],
+      "kinetic": {
+        "text": "What Really Happened to the Original Cast of Storage Wars?",
+        "kind": "title",
+        "dur": 4.5
+      }
+    },
+    {
+      "seg": "hook",
+      "text": "Seven months earlier, the show had lost Darrell Sheets.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Darrell Sheets Storage Wars",
+          "who": "Darrell Sheets",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Storage Wars Season 19 A&E 2026",
+          "star": false,
+          "from": [
+            "images",
+            "commons"
+          ],
+          "at": 4
+        }
+      ],
+      "lower": {
+        "name": "Darrell Sheets",
+        "role": "Buyer, 2010 to 2023"
+      },
+      "figure": {
+        "value": 7,
+        "label": "Between Darrell's death and Brandi's interview",
+        "at": 2,
+        "suffix": " months"
+      }
+    },
+    {
+      "seg": "hook",
+      "text": "She told the interviewer his death had changed the dynamic among the cast.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Brandi Passante Storage Wars",
+          "who": "Brandi Passante",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "hook",
+      "text": "That is a strange thing to hear about this show.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Storage Wars cast A&E",
+          "star": false,
+          "from": [
+            "images",
+            "commons"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "hook",
+      "text": "It is the same show where Dave Hester could drive a man crazy with one word.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Darrell Sheets Storage Wars",
+          "who": "Darrell Sheets",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "hook",
+      "text": "The same show where Darrell could get into a shouting match over a locker, and Jarrod and Brandi could turn a disagreement about a hundred dollars into the most entertaining thing on cable.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Dave Hester Storage Wars",
+          "who": "Dave Hester",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Storage Wars auction bidders locker",
+          "star": false,
+          "from": [
+            "images",
+            "commons"
+          ],
+          "at": 16
+        }
+      ]
+    },
+    {
+      "seg": "hook",
+      "text": "Now Darrell is gone.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Darrell Sheets Storage Wars",
+          "who": "Darrell Sheets",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Jarrod Schulz Storage Wars",
+          "who": "Jarrod Schulz",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ],
+          "at": 1
+        },
+        {
+          "kind": "photo",
+          "q": "Barry Weiss Storage Wars",
+          "who": "Barry Weiss",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ],
+          "at": 2
+        },
+        {
+          "kind": "photo",
+          "q": "Dave Hester Storage Wars",
+          "who": "Dave Hester",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ],
+          "at": 3
+        }
+      ]
+    },
+    {
+      "seg": "hook",
+      "text": "Jarrod hasn't been a regular face at the auctions for years.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Barry Weiss Storage Wars",
+          "who": "Barry Weiss",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "hook",
+      "text": "Barry Weiss disappeared, survived a terrible accident, and turned up again in the most Barry Weiss way imaginable.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "self storage units row",
+          "star": false,
+          "from": [
+            "commons",
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Brandi Passante Storage Wars",
+          "who": "Brandi Passante",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ],
+          "at": 9
+        }
+      ]
+    },
+    {
+      "seg": "hook",
+      "text": "And Dave Hester, the man who once took the very show that made him famous to court, is back on it.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Storage Wars cast A&E",
+          "star": false,
+          "from": [
+            "images",
+            "commons"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Darrell Sheets Storage Wars",
+          "who": "Darrell Sheets",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ],
+          "at": 10
+        }
+      ]
+    },
+    {
+      "seg": "hook",
+      "text": "And Brandi? She's still there.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Brandi Passante Storage Wars",
+          "who": "Brandi Passante",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        }
+      ],
+      "kinetic": {
+        "text": "She's still there."
+      }
+    },
+    {
+      "seg": "hook",
+      "text": "I think we underestimated her.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Brandi Passante Storage Wars",
+          "who": "Brandi Passante",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "chapter",
+      "title": "The Game You Could Play From Your Couch",
+      "year": "2010"
+    },
+    {
+      "seg": "line",
+      "text": "First, remember how little it took to get us hooked on this thing.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Storage Wars auction crowd bidders",
+          "star": false,
+          "from": [
+            "images",
+            "commons"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "A metal door.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "storage unit roll-up door",
+          "star": false,
+          "from": [
+            "commons",
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "A few minutes to peer inside without touching anything.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "storage unit open door contents",
+          "star": false,
+          "from": [
+            "commons",
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "A couple of people with cash in their pockets, all convinced they could see something everyone else had missed.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "self storage unit roll-up door",
+          "star": false,
+          "from": [
+            "commons",
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "storage unit open door contents",
+          "star": false,
+          "from": [
+            "commons",
+            "images"
+          ],
+          "at": 10
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "It was a game you could play from your couch.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Storage Wars buyers flashlight locker",
+          "star": false,
+          "from": [
+            "images",
+            "commons"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Look at that old chest.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "antique chest furniture",
+          "star": false,
+          "from": [
+            "commons",
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Is that a decent piece of furniture, or somebody's thirty-year-old rubbish?",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Dave Hester Storage Wars",
+          "who": "Dave Hester",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Why is Dave still bidding?",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Darrell Sheets Storage Wars",
+          "who": "Darrell Sheets",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Has Darrell spotted something?",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Barry Weiss Storage Wars",
+          "who": "Barry Weiss",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Then Barry would arrive looking like he'd taken a wrong turn on the way to a car show.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "classic car show",
+          "star": false,
+          "from": [
+            "commons",
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "antique chest furniture",
+          "star": false,
+          "from": [
+            "commons",
+            "images"
+          ],
+          "at": 9
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "When Storage Wars premiered in December 2010, it put people with remarkably different attitudes toward money in the same parking lot.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Storage Wars auctioneer Dan Dotson locker",
+          "star": false,
+          "from": [
+            "images",
+            "commons"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "padlock storage locker",
+          "star": false,
+          "from": [
+            "commons",
+            "images"
+          ],
+          "at": 10
+        }
+      ],
+      "year": 2010,
+      "mode": "onair"
+    },
+    {
+      "seg": "line",
+      "text": "That's where I think the genius of the old cast lay.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Storage Wars auction crowd bidders",
+          "star": false,
+          "from": [
+            "images",
+            "commons"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "A good day for one buyer could look like an absolutely disastrous day for another.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "self storage unit roll-up door",
+          "star": false,
+          "from": [
+            "commons",
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Barry Weiss is the perfect example.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Barry Weiss Storage Wars",
+          "who": "Barry Weiss",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        }
+      ],
+      "lower": {
+        "name": "Barry Weiss",
+        "role": "Buyer, 2010 to 2013"
+      }
+    },
+    {
+      "seg": "chapter",
+      "title": "Barry Weiss",
+      "year": "2010"
+    },
+    {
+      "seg": "line",
+      "text": "Think about the money some of the buyers spent on a locker.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Barry Weiss Storage Wars",
+          "who": "Barry Weiss",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Now picture Barry finding one object he liked and deciding it belonged in his own collection.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Barry Weiss King of Collectibles Storage Wars",
+          "star": false,
+          "from": [
+            "images",
+            "commons"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Terrible business plan.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Barry Weiss collector antiques",
+          "star": false,
+          "from": [
+            "images",
+            "commons"
+          ]
+        }
+      ],
+      "kinetic": {
+        "text": "Terrible business plan. Wonderful television."
+      }
+    },
+    {
+      "seg": "line",
+      "text": "Wonderful television.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Barry'd Treasure A&E Barry Weiss",
+          "star": false,
+          "from": [
+            "images",
+            "commons"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "The show called him the King of Collectibles.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Barry Weiss King of Collectibles Storage Wars",
+          "star": false,
+          "from": [
+            "images",
+            "commons"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "He seemed to care more about the object than the profit, and suddenly his entire personality on the show makes a lot more sense.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "antique collectibles shop",
+          "star": false,
+          "from": [
+            "commons",
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "motorcycle crash helmet",
+          "star": false,
+          "from": [
+            "commons",
+            "images"
+          ],
+          "at": 12
+        }
+      ],
+      "split": {
+        "left": "THE BUYERS",
+        "right": "BARRY",
+        "left_text": "Chasing a profit",
+        "right_text": "Keeping the object he liked",
+        "diagonal": true
+      }
+    },
+    {
+      "seg": "line",
+      "text": "I'd take another ten minutes of Barry explaining some obscure piece of Americana over another manufactured shouting match any day.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "hospital corridor",
+          "star": false,
+          "from": [
+            "commons",
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "1939 Lincoln Zephyr Barry Weiss Storage Wars",
+          "star": false,
+          "from": [
+            "images",
+            "commons"
+          ],
+          "at": 10
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Barry stepped away from the regular cast after the first four seasons.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Lincoln Zephyr 1939",
+          "star": false,
+          "from": [
+            "commons",
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "A&E gave him Barry'd Treasure in 2014, a series that sent him around the country looking for unusual collectibles.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Barry'd Treasure A&E Barry Weiss",
+          "star": false,
+          "from": [
+            "images",
+            "commons"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Barry Weiss Storage Wars season 14",
+          "star": false,
+          "from": [
+            "images",
+            "commons"
+          ],
+          "at": 10
+        }
+      ],
+      "year": 2014
+    },
+    {
+      "seg": "line",
+      "text": "It let him do more of what people liked about him without forcing every adventure into the format of a storage auction.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Barry Weiss Storage Wars",
+          "who": "Barry Weiss",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Barry Weiss King of Collectibles Storage Wars",
+          "star": false,
+          "from": [
+            "images",
+            "commons"
+          ],
+          "at": 11
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "In April 2019, Barry was in a serious motorcycle crash.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "motorcycle crash helmet",
+          "star": false,
+          "from": [
+            "commons",
+            "images"
+          ]
+        }
+      ],
+      "year": 2019
+    },
+    {
+      "seg": "line",
+      "text": "His bike hit a car that was pulling out of a parking space.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Barry Weiss collector antiques",
+          "star": false,
+          "from": [
+            "images",
+            "commons"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "He spent weeks in the hospital and needed several surgeries for back and femur injuries.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "hospital corridor",
+          "star": false,
+          "from": [
+            "commons",
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "For a man whose vehicles had practically become members of the supporting cast, it was a sobering bit of news.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Barry'd Treasure A&E Barry Weiss",
+          "star": false,
+          "from": [
+            "images",
+            "commons"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "antique collectibles shop",
+          "star": false,
+          "from": [
+            "commons",
+            "images"
+          ],
+          "at": 10
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Two years later, a trailer for Season 14 showed a customized 1939 Lincoln Zephyr pulling up at an auction.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "1939 Lincoln Zephyr Barry Weiss Storage Wars",
+          "star": false,
+          "from": [
+            "images",
+            "commons"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "motorcycle crash helmet",
+          "star": false,
+          "from": [
+            "commons",
+            "images"
+          ],
+          "at": 10
+        }
+      ],
+      "year": 2021,
+      "mode": "onair"
+    },
+    {
+      "seg": "line",
+      "text": "The other buyers couldn't see who was inside.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "hospital corridor",
+          "star": false,
+          "from": [
+            "commons",
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Down went the window, and there was Barry, asking if they'd missed him.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "1939 Lincoln Zephyr Barry Weiss Storage Wars",
+          "star": false,
+          "from": [
+            "images",
+            "commons"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "It was a lovely television moment, especially knowing what he'd been through.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Lincoln Zephyr 1939",
+          "star": false,
+          "from": [
+            "commons",
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "He appeared in Season 14 and again in Season 15.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Barry Weiss Storage Wars season 14",
+          "star": false,
+          "from": [
+            "images",
+            "commons"
+          ]
+        }
+      ],
+      "figure": {
+        "value": 3,
+        "label": "Barry's return: Seasons 14 and 15, then gone for 16",
+        "at": 2,
+        "suffix": " seasons"
+      }
+    },
+    {
+      "seg": "line",
+      "text": "He was not part of the Season 16 cast.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Dave Hester Storage Wars season 16",
+          "star": false,
+          "from": [
+            "images",
+            "commons"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "There is no reason to invent a bankruptcy, a secret illness or a feud to explain that.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Barry Weiss Storage Wars",
+          "who": "Barry Weiss",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Barry Weiss King of Collectibles Storage Wars",
+          "star": false,
+          "from": [
+            "images",
+            "commons"
+          ],
+          "at": 8
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "We know he recovered enough to come back, and he has kept a lower profile since.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Barry Weiss collector antiques",
+          "star": false,
+          "from": [
+            "images",
+            "commons"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "If you ask me, Barry had the best arrangement of the original cast.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Barry'd Treasure A&E Barry Weiss",
+          "star": false,
+          "from": [
+            "images",
+            "commons"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "He got to be famous for something he enjoyed, and he had a life beyond it.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "antique collectibles shop",
+          "star": false,
+          "from": [
+            "commons",
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "chapter",
+      "title": "Dave Hester",
+      "year": "2012"
+    },
+    {
+      "seg": "line",
+      "text": "And then there was Dave Hester.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Dave Hester Storage Wars",
+          "who": "Dave Hester",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        }
+      ],
+      "lower": {
+        "name": "Dave Hester",
+        "role": "Buyer, \"The Mogul\""
+      }
+    },
+    {
+      "seg": "line",
+      "text": "You're standing there, you've done the calculations, you're just about to get a unit for a price you can live with.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Dave Hester Yuuup Storage Wars",
+          "star": false,
+          "from": [
+            "images",
+            "commons"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Dave Hester auctioneer bidding",
+          "star": false,
+          "from": [
+            "images",
+            "commons"
+          ],
+          "at": 10
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "And then, from somewhere over your shoulder, comes that unmistakable YUUUP.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Dave Hester Yuuup Storage Wars",
+          "star": false,
+          "from": [
+            "images",
+            "commons"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "There goes another fifty dollars.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Dave Hester lawsuit A&E Storage Wars",
+          "star": false,
+          "from": [
+            "images",
+            "commons"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Or another hundred.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Stanley Mosk Courthouse Los Angeles",
+          "star": false,
+          "from": [
+            "commons",
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "What made it irritating was that Dave often seemed to know exactly how much his rivals hated hearing it.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Thom Beers Storage Wars",
+          "who": "Thom Beers",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Thom Beers producer Original Productions",
+          "star": false,
+          "from": [
+            "images",
+            "commons"
+          ],
+          "at": 10
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "He understood the value of getting under somebody else's skin.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "judge gavel courtroom",
+          "star": false,
+          "from": [
+            "commons",
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "In December 2012, the biggest fight of Dave's television career took place away from an auction.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Dave Hester lawsuit A&E Storage Wars",
+          "star": false,
+          "from": [
+            "images",
+            "commons"
+          ]
+        }
+      ],
+      "year": 2012
+    },
+    {
+      "seg": "line",
+      "text": "Hester sued A&E and the production company.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Stanley Mosk Courthouse Los Angeles",
+          "star": false,
+          "from": [
+            "commons",
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "He said valuable objects were being planted in lockers, and that he was dropped from the show after he complained.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Dave Hester Storage Wars season 16",
+          "star": false,
+          "from": [
+            "images",
+            "commons"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "rehabilitation hospital physical therapy",
+          "star": false,
+          "from": [
+            "commons",
+            "images"
+          ],
+          "at": 10
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "We're talking about one of the central selling points of Storage Wars.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "storage locker contents boxes",
+          "star": false,
+          "from": [
+            "commons",
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Viewers were supposed to be watching a gamble.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Dave Hester Storage Wars",
+          "who": "Dave Hester",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "If the contents of a locker had been arranged beforehand for television, that changed what the audience was being sold.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Dave Hester Yuuup Storage Wars",
+          "star": false,
+          "from": [
+            "images",
+            "commons"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Dave Hester auctioneer bidding",
+          "star": false,
+          "from": [
+            "images",
+            "commons"
+          ],
+          "at": 10
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "The interesting part is that you don't have to rely entirely on Dave's version.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Dave Hester lawsuit A&E Storage Wars",
+          "star": false,
+          "from": [
+            "images",
+            "commons"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "At a panel discussion, producer Thom Beers said items could occasionally move from one storage locker to another for the show.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Thom Beers Storage Wars",
+          "who": "Thom Beers",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Stanley Mosk Courthouse Los Angeles",
+          "star": false,
+          "from": [
+            "commons",
+            "images"
+          ],
+          "at": 10
+        }
+      ],
+      "lower": {
+        "name": "Thom Beers",
+        "role": "Creator and producer"
+      },
+      "year": 2012
+    },
+    {
+      "seg": "line",
+      "text": "He also admitted the cast had help with their lines.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Thom Beers Storage Wars",
+          "who": "Thom Beers",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "quote",
+      "text": "I have to admit: There's some writing involved.",
+      "quote": "I have to admit: There's some writing involved.",
+      "by": "Thom Beers, producer, panel discussion"
+    },
+    {
+      "seg": "line",
+      "text": "Beers maintained that the objects came from real storage units, and his account was far narrower than Hester's allegations.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Thom Beers producer Original Productions",
+          "star": false,
+          "from": [
+            "images",
+            "commons"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Thom Beers producer Original Productions",
+          "star": false,
+          "from": [
+            "images",
+            "commons"
+          ],
+          "at": 10
+        }
+      ],
+      "split": {
+        "left": "HESTER'S CLAIM",
+        "right": "BEERS' ANSWER",
+        "left_text": "Valuables were planted in lockers",
+        "right_text": "The objects came from real storage units",
+        "diagonal": true
+      }
+    },
+    {
+      "seg": "line",
+      "text": "I can understand editing twenty auctions down to something an audience can follow.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "judge gavel courtroom",
+          "star": false,
+          "from": [
+            "commons",
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "I can even understand helping a buyer explain an unfamiliar object in a clear sentence.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Dave Hester Storage Wars season 16",
+          "star": false,
+          "from": [
+            "images",
+            "commons"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "But when an object's location changes, I think the audience has every right to question the result they're watching.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "rehabilitation hospital physical therapy",
+          "star": false,
+          "from": [
+            "commons",
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "storage locker contents boxes",
+          "star": false,
+          "from": [
+            "commons",
+            "images"
+          ],
+          "at": 10
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Location is the whole game.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Dave Hester Storage Wars",
+          "who": "Dave Hester",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        }
+      ],
+      "kinetic": {
+        "text": "Location is the whole game."
+      }
+    },
+    {
+      "seg": "line",
+      "text": "The case was settled, and the terms were kept private.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "judge gavel courtroom",
+          "star": false,
+          "from": [
+            "commons",
+            "images"
+          ]
+        }
+      ],
+      "mode": "offair",
+      "truth": "The case settled. / Terms were kept private."
+    },
+    {
+      "seg": "line",
+      "text": "A settlement doesn't establish that every accusation was true, and it doesn't tell us what happened in any particular locker.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "judge gavel courtroom",
+          "star": false,
+          "from": [
+            "commons",
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Dave Hester Yuuup Storage Wars",
+          "star": false,
+          "from": [
+            "images",
+            "commons"
+          ],
+          "at": 10
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Dave came back to Storage Wars in Season 5.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Dave Hester auctioneer bidding",
+          "star": false,
+          "from": [
+            "images",
+            "commons"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Years later, Dave had a much more serious problem.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Dave Hester lawsuit A&E Storage Wars",
+          "star": false,
+          "from": [
+            "images",
+            "commons"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "In November 2018, he suffered a stroke.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "hospital corridor",
+          "star": false,
+          "from": [
+            "commons",
+            "images"
+          ]
+        }
+      ],
+      "year": 2018
+    },
+    {
+      "seg": "line",
+      "text": "He talked about it publicly in September 2019.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Stanley Mosk Courthouse Los Angeles",
+          "star": false,
+          "from": [
+            "commons",
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "He spent days in intensive care, then a month in a rehabilitation facility.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "rehabilitation hospital physical therapy",
+          "star": false,
+          "from": [
+            "commons",
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "I find that part of his story far more interesting than the question of whether he was the nicest man in the parking lot.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Thom Beers Storage Wars",
+          "who": "Thom Beers",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Thom Beers producer Original Productions",
+          "star": false,
+          "from": [
+            "images",
+            "commons"
+          ],
+          "at": 12
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "The relentless competitiveness we saw on television was a limited view of a man who spent years recovering.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "judge gavel courtroom",
+          "star": false,
+          "from": [
+            "commons",
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Dave Hester Storage Wars season 16",
+          "star": false,
+          "from": [
+            "images",
+            "commons"
+          ],
+          "at": 9
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "After a long stretch away, Dave returned for Season 16 in 2025.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Dave Hester Storage Wars season 16",
+          "star": false,
+          "from": [
+            "images",
+            "commons"
+          ]
+        }
+      ],
+      "year": 2025,
+      "figure": {
+        "value": 16,
+        "label": "Dave Hester's return season",
+        "at": 3
+      }
+    },
+    {
+      "seg": "line",
+      "text": "So there you have it.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "rehabilitation hospital physical therapy",
+          "star": false,
+          "from": [
+            "commons",
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "The man many viewers spent years wanting somebody to beat has outlasted a good deal of the original cast.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "storage locker contents boxes",
+          "star": false,
+          "from": [
+            "commons",
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Dave Hester Storage Wars",
+          "who": "Dave Hester",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ],
+          "at": 10
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "I wouldn't necessarily want him as a business partner, but Storage Wars without Dave always seemed to be missing one of its essential ingredients.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Dave Hester Yuuup Storage Wars",
+          "star": false,
+          "from": [
+            "images",
+            "commons"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Dave Hester auctioneer bidding",
+          "star": false,
+          "from": [
+            "images",
+            "commons"
+          ],
+          "at": 12
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Somebody has to make winning a locker feel like a victory.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Dave Hester lawsuit A&E Storage Wars",
+          "star": false,
+          "from": [
+            "images",
+            "commons"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "chapter",
+      "title": "Jarrod and Brandi",
+      "year": "2014"
+    },
+    {
+      "seg": "line",
+      "text": "Jarrod Schulz and Brandi Passante worked particularly well together on television.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Jarrod Schulz Storage Wars",
+          "who": "Jarrod Schulz",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        }
+      ],
+      "lower": {
+        "name": "Jarrod Schulz",
+        "role": "Buyer, 2010 to 2021"
+      }
+    },
+    {
+      "seg": "line",
+      "text": "The Young Guns had a different problem from Barry and Dave.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Brandi Passante Storage Wars",
+          "who": "Brandi Passante",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "They ran a secondhand business together, and the relationship came with them to work.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Now and Then thrift store Orange California Brandi Jarrod",
+          "star": false,
+          "from": [
+            "images",
+            "commons"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Picture a perfectly ordinary couple deciding whether to buy a used car, except the car costs a different amount every three seconds and nobody's allowed to look under the hood.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "used car lot",
+          "star": false,
+          "from": [
+            "commons",
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Jarrod Schulz Brandi Passante Young Guns",
+          "star": false,
+          "from": [
+            "images",
+            "commons"
+          ],
+          "at": 15
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "That was the appeal of Jarrod and Brandi.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Brandi and Jarrod Married to the Job A&E",
+          "star": false,
+          "from": [
+            "images",
+            "commons"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Jarrod's gambling streak made for interesting footage.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Now and Then thrift store Orange California Brandi Jarrod",
+          "star": false,
+          "from": [
+            "images",
+            "commons"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Brandi's reluctance to let him get carried away made it even better.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Orange County Superior Court Santa Ana",
+          "star": false,
+          "from": [
+            "commons",
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "There was something recognizably domestic about their arguments, even when they were bickering in front of half a dozen strangers.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Lake Forest California",
+          "star": false,
+          "from": [
+            "commons",
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "thrift store interior secondhand",
+          "star": false,
+          "from": [
+            "commons",
+            "images"
+          ],
+          "at": 10
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "A&E liked the pairing enough to give them their own series, Brandi & Jarrod: Married to the Job, in 2014.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Brandi and Jarrod Married to the Job A&E",
+          "star": false,
+          "from": [
+            "images",
+            "commons"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Jarrod Schulz Storage Wars",
+          "star": false,
+          "from": [
+            "images",
+            "commons"
+          ],
+          "at": 10
+        }
+      ],
+      "year": 2014,
+      "mode": "onair"
+    },
+    {
+      "seg": "line",
+      "text": "It lasted one season.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "used car lot",
+          "star": false,
+          "from": [
+            "commons",
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "They had been partners for years.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Jarrod Schulz Storage Wars",
+          "who": "Jarrod Schulz",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Their relationship ended in 2018, but many viewers didn't realize that until the show returned in 2021.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Brandi Passante Storage Wars",
+          "who": "Brandi Passante",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Jarrod Schulz Brandi Passante Young Guns",
+          "star": false,
+          "from": [
+            "images",
+            "commons"
+          ],
+          "at": 8
+        }
+      ],
+      "year": 2018
+    },
+    {
+      "seg": "line",
+      "text": "The Season 13 premiere made the situation clear.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Brandi and Jarrod Married to the Job A&E",
+          "star": false,
+          "from": [
+            "images",
+            "commons"
+          ]
+        }
+      ],
+      "mode": "onair"
+    },
+    {
+      "seg": "line",
+      "text": "They were no longer a couple, and they were bidding independently.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Now and Then thrift store Orange California Brandi Jarrod",
+          "star": false,
+          "from": [
+            "images",
+            "commons"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Unfortunately, there was a more serious development outside television.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Orange County Superior Court Santa Ana",
+          "star": false,
+          "from": [
+            "commons",
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "In May 2021, the Orange County District Attorney's Office confirmed that Schulz had been charged with one count of misdemeanor domestic violence battery.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Orange County Superior Court Santa Ana",
+          "star": false,
+          "from": [
+            "commons",
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Lake Forest California",
+          "star": false,
+          "from": [
+            "commons",
+            "images"
+          ],
+          "at": 12
+        }
+      ],
+      "year": 2021,
+      "mode": "offair",
+      "truth": "May 2021: charge confirmed by the Orange County DA. / Jarrod Schulz denied it."
+    },
+    {
+      "seg": "line",
+      "text": "It followed an incident involving Passante at a bar in Lake Forest on April 30.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Lake Forest California",
+          "star": false,
+          "from": [
+            "commons",
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Jarrod denied pushing her and said he would fight the charge.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "thrift store interior secondhand",
+          "star": false,
+          "from": [
+            "commons",
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "He was not part of the show's next season.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Jarrod Schulz Storage Wars",
+          "star": false,
+          "from": [
+            "images",
+            "commons"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "I couldn't verify a final outcome of that charge in the reporting I've examined, and A&E hasn't publicly explained his departure.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "used car lot",
+          "star": false,
+          "from": [
+            "commons",
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Jarrod Schulz Storage Wars",
+          "who": "Jarrod Schulz",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ],
+          "at": 10
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "It would be unfair to present either the allegation or the timing of his exit as proof of a particular conclusion.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Brandi Passante Storage Wars",
+          "who": "Brandi Passante",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Jarrod Schulz Brandi Passante Young Guns",
+          "star": false,
+          "from": [
+            "images",
+            "commons"
+          ],
+          "at": 10
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "As for what Jarrod has done since, he has stayed largely outside the television spotlight.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Brandi and Jarrod Married to the Job A&E",
+          "star": false,
+          "from": [
+            "images",
+            "commons"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "He hasn't returned as a regular buyer.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Now and Then thrift store Orange California Brandi Jarrod",
+          "star": false,
+          "from": [
+            "images",
+            "commons"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "I do miss certain aspects of that old partnership on screen.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Orange County Superior Court Santa Ana",
+          "star": false,
+          "from": [
+            "commons",
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "But I wouldn't want a television reunion to come at the expense of two people who have moved on with their own lives.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Lake Forest California",
+          "star": false,
+          "from": [
+            "commons",
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "thrift store interior secondhand",
+          "star": false,
+          "from": [
+            "commons",
+            "images"
+          ],
+          "at": 12
+        }
+      ]
+    },
+    {
+      "seg": "chapter",
+      "title": "Brandi Passante",
+      "year": "2010"
+    },
+    {
+      "seg": "line",
+      "text": "Brandi, meanwhile, did something that I don't think gets enough attention.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Brandi Passante Storage Wars",
+          "who": "Brandi Passante",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        }
+      ],
+      "lower": {
+        "name": "Brandi Passante",
+        "role": "Buyer, every season since 2010"
+      }
+    },
+    {
+      "seg": "line",
+      "text": "She kept her job.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Brandi Passante Storage Wars season 19",
+          "star": false,
+          "from": [
+            "images",
+            "commons"
+          ]
+        }
+      ],
+      "kinetic": {
+        "text": "She kept her job."
+      }
+    },
+    {
+      "seg": "line",
+      "text": "Go back to the early episodes and you'll see a buyer who was still learning, often dealing with the consequences of decisions made as a pair.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Brandi Passante podcast The Real Reality",
+          "star": false,
+          "from": [
+            "images",
+            "commons"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Brandi Passante interview 2026",
+          "star": false,
+          "from": [
+            "images",
+            "commons"
+          ],
+          "at": 13
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "By late 2026, television audiences had watched her through nineteen seasons.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "selling online packages shipping",
+          "star": false,
+          "from": [
+            "commons",
+            "images"
+          ]
+        }
+      ],
+      "figure": {
+        "value": 19,
+        "label": "Brandi Passante: every season",
+        "at": 4,
+        "suffix": " seasons"
+      }
+    },
+    {
+      "seg": "line",
+      "text": "She is the only buyer who has appeared in every one.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "auction bidding paddle",
+          "star": false,
+          "from": [
+            "commons",
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "In 2025, she announced a podcast, The Real Reality with Brandi Passante.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Brandi Passante podcast The Real Reality",
+          "star": false,
+          "from": [
+            "images",
+            "commons"
+          ]
+        }
+      ],
+      "year": 2025
+    },
+    {
+      "seg": "line",
+      "text": "Before Season 17, she told TV Insider how her approach at the auctions has evolved.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Brandi Passante interview 2026",
+          "star": false,
+          "from": [
+            "images",
+            "commons"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Before Season 19, she said good storage units have become harder to find.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Storage Wars Season 19 A&E 2026",
+          "star": false,
+          "from": [
+            "images",
+            "commons"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "That's a pretty good answer to the argument that she was merely there to play the exasperated partner.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Brandi Passante Storage Wars bidding",
+          "star": false,
+          "from": [
+            "images",
+            "commons"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "garage sale furniture",
+          "star": false,
+          "from": [
+            "commons",
+            "images"
+          ],
+          "at": 9
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "It also reveals a problem the show created for its own stars.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Brandi Passante Storage Wars",
+          "who": "Brandi Passante",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Once the series made storage auctions famous, more people wanted a piece of the business.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Brandi Passante Storage Wars season 19",
+          "star": false,
+          "from": [
+            "images",
+            "commons"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "More competition means higher prices.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Brandi Passante podcast The Real Reality",
+          "star": false,
+          "from": [
+            "images",
+            "commons"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Higher prices mean less room to make a mistake.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Brandi Passante interview 2026",
+          "star": false,
+          "from": [
+            "images",
+            "commons"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Brandi has even told beginners not to try it.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "selling online packages shipping",
+          "star": false,
+          "from": [
+            "commons",
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Imagine finally finding a way to make a living, and then having your television show teach half the country what you do.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "auction bidding paddle",
+          "star": false,
+          "from": [
+            "commons",
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Brandi Passante Storage Wars bidding",
+          "star": false,
+          "from": [
+            "images",
+            "commons"
+          ],
+          "at": 11
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "One of the funny things about Storage Wars is that it spends so much time on the exciting part of resale.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "garage sale furniture",
+          "star": false,
+          "from": [
+            "commons",
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Brandi Passante Storage Wars",
+          "who": "Brandi Passante",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ],
+          "at": 10
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "You get your big discovery.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Brandi Passante Storage Wars season 19",
+          "star": false,
+          "from": [
+            "images",
+            "commons"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Somebody suggests a value.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Brandi Passante podcast The Real Reality",
+          "star": false,
+          "from": [
+            "images",
+            "commons"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Everyone smiles. The episode ends.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Brandi Passante interview 2026",
+          "star": false,
+          "from": [
+            "images",
+            "commons"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Nobody's going to give us twenty minutes of photographing items, listing them and waiting for a buyer to turn up.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "selling online packages shipping",
+          "star": false,
+          "from": [
+            "commons",
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "selling online packages shipping",
+          "star": false,
+          "from": [
+            "commons",
+            "images"
+          ],
+          "at": 10
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "That's the actual labor Brandi is still doing.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "auction bidding paddle",
+          "star": false,
+          "from": [
+            "commons",
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "And for me, she's one of the strongest reasons to give the later seasons a chance.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Brandi Passante Storage Wars bidding",
+          "star": false,
+          "from": [
+            "images",
+            "commons"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "She knows her way around an auction better than the young woman we met back in 2010, but she hasn't lost the sense of humor that made her entertaining in the first place.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "garage sale furniture",
+          "star": false,
+          "from": [
+            "commons",
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Brandi Passante Storage Wars",
+          "who": "Brandi Passante",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ],
+          "at": 16
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "There is one familiar voice we're never going to hear bidding against her again.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Darrell Sheets Storage Wars",
+          "who": "Darrell Sheets",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "chapter",
+      "title": "Darrell Sheets",
+      "year": "2010"
+    },
+    {
+      "seg": "line",
+      "text": "Darrell Sheets was different even among the experienced buyers.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Darrell Sheets Storage Wars",
+          "who": "Darrell Sheets",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "The Gambler had the stomach for the enormous score.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Darrell Sheets The Gambler Storage Wars",
+          "star": false,
+          "from": [
+            "images",
+            "commons"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "He could look at a locker that seemed to contain an entire houseful of junk and believe there was something in the pile worth taking home.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Darrell Sheets Frank Gutierrez paintings",
+          "star": false,
+          "from": [
+            "images",
+            "commons"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Lake Havasu City Arizona",
+          "star": false,
+          "from": [
+            "commons",
+            "images"
+          ],
+          "at": 13
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "One of his most famous purchases was a locker that held paintings by the Mexican artist Frank Gutierrez.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Darrell Sheets Frank Gutierrez paintings",
+          "star": false,
+          "from": [
+            "images",
+            "commons"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Havasu Show Me Your Junk antique store",
+          "star": false,
+          "from": [
+            "images",
+            "commons"
+          ],
+          "at": 9
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Darrell paid a few thousand dollars for it, and the collection was valued at around three hundred thousand.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Darrell Sheets Frank Gutierrez paintings",
+          "star": false,
+          "from": [
+            "images",
+            "commons"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "René Nezhoda Storage Wars",
+          "who": "René Nezhoda",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ],
+          "at": 9
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Valued, to be clear.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Rene Nezhoda Storage Wars",
+          "star": false,
+          "from": [
+            "images",
+            "commons"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "An art valuation and three hundred thousand dollars in your bank account are two different things.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Darrell Sheets Brandon Sheets Storage Wars",
+          "star": false,
+          "from": [
+            "images",
+            "commons"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "But it was an exceptional find, and exactly the kind of moment that made people fall in love with the show.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Lake Havasu London Bridge",
+          "star": false,
+          "from": [
+            "commons",
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "antique store interior",
+          "star": false,
+          "from": [
+            "commons",
+            "images"
+          ],
+          "at": 10
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "The thing I liked even more than the big purchases was watching Darrell work alongside his son Brandon.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Brandon Sheets Storage Wars",
+          "who": "Brandon Sheets",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Darrell Sheets Storage Wars",
+          "who": "Darrell Sheets",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ],
+          "at": 9
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Darrell had a heart attack in 2019.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Darrell Sheets The Gambler Storage Wars",
+          "star": false,
+          "from": [
+            "images",
+            "commons"
+          ]
+        }
+      ],
+      "year": 2019
+    },
+    {
+      "seg": "line",
+      "text": "He kept appearing on the series afterward, and his run ended in 2023.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Darrell Sheets Frank Gutierrez paintings",
+          "star": false,
+          "from": [
+            "images",
+            "commons"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "After Storage Wars he opened an antiques shop called Havasu Show Me Your Junk in Lake Havasu City, Arizona.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Havasu Show Me Your Junk antique store",
+          "star": false,
+          "from": [
+            "images",
+            "commons"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Lake Havasu City Arizona",
+          "star": false,
+          "from": [
+            "commons",
+            "images"
+          ],
+          "at": 10
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "It was a way to stay in the collecting business without spending his time in front of the show's cameras.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Havasu Show Me Your Junk antique store",
+          "star": false,
+          "from": [
+            "images",
+            "commons"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "René Nezhoda Storage Wars",
+          "who": "René Nezhoda",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ],
+          "at": 10
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Then, on April 22, 2026, Darrell died at his home.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Rene Nezhoda Storage Wars",
+          "star": false,
+          "from": [
+            "images",
+            "commons"
+          ]
+        }
+      ],
+      "year": 2026,
+      "kinetic": {
+        "text": "April 22, 2026"
+      },
+      "mode": "offair",
+      "truth": "April 22, 2026: / Darrell Sheets dies at 67."
+    },
+    {
+      "seg": "line",
+      "text": "He was sixty-seven.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Darrell Sheets Brandon Sheets Storage Wars",
+          "star": false,
+          "from": [
+            "images",
+            "commons"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Police said it appeared to be suicide, and his death was later ruled a suicide.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Lake Havasu London Bridge",
+          "star": false,
+          "from": [
+            "commons",
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "His family and the people who'd worked beside him were left to grieve.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "antique store interior",
+          "star": false,
+          "from": [
+            "commons",
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Whatever the full circumstances were, I don't think it's responsible to reduce the death of a person to one explanation.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Darrell Sheets Storage Wars",
+          "who": "Darrell Sheets",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Darrell Sheets The Gambler Storage Wars",
+          "star": false,
+          "from": [
+            "images",
+            "commons"
+          ],
+          "at": 10
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "René Nezhoda, who competed with Darrell on the show, said Darrell had been tormented by a cyberbully before he died.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "René Nezhoda Storage Wars",
+          "who": "René Nezhoda",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Darrell Sheets Frank Gutierrez paintings",
+          "star": false,
+          "from": [
+            "images",
+            "commons"
+          ],
+          "at": 10
+        }
+      ],
+      "lower": {
+        "name": "René Nezhoda",
+        "role": "Buyer"
+      }
+    },
+    {
+      "seg": "line",
+      "text": "He hoped police would look into it.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Lake Havasu City Arizona",
+          "star": false,
+          "from": [
+            "commons",
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Those were his claims, and I can't verify them.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Havasu Show Me Your Junk antique store",
+          "star": false,
+          "from": [
+            "images",
+            "commons"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "What I can tell you is what René said about their friendship.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "René Nezhoda Storage Wars",
+          "who": "René Nezhoda",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Rene Nezhoda Storage Wars",
+          "star": false,
+          "from": [
+            "images",
+            "commons"
+          ],
+          "at": 6
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "It matches something I think we forget.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "René Nezhoda Storage Wars",
+          "who": "René Nezhoda",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "quote",
+      "text": "Deep down, me and Darrell were friends.",
+      "quote": "Deep down, me and Darrell were friends.",
+      "by": "René Nezhoda, Instagram, April 2026"
+    },
+    {
+      "seg": "line",
+      "text": "We spent so many years being encouraged to pick sides on the show that it's easy to forget the people involved had relationships we never saw.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Rene Nezhoda Storage Wars",
+          "star": false,
+          "from": [
+            "images",
+            "commons"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Darrell Sheets Brandon Sheets Storage Wars",
+          "star": false,
+          "from": [
+            "images",
+            "commons"
+          ],
+          "at": 13
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "When Brandi was interviewed in November, she said Darrell's death had changed the dynamic among the cast.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Brandi Passante Storage Wars",
+          "who": "Brandi Passante",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Lake Havasu London Bridge",
+          "star": false,
+          "from": [
+            "commons",
+            "images"
+          ],
+          "at": 8
+        }
+      ]
+    },
+    {
+      "seg": "chapter",
+      "title": "Brandon Sheets",
+      "year": "2010"
+    },
+    {
+      "seg": "line",
+      "text": "Brandon Sheets deserves his own mention, because he's sometimes treated as an extension of his father.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Brandon Sheets Storage Wars",
+          "star": false,
+          "from": [
+            "images",
+            "commons"
+          ]
+        }
+      ],
+      "lower": {
+        "name": "Brandon Sheets",
+        "role": "Buyer, 2010 to Season 10"
+      },
+      "figure": {
+        "value": 10,
+        "label": "Season Brandon left",
+        "at": 3
+      }
+    },
+    {
+      "seg": "line",
+      "text": "He debuted on Storage Wars in 2010, alongside Darrell, and left the series in Season 10.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Brandon Sheets Storage Wars",
+          "who": "Brandon Sheets",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "After Darrell died, Brandon said in June that the family plans to reopen his father's antiques shop, though there was no date yet.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Lake Havasu City Arizona",
+          "star": false,
+          "from": [
+            "commons",
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Brandon Sheets Storage Wars",
+          "who": "Brandon Sheets",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ],
+          "at": 12
+        }
+      ],
+      "year": 2026
+    },
+    {
+      "seg": "line",
+      "text": "He also said the family would keep Darrell's social media accounts going.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Brandon Sheets Storage Wars",
+          "star": false,
+          "from": [
+            "images",
+            "commons"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "I haven't been able to confirm an exact reopening date, so I'll leave that where the family left it.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Brandon Sheets Darrell Sheets",
+          "star": false,
+          "from": [
+            "images",
+            "commons"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Lake Havasu City Arizona",
+          "star": false,
+          "from": [
+            "commons",
+            "images"
+          ],
+          "at": 10
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "In December, TMZ reported that the show's producers are in talks to bring Brandon back.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Brandon Sheets Storage Wars",
+          "star": false,
+          "from": [
+            "images",
+            "commons"
+          ]
+        }
+      ],
+      "year": 2026,
+      "mode": "offair",
+      "truth": "December 2026: / TMZ reports producers are in talks to bring Brandon back."
+    },
+    {
+      "seg": "line",
+      "text": "That is a report from production sources, not an announcement, so we'll see.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Havasu Show Me Your Junk Lake Havasu",
+          "star": false,
+          "from": [
+            "images",
+            "commons"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "There is something especially fitting about the plan for the shop.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "antique shop neon signs",
+          "star": false,
+          "from": [
+            "commons",
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Darrell spent his working life finding things that other people had left behind and giving them a new purpose.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Brandon Sheets Storage Wars",
+          "who": "Brandon Sheets",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Brandon Sheets Storage Wars",
+          "star": false,
+          "from": [
+            "images",
+            "commons"
+          ],
+          "at": 10
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "His son now has the chance to carry on a part of the business his father built.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Brandon Sheets Darrell Sheets",
+          "star": false,
+          "from": [
+            "images",
+            "commons"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Lake Havasu City Arizona",
+          "star": false,
+          "from": [
+            "commons",
+            "images"
+          ],
+          "at": 8
+        }
+      ]
+    },
+    {
+      "seg": "chapter",
+      "title": "Dan and Laura Dotson",
+      "year": "2010"
+    },
+    {
+      "seg": "line",
+      "text": "Of course, it wouldn't feel right to discuss the people who made Storage Wars without mentioning the couple who stood between all of those competing personalities.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Dan Dotson Storage Wars",
+          "who": "Dan Dotson",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Laura Dotson Storage Wars",
+          "who": "Laura Dotson",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ],
+          "at": 13
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Dan and Laura Dotson.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Dan and Laura Dotson American Auctioneers",
+          "star": false,
+          "from": [
+            "images",
+            "commons"
+          ]
+        }
+      ],
+      "lower": {
+        "name": "Dan and Laura Dotson",
+        "role": "Auctioneers, American Auctioneers"
+      }
+    },
+    {
+      "seg": "line",
+      "text": "They run American Auctioneers, and for years they've been the people calling the sales.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Dan Dotson Storage Wars",
+          "who": "Dan Dotson",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Laura is the voice reminding everyone to pay the lady.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Laura Dotson Storage Wars",
+          "who": "Laura Dotson",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "She is also a co-owner and an auctioneer in the business.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Dan and Laura Dotson American Auctioneers",
+          "star": false,
+          "from": [
+            "images",
+            "commons"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "They had their own frightening interruption in 2014, when Dan suffered two brain aneurysms and went through surgery.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "hospital surgery operating room",
+          "star": false,
+          "from": [
+            "commons",
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "auctioneer gavel",
+          "star": false,
+          "from": [
+            "commons",
+            "images"
+          ],
+          "at": 9
+        }
+      ],
+      "year": 2014
+    },
+    {
+      "seg": "line",
+      "text": "He made it back to the profession he knew best.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "safe vault door",
+          "star": false,
+          "from": [
+            "commons",
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "In November 2018, Dan told a story from his own career.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "US dollar banknotes stack cash",
+          "star": false,
+          "from": [
+            "commons",
+            "images"
+          ]
+        }
+      ],
+      "year": 2018,
+      "kinetic": {
+        "text": "$7.5 MILLION"
+      }
+    },
+    {
+      "seg": "line",
+      "text": "He said he'd sold a storage unit for five hundred dollars, and later learned that the buyer found a safe inside it holding seven and a half million dollars in cash.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "safe vault door",
+          "star": false,
+          "from": [
+            "commons",
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Dan Dotson Storage Wars auctioneer",
+          "star": false,
+          "from": [
+            "images",
+            "commons"
+          ],
+          "at": 16
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "According to Dan, the former owners' lawyer got in touch.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Laura Dotson Storage Wars pay the lady",
+          "star": false,
+          "from": [
+            "images",
+            "commons"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "The buyer handed back the money in exchange for one point two million dollars.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "hospital surgery operating room",
+          "star": false,
+          "from": [
+            "commons",
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "I have no way of independently checking the contents of somebody's safe, but I love the detail that Dan heard about it afterward.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "US dollar banknotes stack cash",
+          "star": false,
+          "from": [
+            "commons",
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Dan Dotson Storage Wars",
+          "who": "Dan Dotson",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ],
+          "at": 12
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Here is a man who sells the contents of storage units for a living, and even he doesn't necessarily know which of his auctions will make history.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Laura Dotson Storage Wars",
+          "who": "Laura Dotson",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Dan and Laura Dotson American Auctioneers",
+          "star": false,
+          "from": [
+            "images",
+            "commons"
+          ],
+          "at": 14
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Dan and Laura are still part of the show.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Laura Dotson Storage Wars",
+          "who": "Laura Dotson",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "chapter",
+      "title": "What They Went Home To",
+      "year": "2026"
+    },
+    {
+      "seg": "line",
+      "text": "That leaves us with a strange final picture of the old crew.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Storage Wars original cast",
+          "star": false,
+          "from": [
+            "images",
+            "commons"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Barry comes and goes.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Barry Weiss Storage Wars",
+          "who": "Barry Weiss",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Jarrod has moved away from the franchise.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Dave Hester Storage Wars",
+          "who": "Dave Hester",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Dave returned after a legal battle and a serious health scare.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Brandi Passante Storage Wars",
+          "who": "Brandi Passante",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Brandi is still hunting, and the Dotsons are still running the auctions.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Laura Dotson Storage Wars",
+          "who": "Laura Dotson",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Brandon is working to keep his father's shop and name alive.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Brandon Sheets Storage Wars",
+          "who": "Brandon Sheets",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "For all the newer faces and all the lockers left to open, Darrell's absence is a permanent change.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Darrell Sheets Storage Wars",
+          "who": "Darrell Sheets",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "storage unit door closing",
+          "star": false,
+          "from": [
+            "commons",
+            "images"
+          ],
+          "at": 9
+        }
+      ],
+      "split": {
+        "left": "THE FORMAT",
+        "right": "THE ORIGINAL",
+        "left_text": "Can continue",
+        "right_text": "Darrell's absence is permanent",
+        "diagonal": true
+      }
+    },
+    {
+      "seg": "line",
+      "text": "I don't expect another version of this show to have quite the same chemistry as the original.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Dan Dotson Storage Wars",
+          "who": "Dan Dotson",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Storage Wars Season 1 cast",
+          "star": false,
+          "from": [
+            "images",
+            "commons"
+          ],
+          "at": 8
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Certainly the format can continue.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Storage Wars original cast",
+          "star": false,
+          "from": [
+            "images",
+            "commons"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "There will always be a mystery behind a locked door, and somebody willing to spend too much money to solve it.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Barry Weiss Storage Wars",
+          "who": "Barry Weiss",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Dave Hester Storage Wars",
+          "who": "Dave Hester",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ],
+          "at": 10
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "What made those first seasons work was watching Barry spend a little money for the fun of it, Dave challenge everybody, Brandi calculate the cost and Darrell take a chance anyway.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Brandi Passante Storage Wars",
+          "who": "Brandi Passante",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Darrell Sheets Storage Wars",
+          "who": "Darrell Sheets",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ],
+          "at": 16
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "We knew which of them would make us laugh and which would make us furious before the door even went up.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "storage unit door closing",
+          "star": false,
+          "from": [
+            "commons",
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Dan Dotson Storage Wars",
+          "who": "Dan Dotson",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ],
+          "at": 10
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "And when I see one of the old episodes again, the part I'm most curious about now is what those buyers went home to once the auction was over.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Storage Wars Season 1 cast",
+          "star": false,
+          "from": [
+            "images",
+            "commons"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Storage Wars original cast",
+          "star": false,
+          "from": [
+            "images",
+            "commons"
+          ],
+          "at": 14
+        }
+      ]
+    },
+    {
+      "seg": "outro",
+      "text": "Because after all these years, that's the story we rarely got to see.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Barry Weiss Storage Wars",
+          "who": "Barry Weiss",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        }
+      ]
+    }
+  ],
+  "style": "broadcast",
+  "tv": "some",
+  "show_credits": false,
+  "voice": "aura-2-zeus-en",
+  "voice_speed": 0.9,
+  "hunt_minutes": 270,
+  "music": {
+    "level": -26,
+    "lowpass": 9000,
+    "credits": [
+      "Dreamy Flashback Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/",
+      "Backbay Lounge Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/",
+      "Clean Soul Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/",
+      "Fretless Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/",
+      "Cipher Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/",
+      "Ghost Story Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/",
+      "Sad Trio Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/",
+      "Mellowtron Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/",
+      "Undaunted Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/"
+    ]
+  }
+}
