@@ -23,14 +23,39 @@
           "from": [
             "images",
             "commons"
-          ]
+          ],
+          "src": "assets/b00-0.jpg",
+          "credit": "nexttvseries.com",
+          "source": "https://nexttvseries.com/storage-wars-season-19-everything-about-release-timing-cast-story-plans/",
+          "w": 1024,
+          "h": 521,
+          "unchecked": true
         }
       ],
       "kinetic": {
         "text": "What Really Happened to the Original Cast of Storage Wars?",
         "kind": "title",
         "dur": 4.5
-      }
+      },
+      "vo": "vo/b00.flac",
+      "vo_dur": 6.56,
+      "words": [
+        0.08,
+        0.32,
+        1.227,
+        1.653,
+        2.08,
+        2.64,
+        2.96,
+        3.2,
+        3.36,
+        3.6,
+        3.84,
+        4.52,
+        4.72,
+        4.96,
+        5.44
+      ]
     },
     {
       "seg": "hook",
@@ -44,7 +69,12 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "src": "assets/b01-0.jpg",
+          "credit": "Darrell Sheets / TMDB",
+          "source": "https://www.themoviedb.org/person/1645020#l8qhD7zBi36zcf78J5iFF7ddNkV.jpg",
+          "w": 900,
+          "h": 1350
         },
         {
           "kind": "photo",
@@ -54,7 +84,8 @@
             "images",
             "commons"
           ],
-          "at": 4
+          "at": 4,
+          "tries": 1
         }
       ],
       "lower": {
@@ -66,7 +97,20 @@
         "label": "Between Darrell's death and Brandi's interview",
         "at": 2,
         "suffix": " months"
-      }
+      },
+      "vo": "vo/b01.flac",
+      "vo_dur": 3.36,
+      "words": [
+        0.08,
+        0.48,
+        0.72,
+        1.2,
+        1.28,
+        1.52,
+        1.76,
+        2.24,
+        2.48
+      ]
     },
     {
       "seg": "hook",
@@ -80,8 +124,30 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "src": "assets/b02-0.jpg",
+          "credit": "Brandi Passante / TMDB",
+          "source": "https://www.themoviedb.org/person/1645019#ahfw5HtPv04oqo7tCjm7O5d3zQ.jpg",
+          "w": 1000,
+          "h": 1500
         }
+      ],
+      "vo": "vo/b02.flac",
+      "vo_dur": 4.865,
+      "words": [
+        0.08,
+        0.4,
+        0.64,
+        0.88,
+        1.36,
+        1.6,
+        1.92,
+        2.16,
+        2.48,
+        2.72,
+        3.2,
+        3.6,
+        3.76
       ]
     },
     {
@@ -95,8 +161,27 @@
           "from": [
             "images",
             "commons"
-          ]
+          ],
+          "src": "assets/b03-0.jpg",
+          "credit": "www.aetv.com",
+          "source": "https://www.aetv.com/shows/storage-wars/pictures/storage-wars-season-5/01-sw_s5_03252014_rj_0737",
+          "w": 2560,
+          "h": 1440
         }
+      ],
+      "vo": "vo/b03.flac",
+      "vo_dur": 3.12,
+      "words": [
+        0.08,
+        0.32,
+        0.56,
+        0.72,
+        1.04,
+        1.2,
+        1.36,
+        1.6,
+        1.84,
+        2
       ]
     },
     {
@@ -111,8 +196,34 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "src": "assets/b04-0.jpg",
+          "credit": "wol.com",
+          "source": "https://www.wol.com/2026/12/08/storage-wars-teases-cast-shake-up-after-darrell-sheets-death/",
+          "w": 1024,
+          "h": 538,
+          "unchecked": true
         }
+      ],
+      "vo": "vo/b04.flac",
+      "vo_dur": 4.64,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.64,
+        0.8,
+        1.04,
+        1.28,
+        1.52,
+        1.92,
+        2.16,
+        2.32,
+        2.48,
+        2.72,
+        3.04,
+        3.28,
+        3.6
       ]
     },
     {
@@ -127,7 +238,12 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "src": "assets/b05-0.jpg",
+          "credit": "collider.com",
+          "source": "https://collider.com/storage-wars-biggest-finds-ranked/",
+          "w": 1400,
+          "h": 700
         },
         {
           "kind": "photo",
@@ -137,8 +253,51 @@
             "images",
             "commons"
           ],
-          "at": 16
+          "at": 16,
+          "src": "assets/b05-1.jpg",
+          "credit": "www.thethings.com",
+          "source": "https://www.thethings.com/storage-wars-exposed-evidence-planted-locker-items/",
+          "w": 1920,
+          "h": 1080,
+          "unchecked": true
         }
+      ],
+      "vo": "vo/b05.flac",
+      "vo_dur": 9.395,
+      "words": [
+        0.08,
+        0.24,
+        0.48,
+        0.64,
+        1.04,
+        1.2,
+        1.44,
+        1.52,
+        1.84,
+        1.92,
+        2.32,
+        2.56,
+        2.8,
+        2.96,
+        3.84,
+        4.16,
+        4.32,
+        4.72,
+        4.88,
+        4.995,
+        5.235,
+        5.395,
+        5.875,
+        6.115,
+        6.355,
+        6.515,
+        6.755,
+        7.075,
+        7.235,
+        7.475,
+        7.875,
+        8.195,
+        8.355
       ]
     },
     {
@@ -153,7 +312,12 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "src": "assets/b06-0.jpg",
+          "credit": "www.aetv.com",
+          "source": "https://www.aetv.com/shows/storage-wars/cast/darrell-sheets",
+          "w": 2560,
+          "h": 1440
         },
         {
           "kind": "photo",
@@ -164,7 +328,12 @@
             "tmdb",
             "images"
           ],
-          "at": 1
+          "at": 1,
+          "src": "assets/b06-1.jpg",
+          "credit": "Jarrod Schulz / TMDB",
+          "source": "https://www.themoviedb.org/person/1645018#6AIF3hNU6WXziLrMAFPiIc8tHMc.jpg",
+          "w": 720,
+          "h": 1080
         },
         {
           "kind": "photo",
@@ -175,7 +344,12 @@
             "tmdb",
             "images"
           ],
-          "at": 2
+          "at": 2,
+          "src": "assets/b06-2.jpg",
+          "credit": "Barry Weiss / TMDB",
+          "source": "https://www.themoviedb.org/person/1645023#8u5OzGKzGalZdvRywfpII6Yem5l.jpg",
+          "w": 900,
+          "h": 1350
         },
         {
           "kind": "photo",
@@ -186,8 +360,21 @@
             "tmdb",
             "images"
           ],
-          "at": 3
+          "at": 3,
+          "src": "assets/b06-3.jpg",
+          "credit": "www.grunge.com",
+          "source": "https://www.grunge.com/263099/this-is-what-storage-wars-dave-hester-is-doing-now/",
+          "w": 1000,
+          "h": 562
         }
+      ],
+      "vo": "vo/b06.flac",
+      "vo_dur": 2.58,
+      "words": [
+        0.08,
+        0.56,
+        0.8,
+        1.04
       ]
     },
     {
@@ -202,8 +389,28 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "src": "assets/b07-0.jpg",
+          "credit": "aetv.com",
+          "source": "https://www.aetv.com/shows/storage-wars/cast/barry-weiss-2",
+          "w": 900,
+          "h": 506
         }
+      ],
+      "vo": "vo/b07.flac",
+      "vo_dur": 4.06,
+      "words": [
+        0.08,
+        0.38,
+        0.78,
+        0.94,
+        1.1,
+        1.58,
+        1.9,
+        2.06,
+        2.22,
+        2.7,
+        2.94
       ]
     },
     {
@@ -217,7 +424,12 @@
           "from": [
             "commons",
             "images"
-          ]
+          ],
+          "src": "assets/b08-0.jpg",
+          "credit": "www.legacyselfstorage.com",
+          "source": "https://www.legacyselfstorage.com/",
+          "w": 2200,
+          "h": 1485
         },
         {
           "kind": "photo",
@@ -228,8 +440,35 @@
             "tmdb",
             "images"
           ],
-          "at": 9
+          "at": 9,
+          "src": "assets/b08-1.jpg",
+          "credit": "screenrant.com",
+          "source": "https://screenrant.com/storage-wars-what-brandi-passante-is-up-to-in-2021/",
+          "w": 1400,
+          "h": 700
         }
+      ],
+      "vo": "vo/b08.flac",
+      "vo_dur": 7.745,
+      "words": [
+        0.08,
+        0.4,
+        0.8,
+        1.985,
+        2.465,
+        2.705,
+        3.105,
+        3.665,
+        3.745,
+        3.985,
+        4.225,
+        4.545,
+        4.785,
+        4.945,
+        5.105,
+        5.505,
+        5.825,
+        6.305
       ]
     },
     {
@@ -243,7 +482,12 @@
           "from": [
             "images",
             "commons"
-          ]
+          ],
+          "src": "assets/b09-0.jpg",
+          "credit": "collider.com",
+          "source": "https://collider.com/storage-wars-disappointment-promise/",
+          "w": 1400,
+          "h": 700
         },
         {
           "kind": "photo",
@@ -254,8 +498,38 @@
             "tmdb",
             "images"
           ],
-          "at": 10
+          "at": 10,
+          "src": "assets/b09-1.jpg",
+          "credit": "archyde.com",
+          "source": "https://www.archyde.com/storage-wars-star-darrell-sheets-dies-at-67-reports-confirm-reality-tv-legends-passing/",
+          "w": 1200,
+          "h": 630
         }
+      ],
+      "vo": "vo/b09.flac",
+      "vo_dur": 6.415,
+      "words": [
+        0.08,
+        0.32,
+        0.56,
+        1.12,
+        1.2,
+        1.36,
+        1.6,
+        1.84,
+        2.08,
+        2.24,
+        2.48,
+        2.72,
+        2.96,
+        3.12,
+        3.36,
+        3.68,
+        3.92,
+        4.72,
+        4.96,
+        5.28,
+        5.44
       ]
     },
     {
@@ -270,12 +544,26 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "src": "assets/b10-0.jpg",
+          "credit": "tvovermind.com",
+          "source": "https://tvovermind.com/brandi-passante-what-happened-to-her-after-storage-wars/",
+          "w": 1600,
+          "h": 1200
         }
       ],
       "kinetic": {
         "text": "She's still there."
-      }
+      },
+      "vo": "vo/b10.flac",
+      "vo_dur": 3.12,
+      "words": [
+        0.08,
+        0.88,
+        1.36,
+        1.68,
+        1.92
+      ]
     },
     {
       "seg": "hook",
@@ -289,8 +577,22 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "src": "assets/b11-0.jpg",
+          "credit": "aetv.com",
+          "source": "https://www.aetv.com/shows/storage-wars/cast/brandi-passante",
+          "w": 1920,
+          "h": 1080
         }
+      ],
+      "vo": "vo/b11.flac",
+      "vo_dur": 2.43,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.64,
+        1.44
       ]
     },
     {
@@ -309,8 +611,26 @@
           "from": [
             "images",
             "commons"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b13.flac",
+      "vo_dur": 3.36,
+      "words": [
+        0.08,
+        0.56,
+        0.72,
+        0.96,
+        1.12,
+        1.28,
+        1.44,
+        1.6,
+        1.68,
+        1.84,
+        2.08,
+        2.24,
+        2.48
       ]
     },
     {
@@ -324,8 +644,20 @@
           "from": [
             "commons",
             "images"
-          ]
+          ],
+          "src": "assets/b14-0.jpg",
+          "credit": "qc-storage.com",
+          "source": "https://qc-storage.com/amenities/roll-up-doors/",
+          "w": 2100,
+          "h": 2800
         }
+      ],
+      "vo": "vo/b14.flac",
+      "vo_dur": 1.36,
+      "words": [
+        0.08,
+        0.4,
+        0.64
       ]
     },
     {
@@ -339,8 +671,26 @@
           "from": [
             "commons",
             "images"
-          ]
+          ],
+          "src": "assets/b15-0.jpg",
+          "credit": "pinterest.com",
+          "source": "https://www.pinterest.com/pin/10-x-10-storage-unit-contents--402579654202507188/",
+          "w": 736,
+          "h": 736
         }
+      ],
+      "vo": "vo/b15.flac",
+      "vo_dur": 3.615,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.72,
+        0.96,
+        1.12,
+        1.52,
+        1.92,
+        2.32
       ]
     },
     {
@@ -354,7 +704,12 @@
           "from": [
             "commons",
             "images"
-          ]
+          ],
+          "src": "assets/b16-0.jpg",
+          "credit": "tracrite.com",
+          "source": "https://www.tracrite.com/self-storage/",
+          "w": 2048,
+          "h": 1201
         },
         {
           "kind": "photo",
@@ -364,8 +719,37 @@
             "commons",
             "images"
           ],
-          "at": 10
+          "at": 10,
+          "src": "assets/b16-1.jpg",
+          "credit": "stock.adobe.com",
+          "source": "https://stock.adobe.com/images/contents-of-a-house-packed-into-a-storage-unit-with-the-door-open/422810807",
+          "w": 1000,
+          "h": 667,
+          "unchecked": true
         }
+      ],
+      "vo": "vo/b16.flac",
+      "vo_dur": 5.84,
+      "words": [
+        0.08,
+        0.4,
+        0.64,
+        0.64,
+        0.96,
+        1.2,
+        1.44,
+        1.6,
+        1.84,
+        2.16,
+        2.48,
+        2.8,
+        3.04,
+        3.28,
+        3.52,
+        3.84,
+        4.32,
+        4.48,
+        4.72
       ]
     },
     {
@@ -379,8 +763,27 @@
           "from": [
             "images",
             "commons"
-          ]
+          ],
+          "src": "assets/b17-0.jpg",
+          "credit": "www.aetv.com",
+          "source": "https://www.aetv.com/shows/storage-wars",
+          "w": 1920,
+          "h": 1080
         }
+      ],
+      "vo": "vo/b17.flac",
+      "vo_dur": 2.28,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.64,
+        0.8,
+        0.96,
+        1.12,
+        1.28,
+        1.44,
+        1.6
       ]
     },
     {
@@ -394,8 +797,22 @@
           "from": [
             "commons",
             "images"
-          ]
+          ],
+          "src": "assets/b18-0.jpg",
+          "credit": "storage.googleapis.com",
+          "source": "https://storage.googleapis.com/dcqramszoezybe/furniture-antique-chest.html",
+          "w": 1080,
+          "h": 1350
         }
+      ],
+      "vo": "vo/b18.flac",
+      "vo_dur": 2.52,
+      "words": [
+        0.08,
+        0.38,
+        0.68,
+        0.92,
+        1.16
       ]
     },
     {
@@ -410,8 +827,28 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "src": "assets/b19-0.jpg",
+          "credit": "thebiography.org",
+          "source": "https://thebiography.org/facts-you-didnt-know-about-storage-wars/",
+          "w": 537,
+          "h": 672
         }
+      ],
+      "vo": "vo/b19.flac",
+      "vo_dur": 3.765,
+      "words": [
+        0.08,
+        0.24,
+        0.4,
+        0.48,
+        0.8,
+        0.96,
+        1.12,
+        1.44,
+        1.68,
+        2.16,
+        2.72
       ]
     },
     {
@@ -426,8 +863,18 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b20.flac",
+      "vo_dur": 2.4,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        0.88,
+        1.12
       ]
     },
     {
@@ -442,8 +889,21 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "src": "assets/b21-0.jpg",
+          "credit": "antiquetvshows.com",
+          "source": "https://antiquetvshows.com/category/storage-wars-cast/",
+          "w": 956,
+          "h": 577
         }
+      ],
+      "vo": "vo/b21.flac",
+      "vo_dur": 2.08,
+      "words": [
+        0.08,
+        0.36,
+        0.48,
+        0.88
       ]
     },
     {
@@ -457,7 +917,12 @@
           "from": [
             "commons",
             "images"
-          ]
+          ],
+          "src": "assets/b22-0.jpg",
+          "credit": "glory4cars.com",
+          "source": "https://glory4cars.com/uncover-classic-charm-vintage-car-shows-you-cant-miss/",
+          "w": 1344,
+          "h": 768
         },
         {
           "kind": "photo",
@@ -467,8 +932,35 @@
             "commons",
             "images"
           ],
-          "at": 9
+          "at": 9,
+          "src": "assets/b22-1.jpg",
+          "credit": "www.1stdibs.com",
+          "source": "https://www.1stdibs.com/furniture/storage-case-pieces/commodes-chests-drawers/antique-18th-century-mahogany-tallboy-chest-on-chest-drawers-timeless-storage/id-f_42123922/",
+          "w": 2800,
+          "h": 2800
         }
+      ],
+      "vo": "vo/b22.flac",
+      "vo_dur": 5.2,
+      "words": [
+        0.08,
+        0.4,
+        0.72,
+        0.88,
+        1.2,
+        1.68,
+        1.84,
+        2.08,
+        2.4,
+        2.48,
+        2.8,
+        3.04,
+        3.2,
+        3.36,
+        3.6,
+        3.76,
+        3.92,
+        4.24
       ]
     },
     {
@@ -482,7 +974,12 @@
           "from": [
             "images",
             "commons"
-          ]
+          ],
+          "src": "assets/b23-0.jpg",
+          "credit": "tysonsstorage.com",
+          "source": "https://www.tysonsstorage.com/common-items-in-self-storage-units",
+          "w": 1453,
+          "h": 969
         },
         {
           "kind": "photo",
@@ -492,11 +989,41 @@
             "commons",
             "images"
           ],
-          "at": 10
+          "at": 10,
+          "src": "assets/b23-1.jpg",
+          "credit": "totallockout.com",
+          "source": "https://www.totallockout.com/product/high-view-padlock-storage-cabinet-32-lock-capacity/",
+          "w": 2000,
+          "h": 2000
         }
       ],
       "year": 2010,
-      "mode": "onair"
+      "mode": "onair",
+      "vo": "vo/b23.flac",
+      "vo_dur": 10.025,
+      "words": [
+        0.08,
+        0.32,
+        0.72,
+        1.12,
+        1.52,
+        1.76,
+        2.973,
+        3.785,
+        4.105,
+        4.345,
+        4.665,
+        4.905,
+        5.545,
+        5.945,
+        6.585,
+        6.905,
+        7.705,
+        8.025,
+        8.185,
+        8.505,
+        8.905
+      ]
     },
     {
       "seg": "line",
@@ -509,8 +1036,24 @@
           "from": [
             "images",
             "commons"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b24.flac",
+      "vo_dur": 3.52,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        0.64,
+        0.8,
+        0.96,
+        1.28,
+        1.52,
+        1.6,
+        1.84,
+        2.48
       ]
     },
     {
@@ -524,8 +1067,32 @@
           "from": [
             "commons",
             "images"
-          ]
+          ],
+          "src": "assets/b25-0.jpg",
+          "credit": "davenportstoragecenter.com",
+          "source": "https://davenportstoragecenter.com/amenities/roll-up-doors/",
+          "w": 2500,
+          "h": 1875
         }
+      ],
+      "vo": "vo/b25.flac",
+      "vo_dur": 4.995,
+      "words": [
+        0.08,
+        0.32,
+        0.56,
+        0.72,
+        0.88,
+        1.04,
+        1.36,
+        1.6,
+        1.76,
+        1.92,
+        2.16,
+        2.64,
+        3.36,
+        3.68,
+        3.84
       ]
     },
     {
@@ -540,13 +1107,28 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "src": "assets/b26-0.jpg",
+          "credit": "womansworld.com",
+          "source": "https://www.womansworld.com/entertainment/tv-shows/storage-wars-cast-then-and-now",
+          "w": 1200,
+          "h": 675
         }
       ],
       "lower": {
         "name": "Barry Weiss",
         "role": "Buyer, 2010 to 2013"
-      }
+      },
+      "vo": "vo/b26.flac",
+      "vo_dur": 2.35,
+      "words": [
+        0.08,
+        0.4,
+        0.72,
+        0.88,
+        1.04,
+        1.36
+      ]
     },
     {
       "seg": "chapter",
@@ -565,8 +1147,29 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "src": "assets/b28-0.jpg",
+          "credit": "movieweb.com",
+          "source": "https://movieweb.com/storage-wars-cast-guide/",
+          "w": 1200,
+          "h": 630
         }
+      ],
+      "vo": "vo/b28.flac",
+      "vo_dur": 3.6,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        0.72,
+        0.96,
+        1.2,
+        1.36,
+        1.44,
+        1.92,
+        2.32,
+        2.48,
+        2.64
       ]
     },
     {
@@ -580,8 +1183,33 @@
           "from": [
             "images",
             "commons"
-          ]
+          ],
+          "src": "assets/b29-0.jpg",
+          "credit": "meaww.com",
+          "source": "https://meaww.com/storage-wars-season-14-barry-weiss-returns-ae-network",
+          "w": 1200,
+          "h": 630
         }
+      ],
+      "vo": "vo/b29.flac",
+      "vo_dur": 5.485,
+      "words": [
+        0.08,
+        0.4,
+        0.72,
+        1.12,
+        1.6,
+        1.76,
+        2.08,
+        2.32,
+        2.56,
+        2.72,
+        3.04,
+        3.28,
+        3.6,
+        3.76,
+        3.92,
+        4.16
       ]
     },
     {
@@ -595,12 +1223,24 @@
           "from": [
             "images",
             "commons"
-          ]
+          ],
+          "src": "assets/b30-0.jpg",
+          "credit": "www.yahoo.com",
+          "source": "https://www.yahoo.com/entertainment/celebrity/articles/inside-barry-weiss-storage-wars-182500664.html",
+          "w": 960,
+          "h": 768
         }
       ],
       "kinetic": {
         "text": "Terrible business plan. Wonderful television."
-      }
+      },
+      "vo": "vo/b30.flac",
+      "vo_dur": 1.92,
+      "words": [
+        0.08,
+        0.48,
+        0.88
+      ]
     },
     {
       "seg": "line",
@@ -613,8 +1253,15 @@
           "from": [
             "images",
             "commons"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b31.flac",
+      "vo_dur": 1.84,
+      "words": [
+        0.08,
+        0.48
       ]
     },
     {
@@ -628,8 +1275,25 @@
           "from": [
             "images",
             "commons"
-          ]
+          ],
+          "src": "assets/b32-0.jpg",
+          "credit": "wegotthiscovered.com",
+          "source": "https://wegotthiscovered.com/tv/whats-barry-weiss-from-storage-wars-up-to-now/",
+          "w": 1200,
+          "h": 675
         }
+      ],
+      "vo": "vo/b32.flac",
+      "vo_dur": 3.04,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.8,
+        0.96,
+        1.12,
+        1.28,
+        1.52
       ]
     },
     {
@@ -643,7 +1307,13 @@
           "from": [
             "commons",
             "images"
-          ]
+          ],
+          "src": "assets/b33-0.jpg",
+          "credit": "vecteezy.com",
+          "source": "https://www.vecteezy.com/photo/77716568-vintage-antique-shop-interior",
+          "w": 1400,
+          "h": 980,
+          "unchecked": true
         },
         {
           "kind": "photo",
@@ -653,7 +1323,12 @@
             "commons",
             "images"
           ],
-          "at": 12
+          "at": 12,
+          "src": "assets/b33-1.jpg",
+          "credit": "ebay.co.uk",
+          "source": "https://www.ebay.co.uk/itm/275676811439",
+          "w": 1600,
+          "h": 1600
         }
       ],
       "split": {
@@ -662,7 +1337,35 @@
         "left_text": "Chasing a profit",
         "right_text": "Keeping the object he liked",
         "diagonal": true
-      }
+      },
+      "vo": "vo/b33.flac",
+      "vo_dur": 7.905,
+      "words": [
+        0.08,
+        0.32,
+        0.56,
+        0.72,
+        0.96,
+        1.2,
+        1.44,
+        1.6,
+        1.92,
+        2.24,
+        2.827,
+        3.253,
+        3.68,
+        4.08,
+        4.4,
+        4.88,
+        5.44,
+        5.68,
+        5.76,
+        6.08,
+        6.4,
+        6.56,
+        6.72,
+        7.04
+      ]
     },
     {
       "seg": "line",
@@ -675,7 +1378,13 @@
           "from": [
             "commons",
             "images"
-          ]
+          ],
+          "src": "assets/b34-0.jpg",
+          "credit": "freepik.com",
+          "source": "https://www.freepik.com/premium-ai-image/corridor-modern-hospital-hospital-interior-architecture_115414464.htm",
+          "w": 2000,
+          "h": 1333,
+          "unchecked": true
         },
         {
           "kind": "photo",
@@ -685,8 +1394,33 @@
             "images",
             "commons"
           ],
-          "at": 10
+          "at": 10,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b34.flac",
+      "vo_dur": 7.1,
+      "words": [
+        0.08,
+        0.38,
+        0.62,
+        0.94,
+        1.18,
+        1.5,
+        1.66,
+        1.98,
+        2.46,
+        2.7,
+        3.18,
+        3.42,
+        3.58,
+        4.3,
+        4.46,
+        4.78,
+        5.42,
+        5.9,
+        6.14,
+        6.38
       ]
     },
     {
@@ -700,8 +1434,29 @@
           "from": [
             "commons",
             "images"
-          ]
+          ],
+          "src": "assets/b35-0.jpg",
+          "credit": "rmsothebys.com",
+          "source": "https://rmsothebys.com/auctions/hf18/lots/r0142-1939-lincolnzephyr-coupe/",
+          "w": 1920,
+          "h": 1440
         }
+      ],
+      "vo": "vo/b35.flac",
+      "vo_dur": 4.5,
+      "words": [
+        0.08,
+        0.48,
+        0.8,
+        1.04,
+        1.2,
+        1.36,
+        1.68,
+        2,
+        2.32,
+        2.56,
+        2.8,
+        3.04
       ]
     },
     {
@@ -715,7 +1470,13 @@
           "from": [
             "images",
             "commons"
-          ]
+          ],
+          "src": "assets/b36-0.jpg",
+          "credit": "briefly.co.za",
+          "source": "https://briefly.co.za/95973-barry-weiss-age-married-barryd-treasure-labels-cars-worth.html",
+          "w": 1120,
+          "h": 746,
+          "unchecked": true
         },
         {
           "kind": "photo",
@@ -725,10 +1486,34 @@
             "images",
             "commons"
           ],
-          "at": 10
+          "at": 10,
+          "tries": 1
         }
       ],
-      "year": 2014
+      "year": 2014,
+      "vo": "vo/b36.flac",
+      "vo_dur": 8.265,
+      "words": [
+        0.08,
+        0.38,
+        0.7,
+        1.06,
+        1.26,
+        1.66,
+        2.602,
+        3.305,
+        3.625,
+        3.945,
+        4.265,
+        4.345,
+        4.585,
+        4.825,
+        4.985,
+        5.305,
+        5.785,
+        6.025,
+        6.585
+      ]
     },
     {
       "seg": "line",
@@ -742,7 +1527,12 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "src": "assets/b37-0.jpg",
+          "credit": "www.distractify.com",
+          "source": "https://www.distractify.com/p/what-happened-barry-storage-wars",
+          "w": 1195,
+          "h": 630
         },
         {
           "kind": "photo",
@@ -752,8 +1542,40 @@
             "images",
             "commons"
           ],
-          "at": 11
+          "at": 11,
+          "src": "assets/b37-1.jpg",
+          "credit": "tvinsider.com",
+          "source": "https://www.tvinsider.com/people/barry-weiss/",
+          "w": 965,
+          "h": 643,
+          "unchecked": true
         }
+      ],
+      "vo": "vo/b37.flac",
+      "vo_dur": 7.265,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.64,
+        0.88,
+        1.04,
+        1.2,
+        1.36,
+        1.6,
+        1.92,
+        2.16,
+        2.4,
+        2.72,
+        3.76,
+        4.08,
+        4.56,
+        4.88,
+        5.04,
+        5.36,
+        5.52,
+        5.68,
+        6.08
       ]
     },
     {
@@ -767,10 +1589,29 @@
           "from": [
             "commons",
             "images"
-          ]
+          ],
+          "src": "assets/b38-0.jpg",
+          "credit": "amazon.co.uk",
+          "source": "https://www.amazon.co.uk/FF353-DREAMS-Motorbike-Motorcycle-Touring/dp/B0C2CHXR6P",
+          "w": 940,
+          "h": 821
         }
       ],
-      "year": 2019
+      "year": 2019,
+      "vo": "vo/b38.flac",
+      "vo_dur": 4.56,
+      "words": [
+        0.08,
+        0.4,
+        1.16,
+        1.6,
+        1.92,
+        2.08,
+        2.24,
+        2.4,
+        2.8,
+        3.36
+      ]
     },
     {
       "seg": "line",
@@ -783,8 +1624,30 @@
           "from": [
             "images",
             "commons"
-          ]
+          ],
+          "src": "assets/b39-0.jpg",
+          "credit": "autordee.com",
+          "source": "https://autordee.com/barry-weiss-cars/",
+          "w": 1024,
+          "h": 768
         }
+      ],
+      "vo": "vo/b39.flac",
+      "vo_dur": 4,
+      "words": [
+        0.08,
+        0.4,
+        0.72,
+        0.96,
+        1.12,
+        1.28,
+        1.52,
+        1.68,
+        2,
+        2.16,
+        2.32,
+        2.48,
+        2.88
       ]
     },
     {
@@ -798,8 +1661,33 @@
           "from": [
             "commons",
             "images"
-          ]
+          ],
+          "src": "assets/b40-0.jpg",
+          "credit": "freepik.com",
+          "source": "https://www.freepik.com/premium-ai-image/hospital-corridor_54001207.htm",
+          "w": 2000,
+          "h": 2000,
+          "unchecked": true
         }
+      ],
+      "vo": "vo/b40.flac",
+      "vo_dur": 5.295,
+      "words": [
+        0.08,
+        0.32,
+        0.64,
+        0.96,
+        1.12,
+        1.28,
+        1.6,
+        1.84,
+        2.16,
+        2.56,
+        3.04,
+        3.2,
+        3.52,
+        3.68,
+        4.08
       ]
     },
     {
@@ -813,7 +1701,13 @@
           "from": [
             "images",
             "commons"
-          ]
+          ],
+          "src": "assets/b41-0.jpg",
+          "credit": "www.amazon.com",
+          "source": "https://www.amazon.com/Barryd-Treasure-Season-1/dp/B0D3CR7HQT",
+          "w": 1080,
+          "h": 608,
+          "unchecked": true
         },
         {
           "kind": "photo",
@@ -823,8 +1717,37 @@
             "commons",
             "images"
           ],
-          "at": 10
+          "at": 10,
+          "src": "assets/b41-1.jpg",
+          "credit": "jerseydigs.com",
+          "source": "https://jerseydigs.com/antique-stores-in-new-jersey/",
+          "w": 2048,
+          "h": 1448
         }
+      ],
+      "vo": "vo/b41.flac",
+      "vo_dur": 6.24,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.64,
+        0.88,
+        1.2,
+        1.52,
+        1.92,
+        2.32,
+        2.64,
+        2.8,
+        3.04,
+        3.44,
+        3.92,
+        4,
+        4.16,
+        4.32,
+        4.8,
+        5.04,
+        5.2
       ]
     },
     {
@@ -838,7 +1761,12 @@
           "from": [
             "images",
             "commons"
-          ]
+          ],
+          "src": "assets/b42-0.jpg",
+          "credit": "axleaddict.com",
+          "source": "https://axleaddict.com/features/barry-weiss-car-collection",
+          "w": 1515,
+          "h": 1010
         },
         {
           "kind": "photo",
@@ -848,11 +1776,39 @@
             "commons",
             "images"
           ],
-          "at": 10
+          "at": 10,
+          "src": "assets/b42-1.jpg",
+          "credit": "ebay.co.uk",
+          "source": "https://www.ebay.co.uk/itm/186157697770",
+          "w": 1600,
+          "h": 1600
         }
       ],
       "year": 2021,
-      "mode": "onair"
+      "mode": "onair",
+      "vo": "vo/b42.flac",
+      "vo_dur": 8.135,
+      "words": [
+        0.08,
+        0.4,
+        0.64,
+        1.04,
+        1.2,
+        1.52,
+        1.76,
+        2.48,
+        2.8,
+        3.12,
+        3.36,
+        4.72,
+        5.28,
+        5.76,
+        6.24,
+        6.56,
+        6.88,
+        7.04,
+        7.2
+      ]
     },
     {
       "seg": "line",
@@ -865,8 +1821,25 @@
           "from": [
             "commons",
             "images"
-          ]
+          ],
+          "src": "assets/b43-0.jpg",
+          "credit": "vecteezy.com",
+          "source": "https://www.vecteezy.com/photo/54511028-bright-and-modern-hospital-corridor-with-clean-design",
+          "w": 1749,
+          "h": 980
         }
+      ],
+      "vo": "vo/b43.flac",
+      "vo_dur": 3.12,
+      "words": [
+        0.08,
+        0.4,
+        0.64,
+        1.04,
+        1.44,
+        1.6,
+        1.84,
+        2
       ]
     },
     {
@@ -880,8 +1853,30 @@
           "from": [
             "images",
             "commons"
-          ]
+          ],
+          "src": "assets/b44-0.jpg",
+          "credit": "www.hotrod.com",
+          "source": "https://www.hotrod.com/features/scraped-barry-weiss-1939-zephyr-treasure",
+          "w": 2040,
+          "h": 1360
         }
+      ],
+      "vo": "vo/b44.flac",
+      "vo_dur": 4.16,
+      "words": [
+        0.08,
+        0.56,
+        0.64,
+        0.8,
+        1.2,
+        1.28,
+        1.44,
+        1.6,
+        2,
+        2.32,
+        2.64,
+        2.96,
+        3.12
       ]
     },
     {
@@ -895,8 +1890,29 @@
           "from": [
             "commons",
             "images"
-          ]
+          ],
+          "src": "assets/b45-0.jpg",
+          "credit": "mecum.com",
+          "source": "https://www.mecum.com/lots/DA0922-521620/1939-lincoln-zephyr-coupe/",
+          "w": 1600,
+          "h": 899
         }
+      ],
+      "vo": "vo/b45.flac",
+      "vo_dur": 4.815,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.64,
+        0.96,
+        1.6,
+        2.48,
+        2.88,
+        3.28,
+        3.44,
+        3.76,
+        3.92
       ]
     },
     {
@@ -910,7 +1926,8 @@
           "from": [
             "images",
             "commons"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "figure": {
@@ -918,7 +1935,21 @@
         "label": "Barry's return: Seasons 14 and 15, then gone for 16",
         "at": 2,
         "suffix": " seasons"
-      }
+      },
+      "vo": "vo/b46.flac",
+      "vo_dur": 4.48,
+      "words": [
+        0.08,
+        0.48,
+        0.8,
+        1.04,
+        1.64,
+        1.92,
+        2.32,
+        2.56,
+        2.8,
+        3.5
+      ]
     },
     {
       "seg": "line",
@@ -931,8 +1962,26 @@
           "from": [
             "images",
             "commons"
-          ]
+          ],
+          "src": "assets/b47-0.jpg",
+          "credit": "screenrant.com",
+          "source": "https://screenrant.com/storage-wars-season-16-latest-news-cast-release-date-everything-know/",
+          "w": 1500,
+          "h": 750
         }
+      ],
+      "vo": "vo/b47.flac",
+      "vo_dur": 3.6,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.8,
+        1.04,
+        1.12,
+        1.28,
+        2,
+        2.32
       ]
     },
     {
@@ -947,7 +1996,12 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "src": "assets/b48-0.jpg",
+          "credit": "screenrant.com",
+          "source": "https://screenrant.com/storage-wars-guidelines-break-follow/",
+          "w": 1600,
+          "h": 1067
         },
         {
           "kind": "photo",
@@ -957,8 +2011,34 @@
             "images",
             "commons"
           ],
-          "at": 8
+          "at": 8,
+          "src": "assets/b48-1.jpg",
+          "credit": "distractify.com",
+          "source": "https://www.distractify.com/p/barry-weiss-net-worth-storage-wars",
+          "w": 1200,
+          "h": 600
         }
+      ],
+      "vo": "vo/b48.flac",
+      "vo_dur": 7.165,
+      "words": [
+        0.08,
+        0.32,
+        0.56,
+        0.72,
+        1.04,
+        1.28,
+        1.6,
+        1.84,
+        3.12,
+        3.36,
+        3.68,
+        4.8,
+        5.04,
+        5.2,
+        5.52,
+        5.76,
+        6.16
       ]
     },
     {
@@ -972,8 +2052,33 @@
           "from": [
             "images",
             "commons"
-          ]
+          ],
+          "src": "assets/b49-0.jpg",
+          "credit": "storage.googleapis.com",
+          "source": "https://storage.googleapis.com/dhrogroapoedie/full-custom-garage-barry-weiss-car-collection.html",
+          "w": 1600,
+          "h": 1085
         }
+      ],
+      "vo": "vo/b49.flac",
+      "vo_dur": 4.96,
+      "words": [
+        0.08,
+        0.32,
+        0.56,
+        0.8,
+        1.2,
+        1.6,
+        1.76,
+        1.92,
+        2.16,
+        2.32,
+        2.48,
+        2.64,
+        2.88,
+        3.04,
+        3.36,
+        3.84
       ]
     },
     {
@@ -987,8 +2092,31 @@
           "from": [
             "images",
             "commons"
-          ]
+          ],
+          "src": "assets/b50-0.jpg",
+          "credit": "tv.apple.com",
+          "source": "https://tv.apple.com/ca/show/barryd-treasure/umc.cmc.3srjde6gkld29n3kj5lzpbh1e",
+          "w": 1200,
+          "h": 675,
+          "unchecked": true
         }
+      ],
+      "vo": "vo/b50.flac",
+      "vo_dur": 4.56,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.64,
+        1.04,
+        1.28,
+        1.52,
+        1.68,
+        2,
+        2.56,
+        2.72,
+        2.88,
+        3.36
       ]
     },
     {
@@ -1002,8 +2130,33 @@
           "from": [
             "commons",
             "images"
-          ]
+          ],
+          "src": "assets/b51-0.jpg",
+          "credit": "stockcake.com",
+          "source": "https://stockcake.com/i/antique-shop-interior_1077987_1139475",
+          "w": 512,
+          "h": 512
         }
+      ],
+      "vo": "vo/b51.flac",
+      "vo_dur": 5.23,
+      "words": [
+        0.08,
+        0.32,
+        0.56,
+        0.72,
+        0.88,
+        1.28,
+        1.52,
+        1.84,
+        2.08,
+        3.28,
+        3.44,
+        3.6,
+        3.76,
+        3.92,
+        4.24,
+        4.64
       ]
     },
     {
@@ -1023,13 +2176,28 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "src": "assets/b53-0.jpg",
+          "credit": "trigos-imageberatung.de",
+          "source": "https://trigos-imageberatung.de/storage-wars-auktionator-tot-found-money-in-safe-from-abandoned-storage-unit-storage-wars/",
+          "w": 1200,
+          "h": 628
         }
       ],
       "lower": {
         "name": "Dave Hester",
         "role": "Buyer, \"The Mogul\""
-      }
+      },
+      "vo": "vo/b53.flac",
+      "vo_dur": 2.48,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        0.72,
+        0.88,
+        1.2
+      ]
     },
     {
       "seg": "line",
@@ -1042,7 +2210,12 @@
           "from": [
             "images",
             "commons"
-          ]
+          ],
+          "src": "assets/b54-0.jpg",
+          "credit": "www.nickiswift.com",
+          "source": "https://www.nickiswift.com/1262658/what-happened-dave-hester-storage-wars/",
+          "w": 1600,
+          "h": 901
         },
         {
           "kind": "photo",
@@ -1052,8 +2225,38 @@
             "images",
             "commons"
           ],
-          "at": 10
+          "at": 10,
+          "src": "assets/b54-1.jpg",
+          "credit": "www.tvinsider.com",
+          "source": "https://www.tvinsider.com/people/dave-hester/",
+          "w": 965,
+          "h": 643
         }
+      ],
+      "vo": "vo/b54.flac",
+      "vo_dur": 7.92,
+      "words": [
+        0.08,
+        0.56,
+        0.72,
+        1.6,
+        1.92,
+        2.08,
+        2.32,
+        3.76,
+        4.08,
+        4.4,
+        4.72,
+        4.88,
+        5.04,
+        5.2,
+        5.52,
+        5.76,
+        5.92,
+        6.24,
+        6.48,
+        6.64,
+        6.96
       ]
     },
     {
@@ -1067,8 +2270,29 @@
           "from": [
             "images",
             "commons"
-          ]
+          ],
+          "src": "assets/b55-0.jpg",
+          "credit": "truehustleentertainment.com",
+          "source": "https://truehustleentertainment.com/dave-yup-storage-wars-storage-wars-best-of-dave-locker-steals-yuuup-moments/",
+          "w": 1024,
+          "h": 707,
+          "unchecked": true
         }
+      ],
+      "vo": "vo/b55.flac",
+      "vo_dur": 4.505,
+      "words": [
+        0.08,
+        0.24,
+        0.48,
+        0.72,
+        1.04,
+        1.28,
+        1.52,
+        1.84,
+        2.24,
+        2.48,
+        3.74
       ]
     },
     {
@@ -1082,8 +2306,22 @@
           "from": [
             "images",
             "commons"
-          ]
+          ],
+          "src": "assets/b56-0.jpg",
+          "credit": "today.com",
+          "source": "https://www.today.com/popculture/partial-storage-wars-victory-e-judge-sets-limits-rigging-lawsuit-1C8841092",
+          "w": 760,
+          "h": 542
         }
+      ],
+      "vo": "vo/b56.flac",
+      "vo_dur": 2.4,
+      "words": [
+        0.08,
+        0.4,
+        0.72,
+        1.04,
+        1.36
       ]
     },
     {
@@ -1097,8 +2335,20 @@
           "from": [
             "commons",
             "images"
-          ]
+          ],
+          "src": "assets/b57-0.jpg",
+          "credit": "flickr.com",
+          "source": "https://www.flickr.com/photos/196406308@N04/52348090452/",
+          "w": 1024,
+          "h": 768
         }
+      ],
+      "vo": "vo/b57.flac",
+      "vo_dur": 1.92,
+      "words": [
+        0.08,
+        0.48,
+        0.8
       ]
     },
     {
@@ -1113,7 +2363,12 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "src": "assets/b58-0.jpg",
+          "credit": "grunge.com",
+          "source": "https://www.grunge.com/340347/heres-what-happened-to-the-cast-of-storage-wars/",
+          "w": 1000,
+          "h": 563
         },
         {
           "kind": "photo",
@@ -1123,8 +2378,32 @@
             "images",
             "commons"
           ],
-          "at": 10
+          "at": 10,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b58.flac",
+      "vo_dur": 6.48,
+      "words": [
+        0.08,
+        0.4,
+        0.64,
+        0.88,
+        1.44,
+        1.68,
+        1.84,
+        2.16,
+        2.56,
+        2.8,
+        2.96,
+        3.2,
+        3.68,
+        3.92,
+        4.08,
+        4.32,
+        4.72,
+        5.04,
+        5.36
       ]
     },
     {
@@ -1138,8 +2417,27 @@
           "from": [
             "commons",
             "images"
-          ]
+          ],
+          "src": "assets/b59-0.jpg",
+          "credit": "www.rawpixel.com",
+          "source": "https://www.rawpixel.com/image/17311617/judges-gavel-courtroom-scene",
+          "w": 1000,
+          "h": 667
         }
+      ],
+      "vo": "vo/b59.flac",
+      "vo_dur": 3.655,
+      "words": [
+        0.08,
+        0.4,
+        0.8,
+        0.96,
+        1.2,
+        1.36,
+        1.6,
+        1.92,
+        2.24,
+        2.64
       ]
     },
     {
@@ -1153,10 +2451,35 @@
           "from": [
             "images",
             "commons"
-          ]
+          ],
+          "src": "assets/b60-0.jpg",
+          "credit": "thethings.com",
+          "source": "https://www.thethings.com/storage-wars-fake-dave-hester-lawsuit/",
+          "w": 1400,
+          "h": 732
         }
       ],
-      "year": 2012
+      "year": 2012,
+      "vo": "vo/b60.flac",
+      "vo_dur": 5.84,
+      "words": [
+        0.08,
+        0.4,
+        1.16,
+        1.52,
+        1.6,
+        1.92,
+        2.16,
+        2.24,
+        2.64,
+        3.2,
+        3.52,
+        3.84,
+        4.16,
+        4.4,
+        4.64,
+        4.8
+      ]
     },
     {
       "seg": "line",
@@ -1169,8 +2492,24 @@
           "from": [
             "commons",
             "images"
-          ]
+          ],
+          "src": "assets/b61-0.jpg",
+          "credit": "flockoflegals.com",
+          "source": "https://flockoflegals.com/california-court-directory/los-angeles-superior-court/stanley-mosk-courthouse/",
+          "w": 1024,
+          "h": 768
         }
+      ],
+      "vo": "vo/b61.flac",
+      "vo_dur": 4.72,
+      "words": [
+        0.08,
+        1.12,
+        2.28,
+        2.64,
+        2.8,
+        2.96,
+        3.28
       ]
     },
     {
@@ -1184,7 +2523,12 @@
           "from": [
             "images",
             "commons"
-          ]
+          ],
+          "src": "assets/b62-0.jpg",
+          "credit": "screenrant.com",
+          "source": "https://screenrant.com/storage-wars-season-16-cast-guide/",
+          "w": 1600,
+          "h": 800
         },
         {
           "kind": "photo",
@@ -1194,8 +2538,37 @@
             "commons",
             "images"
           ],
-          "at": 10
+          "at": 10,
+          "src": "assets/b62-1.jpg",
+          "credit": "stamfordhealth.org",
+          "source": "https://www.stamfordhealth.org/care-treatment/rehabilitation/hospital-therapy-services/",
+          "w": 750,
+          "h": 500
         }
+      ],
+      "vo": "vo/b62.flac",
+      "vo_dur": 6.145,
+      "words": [
+        0.08,
+        0.32,
+        0.56,
+        1.04,
+        1.36,
+        1.6,
+        1.76,
+        2.16,
+        2.32,
+        2.72,
+        2.96,
+        3.12,
+        3.28,
+        3.44,
+        3.76,
+        3.92,
+        4.08,
+        4.32,
+        4.56,
+        4.705
       ]
     },
     {
@@ -1209,8 +2582,29 @@
           "from": [
             "commons",
             "images"
-          ]
+          ],
+          "src": "assets/b63-0.jpg",
+          "credit": "premierlockers.co.uk",
+          "source": "https://www.premierlockers.co.uk/product/mobile-phone-school-management-lockers/",
+          "w": 1155,
+          "h": 1300
         }
+      ],
+      "vo": "vo/b63.flac",
+      "vo_dur": 4.24,
+      "words": [
+        0.08,
+        0.4,
+        0.64,
+        0.88,
+        1.12,
+        1.2,
+        1.36,
+        1.76,
+        2.16,
+        2.48,
+        2.72,
+        3.12
       ]
     },
     {
@@ -1225,8 +2619,25 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "src": "assets/b64-0.jpg",
+          "credit": "thethings.com",
+          "source": "https://www.thethings.com/what-the-storage-wars-cast-is-doing-now-jarrod-barry/",
+          "w": 2160,
+          "h": 1080
         }
+      ],
+      "vo": "vo/b64.flac",
+      "vo_dur": 3.04,
+      "words": [
+        0.08,
+        0.56,
+        0.8,
+        0.96,
+        1.12,
+        1.2,
+        1.64,
+        1.76
       ]
     },
     {
@@ -1240,7 +2651,12 @@
           "from": [
             "images",
             "commons"
-          ]
+          ],
+          "src": "assets/b65-0.jpg",
+          "credit": "www.thelist.com",
+          "source": "https://www.thelist.com/255048/the-truth-about-the-relationship-between-storage-wars-brandi-passante-and-dave-hester/",
+          "w": 1000,
+          "h": 563
         },
         {
           "kind": "photo",
@@ -1250,8 +2666,37 @@
             "images",
             "commons"
           ],
-          "at": 10
+          "at": 10,
+          "src": "assets/b65-1.jpg",
+          "credit": "davehesterauctioneer.com",
+          "source": "https://davehesterauctioneer.com/about-dave/",
+          "w": 1144,
+          "h": 1080
         }
+      ],
+      "vo": "vo/b65.flac",
+      "vo_dur": 7.795,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.96,
+        1.12,
+        1.28,
+        1.68,
+        1.92,
+        2.08,
+        2.56,
+        3.12,
+        3.52,
+        4.515,
+        4.835,
+        5.235,
+        5.475,
+        5.635,
+        6.035,
+        6.355,
+        6.595
       ]
     },
     {
@@ -1265,8 +2710,31 @@
           "from": [
             "images",
             "commons"
-          ]
+          ],
+          "src": "assets/b66-0.jpg",
+          "credit": "cinemablend.com",
+          "source": "https://www.cinemablend.com/television/Storage-Wars-Dave-Hester-Sues-E-Accuses-Show-Fraud-50326.html",
+          "w": 1280,
+          "h": 720
         }
+      ],
+      "vo": "vo/b66.flac",
+      "vo_dur": 4.96,
+      "words": [
+        0.08,
+        0.32,
+        0.72,
+        0.96,
+        1.2,
+        1.36,
+        1.52,
+        1.84,
+        2,
+        2.16,
+        2.56,
+        3.2,
+        3.36,
+        3.92
       ]
     },
     {
@@ -1281,7 +2749,12 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "src": "assets/b67-0.jpg",
+          "credit": "networthreporter.com",
+          "source": "https://networthreporter.com/storage-wars/",
+          "w": 1000,
+          "h": 562
         },
         {
           "kind": "photo",
@@ -1291,14 +2764,44 @@
             "commons",
             "images"
           ],
-          "at": 10
+          "at": 10,
+          "src": "assets/b67-1.jpg",
+          "credit": "www.laconservancy.org",
+          "source": "http://www.laconservancy.org/learn/designation/eligible-for-national-register/page/4/",
+          "w": 2560,
+          "h": 1654
         }
       ],
       "lower": {
         "name": "Thom Beers",
         "role": "Creator and producer"
       },
-      "year": 2012
+      "year": 2012,
+      "vo": "vo/b67.flac",
+      "vo_dur": 9.215,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.88,
+        1.52,
+        2.44,
+        2.64,
+        3.04,
+        3.855,
+        4.335,
+        4.575,
+        5.215,
+        5.535,
+        5.855,
+        6.175,
+        6.655,
+        7.135,
+        7.375,
+        7.775,
+        8.015,
+        8.175
+      ]
     },
     {
       "seg": "line",
@@ -1312,15 +2815,46 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "src": "assets/b68-0.jpg",
+          "credit": "Looper",
+          "source": "https://www.looper.com/333122/the-truth-about-who-made-the-most-money-from-storage-wars/",
+          "w": 1000,
+          "h": 563
         }
+      ],
+      "vo": "vo/b68.flac",
+      "vo_dur": 3.6,
+      "words": [
+        0.08,
+        0.32,
+        0.56,
+        0.88,
+        1.2,
+        1.44,
+        1.68,
+        1.92,
+        2.08,
+        2.32
       ]
     },
     {
       "seg": "quote",
       "text": "I have to admit: There's some writing involved.",
       "quote": "I have to admit: There's some writing involved.",
-      "by": "Thom Beers, producer, panel discussion"
+      "by": "Thom Beers, producer, panel discussion",
+      "vo": "vo/b69.flac",
+      "vo_dur": 3.815,
+      "words": [
+        0.08,
+        0.24,
+        0.4,
+        0.56,
+        1.52,
+        1.92,
+        2.16,
+        2.56
+      ]
     },
     {
       "seg": "line",
@@ -1333,7 +2867,13 @@
           "from": [
             "images",
             "commons"
-          ]
+          ],
+          "src": "assets/b70-0.jpg",
+          "credit": "cricinfo.com",
+          "source": "https://www.cricinfo.com/series/india-women-in-south-africa-2026-27-1543874/south-africa-women-vs-india-women-3rd-odi-1543895/match-photo",
+          "w": 960,
+          "h": 640,
+          "unchecked": true
         },
         {
           "kind": "photo",
@@ -1343,7 +2883,8 @@
             "images",
             "commons"
           ],
-          "at": 10
+          "at": 10,
+          "tries": 1
         }
       ],
       "split": {
@@ -1352,7 +2893,30 @@
         "left_text": "Valuables were planted in lockers",
         "right_text": "The objects came from real storage units",
         "diagonal": true
-      }
+      },
+      "vo": "vo/b70.flac",
+      "vo_dur": 8.08,
+      "words": [
+        0.08,
+        0.48,
+        1.04,
+        1.28,
+        1.44,
+        1.92,
+        2.16,
+        2.4,
+        2.8,
+        3.2,
+        4.16,
+        4.32,
+        4.48,
+        4.8,
+        5.04,
+        5.36,
+        5.76,
+        6.08,
+        6.64
+      ]
     },
     {
       "seg": "line",
@@ -1365,8 +2929,30 @@
           "from": [
             "commons",
             "images"
-          ]
+          ],
+          "src": "assets/b71-0.jpg",
+          "credit": "vecteezy.com",
+          "source": "https://www.vecteezy.com/photo/46451200-close-up-of-a-judge-s-gavel-in-a-courtroom-with-blurred-background-of-people-representing-justice-and-law",
+          "w": 2800,
+          "h": 1569
         }
+      ],
+      "vo": "vo/b71.flac",
+      "vo_dur": 5.225,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.96,
+        1.44,
+        1.92,
+        2.32,
+        2.72,
+        2.88,
+        3.12,
+        3.44,
+        3.84,
+        4.16
       ]
     },
     {
@@ -1380,8 +2966,28 @@
           "from": [
             "images",
             "commons"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b72.flac",
+      "vo_dur": 5.76,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        0.8,
+        1.28,
+        1.76,
+        1.84,
+        2.16,
+        2.56,
+        2.88,
+        3.52,
+        3.92,
+        4.16,
+        4.24,
+        4.56
       ]
     },
     {
@@ -1395,7 +3001,12 @@
           "from": [
             "commons",
             "images"
-          ]
+          ],
+          "src": "assets/b73-0.jpg",
+          "credit": "glencove.northwell.edu",
+          "source": "https://glencove.northwell.edu/rehabilitation-services/physical-medicine-rehabilitation",
+          "w": 1546,
+          "h": 1056
         },
         {
           "kind": "photo",
@@ -1405,8 +3016,36 @@
             "commons",
             "images"
           ],
-          "at": 10
+          "at": 10,
+          "src": "assets/b73-1.jpg",
+          "credit": "squabstorage.co.uk",
+          "source": "https://squabstorage.co.uk/packing-tips-to-get-the-most-out-of-your-storage-unit",
+          "w": 800,
+          "h": 502
         }
+      ],
+      "vo": "vo/b73.flac",
+      "vo_dur": 6.705,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.72,
+        1.12,
+        1.6,
+        2.24,
+        2.32,
+        2.48,
+        2.72,
+        3.12,
+        3.52,
+        3.84,
+        4.16,
+        4.4,
+        4.72,
+        4.96,
+        5.28,
+        5.6
       ]
     },
     {
@@ -1421,12 +3060,26 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "src": "assets/b74-0.jpg",
+          "credit": "www.tvinsider.com",
+          "source": "https://www.tvinsider.com/swooon/1284135/",
+          "w": 1420,
+          "h": 798
         }
       ],
       "kinetic": {
         "text": "Location is the whole game."
-      }
+      },
+      "vo": "vo/b74.flac",
+      "vo_dur": 2.08,
+      "words": [
+        0.08,
+        0.56,
+        0.8,
+        1.04,
+        1.2
+      ]
     },
     {
       "seg": "line",
@@ -1439,11 +3092,30 @@
           "from": [
             "commons",
             "images"
-          ]
+          ],
+          "src": "assets/b75-0.jpg",
+          "credit": "stockcake.com",
+          "source": "https://stockcake.com/i/courtroom-gavel-closeup_183293_31693",
+          "w": 512,
+          "h": 512
         }
       ],
       "mode": "offair",
-      "truth": "The case settled. / Terms were kept private."
+      "truth": "The case settled. / Terms were kept private.",
+      "vo": "vo/b75.flac",
+      "vo_dur": 4.24,
+      "words": [
+        0.08,
+        0.4,
+        0.64,
+        0.88,
+        1.92,
+        2.08,
+        2.24,
+        2.48,
+        2.72,
+        3.04
+      ]
     },
     {
       "seg": "line",
@@ -1456,7 +3128,13 @@
           "from": [
             "commons",
             "images"
-          ]
+          ],
+          "src": "assets/b76-0.jpg",
+          "credit": "stock.adobe.com",
+          "source": "https://stock.adobe.com/images/judge-s-gavel-in-courtroom-close-up-photo-seats-are-visible-on-the-background-justice-concept-and-judicial-system/802808651",
+          "w": 1000,
+          "h": 667,
+          "unchecked": true
         },
         {
           "kind": "photo",
@@ -1466,8 +3144,37 @@
             "images",
             "commons"
           ],
-          "at": 10
+          "at": 10,
+          "src": "assets/b76-1.jpg",
+          "credit": "inkl.com",
+          "source": "https://www.inkl.com/news/dave-hester-says-the-storage-wars-family-was-together-when-brandi-broke-the-very-bad-news-about-darrell-sheets-death",
+          "w": 1280,
+          "h": 720
         }
+      ],
+      "vo": "vo/b76.flac",
+      "vo_dur": 8.035,
+      "words": [
+        0.08,
+        0.32,
+        0.72,
+        1.12,
+        1.52,
+        1.84,
+        2.24,
+        2.88,
+        3.2,
+        4.24,
+        4.4,
+        4.56,
+        4.88,
+        5.04,
+        5.28,
+        5.52,
+        5.84,
+        6,
+        6.4,
+        6.88
       ]
     },
     {
@@ -1481,8 +3188,27 @@
           "from": [
             "images",
             "commons"
-          ]
+          ],
+          "src": "assets/b77-0.jpg",
+          "credit": "YouTube > Bargainhuntersthrift",
+          "source": "https://www.youtube.com/watch?v=dKRLsALMbkw",
+          "w": 1280,
+          "h": 720,
+          "unchecked": true
         }
+      ],
+      "vo": "vo/b77.flac",
+      "vo_dur": 4,
+      "words": [
+        0.08,
+        0.48,
+        0.88,
+        1.04,
+        1.28,
+        1.76,
+        2.08,
+        2.32,
+        3.02
       ]
     },
     {
@@ -1496,8 +3222,26 @@
           "from": [
             "images",
             "commons"
-          ]
+          ],
+          "src": "assets/b78-0.jpg",
+          "credit": "Latin Times",
+          "source": "https://www.latintimes.com/storage-wars-lawsuit-update-star-dave-hester-refuses-pay-122k-ae-after-losing-court-case-135195",
+          "w": 736,
+          "h": 1104
         }
+      ],
+      "vo": "vo/b78.flac",
+      "vo_dur": 3.6,
+      "words": [
+        0.08,
+        0.4,
+        0.8,
+        1.04,
+        1.28,
+        1.36,
+        1.6,
+        1.84,
+        2.32
       ]
     },
     {
@@ -1511,10 +3255,26 @@
           "from": [
             "commons",
             "images"
-          ]
+          ],
+          "src": "assets/b79-0.jpg",
+          "credit": "freepik.com",
+          "source": "https://www.freepik.com/premium-photo/hospital-corridor-hospital-hallway-hospital-interior_36053981.htm",
+          "w": 1333,
+          "h": 2000
         }
       ],
-      "year": 2018
+      "year": 2018,
+      "vo": "vo/b79.flac",
+      "vo_dur": 3.52,
+      "words": [
+        0.08,
+        0.4,
+        1.24,
+        1.68,
+        1.84,
+        2.16,
+        2.4
+      ]
     },
     {
       "seg": "line",
@@ -1527,8 +3287,21 @@
           "from": [
             "commons",
             "images"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b80.flac",
+      "vo_dur": 3.815,
+      "words": [
+        0.08,
+        0.32,
+        0.64,
+        0.8,
+        1.04,
+        1.52,
+        1.76,
+        2.62
       ]
     },
     {
@@ -1542,8 +3315,30 @@
           "from": [
             "commons",
             "images"
-          ]
+          ],
+          "src": "assets/b81-0.jpg",
+          "credit": "www.freepik.com",
+          "source": "https://www.freepik.com/premium-ai-image/medical-hospital-staff-performing-physical-therapy-patient-rehab-center_288069938.htm",
+          "w": 1480,
+          "h": 986
         }
+      ],
+      "vo": "vo/b81.flac",
+      "vo_dur": 5.84,
+      "words": [
+        0.08,
+        0.4,
+        0.8,
+        1.12,
+        1.36,
+        1.76,
+        2.72,
+        2.88,
+        3.04,
+        3.28,
+        3.44,
+        3.52,
+        4.48
       ]
     },
     {
@@ -1558,7 +3353,8 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "tries": 1
         },
         {
           "kind": "photo",
@@ -1568,8 +3364,37 @@
             "images",
             "commons"
           ],
-          "at": 12
+          "at": 12,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b82.flac",
+      "vo_dur": 6.495,
+      "words": [
+        0.08,
+        0.32,
+        0.56,
+        0.72,
+        0.88,
+        1.04,
+        1.2,
+        1.52,
+        1.76,
+        2,
+        2.48,
+        2.8,
+        2.96,
+        3.28,
+        3.44,
+        3.76,
+        4,
+        4.16,
+        4.32,
+        4.72,
+        4.96,
+        5.12,
+        5.28,
+        5.6
       ]
     },
     {
@@ -1583,7 +3408,12 @@
           "from": [
             "commons",
             "images"
-          ]
+          ],
+          "src": "assets/b83-0.jpg",
+          "credit": "freepik.com",
+          "source": "https://www.freepik.com/premium-ai-image/courtroom-with-scales-justice-gavel-place-ready-judge-deliver-verdict_53307653.htm",
+          "w": 2000,
+          "h": 1333
         },
         {
           "kind": "photo",
@@ -1593,8 +3423,36 @@
             "images",
             "commons"
           ],
-          "at": 9
+          "at": 9,
+          "src": "assets/b83-1.jpg",
+          "credit": "screenrant.com",
+          "source": "https://screenrant.com/what-happened-dave-hester-after-storage-wars-season-16-update/",
+          "w": 1400,
+          "h": 700,
+          "unchecked": true
         }
+      ],
+      "vo": "vo/b83.flac",
+      "vo_dur": 7.36,
+      "words": [
+        0.08,
+        0.4,
+        0.96,
+        1.76,
+        2.08,
+        2.24,
+        2.48,
+        3.36,
+        3.68,
+        3.84,
+        4.24,
+        4.48,
+        4.72,
+        4.8,
+        5.04,
+        5.28,
+        5.6,
+        5.92
       ]
     },
     {
@@ -1608,7 +3466,8 @@
           "from": [
             "images",
             "commons"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "year": 2025,
@@ -1616,7 +3475,23 @@
         "value": 16,
         "label": "Dave Hester's return season",
         "at": 3
-      }
+      },
+      "vo": "vo/b84.flac",
+      "vo_dur": 5.095,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.72,
+        0.96,
+        1.44,
+        1.6,
+        2,
+        2.24,
+        2.88,
+        3.12,
+        3.74
+      ]
     },
     {
       "seg": "line",
@@ -1629,8 +3504,23 @@
           "from": [
             "commons",
             "images"
-          ]
+          ],
+          "src": "assets/b85-0.jpg",
+          "credit": "jsainc.com",
+          "source": "https://jsainc.com/portfolio-items/northeast-rehabilitation-hospital-at-pease/",
+          "w": 1200,
+          "h": 799,
+          "unchecked": true
         }
+      ],
+      "vo": "vo/b85.flac",
+      "vo_dur": 1.76,
+      "words": [
+        0.08,
+        0.32,
+        0.56,
+        0.72,
+        0.88
       ]
     },
     {
@@ -1644,7 +3534,13 @@
           "from": [
             "commons",
             "images"
-          ]
+          ],
+          "src": "assets/b86-0.jpg",
+          "credit": "weaponsstorage.com.au",
+          "source": "https://www.weaponsstorage.com.au/lockers-and-gear-cages/ta-50-gear-storage-locker/",
+          "w": 740,
+          "h": 650,
+          "unchecked": true
         },
         {
           "kind": "photo",
@@ -1655,8 +3551,36 @@
             "tmdb",
             "images"
           ],
-          "at": 10
+          "at": 10,
+          "src": "assets/b86-1.jpg",
+          "credit": "Distractify",
+          "source": "https://www.distractify.com/p/what-happened-to-dave-hester-storage-wars",
+          "w": 1200,
+          "h": 628
         }
+      ],
+      "vo": "vo/b86.flac",
+      "vo_dur": 6.96,
+      "words": [
+        0.08,
+        0.32,
+        0.56,
+        0.96,
+        1.36,
+        1.68,
+        2.08,
+        2.48,
+        2.88,
+        3.04,
+        3.28,
+        3.6,
+        4.24,
+        4.4,
+        4.64,
+        4.88,
+        5.04,
+        5.2,
+        5.68
       ]
     },
     {
@@ -1670,7 +3594,8 @@
           "from": [
             "images",
             "commons"
-          ]
+          ],
+          "tries": 1
         },
         {
           "kind": "photo",
@@ -1680,8 +3605,41 @@
             "images",
             "commons"
           ],
-          "at": 12
+          "at": 12,
+          "src": "assets/b87-1.jpg",
+          "credit": "pristineauction.com",
+          "source": "https://www.pristineauction.com/a8557227-Dave-Hester-Signed-Storage-Wars-11x14-Photo-Inscribed-Yuup-PSA",
+          "w": 1000,
+          "h": 996
         }
+      ],
+      "vo": "vo/b87.flac",
+      "vo_dur": 9.635,
+      "words": [
+        0.08,
+        0.32,
+        0.56,
+        1.2,
+        1.44,
+        1.6,
+        1.84,
+        2,
+        2.4,
+        2.96,
+        3.075,
+        3.555,
+        3.875,
+        4.355,
+        4.755,
+        5.235,
+        5.555,
+        5.715,
+        5.875,
+        6.355,
+        6.595,
+        6.755,
+        7.715,
+        8.195
       ]
     },
     {
@@ -1695,8 +3653,28 @@
           "from": [
             "images",
             "commons"
-          ]
+          ],
+          "src": "assets/b88-0.jpg",
+          "credit": "www.ranker.com",
+          "source": "https://www.ranker.com/list/storage-wars-staged/donn-saylor",
+          "w": 1000,
+          "h": 663
         }
+      ],
+      "vo": "vo/b88.flac",
+      "vo_dur": 3.71,
+      "words": [
+        0.08,
+        0.48,
+        0.72,
+        0.88,
+        1.04,
+        1.36,
+        1.6,
+        1.92,
+        2.32,
+        2.48,
+        2.64
       ]
     },
     {
@@ -1716,13 +3694,33 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "src": "assets/b90-0.jpg",
+          "credit": "screenrant.com",
+          "source": "https://screenrant.com/storage-wars-jarrod-schulz-fired-brandi-bar-argument/",
+          "w": 1400,
+          "h": 700
         }
       ],
       "lower": {
         "name": "Jarrod Schulz",
         "role": "Buyer, 2010 to 2021"
-      }
+      },
+      "vo": "vo/b90.flac",
+      "vo_dur": 4.175,
+      "words": [
+        0.08,
+        0.38,
+        0.7,
+        1.073,
+        1.287,
+        1.5,
+        1.82,
+        2.22,
+        2.54,
+        2.86,
+        3.1
+      ]
     },
     {
       "seg": "line",
@@ -1736,8 +3734,24 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b91.flac",
+      "vo_dur": 3.5,
+      "words": [
+        0.08,
+        0.38,
+        0.78,
+        1.1,
+        1.26,
+        1.42,
+        1.58,
+        1.9,
+        2.06,
+        2.38,
+        2.54
       ]
     },
     {
@@ -1751,8 +3765,31 @@
           "from": [
             "images",
             "commons"
-          ]
+          ],
+          "src": "assets/b92-0.jpg",
+          "credit": "legit.ng",
+          "source": "https://www.legit.ng/ask-legit/biographies/1658564-what-happened-jarrod-brandi-messy-details/",
+          "w": 1120,
+          "h": 761
         }
+      ],
+      "vo": "vo/b92.flac",
+      "vo_dur": 6.1,
+      "words": [
+        0.08,
+        0.4,
+        0.72,
+        0.88,
+        1.44,
+        1.92,
+        2.88,
+        3.04,
+        3.2,
+        3.84,
+        4.16,
+        4.4,
+        4.64,
+        4.88
       ]
     },
     {
@@ -1766,7 +3803,12 @@
           "from": [
             "commons",
             "images"
-          ]
+          ],
+          "src": "assets/b93-0.jpg",
+          "credit": "www.craiyon.com",
+          "source": "https://www.craiyon.com/image/VQ3kVWW9TBiGxCJxtcMgig",
+          "w": 1024,
+          "h": 1024
         },
         {
           "kind": "photo",
@@ -1776,8 +3818,47 @@
             "images",
             "commons"
           ],
-          "at": 15
+          "at": 15,
+          "src": "assets/b93-1.jpg",
+          "credit": "streamdiag.com",
+          "source": "https://streamdiag.com/tv-shows/brandi-passantes-after-jarrod-schulz-divorce-15760/",
+          "w": 744,
+          "h": 599
         }
+      ],
+      "vo": "vo/b93.flac",
+      "vo_dur": 9.845,
+      "words": [
+        0.08,
+        0.38,
+        0.54,
+        0.94,
+        1.5,
+        1.82,
+        2.38,
+        2.62,
+        2.78,
+        3.02,
+        3.18,
+        3.42,
+        3.9,
+        4.06,
+        4.3,
+        4.46,
+        4.86,
+        5.1,
+        5.34,
+        6.085,
+        6.565,
+        6.805,
+        7.125,
+        7.365,
+        7.845,
+        8.085,
+        8.245,
+        8.405,
+        8.725,
+        8.805
       ]
     },
     {
@@ -1791,8 +3872,26 @@
           "from": [
             "images",
             "commons"
-          ]
+          ],
+          "src": "assets/b94-0.jpg",
+          "credit": "blogilates.com",
+          "source": "https://www.blogilates.com/blog/ube-protein-milkshake/",
+          "w": 1200,
+          "h": 1800,
+          "unchecked": true
         }
+      ],
+      "vo": "vo/b94.flac",
+      "vo_dur": 3.54,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.64,
+        0.96,
+        1.28,
+        1.44,
+        1.98
       ]
     },
     {
@@ -1806,8 +3905,20 @@
           "from": [
             "images",
             "commons"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b95.flac",
+      "vo_dur": 4,
+      "words": [
+        0.08,
+        0.38,
+        0.78,
+        1.5,
+        1.9,
+        2.06,
+        2.62
       ]
     },
     {
@@ -1821,8 +3932,29 @@
           "from": [
             "commons",
             "images"
-          ]
+          ],
+          "src": "assets/b96-0.jpg",
+          "credit": "ayto-zafra.com",
+          "source": "https://ayto-zafra.com/vision-orange-county-superior-court/",
+          "w": 900,
+          "h": 600
         }
+      ],
+      "vo": "vo/b96.flac",
+      "vo_dur": 4.185,
+      "words": [
+        0.08,
+        0.38,
+        0.86,
+        1.02,
+        1.18,
+        1.34,
+        1.5,
+        1.82,
+        2.06,
+        2.46,
+        2.7,
+        3.02
       ]
     },
     {
@@ -1836,7 +3968,12 @@
           "from": [
             "commons",
             "images"
-          ]
+          ],
+          "src": "assets/b97-0.jpg",
+          "credit": "1pinnacle.com",
+          "source": "https://1pinnacle.com/neighborhoods/lake-forest",
+          "w": 960,
+          "h": 628
         },
         {
           "kind": "photo",
@@ -1846,8 +3983,33 @@
             "commons",
             "images"
           ],
-          "at": 10
+          "at": 10,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b97.flac",
+      "vo_dur": 8.66,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        0.96,
+        1.76,
+        2.48,
+        2.8,
+        3.04,
+        4.16,
+        4.56,
+        4.8,
+        4.96,
+        5.12,
+        5.6,
+        5.84,
+        6,
+        6.16,
+        6.48,
+        6.64,
+        6.96
       ]
     },
     {
@@ -1861,7 +4023,12 @@
           "from": [
             "images",
             "commons"
-          ]
+          ],
+          "src": "assets/b98-0.jpg",
+          "credit": "thetvdb.com",
+          "source": "https://thetvdb.com/series/brandi-and-jarrod-married-to-the-job",
+          "w": 680,
+          "h": 1000
         },
         {
           "kind": "photo",
@@ -1871,11 +4038,39 @@
             "images",
             "commons"
           ],
-          "at": 10
+          "at": 10,
+          "src": "assets/b98-1.jpg",
+          "credit": "people.com",
+          "source": "https://people.com/tv/storage-wars-brandi-passante-jarrod-schulz-quietly-split-over-2-years-ago/",
+          "w": 1500,
+          "h": 1000
         }
       ],
       "year": 2014,
-      "mode": "onair"
+      "mode": "onair",
+      "vo": "vo/b98.flac",
+      "vo_dur": 5.965,
+      "words": [
+        0.08,
+        0.38,
+        0.62,
+        0.9,
+        1.02,
+        1.34,
+        1.42,
+        1.58,
+        1.74,
+        1.98,
+        2.14,
+        2.967,
+        3.313,
+        3.66,
+        3.98,
+        4.14,
+        4.3,
+        4.54,
+        5.08
+      ]
     },
     {
       "seg": "line",
@@ -1888,8 +4083,21 @@
           "from": [
             "commons",
             "images"
-          ]
+          ],
+          "src": "assets/b99-0.jpg",
+          "credit": "motorbiscuit.com",
+          "source": "https://www.motorbiscuit.com/ohio-used-car-dealer-altered-odometer-readings/",
+          "w": 1600,
+          "h": 1071
         }
+      ],
+      "vo": "vo/b99.flac",
+      "vo_dur": 2.32,
+      "words": [
+        0.08,
+        0.4,
+        0.88,
+        1.2
       ]
     },
     {
@@ -1904,8 +4112,23 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "src": "assets/b100-0.jpg",
+          "credit": "screenrant.com",
+          "source": "https://screenrant.com/storage-wars-what-happened-jarrod-schulz-before-reboot/",
+          "w": 1000,
+          "h": 500
         }
+      ],
+      "vo": "vo/b100.flac",
+      "vo_dur": 2.24,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.64,
+        0.96,
+        1.2
       ]
     },
     {
@@ -1920,7 +4143,8 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "tries": 1
         },
         {
           "kind": "photo",
@@ -1930,10 +4154,36 @@
             "images",
             "commons"
           ],
-          "at": 8
+          "at": 8,
+          "src": "assets/b101-1.jpg",
+          "credit": "ebay.com",
+          "source": "https://www.ebay.com/itm/366202076485",
+          "w": 1204,
+          "h": 1600
         }
       ],
-      "year": 2018
+      "year": 2018,
+      "vo": "vo/b101.flac",
+      "vo_dur": 7.04,
+      "words": [
+        0.08,
+        0.32,
+        0.88,
+        1.28,
+        1.92,
+        2.4,
+        2.48,
+        2.8,
+        3.2,
+        3.52,
+        3.84,
+        4.08,
+        4.4,
+        4.56,
+        4.8,
+        5.12,
+        5.66
+      ]
     },
     {
       "seg": "line",
@@ -1946,10 +4196,28 @@
           "from": [
             "images",
             "commons"
-          ]
+          ],
+          "src": "assets/b102-0.jpg",
+          "credit": "rottentomatoes.com",
+          "source": "https://www.rottentomatoes.com/tv/brandi-and-jarrod-married-to-the-job/s01",
+          "w": 2100,
+          "h": 2800,
+          "unchecked": true
         }
       ],
-      "mode": "onair"
+      "mode": "onair",
+      "vo": "vo/b102.flac",
+      "vo_dur": 3.705,
+      "words": [
+        0.08,
+        0.32,
+        0.96,
+        1.2,
+        1.6,
+        1.84,
+        2.08,
+        2.64
+      ]
     },
     {
       "seg": "line",
@@ -1962,8 +4230,24 @@
           "from": [
             "images",
             "commons"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b103.flac",
+      "vo_dur": 4.8,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        0.8,
+        1.12,
+        1.28,
+        2.24,
+        2.4,
+        2.56,
+        2.72,
+        3.12
       ]
     },
     {
@@ -1977,8 +4261,26 @@
           "from": [
             "commons",
             "images"
-          ]
+          ],
+          "src": "assets/b104-0.jpg",
+          "credit": "storage.googleapis.com",
+          "source": "https://storage.googleapis.com/dixxgkdrdyzfle/santa-ana-california-superior-court.html",
+          "w": 1000,
+          "h": 779
         }
+      ],
+      "vo": "vo/b104.flac",
+      "vo_dur": 4.24,
+      "words": [
+        0.08,
+        0.72,
+        0.88,
+        0.96,
+        1.12,
+        1.36,
+        1.84,
+        2.4,
+        2.88
       ]
     },
     {
@@ -1992,7 +4294,12 @@
           "from": [
             "commons",
             "images"
-          ]
+          ],
+          "src": "assets/b105-0.jpg",
+          "credit": "www.kqed.org",
+          "source": "https://www.kqed.org/news/12059464/newsom-expands-care-court-mental-health-law-to-reach-more-californians",
+          "w": 2000,
+          "h": 1333
         },
         {
           "kind": "photo",
@@ -2002,12 +4309,44 @@
             "commons",
             "images"
           ],
-          "at": 12
+          "at": 12,
+          "src": "assets/b105-1.jpg",
+          "credit": "www.realtor.com",
+          "source": "https://www.realtor.com/realestateandhomes-search/Lake-Forest_CA",
+          "w": 960,
+          "h": 720
         }
       ],
       "year": 2021,
       "mode": "offair",
-      "truth": "May 2021: charge confirmed by the Orange County DA. / Jarrod Schulz denied it."
+      "truth": "May 2021: charge confirmed by the Orange County DA. / Jarrod Schulz denied it.",
+      "vo": "vo/b105.flac",
+      "vo_dur": 9.115,
+      "words": [
+        0.08,
+        0.32,
+        1,
+        1.44,
+        1.52,
+        1.84,
+        2.16,
+        2.48,
+        3.04,
+        3.36,
+        3.84,
+        4.28,
+        4.48,
+        4.72,
+        4.88,
+        5.12,
+        5.435,
+        5.835,
+        6.075,
+        6.315,
+        6.955,
+        7.435,
+        7.915
+      ]
     },
     {
       "seg": "line",
@@ -2020,8 +4359,32 @@
           "from": [
             "commons",
             "images"
-          ]
+          ],
+          "src": "assets/b106-0.jpg",
+          "credit": "brentandmarisa.com",
+          "source": "https://brentandmarisa.com/neighborhoods/lake-forest/",
+          "w": 1000,
+          "h": 668
         }
+      ],
+      "vo": "vo/b106.flac",
+      "vo_dur": 6.18,
+      "words": [
+        0.08,
+        0.32,
+        0.72,
+        0.88,
+        1.28,
+        1.76,
+        2.8,
+        3.12,
+        3.28,
+        3.52,
+        3.68,
+        3.92,
+        4.24,
+        4.48,
+        5.18
       ]
     },
     {
@@ -2035,8 +4398,28 @@
           "from": [
             "commons",
             "images"
-          ]
+          ],
+          "src": "assets/b107-0.jpg",
+          "credit": "wondrouslavie.com",
+          "source": "https://wondrouslavie.com/thrift-store-interior-design-transforming-second-hand-spaces-into-stylish-havens/",
+          "w": 1216,
+          "h": 832
         }
+      ],
+      "vo": "vo/b107.flac",
+      "vo_dur": 3.745,
+      "words": [
+        0.08,
+        0.38,
+        0.7,
+        1.02,
+        1.26,
+        1.5,
+        1.74,
+        1.9,
+        2.3,
+        2.62,
+        2.78
       ]
     },
     {
@@ -2050,8 +4433,26 @@
           "from": [
             "images",
             "commons"
-          ]
+          ],
+          "src": "assets/b108-0.jpg",
+          "credit": "wegotthiscovered.com",
+          "source": "https://wegotthiscovered.com/tv/what-happened-to-jarrod-on-storage-wars/",
+          "w": 1200,
+          "h": 675
         }
+      ],
+      "vo": "vo/b108.flac",
+      "vo_dur": 2.8,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        0.72,
+        0.96,
+        1.04,
+        1.12,
+        1.52,
+        1.68
       ]
     },
     {
@@ -2065,7 +4466,12 @@
           "from": [
             "commons",
             "images"
-          ]
+          ],
+          "src": "assets/b109-0.jpg",
+          "credit": "www.kbb.com",
+          "source": "https://www.kbb.com/car-news/wholesale-used-car-prices-tick-up/",
+          "w": 1200,
+          "h": 675
         },
         {
           "kind": "photo",
@@ -2076,8 +4482,38 @@
             "tmdb",
             "images"
           ],
-          "at": 10
+          "at": 10,
+          "src": "assets/b109-1.jpg",
+          "credit": "screenrant.com",
+          "source": "https://screenrant.com/what-happened-jarrod-schulz-after-storage-wars-season-13-updates/",
+          "w": 2160,
+          "h": 1080
         }
+      ],
+      "vo": "vo/b109.flac",
+      "vo_dur": 7.84,
+      "words": [
+        0.08,
+        0.32,
+        0.56,
+        0.96,
+        1.2,
+        1.52,
+        1.84,
+        2,
+        2.24,
+        2.56,
+        2.72,
+        2.96,
+        3.28,
+        3.6,
+        4.72,
+        4.96,
+        5.04,
+        5.36,
+        5.92,
+        6.32,
+        6.56
       ]
     },
     {
@@ -2092,7 +4528,13 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "src": "assets/b110-0.jpg",
+          "credit": "bestlifeonline.com",
+          "source": "https://bestlifeonline.com/brandi-passante-storage-wars-now/",
+          "w": 1200,
+          "h": 675,
+          "unchecked": true
         },
         {
           "kind": "photo",
@@ -2102,8 +4544,38 @@
             "images",
             "commons"
           ],
-          "at": 10
+          "at": 10,
+          "src": "assets/b110-1.jpg",
+          "credit": "thethings.com",
+          "source": "https://www.thethings.com/storage-wars-jarrod-schulz-alleged-assault-brandi-passante/",
+          "w": 1920,
+          "h": 1080
         }
+      ],
+      "vo": "vo/b110.flac",
+      "vo_dur": 6.535,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.64,
+        1.04,
+        1.2,
+        1.52,
+        1.84,
+        2.08,
+        2.56,
+        2.8,
+        2.96,
+        3.28,
+        3.36,
+        3.52,
+        3.92,
+        4.055,
+        4.455,
+        4.615,
+        4.775,
+        5.255
       ]
     },
     {
@@ -2117,8 +4589,33 @@
           "from": [
             "images",
             "commons"
-          ]
+          ],
+          "src": "assets/b111-0.jpg",
+          "credit": "www.rottentomatoes.com",
+          "source": "https://www.rottentomatoes.com/tv/brandi-and-jarrod-married-to-the-job",
+          "w": 2100,
+          "h": 2800,
+          "unchecked": true
         }
+      ],
+      "vo": "vo/b111.flac",
+      "vo_dur": 5.44,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        0.92,
+        1.12,
+        1.36,
+        1.52,
+        2,
+        2.08,
+        2.24,
+        2.56,
+        3.04,
+        3.44,
+        3.68,
+        4.16
       ]
     },
     {
@@ -2132,8 +4629,24 @@
           "from": [
             "images",
             "commons"
-          ]
+          ],
+          "src": "assets/b112-0.jpg",
+          "credit": "www.flickr.com",
+          "source": "https://www.flickr.com/photos/thisispat/8130866937/",
+          "w": 1024,
+          "h": 768
         }
+      ],
+      "vo": "vo/b112.flac",
+      "vo_dur": 2.88,
+      "words": [
+        0.08,
+        0.32,
+        0.64,
+        0.96,
+        1.28,
+        1.44,
+        1.76
       ]
     },
     {
@@ -2147,8 +4660,24 @@
           "from": [
             "commons",
             "images"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b113.flac",
+      "vo_dur": 3.895,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.8,
+        1.12,
+        1.44,
+        1.68,
+        1.84,
+        2.16,
+        2.72,
+        2.96
       ]
     },
     {
@@ -2162,7 +4691,12 @@
           "from": [
             "commons",
             "images"
-          ]
+          ],
+          "src": "assets/b114-0.jpg",
+          "credit": "mattwhitcomb.com",
+          "source": "https://mattwhitcomb.com/neighborhoods/lake-forest",
+          "w": 1280,
+          "h": 800
         },
         {
           "kind": "photo",
@@ -2172,8 +4706,40 @@
             "commons",
             "images"
           ],
-          "at": 12
+          "at": 12,
+          "src": "assets/b114-1.jpg",
+          "credit": "pinterest.com",
+          "source": "https://www.pinterest.com/pin/our-favorite-sfarea-thrift-stores-for-secondhand-gems--122300946124773781/",
+          "w": 2048,
+          "h": 1365
         }
+      ],
+      "vo": "vo/b114.flac",
+      "vo_dur": 6.75,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        0.8,
+        1.04,
+        1.2,
+        1.68,
+        2.24,
+        2.48,
+        2.72,
+        2.88,
+        3.04,
+        3.52,
+        3.68,
+        4,
+        4.24,
+        4.48,
+        4.72,
+        4.96,
+        5.12,
+        5.36,
+        5.52,
+        5.76
       ]
     },
     {
@@ -2193,13 +4759,33 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "src": "assets/b116-0.jpg",
+          "credit": "www.distractify.com",
+          "source": "https://www.distractify.com/t/storage-wars",
+          "w": 2500,
+          "h": 1667
         }
       ],
       "lower": {
         "name": "Brandi Passante",
         "role": "Buyer, every season since 2010"
-      }
+      },
+      "vo": "vo/b116.flac",
+      "vo_dur": 3.995,
+      "words": [
+        0.08,
+        0.38,
+        0.86,
+        1.1,
+        1.42,
+        1.58,
+        1.82,
+        2.06,
+        2.3,
+        2.54,
+        2.94
+      ]
     },
     {
       "seg": "line",
@@ -2212,12 +4798,21 @@
           "from": [
             "images",
             "commons"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "kinetic": {
         "text": "She kept her job."
-      }
+      },
+      "vo": "vo/b117.flac",
+      "vo_dur": 1.92,
+      "words": [
+        0.08,
+        0.48,
+        0.72,
+        0.96
+      ]
     },
     {
       "seg": "line",
@@ -2230,7 +4825,13 @@
           "from": [
             "images",
             "commons"
-          ]
+          ],
+          "src": "assets/b118-0.jpg",
+          "credit": "www.tunota.com",
+          "source": "https://www.tunota.com/entretenimiento/brandi-passante-wikipedia-quien-es-y-que-se-sabe-de-su-vida-actual-2026-03-12",
+          "w": 1280,
+          "h": 720,
+          "unchecked": true
         },
         {
           "kind": "photo",
@@ -2240,8 +4841,44 @@
             "images",
             "commons"
           ],
-          "at": 13
+          "at": 13,
+          "src": "assets/b118-1.jpg",
+          "credit": "mismariposas.com",
+          "source": "https://mismariposas.com/todo-lo-que-sabemos-sobre-la-vida-amorosa-de-brandi-passante/",
+          "w": 1600,
+          "h": 899,
+          "unchecked": true
         }
+      ],
+      "vo": "vo/b118.flac",
+      "vo_dur": 8.24,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.64,
+        0.8,
+        1.12,
+        2.16,
+        2.32,
+        2.56,
+        2.72,
+        2.88,
+        3.12,
+        3.36,
+        3.52,
+        4,
+        4.24,
+        4.48,
+        4.88,
+        5.04,
+        5.2,
+        5.76,
+        6.08,
+        6.56,
+        6.88,
+        7.12,
+        7.28
       ]
     },
     {
@@ -2255,7 +4892,12 @@
           "from": [
             "commons",
             "images"
-          ]
+          ],
+          "src": "assets/b119-0.jpg",
+          "credit": "www.freepik.com",
+          "source": "https://www.freepik.com/premium-photo/online-seller-works-home-office-packs-shipping-delivery-box-customer_8878909.htm",
+          "w": 2000,
+          "h": 1334
         }
       ],
       "figure": {
@@ -2263,7 +4905,22 @@
         "label": "Brandi Passante: every season",
         "at": 4,
         "suffix": " seasons"
-      }
+      },
+      "vo": "vo/b119.flac",
+      "vo_dur": 5.075,
+      "words": [
+        0.08,
+        0.32,
+        1.04,
+        1.52,
+        2,
+        2.48,
+        2.8,
+        3.12,
+        3.36,
+        3.6,
+        4.08
+      ]
     },
     {
       "seg": "line",
@@ -2276,8 +4933,28 @@
           "from": [
             "commons",
             "images"
-          ]
+          ],
+          "src": "assets/b120-0.jpg",
+          "credit": "kieferauctionsupply.com",
+          "source": "https://www.kieferauctionsupply.com/collections/reusable-paddles",
+          "w": 1024,
+          "h": 1024
         }
+      ],
+      "vo": "vo/b120.flac",
+      "vo_dur": 3.88,
+      "words": [
+        0.08,
+        0.38,
+        0.68,
+        0.92,
+        1.24,
+        1.773,
+        1.907,
+        2.04,
+        2.36,
+        2.52,
+        3.62
       ]
     },
     {
@@ -2291,10 +4968,27 @@
           "from": [
             "images",
             "commons"
-          ]
+          ],
+          "tries": 1
         }
       ],
-      "year": 2025
+      "year": 2025,
+      "vo": "vo/b121.flac",
+      "vo_dur": 5.76,
+      "words": [
+        0.08,
+        0.8,
+        1.28,
+        1.36,
+        1.76,
+        1.92,
+        2.56,
+        2.72,
+        3.04,
+        3.44,
+        4,
+        4.24
+      ]
     },
     {
       "seg": "line",
@@ -2307,8 +5001,28 @@
           "from": [
             "images",
             "commons"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b122.flac",
+      "vo_dur": 5.895,
+      "words": [
+        0.08,
+        0.48,
+        1.12,
+        1.44,
+        1.6,
+        1.84,
+        2.32,
+        2.8,
+        3.12,
+        3.28,
+        3.68,
+        3.84,
+        4,
+        4.32,
+        4.64
       ]
     },
     {
@@ -2322,8 +5036,26 @@
           "from": [
             "images",
             "commons"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b123.flac",
+      "vo_dur": 5.36,
+      "words": [
+        0.08,
+        0.48,
+        1.32,
+        1.68,
+        1.84,
+        2,
+        2.4,
+        2.8,
+        3.2,
+        3.36,
+        3.68,
+        4.08,
+        4.24
       ]
     },
     {
@@ -2337,7 +5069,12 @@
           "from": [
             "images",
             "commons"
-          ]
+          ],
+          "src": "assets/b124-0.jpg",
+          "credit": "Latin Times",
+          "source": "https://www.latintimes.com/storage-wars-season-5-cast-brandi-passante-and-jarrod-schulz-are-back-bidding-tuesdays-premiere",
+          "w": 736,
+          "h": 552
         },
         {
           "kind": "photo",
@@ -2347,8 +5084,35 @@
             "commons",
             "images"
           ],
-          "at": 9
+          "at": 9,
+          "src": "assets/b124-1.jpg",
+          "credit": "www.adktaste.com",
+          "source": "https://www.adktaste.com/adirondack-events/great-adirondack-garage-sale-2025",
+          "w": 2470,
+          "h": 1642
         }
+      ],
+      "vo": "vo/b124.flac",
+      "vo_dur": 6.24,
+      "words": [
+        0.08,
+        0.48,
+        0.56,
+        0.8,
+        0.96,
+        1.28,
+        1.52,
+        1.68,
+        2,
+        2.32,
+        2.48,
+        2.64,
+        3.12,
+        3.36,
+        3.6,
+        3.92,
+        4.08,
+        4.96
       ]
     },
     {
@@ -2363,8 +5127,25 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b125.flac",
+      "vo_dur": 3.955,
+      "words": [
+        0.08,
+        0.32,
+        0.56,
+        0.96,
+        1.2,
+        1.36,
+        1.6,
+        1.76,
+        2.24,
+        2.4,
+        2.56,
+        2.72
       ]
     },
     {
@@ -2378,8 +5159,32 @@
           "from": [
             "images",
             "commons"
-          ]
+          ],
+          "src": "assets/b126-0.jpg",
+          "credit": "www.distractify.com",
+          "source": "https://www.distractify.com/p/is-storage-wars-real",
+          "w": 1280,
+          "h": 670
         }
+      ],
+      "vo": "vo/b126.flac",
+      "vo_dur": 5.44,
+      "words": [
+        0.08,
+        0.48,
+        0.64,
+        0.96,
+        1.28,
+        1.68,
+        2.08,
+        2.72,
+        2.96,
+        3.2,
+        3.6,
+        3.76,
+        3.92,
+        4.08,
+        4.24
       ]
     },
     {
@@ -2393,8 +5198,22 @@
           "from": [
             "images",
             "commons"
-          ]
+          ],
+          "src": "assets/b127-0.jpg",
+          "credit": "thelegit.org",
+          "source": "https://thelegit.org/autoimmune-disease-lost-father-in-2020-raise-100k-how-is-brandi-passante-doing-today/",
+          "w": 1600,
+          "h": 899
         }
+      ],
+      "vo": "vo/b127.flac",
+      "vo_dur": 2.8,
+      "words": [
+        0.08,
+        0.4,
+        0.96,
+        1.28,
+        1.68
       ]
     },
     {
@@ -2408,8 +5227,27 @@
           "from": [
             "images",
             "commons"
-          ]
+          ],
+          "src": "assets/b128-0.jpg",
+          "credit": "www.tmz.com",
+          "source": "https://www.tmz.com/2026/04/23/storage-wars-brandi-passante-honors-darrell-sheets/",
+          "w": 2048,
+          "h": 1152,
+          "unchecked": true
         }
+      ],
+      "vo": "vo/b128.flac",
+      "vo_dur": 3.48,
+      "words": [
+        0.08,
+        0.4,
+        0.88,
+        1.2,
+        1.52,
+        1.84,
+        2,
+        2.16,
+        2.32
       ]
     },
     {
@@ -2423,8 +5261,26 @@
           "from": [
             "commons",
             "images"
-          ]
+          ],
+          "src": "assets/b129-0.jpg",
+          "credit": "vecteezy.com",
+          "source": "https://www.vecteezy.com/photo/26398721-concept-selling-products-online-check-business-growth-report-order-management-in-online-stores-shopping-on-internet-selling-online-sme-shipping-boxes-e-commerce-small-business-entrepreneur",
+          "w": 2800,
+          "h": 1497
         }
+      ],
+      "vo": "vo/b129.flac",
+      "vo_dur": 3.415,
+      "words": [
+        0.08,
+        0.38,
+        0.68,
+        0.84,
+        1.08,
+        1.64,
+        1.88,
+        2.04,
+        2.2
       ]
     },
     {
@@ -2438,7 +5294,12 @@
           "from": [
             "commons",
             "images"
-          ]
+          ],
+          "src": "assets/b130-0.jpg",
+          "credit": "kieferauctionsupply.com",
+          "source": "https://www.kieferauctionsupply.com/products/vustom-dxtra-bold-bid-paddles-100-per-set-volor-black",
+          "w": 800,
+          "h": 800
         },
         {
           "kind": "photo",
@@ -2448,8 +5309,40 @@
             "images",
             "commons"
           ],
-          "at": 11
+          "at": 11,
+          "src": "assets/b130-1.jpg",
+          "credit": "soapcentral.com",
+          "source": "https://www.soapcentral.com/shows/storage-wars-season-16-meet-cast",
+          "w": 1460,
+          "h": 821,
+          "unchecked": true
         }
+      ],
+      "vo": "vo/b130.flac",
+      "vo_dur": 6.72,
+      "words": [
+        0.08,
+        0.4,
+        0.8,
+        1.2,
+        1.36,
+        1.44,
+        1.68,
+        1.84,
+        2,
+        2.24,
+        2.48,
+        2.64,
+        2.96,
+        3.2,
+        3.68,
+        4.08,
+        4.4,
+        4.72,
+        4.88,
+        5.2,
+        5.52,
+        5.68
       ]
     },
     {
@@ -2463,7 +5356,12 @@
           "from": [
             "commons",
             "images"
-          ]
+          ],
+          "src": "assets/b131-0.jpg",
+          "credit": "storage.googleapis.com",
+          "source": "https://storage.googleapis.com/dlmbncsfqbiwce/garage-sale-lawn-furniture.html",
+          "w": 2048,
+          "h": 1536
         },
         {
           "kind": "photo",
@@ -2474,8 +5372,34 @@
             "tmdb",
             "images"
           ],
-          "at": 10
+          "at": 10,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b131.flac",
+      "vo_dur": 6.295,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.56,
+        0.8,
+        1.12,
+        1.44,
+        1.84,
+        2.08,
+        2.32,
+        2.48,
+        2.64,
+        3.04,
+        3.28,
+        3.52,
+        3.84,
+        4,
+        4.16,
+        4.64,
+        4.96,
+        5.12
       ]
     },
     {
@@ -2489,8 +5413,22 @@
           "from": [
             "images",
             "commons"
-          ]
+          ],
+          "src": "assets/b132-0.jpg",
+          "credit": "screenrant.com",
+          "source": "https://screenrant.com/storage-wars-more-brandi-passante-best-revenge-outfits-jarrod-schulz-breakup-skinny/",
+          "w": 1600,
+          "h": 900
         }
+      ],
+      "vo": "vo/b132.flac",
+      "vo_dur": 2.32,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        0.72,
+        0.96
       ]
     },
     {
@@ -2504,8 +5442,17 @@
           "from": [
             "images",
             "commons"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b133.flac",
+      "vo_dur": 2.16,
+      "words": [
+        0.08,
+        0.4,
+        0.88,
+        1.12
       ]
     },
     {
@@ -2519,8 +5466,18 @@
           "from": [
             "images",
             "commons"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b134.flac",
+      "vo_dur": 3.36,
+      "words": [
+        0.08,
+        0.64,
+        1.6,
+        1.84,
+        2.32
       ]
     },
     {
@@ -2534,7 +5491,12 @@
           "from": [
             "commons",
             "images"
-          ]
+          ],
+          "src": "assets/b135-0.jpg",
+          "credit": "www.vecteezy.com",
+          "source": "https://www.vecteezy.com/photo/2595936-close-up-view-of-man-s-online-store-small-business-owner-seller-entrepreneur-packing-package-post-shipping-box-preparing-delivery-parcel-on-the-table-entrepreneurial-self-employed-business-concept",
+          "w": 2800,
+          "h": 1953
         },
         {
           "kind": "photo",
@@ -2544,8 +5506,37 @@
             "commons",
             "images"
           ],
-          "at": 10
+          "at": 10,
+          "src": "assets/b135-1.jpg",
+          "credit": "unsplash.com",
+          "source": "https://unsplash.com/photos/online-seller-works-at-home-office-and-packs-shipping-delivery-box-to-customer-small-business-owner-or-entrepreneur-doing-e-commerce-business-on-the-internet-S7UGKspvQbE",
+          "w": 2800,
+          "h": 1868
         }
+      ],
+      "vo": "vo/b135.flac",
+      "vo_dur": 6.785,
+      "words": [
+        0.08,
+        0.72,
+        0.8,
+        0.88,
+        1.04,
+        1.2,
+        1.52,
+        1.84,
+        2,
+        2.64,
+        3.68,
+        4.08,
+        4.48,
+        4.56,
+        4.88,
+        5.04,
+        5.2,
+        5.52,
+        5.68,
+        5.92
       ]
     },
     {
@@ -2559,8 +5550,25 @@
           "from": [
             "commons",
             "images"
-          ]
+          ],
+          "src": "assets/b136-0.jpg",
+          "credit": "kieferauctionsupply.com",
+          "source": "https://www.kieferauctionsupply.com/products/stock-extra-bold-bid-paddles-black",
+          "w": 800,
+          "h": 800
         }
+      ],
+      "vo": "vo/b136.flac",
+      "vo_dur": 3.36,
+      "words": [
+        0.08,
+        0.48,
+        0.64,
+        0.96,
+        1.56,
+        1.76,
+        2,
+        2.24
       ]
     },
     {
@@ -2574,8 +5582,33 @@
           "from": [
             "images",
             "commons"
-          ]
+          ],
+          "src": "assets/b137-0.jpg",
+          "credit": "www.aetv.com",
+          "source": "https://www.aetv.com/articles/brandi-passante-interview",
+          "w": 2800,
+          "h": 1829
         }
+      ],
+      "vo": "vo/b137.flac",
+      "vo_dur": 5.04,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.8,
+        1.04,
+        1.2,
+        1.28,
+        1.44,
+        2,
+        2.4,
+        2.64,
+        2.88,
+        3.04,
+        3.36,
+        3.76,
+        4.08
       ]
     },
     {
@@ -2589,7 +5622,12 @@
           "from": [
             "commons",
             "images"
-          ]
+          ],
+          "src": "assets/b138-0.jpg",
+          "credit": "storage.googleapis.com",
+          "source": "https://storage.googleapis.com/dljceoeflecfne/best-garage-sale-setup.html",
+          "w": 1600,
+          "h": 1200
         },
         {
           "kind": "photo",
@@ -2600,8 +5638,46 @@
             "tmdb",
             "images"
           ],
-          "at": 16
+          "at": 16,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b138.flac",
+      "vo_dur": 9.555,
+      "words": [
+        0.08,
+        0.4,
+        0.64,
+        0.8,
+        0.96,
+        1.28,
+        1.52,
+        1.76,
+        2.08,
+        2.32,
+        2.48,
+        2.64,
+        2.96,
+        3.2,
+        3.44,
+        3.6,
+        4.377,
+        4.915,
+        5.155,
+        5.395,
+        5.715,
+        5.955,
+        6.115,
+        6.355,
+        6.515,
+        6.755,
+        6.995,
+        7.155,
+        7.315,
+        7.795,
+        8.115,
+        8.195,
+        8.435
       ]
     },
     {
@@ -2616,8 +5692,32 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "src": "assets/b139-0.jpg",
+          "credit": "www.buytiles.com",
+          "source": "https://www.buytiles.com/worldnewszukineo/is-darrell-sheets-still-alive/",
+          "w": 900,
+          "h": 750,
+          "unchecked": true
         }
+      ],
+      "vo": "vo/b139.flac",
+      "vo_dur": 3.93,
+      "words": [
+        0.08,
+        0.48,
+        0.48,
+        0.72,
+        1.2,
+        1.36,
+        1.68,
+        1.84,
+        2.08,
+        2.16,
+        2.32,
+        2.72,
+        3.04,
+        3.58
       ]
     },
     {
@@ -2637,8 +5737,27 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "src": "assets/b141-0.jpg",
+          "credit": "tmz.com",
+          "source": "https://www.tmz.com/2026/12/14/brandon-sheets-denies-storage-wars-return/",
+          "w": 728,
+          "h": 546,
+          "unchecked": true
         }
+      ],
+      "vo": "vo/b141.flac",
+      "vo_dur": 3.835,
+      "words": [
+        0.08,
+        0.38,
+        0.7,
+        0.86,
+        1.1,
+        1.42,
+        1.66,
+        1.9,
+        2.62
       ]
     },
     {
@@ -2652,8 +5771,26 @@
           "from": [
             "images",
             "commons"
-          ]
+          ],
+          "src": "assets/b142-0.jpg",
+          "credit": "www.foxnews.com",
+          "source": "https://www.foxnews.com/entertainment/darrell-sheets-storage-wars-star-known-the-gambler-dead-67",
+          "w": 1280,
+          "h": 720
         }
+      ],
+      "vo": "vo/b142.flac",
+      "vo_dur": 3.32,
+      "words": [
+        0.08,
+        0.38,
+        0.68,
+        0.92,
+        1,
+        1.32,
+        1.48,
+        1.64,
+        2.12
       ]
     },
     {
@@ -2667,7 +5804,12 @@
           "from": [
             "images",
             "commons"
-          ]
+          ],
+          "src": "assets/b143-0.jpg",
+          "credit": "ladbible.com",
+          "source": "https://www.ladbible.com/entertainment/tv/storage-wars-darrell-sheets-frank-gutierrez-episode-890155-20260423",
+          "w": 1298,
+          "h": 786
         },
         {
           "kind": "photo",
@@ -2677,8 +5819,43 @@
             "commons",
             "images"
           ],
-          "at": 13
+          "at": 13,
+          "src": "assets/b143-1.jpg",
+          "credit": "vegasgreatattractions.com",
+          "source": "https://vegasgreatattractions.com/london-bridge-at-lake-havasu-arizona/",
+          "w": 1200,
+          "h": 800
         }
+      ],
+      "vo": "vo/b143.flac",
+      "vo_dur": 7.68,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.64,
+        0.8,
+        0.96,
+        1.28,
+        1.44,
+        1.76,
+        1.92,
+        2.32,
+        2.56,
+        2.96,
+        3.44,
+        3.6,
+        3.92,
+        4.16,
+        4.48,
+        4.72,
+        4.88,
+        5.2,
+        5.36,
+        5.52,
+        5.84,
+        6.16,
+        6.56
       ]
     },
     {
@@ -2692,7 +5869,13 @@
           "from": [
             "images",
             "commons"
-          ]
+          ],
+          "src": "assets/b144-0.jpg",
+          "credit": "ethosartsinc.com",
+          "source": "https://ethosartsinc.com/collections/frank-gutierrez",
+          "w": 870,
+          "h": 870,
+          "unchecked": true
         },
         {
           "kind": "photo",
@@ -2702,8 +5885,31 @@
             "images",
             "commons"
           ],
-          "at": 9
+          "at": 9,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b144.flac",
+      "vo_dur": 7.395,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.64,
+        0.96,
+        1.28,
+        1.84,
+        2.08,
+        2.24,
+        2.56,
+        2.8,
+        3.055,
+        3.535,
+        3.695,
+        3.855,
+        4.415,
+        5.375,
+        5.855
       ]
     },
     {
@@ -2717,7 +5923,12 @@
           "from": [
             "images",
             "commons"
-          ]
+          ],
+          "src": "assets/b145-0.jpg",
+          "credit": "unilad.com",
+          "source": "https://www.unilad.com/film-and-tv/darrell-sheets-storage-wars-most-expensive-item-077753-20260422",
+          "w": 1080,
+          "h": 680
         },
         {
           "kind": "photo",
@@ -2728,8 +5939,35 @@
             "tmdb",
             "images"
           ],
-          "at": 9
+          "at": 9,
+          "src": "assets/b145-1.jpg",
+          "credit": "www.distractify.com",
+          "source": "https://www.distractify.com/p/storage-wars-cast-where-are-they-now",
+          "w": 1200,
+          "h": 628
         }
+      ],
+      "vo": "vo/b145.flac",
+      "vo_dur": 5.66,
+      "words": [
+        0.08,
+        0.38,
+        0.7,
+        0.86,
+        1.02,
+        1.26,
+        1.58,
+        1.82,
+        2.54,
+        2.62,
+        2.78,
+        3.1,
+        3.34,
+        3.58,
+        3.82,
+        4.06,
+        4.3,
+        4.54
       ]
     },
     {
@@ -2743,8 +5981,22 @@
           "from": [
             "images",
             "commons"
-          ]
+          ],
+          "src": "assets/b146-0.jpg",
+          "credit": "newsweek.com",
+          "source": "https://www.newsweek.com/storage-wars-season-13-first-look-casey-rene-gunter-1647358",
+          "w": 790,
+          "h": 542,
+          "unchecked": true
         }
+      ],
+      "vo": "vo/b146.flac",
+      "vo_dur": 1.84,
+      "words": [
+        0.08,
+        0.56,
+        0.72,
+        0.88
       ]
     },
     {
@@ -2758,8 +6010,33 @@
           "from": [
             "images",
             "commons"
-          ]
+          ],
+          "src": "assets/b147-0.jpg",
+          "credit": "people.com",
+          "source": "https://people.com/storage-wars-brandon-sheets-speaks-out-dad-darrell-sheets-death-11965036",
+          "w": 1500,
+          "h": 1000
         }
+      ],
+      "vo": "vo/b147.flac",
+      "vo_dur": 5.295,
+      "words": [
+        0.08,
+        0.32,
+        0.56,
+        1.16,
+        1.28,
+        1.52,
+        1.76,
+        2.16,
+        2.4,
+        2.64,
+        2.8,
+        3.04,
+        3.36,
+        3.6,
+        3.76,
+        4.095
       ]
     },
     {
@@ -2773,7 +6050,12 @@
           "from": [
             "commons",
             "images"
-          ]
+          ],
+          "src": "assets/b148-0.jpg",
+          "credit": "365project.org",
+          "source": "https://365project.org/janeandcharlie/365/2024-05-04",
+          "w": 2800,
+          "h": 1778
         },
         {
           "kind": "photo",
@@ -2783,8 +6065,34 @@
             "commons",
             "images"
           ],
-          "at": 10
+          "at": 10,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b148.flac",
+      "vo_dur": 5.92,
+      "words": [
+        0.08,
+        0.32,
+        0.4,
+        0.56,
+        0.8,
+        1.28,
+        1.8,
+        1.92,
+        2.32,
+        2.56,
+        2.72,
+        2.88,
+        3.12,
+        3.36,
+        3.68,
+        4,
+        4.24,
+        4.48,
+        4.64,
+        4.8,
+        4.96
       ]
     },
     {
@@ -2799,7 +6107,12 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "src": "assets/b149-0.jpg",
+          "credit": "people.com",
+          "source": "https://people.com/storage-wars-pays-tribute-darrell-sheets-after-death-11958386",
+          "w": 2000,
+          "h": 1334
         },
         {
           "kind": "photo",
@@ -2810,8 +6123,35 @@
             "tmdb",
             "images"
           ],
-          "at": 9
+          "at": 9,
+          "src": "assets/b149-1.jpg",
+          "credit": "pagesix.com",
+          "source": "https://pagesix.com/2026/12/08/entertainment/storage-wars-producers-planning-cast-shake-up-after-darrell-sheets-death/",
+          "w": 1080,
+          "h": 784
         }
+      ],
+      "vo": "vo/b149.flac",
+      "vo_dur": 6.805,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.72,
+        0.96,
+        1.28,
+        1.44,
+        1.6,
+        1.76,
+        2,
+        2.56,
+        2.88,
+        3.52,
+        3.76,
+        4.08,
+        4.8,
+        5.04,
+        5.52
       ]
     },
     {
@@ -2825,10 +6165,26 @@
           "from": [
             "images",
             "commons"
-          ]
+          ],
+          "src": "assets/b150-0.jpg",
+          "credit": "yahoo.com",
+          "source": "https://www.yahoo.com/entertainment/celebrity/articles/darrell-sheets-family-meet-storage-201240648.html",
+          "w": 960,
+          "h": 715
         }
       ],
-      "year": 2019
+      "year": 2019,
+      "vo": "vo/b150.flac",
+      "vo_dur": 2.86,
+      "words": [
+        0.08,
+        0.38,
+        0.54,
+        0.7,
+        0.86,
+        1.18,
+        1.64
+      ]
     },
     {
       "seg": "line",
@@ -2841,8 +6197,30 @@
           "from": [
             "images",
             "commons"
-          ]
+          ],
+          "src": "assets/b151-0.jpg",
+          "credit": "prestastyle.com",
+          "source": "https://prestastyle.com/frank-gutierrez-chicano-artist/",
+          "w": 1273,
+          "h": 1189
         }
+      ],
+      "vo": "vo/b151.flac",
+      "vo_dur": 5.12,
+      "words": [
+        0.08,
+        0.32,
+        0.56,
+        0.96,
+        1.12,
+        1.28,
+        1.6,
+        2.24,
+        2.32,
+        2.56,
+        2.8,
+        3.28,
+        3.74
       ]
     },
     {
@@ -2856,7 +6234,8 @@
           "from": [
             "images",
             "commons"
-          ]
+          ],
+          "tries": 1
         },
         {
           "kind": "photo",
@@ -2866,8 +6245,36 @@
             "commons",
             "images"
           ],
-          "at": 10
+          "at": 10,
+          "src": "assets/b152-1.jpg",
+          "credit": "tomatoredmotion.com",
+          "source": "https://tomatoredmotion.com/lake-havasu-bridge-map-detailed-satellite-map-of-london-bridge-road/",
+          "w": 2560,
+          "h": 1440
         }
+      ],
+      "vo": "vo/b152.flac",
+      "vo_dur": 7.495,
+      "words": [
+        0.08,
+        0.4,
+        0.8,
+        1.2,
+        1.36,
+        1.52,
+        1.76,
+        2.16,
+        2.48,
+        2.8,
+        3.44,
+        3.84,
+        4,
+        4.24,
+        4.64,
+        4.88,
+        5.12,
+        5.76,
+        6.24
       ]
     },
     {
@@ -2881,7 +6288,8 @@
           "from": [
             "images",
             "commons"
-          ]
+          ],
+          "tries": 1
         },
         {
           "kind": "photo",
@@ -2892,8 +6300,37 @@
             "tmdb",
             "images"
           ],
-          "at": 10
+          "at": 10,
+          "src": "assets/b153-1.jpg",
+          "credit": "currently.att.yahoo.com",
+          "source": "https://currently.att.yahoo.com/att/cm/storage-wars-star-gunter-nezhoda-230350068.html",
+          "w": 960,
+          "h": 1440
         }
+      ],
+      "vo": "vo/b153.flac",
+      "vo_dur": 6.08,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        0.72,
+        0.88,
+        0.96,
+        1.2,
+        1.36,
+        1.52,
+        2,
+        2.4,
+        2.88,
+        3.28,
+        3.44,
+        3.76,
+        3.92,
+        4.16,
+        4.24,
+        4.4,
+        4.8
       ]
     },
     {
@@ -2907,7 +6344,13 @@
           "from": [
             "images",
             "commons"
-          ]
+          ],
+          "src": "assets/b154-0.jpg",
+          "credit": "empocorp.com",
+          "source": "https://www.empocorp.com/entertainment/did-rene-from-storage-wars-get-divorced.html",
+          "w": 736,
+          "h": 960,
+          "unchecked": true
         }
       ],
       "year": 2026,
@@ -2915,7 +6358,21 @@
         "text": "April 22, 2026"
       },
       "mode": "offair",
-      "truth": "April 22, 2026: / Darrell Sheets dies at 67."
+      "truth": "April 22, 2026: / Darrell Sheets dies at 67.",
+      "vo": "vo/b154.flac",
+      "vo_dur": 4.64,
+      "words": [
+        0.08,
+        0.32,
+        0.56,
+        1.42,
+        1.96,
+        2.5,
+        3.04,
+        3.28,
+        3.44,
+        3.68
+      ]
     },
     {
       "seg": "line",
@@ -2928,8 +6385,20 @@
           "from": [
             "images",
             "commons"
-          ]
+          ],
+          "src": "assets/b155-0.jpg",
+          "credit": "msn.com",
+          "source": "https://www.msn.com/en-us/news/offbeat/storage-wars-darrell-sheets-seen-smiling-in-photo-just-hours-before-sudden-death/ar-AA21w264",
+          "w": 768,
+          "h": 960
         }
+      ],
+      "vo": "vo/b155.flac",
+      "vo_dur": 1.985,
+      "words": [
+        0.08,
+        0.32,
+        0.56
       ]
     },
     {
@@ -2943,8 +6412,32 @@
           "from": [
             "commons",
             "images"
-          ]
+          ],
+          "src": "assets/b156-0.jpg",
+          "credit": "pixabay.com",
+          "source": "https://pixabay.com/photos/london-bridge-lake-havasu-arizona-360996/",
+          "w": 1280,
+          "h": 960
         }
+      ],
+      "vo": "vo/b156.flac",
+      "vo_dur": 5.04,
+      "words": [
+        0.08,
+        0.48,
+        0.72,
+        0.88,
+        1.28,
+        1.36,
+        1.52,
+        2.32,
+        2.4,
+        2.56,
+        2.8,
+        3.04,
+        3.28,
+        3.6,
+        3.76
       ]
     },
     {
@@ -2958,8 +6451,31 @@
           "from": [
             "commons",
             "images"
-          ]
+          ],
+          "src": "assets/b157-0.jpg",
+          "credit": "stock.adobe.com",
+          "source": "https://stock.adobe.com/images/interior-of-an-antique-store-with-old-vintage-classical-objects-and-furniture-generative-ai/607733599",
+          "w": 1000,
+          "h": 561,
+          "unchecked": true
         }
+      ],
+      "vo": "vo/b157.flac",
+      "vo_dur": 4.16,
+      "words": [
+        0.08,
+        0.4,
+        0.72,
+        0.96,
+        1.12,
+        1.36,
+        1.68,
+        1.92,
+        2.32,
+        2.48,
+        2.72,
+        2.96,
+        3.12
       ]
     },
     {
@@ -2974,7 +6490,12 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "src": "assets/b158-0.jpg",
+          "credit": "www.usmagazine.com",
+          "source": "https://www.usmagazine.com/entertainment/news/storage-wars-cast-reacts-to-darrell-sheets-death-by-suicide/",
+          "w": 1919,
+          "h": 1135
         },
         {
           "kind": "photo",
@@ -2984,8 +6505,38 @@
             "images",
             "commons"
           ],
-          "at": 10
+          "at": 10,
+          "src": "assets/b158-1.jpg",
+          "credit": "rachelkeen.com",
+          "source": "https://rachelkeen.com/product/darrell-sheets-the-gambler-storage-wars-1958-2026-commemorative-coin-2979533/",
+          "w": 1050,
+          "h": 1050,
+          "unchecked": true
         }
+      ],
+      "vo": "vo/b158.flac",
+      "vo_dur": 8.695,
+      "words": [
+        0.08,
+        0.56,
+        0.72,
+        0.96,
+        1.76,
+        2.575,
+        2.815,
+        2.975,
+        3.215,
+        3.455,
+        4.175,
+        4.415,
+        4.815,
+        4.975,
+        5.215,
+        5.375,
+        5.615,
+        6.095,
+        6.415,
+        6.735
       ]
     },
     {
@@ -3000,7 +6551,13 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "src": "assets/b159-0.jpg",
+          "credit": "primetimer.com",
+          "source": "https://www.primetimer.com/features/rene-and-casey-nezhoda-share-highs-lows-and-bidding-surprises-from-storage-wars-season-16",
+          "w": 2800,
+          "h": 1794,
+          "unchecked": true
         },
         {
           "kind": "photo",
@@ -3010,13 +6567,38 @@
             "images",
             "commons"
           ],
-          "at": 10
+          "at": 10,
+          "tries": 1
         }
       ],
       "lower": {
         "name": "René Nezhoda",
         "role": "Buyer"
-      }
+      },
+      "vo": "vo/b159.flac",
+      "vo_dur": 6.76,
+      "words": [
+        0.08,
+        0.38,
+        0.68,
+        0.76,
+        1.24,
+        1.56,
+        1.72,
+        1.96,
+        2.04,
+        2.44,
+        2.8,
+        3,
+        3.24,
+        3.4,
+        3.96,
+        4.28,
+        4.44,
+        5.16,
+        5.56,
+        5.72
+      ]
     },
     {
       "seg": "line",
@@ -3029,8 +6611,24 @@
           "from": [
             "commons",
             "images"
-          ]
+          ],
+          "src": "assets/b160-0.jpg",
+          "credit": "www.desertusa.com",
+          "source": "https://www.desertusa.com/desert-arizona/exploring-lake-havasu.html",
+          "w": 900,
+          "h": 600
         }
+      ],
+      "vo": "vo/b160.flac",
+      "vo_dur": 2.635,
+      "words": [
+        0.08,
+        0.32,
+        0.64,
+        1.04,
+        1.2,
+        1.44,
+        1.68
       ]
     },
     {
@@ -3044,8 +6642,27 @@
           "from": [
             "images",
             "commons"
-          ]
+          ],
+          "src": "assets/b161-0.jpg",
+          "credit": "pinterest.com",
+          "source": "https://www.pinterest.com/pin/714876140833291436/",
+          "w": 720,
+          "h": 1280,
+          "unchecked": true
         }
+      ],
+      "vo": "vo/b161.flac",
+      "vo_dur": 3.28,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        0.88,
+        1.28,
+        1.44,
+        1.6,
+        1.84,
+        2.32
       ]
     },
     {
@@ -3060,7 +6677,12 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "src": "assets/b162-0.jpg",
+          "credit": "ebayinc.com",
+          "source": "https://www.ebayinc.com/stories/news/storage-wars-stars-rene-and-casey-nezhoda-recount-27-years-of-selling-on-ebay/",
+          "w": 1600,
+          "h": 900
         },
         {
           "kind": "photo",
@@ -3070,8 +6692,29 @@
             "images",
             "commons"
           ],
-          "at": 6
+          "at": 6,
+          "src": "assets/b162-1.jpg",
+          "credit": "foxnews.com",
+          "source": "https://www.foxnews.com/entertainment/storage-wars-star-gunter-nezhoda-dead-67-lung-cancer-battle",
+          "w": 1200,
+          "h": 675
         }
+      ],
+      "vo": "vo/b162.flac",
+      "vo_dur": 4,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        0.72,
+        0.88,
+        1.04,
+        1.2,
+        1.64,
+        1.84,
+        2.16,
+        2.48,
+        2.72
       ]
     },
     {
@@ -3086,15 +6729,42 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "src": "assets/b163-0.jpg",
+          "credit": "parade.com",
+          "source": "https://parade.com/1284822/debrawallace/storage-wars-season-13/",
+          "w": 828,
+          "h": 552
         }
+      ],
+      "vo": "vo/b163.flac",
+      "vo_dur": 2.56,
+      "words": [
+        0.08,
+        0.32,
+        0.72,
+        1.04,
+        1.2,
+        1.36,
+        1.6
       ]
     },
     {
       "seg": "quote",
       "text": "Deep down, me and Darrell were friends.",
       "quote": "Deep down, me and Darrell were friends.",
-      "by": "René Nezhoda, Instagram, April 2026"
+      "by": "René Nezhoda, Instagram, April 2026",
+      "vo": "vo/b164.flac",
+      "vo_dur": 3.615,
+      "words": [
+        0.08,
+        0.48,
+        1.36,
+        1.6,
+        2,
+        2.16,
+        2.48
+      ]
     },
     {
       "seg": "line",
@@ -3107,7 +6777,12 @@
           "from": [
             "images",
             "commons"
-          ]
+          ],
+          "src": "assets/b165-0.jpg",
+          "credit": "looper.com",
+          "source": "https://www.looper.com/213625/what-rene-and-casey-nezhoda-from-storage-wars-are-doing-today/",
+          "w": 1000,
+          "h": 563
         },
         {
           "kind": "photo",
@@ -3117,8 +6792,43 @@
             "images",
             "commons"
           ],
-          "at": 13
+          "at": 13,
+          "src": "assets/b165-1.jpg",
+          "credit": "people.com",
+          "source": "https://people.com/storage-wars-star-darrell-sheets-birthday-son-brandon-sheets-tribute-11968430",
+          "w": 1500,
+          "h": 1000
         }
+      ],
+      "vo": "vo/b165.flac",
+      "vo_dur": 9.04,
+      "words": [
+        0.08,
+        0.32,
+        0.64,
+        0.88,
+        1.04,
+        1.28,
+        1.6,
+        2.08,
+        2.24,
+        2.4,
+        2.8,
+        2.96,
+        3.12,
+        3.28,
+        3.6,
+        3.84,
+        4.16,
+        4.32,
+        4.96,
+        5.28,
+        5.6,
+        6.56,
+        6.88,
+        7.52,
+        7.84,
+        8.08
       ]
     },
     {
@@ -3133,7 +6843,8 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "tries": 1
         },
         {
           "kind": "photo",
@@ -3143,8 +6854,34 @@
             "commons",
             "images"
           ],
-          "at": 8
+          "at": 8,
+          "src": "assets/b166-1.jpg",
+          "credit": "golakehavasu.com",
+          "source": "https://www.golakehavasu.com/directory/london-bridge/",
+          "w": 1024,
+          "h": 734
         }
+      ],
+      "vo": "vo/b166.flac",
+      "vo_dur": 5.71,
+      "words": [
+        0.08,
+        0.6,
+        0.8,
+        1.04,
+        1.36,
+        1.52,
+        2.08,
+        2.16,
+        2.64,
+        2.96,
+        3.2,
+        3.44,
+        3.84,
+        4,
+        4.56,
+        4.88,
+        5.04
       ]
     },
     {
@@ -3163,7 +6900,12 @@
           "from": [
             "images",
             "commons"
-          ]
+          ],
+          "src": "assets/b168-0.jpg",
+          "credit": "hoteis.melhoresdestinos.com.br",
+          "source": "https://hoteis.melhoresdestinos.com.br/article/brandon-sheets-from-storage-wars-the-truth-about-his-survival-and-legacy",
+          "w": 1200,
+          "h": 800
         }
       ],
       "lower": {
@@ -3174,7 +6916,27 @@
         "value": 10,
         "label": "Season Brandon left",
         "at": 3
-      }
+      },
+      "vo": "vo/b168.flac",
+      "vo_dur": 5.68,
+      "words": [
+        0.08,
+        0.48,
+        0.88,
+        1.2,
+        1.44,
+        1.6,
+        2,
+        2.32,
+        2.64,
+        3.04,
+        3.36,
+        3.6,
+        3.76,
+        4.24,
+        4.4,
+        4.56
+      ]
     },
     {
       "seg": "line",
@@ -3188,8 +6950,34 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "src": "assets/b169-0.jpg",
+          "credit": "mensjournal.com",
+          "source": "https://www.mensjournal.com/news/darrell-sheets-tormented-by-cyberbully-before-suicide",
+          "w": 1024,
+          "h": 576,
+          "unchecked": true
         }
+      ],
+      "vo": "vo/b169.flac",
+      "vo_dur": 6.595,
+      "words": [
+        0.08,
+        0.32,
+        0.8,
+        0.96,
+        1.36,
+        1.6,
+        2.12,
+        2.4,
+        3.52,
+        4,
+        4.32,
+        4.64,
+        4.88,
+        5.12,
+        5.36,
+        5.98
       ]
     },
     {
@@ -3203,7 +6991,12 @@
           "from": [
             "commons",
             "images"
-          ]
+          ],
+          "src": "assets/b170-0.jpg",
+          "credit": "www.lakehavasulondonbridge.com",
+          "source": "https://www.lakehavasulondonbridge.com/photo-gallery",
+          "w": 1200,
+          "h": 630
         },
         {
           "kind": "photo",
@@ -3214,10 +7007,42 @@
             "tmdb",
             "images"
           ],
-          "at": 12
+          "at": 12,
+          "src": "assets/b170-1.jpg",
+          "credit": "www.tmz.com",
+          "source": "https://www.tmz.com/2026/12/08/darrell-sheets-son-brandon-may-be-cast-in-storage-wars/",
+          "w": 728,
+          "h": 546
         }
       ],
-      "year": 2026
+      "year": 2026,
+      "vo": "vo/b170.flac",
+      "vo_dur": 9.68,
+      "words": [
+        0.08,
+        0.64,
+        0.88,
+        1.92,
+        2.4,
+        2.64,
+        2.88,
+        3.76,
+        4.08,
+        4.24,
+        4.56,
+        4.96,
+        5.12,
+        5.52,
+        5.84,
+        6.24,
+        6.72,
+        7.68,
+        7.84,
+        8,
+        8.24,
+        8.48,
+        8.64
+      ]
     },
     {
       "seg": "line",
@@ -3230,8 +7055,29 @@
           "from": [
             "images",
             "commons"
-          ]
+          ],
+          "src": "assets/b171-0.jpg",
+          "credit": "aetv.com",
+          "source": "https://www.aetv.com/shows/storage-wars/cast/brandon-sheets",
+          "w": 1920,
+          "h": 1080
         }
+      ],
+      "vo": "vo/b171.flac",
+      "vo_dur": 4.665,
+      "words": [
+        0.08,
+        0.32,
+        0.56,
+        0.8,
+        1.04,
+        1.28,
+        1.52,
+        2.04,
+        2.32,
+        2.64,
+        3.04,
+        3.44
       ]
     },
     {
@@ -3245,7 +7091,12 @@
           "from": [
             "images",
             "commons"
-          ]
+          ],
+          "src": "assets/b172-0.jpg",
+          "credit": "usmagazine.com",
+          "source": "https://www.usmagazine.com/celebrity-news/news/storage-wars-alum-darrell-sheets-son-reacts-to-dads-death/",
+          "w": 1600,
+          "h": 1600
         },
         {
           "kind": "photo",
@@ -3255,8 +7106,32 @@
             "commons",
             "images"
           ],
-          "at": 10
+          "at": 10,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b172.flac",
+      "vo_dur": 5.84,
+      "words": [
+        0.08,
+        0.32,
+        0.56,
+        0.72,
+        0.96,
+        1.12,
+        1.52,
+        1.76,
+        2.08,
+        2.64,
+        3.12,
+        3.2,
+        3.44,
+        3.6,
+        3.84,
+        4.08,
+        4.24,
+        4.48,
+        4.8
       ]
     },
     {
@@ -3270,12 +7145,36 @@
           "from": [
             "images",
             "commons"
-          ]
+          ],
+          "src": "assets/b173-0.jpg",
+          "credit": "yahoo.com",
+          "source": "https://www.yahoo.com/entertainment/celebrity/articles/darrell-sheets-family-know-storage-150534574.html",
+          "w": 960,
+          "h": 641
         }
       ],
       "year": 2026,
       "mode": "offair",
-      "truth": "December 2026: / TMZ reports producers are in talks to bring Brandon back."
+      "truth": "December 2026: / TMZ reports producers are in talks to bring Brandon back.",
+      "vo": "vo/b173.flac",
+      "vo_dur": 5.36,
+      "words": [
+        0.08,
+        0.32,
+        0.8,
+        1.28,
+        1.6,
+        1.84,
+        2,
+        2.4,
+        2.8,
+        3.04,
+        3.2,
+        3.52,
+        3.68,
+        3.84,
+        4.32
+      ]
     },
     {
       "seg": "line",
@@ -3288,8 +7187,30 @@
           "from": [
             "images",
             "commons"
-          ]
+          ],
+          "src": "assets/b174-0.jpg",
+          "credit": "youtube.com",
+          "source": "https://www.youtube.com/watch?v=0VUeSOafs1I",
+          "w": 1280,
+          "h": 720
         }
+      ],
+      "vo": "vo/b174.flac",
+      "vo_dur": 4.415,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.72,
+        1.04,
+        1.2,
+        1.68,
+        2.24,
+        2.4,
+        2.56,
+        3.12,
+        3.28,
+        3.52
       ]
     },
     {
@@ -3303,8 +7224,28 @@
           "from": [
             "commons",
             "images"
-          ]
+          ],
+          "src": "assets/b175-0.jpg",
+          "credit": "neonsign.com",
+          "source": "https://neonsign.com/antique-shop-with-green-arc-border-neon-sign/",
+          "w": 2160,
+          "h": 1224
         }
+      ],
+      "vo": "vo/b175.flac",
+      "vo_dur": 4.42,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        0.96,
+        1.6,
+        1.92,
+        2.32,
+        2.48,
+        2.88,
+        3.04,
+        3.2
       ]
     },
     {
@@ -3319,7 +7260,8 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "tries": 1
         },
         {
           "kind": "photo",
@@ -3329,8 +7271,37 @@
             "images",
             "commons"
           ],
-          "at": 10
+          "at": 10,
+          "src": "assets/b176-1.jpg",
+          "credit": "looper.com",
+          "source": "https://www.looper.com/1391998/storage-wars-why-brandon-sheets-allegedly-fired/",
+          "w": 1600,
+          "h": 901,
+          "unchecked": true
         }
+      ],
+      "vo": "vo/b176.flac",
+      "vo_dur": 5.9,
+      "words": [
+        0.08,
+        0.38,
+        0.7,
+        0.86,
+        1.18,
+        1.42,
+        1.9,
+        2.14,
+        2.38,
+        2.62,
+        2.86,
+        3.1,
+        3.34,
+        3.66,
+        3.98,
+        4.22,
+        4.38,
+        4.62,
+        4.78
       ]
     },
     {
@@ -3344,7 +7315,12 @@
           "from": [
             "images",
             "commons"
-          ]
+          ],
+          "src": "assets/b177-0.jpg",
+          "credit": "www.yahoo.com",
+          "source": "https://www.yahoo.com/entertainment/celebrity/articles/son-storage-wars-star-darrell-031201352.html",
+          "w": 1242,
+          "h": 828
         },
         {
           "kind": "photo",
@@ -3354,8 +7330,30 @@
             "commons",
             "images"
           ],
-          "at": 8
+          "at": 8,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b177.flac",
+      "vo_dur": 4.43,
+      "words": [
+        0.08,
+        0.32,
+        0.56,
+        0.88,
+        1.12,
+        1.28,
+        1.6,
+        1.76,
+        2.08,
+        2.16,
+        2.4,
+        2.56,
+        2.64,
+        2.8,
+        3.12,
+        3.44,
+        3.76
       ]
     },
     {
@@ -3375,7 +7373,12 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "src": "assets/b179-0.jpg",
+          "credit": "Dan Dotson / TMDB",
+          "source": "https://www.themoviedb.org/person/1645016#w0d6FauPsORBkiVCosefgBUs7zE.jpg",
+          "w": 600,
+          "h": 900
         },
         {
           "kind": "photo",
@@ -3386,8 +7389,43 @@
             "tmdb",
             "images"
           ],
-          "at": 13
+          "at": 13,
+          "src": "assets/b179-1.jpg",
+          "credit": "Laura Dotson / TMDB",
+          "source": "https://www.themoviedb.org/person/1645017#hk0g72DFEFzbrn3uGaSYAHm5QAU.jpg",
+          "w": 600,
+          "h": 900
         }
+      ],
+      "vo": "vo/b179.flac",
+      "vo_dur": 8.24,
+      "words": [
+        0.08,
+        0.4,
+        0.64,
+        0.8,
+        0.96,
+        1.2,
+        1.44,
+        1.6,
+        1.92,
+        2.16,
+        2.32,
+        2.56,
+        2.8,
+        3.2,
+        3.44,
+        3.92,
+        4.32,
+        4.48,
+        4.8,
+        5.04,
+        5.28,
+        5.68,
+        5.84,
+        6,
+        6.24,
+        6.72
       ]
     },
     {
@@ -3401,13 +7439,22 @@
           "from": [
             "images",
             "commons"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "lower": {
         "name": "Dan and Laura Dotson",
         "role": "Auctioneers, American Auctioneers"
-      }
+      },
+      "vo": "vo/b180.flac",
+      "vo_dur": 2,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        1.1
+      ]
     },
     {
       "seg": "line",
@@ -3421,8 +7468,31 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "src": "assets/b181-0.jpg",
+          "credit": "www.aetv.com",
+          "source": "https://www.aetv.com/shows/storage-wars/cast/dan-laura-dotson",
+          "w": 2560,
+          "h": 1440
         }
+      ],
+      "vo": "vo/b181.flac",
+      "vo_dur": 5.255,
+      "words": [
+        0.08,
+        0.48,
+        0.64,
+        1.2,
+        2,
+        2.08,
+        2.32,
+        2.72,
+        2.96,
+        3.04,
+        3.2,
+        3.52,
+        3.92,
+        4.16
       ]
     },
     {
@@ -3437,8 +7507,28 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "src": "assets/b182-0.jpg",
+          "credit": "thebiography.org",
+          "source": "https://thebiography.org/why-did-storage-wars-end/",
+          "w": 2800,
+          "h": 1866,
+          "unchecked": true
         }
+      ],
+      "vo": "vo/b182.flac",
+      "vo_dur": 3.44,
+      "words": [
+        0.08,
+        0.48,
+        0.72,
+        0.8,
+        1.04,
+        1.6,
+        2,
+        2.16,
+        2.32,
+        2.48
       ]
     },
     {
@@ -3452,8 +7542,24 @@
           "from": [
             "images",
             "commons"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b183.flac",
+      "vo_dur": 4.08,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        0.88,
+        1.36,
+        1.68,
+        2,
+        2.16,
+        2.64,
+        2.8,
+        2.96
       ]
     },
     {
@@ -3467,7 +7573,12 @@
           "from": [
             "commons",
             "images"
-          ]
+          ],
+          "src": "assets/b184-0.jpg",
+          "credit": "nsuh.northwell.edu",
+          "source": "https://nsuh.northwell.edu/petrocelli-surgical-pavilion",
+          "w": 1546,
+          "h": 1056
         },
         {
           "kind": "photo",
@@ -3477,10 +7588,38 @@
             "commons",
             "images"
           ],
-          "at": 9
+          "at": 9,
+          "src": "assets/b184-1.jpg",
+          "credit": "stockcake.com",
+          "source": "https://stockcake.com/i/elegant-auction-gavel_2137622_1374921",
+          "w": 1024,
+          "h": 1024,
+          "unchecked": true
         }
       ],
-      "year": 2014
+      "year": 2014,
+      "vo": "vo/b184.flac",
+      "vo_dur": 6.695,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.907,
+        1.093,
+        1.28,
+        1.76,
+        2.4,
+        2.72,
+        2.96,
+        3.28,
+        3.6,
+        3.92,
+        4.24,
+        4.88,
+        5.12,
+        5.28,
+        5.44
+      ]
     },
     {
       "seg": "line",
@@ -3493,8 +7632,28 @@
           "from": [
             "commons",
             "images"
-          ]
+          ],
+          "src": "assets/b185-0.jpg",
+          "credit": "Liberty Safe",
+          "source": "https://www.libertysafe.com/",
+          "w": 2800,
+          "h": 2286,
+          "unchecked": true
         }
+      ],
+      "vo": "vo/b185.flac",
+      "vo_dur": 3.52,
+      "words": [
+        0.08,
+        0.4,
+        0.64,
+        0.88,
+        1.12,
+        1.28,
+        1.44,
+        1.92,
+        2.16,
+        2.4
       ]
     },
     {
@@ -3508,13 +7667,29 @@
           "from": [
             "commons",
             "images"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "year": 2018,
       "kinetic": {
         "text": "$7.5 MILLION"
-      }
+      },
+      "vo": "vo/b186.flac",
+      "vo_dur": 4.56,
+      "words": [
+        0.08,
+        0.32,
+        1.16,
+        1.6,
+        1.84,
+        2.16,
+        2.4,
+        2.72,
+        2.96,
+        3.2,
+        3.44
+      ]
     },
     {
       "seg": "line",
@@ -3527,7 +7702,12 @@
           "from": [
             "commons",
             "images"
-          ]
+          ],
+          "src": "assets/b187-0.jpg",
+          "credit": "safefactoryoutlet.com",
+          "source": "https://www.safefactoryoutlet.com/pages/2021-vault-doors",
+          "w": 2400,
+          "h": 2400
         },
         {
           "kind": "photo",
@@ -3537,8 +7717,48 @@
             "images",
             "commons"
           ],
-          "at": 16
+          "at": 16,
+          "src": "assets/b187-1.jpg",
+          "credit": "www.tvinsider.com",
+          "source": "https://www.tvinsider.com/people/dan-dotson/",
+          "w": 965,
+          "h": 643
         }
+      ],
+      "vo": "vo/b187.flac",
+      "vo_dur": 9.455,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.8,
+        0.96,
+        1.12,
+        1.52,
+        1.76,
+        2,
+        2.24,
+        2.56,
+        2.88,
+        3.2,
+        3.52,
+        3.84,
+        4,
+        4.16,
+        4.56,
+        4.8,
+        4.96,
+        5.28,
+        5.6,
+        5.84,
+        6.255,
+        6.735,
+        6.975,
+        7.135,
+        7.375,
+        7.775,
+        8.255,
+        8.575
       ]
     },
     {
@@ -3552,8 +7772,27 @@
           "from": [
             "images",
             "commons"
-          ]
+          ],
+          "src": "assets/b188-0.jpg",
+          "credit": "paythelady.com",
+          "source": "https://www.paythelady.com/photos.php?id=eight",
+          "w": 2800,
+          "h": 1867
         }
+      ],
+      "vo": "vo/b188.flac",
+      "vo_dur": 3.6,
+      "words": [
+        0.08,
+        0.48,
+        0.72,
+        1.12,
+        1.28,
+        1.6,
+        2,
+        2.24,
+        2.56,
+        2.72
       ]
     },
     {
@@ -3567,8 +7806,31 @@
           "from": [
             "commons",
             "images"
-          ]
+          ],
+          "src": "assets/b189-0.jpg",
+          "credit": "pxhere.com",
+          "source": "https://pxhere.com/en/photo/1135815",
+          "w": 2100,
+          "h": 1537
         }
+      ],
+      "vo": "vo/b189.flac",
+      "vo_dur": 4.8,
+      "words": [
+        0.08,
+        0.32,
+        0.56,
+        0.96,
+        1.2,
+        1.36,
+        1.52,
+        1.76,
+        2.16,
+        2.32,
+        2.64,
+        2.88,
+        3.12,
+        3.52
       ]
     },
     {
@@ -3582,7 +7844,8 @@
           "from": [
             "commons",
             "images"
-          ]
+          ],
+          "tries": 1
         },
         {
           "kind": "photo",
@@ -3593,8 +7856,41 @@
             "tmdb",
             "images"
           ],
-          "at": 12
+          "at": 12,
+          "src": "assets/b190-1.jpg",
+          "credit": "countryliving.com",
+          "source": "https://www.countryliving.com/life/entertainment/a25307130/storage-wars-dan-dotson-money-hidden-unit/",
+          "w": 2800,
+          "h": 1866,
+          "unchecked": true
         }
+      ],
+      "vo": "vo/b190.flac",
+      "vo_dur": 7.195,
+      "words": [
+        0.08,
+        0.24,
+        0.48,
+        0.64,
+        0.8,
+        0.88,
+        1.44,
+        1.92,
+        2.16,
+        2.56,
+        2.8,
+        3.28,
+        3.595,
+        3.835,
+        3.995,
+        4.235,
+        4.395,
+        4.715,
+        4.955,
+        5.195,
+        5.515,
+        5.675,
+        5.915
       ]
     },
     {
@@ -3609,7 +7905,12 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "src": "assets/b191-0.jpg",
+          "credit": "storage.googleapis.com",
+          "source": "https://storage.googleapis.com/degrcvktlkwexe/storage-wars-cast-dan-and-laura.html",
+          "w": 1000,
+          "h": 563
         },
         {
           "kind": "photo",
@@ -3619,8 +7920,45 @@
             "images",
             "commons"
           ],
-          "at": 14
+          "at": 14,
+          "src": "assets/b191-1.jpg",
+          "credit": "app.americanauctioneers.com",
+          "source": "https://app.americanauctioneers.com/events/detail/10472",
+          "w": 2100,
+          "h": 2800,
+          "unchecked": true
         }
+      ],
+      "vo": "vo/b191.flac",
+      "vo_dur": 9.535,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        0.64,
+        0.88,
+        1.12,
+        1.52,
+        1.68,
+        2.08,
+        2.4,
+        2.8,
+        3.2,
+        3.36,
+        3.52,
+        4.48,
+        4.56,
+        4.88,
+        5.12,
+        5.6,
+        6.32,
+        6.64,
+        6.96,
+        7.12,
+        7.28,
+        7.76,
+        8,
+        8.32
       ]
     },
     {
@@ -3635,8 +7973,26 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "src": "assets/b192-0.jpg",
+          "credit": "www.foxnews.com",
+          "source": "https://www.foxnews.com/entertainment/storage-wars-star-suffers-double-brain-aneurysm",
+          "w": 1862,
+          "h": 2800
         }
+      ],
+      "vo": "vo/b192.flac",
+      "vo_dur": 2.51,
+      "words": [
+        0.08,
+        0.48,
+        0.72,
+        0.8,
+        0.96,
+        1.2,
+        1.36,
+        1.52,
+        1.6
       ]
     },
     {
@@ -3655,8 +8011,29 @@
           "from": [
             "images",
             "commons"
-          ]
+          ],
+          "src": "assets/b194-0.jpg",
+          "credit": "storage.googleapis.com",
+          "source": "https://storage.googleapis.com/dubardxvwogrie/storage-wars-years.html",
+          "w": 1200,
+          "h": 600
         }
+      ],
+      "vo": "vo/b194.flac",
+      "vo_dur": 4.1,
+      "words": [
+        0.08,
+        0.32,
+        0.56,
+        0.8,
+        0.96,
+        1.12,
+        1.52,
+        1.92,
+        2.32,
+        2.48,
+        2.64,
+        2.96
       ]
     },
     {
@@ -3671,8 +8048,17 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b195.flac",
+      "vo_dur": 2.08,
+      "words": [
+        0.08,
+        0.38,
+        0.7,
+        0.94
       ]
     },
     {
@@ -3687,8 +8073,25 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "src": "assets/b196-0.jpg",
+          "credit": "www.aol.com",
+          "source": "https://www.aol.com/news/meet-storage-wars-dave-hester-222538603.html",
+          "w": 900,
+          "h": 506,
+          "unchecked": true
         }
+      ],
+      "vo": "vo/b196.flac",
+      "vo_dur": 2.795,
+      "words": [
+        0.08,
+        0.38,
+        0.7,
+        1.02,
+        1.26,
+        1.5,
+        1.66
       ]
     },
     {
@@ -3703,8 +8106,28 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "src": "assets/b197-0.jpg",
+          "credit": "people.com",
+          "source": "https://people.com/tv/storage-wars-sneak-peek-brandi-passantes-claws-come-out-during-300th-episode-auction/",
+          "w": 2000,
+          "h": 1333
         }
+      ],
+      "vo": "vo/b197.flac",
+      "vo_dur": 4.2,
+      "words": [
+        0.08,
+        0.48,
+        0.88,
+        1.28,
+        1.44,
+        1.76,
+        2,
+        2.24,
+        2.4,
+        2.8,
+        3.04
       ]
     },
     {
@@ -3719,8 +8142,25 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b198.flac",
+      "vo_dur": 5.16,
+      "words": [
+        0.08,
+        0.38,
+        0.68,
+        0.92,
+        2.12,
+        2.28,
+        2.72,
+        3,
+        3.16,
+        3.48,
+        3.8,
+        4.04
       ]
     },
     {
@@ -3735,8 +8175,28 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "src": "assets/b199-0.jpg",
+          "credit": "office.mercedes-benz-classic-collection.de",
+          "source": "https://office.mercedes-benz-classic-collection.de/storage-wars-chad-sheets-storage-wars-wikipedia/",
+          "w": 1400,
+          "h": 700
         }
+      ],
+      "vo": "vo/b199.flac",
+      "vo_dur": 3.775,
+      "words": [
+        0.08,
+        0.56,
+        0.8,
+        1.04,
+        1.2,
+        1.44,
+        1.6,
+        2.08,
+        2.24,
+        2.48,
+        2.72
       ]
     },
     {
@@ -3751,7 +8211,12 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "src": "assets/b200-0.jpg",
+          "credit": "www.today.com",
+          "source": "https://www.today.com/health/news/darrell-sheets-storage-wars-cause-death-rcna341598",
+          "w": 760,
+          "h": 1043
         },
         {
           "kind": "photo",
@@ -3761,7 +8226,12 @@
             "commons",
             "images"
           ],
-          "at": 9
+          "at": 9,
+          "src": "assets/b200-1.jpg",
+          "credit": "blog.unpakt.com",
+          "source": "https://blog.unpakt.com/tips-getting-self-storage-unit/",
+          "w": 768,
+          "h": 512
         }
       ],
       "split": {
@@ -3770,7 +8240,29 @@
         "left_text": "Can continue",
         "right_text": "Darrell's absence is permanent",
         "diagonal": true
-      }
+      },
+      "vo": "vo/b200.flac",
+      "vo_dur": 6.4,
+      "words": [
+        0.08,
+        0.4,
+        0.48,
+        0.64,
+        0.96,
+        1.36,
+        1.6,
+        1.76,
+        1.84,
+        2.24,
+        2.56,
+        2.72,
+        3.72,
+        4.08,
+        4.4,
+        4.64,
+        4.8,
+        5.28
+      ]
     },
     {
       "seg": "line",
@@ -3784,7 +8276,12 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "src": "assets/b201-0.jpg",
+          "credit": "tvinsider.com",
+          "source": "https://www.tvinsider.com/swooon/1196692/storage-wars-dan-laura-dotson-still-together-relationship-update/",
+          "w": 1420,
+          "h": 798
         },
         {
           "kind": "photo",
@@ -3794,8 +8291,34 @@
             "images",
             "commons"
           ],
-          "at": 8
+          "at": 8,
+          "src": "assets/b201-1.jpg",
+          "credit": "www.themoviedb.org",
+          "source": "https://www.themoviedb.org/tv/34971-storage-wars/images/backdrops",
+          "w": 2560,
+          "h": 1438
         }
+      ],
+      "vo": "vo/b201.flac",
+      "vo_dur": 5.68,
+      "words": [
+        0.08,
+        0.24,
+        0.48,
+        0.88,
+        1.28,
+        1.6,
+        1.76,
+        2,
+        2.24,
+        2.4,
+        2.56,
+        2.88,
+        3.04,
+        3.36,
+        3.84,
+        4.08,
+        4.24
       ]
     },
     {
@@ -3809,8 +8332,18 @@
           "from": [
             "images",
             "commons"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b202.flac",
+      "vo_dur": 2.575,
+      "words": [
+        0.08,
+        0.56,
+        0.72,
+        1.12,
+        1.36
       ]
     },
     {
@@ -3825,7 +8358,8 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "tries": 1
         },
         {
           "kind": "photo",
@@ -3836,8 +8370,34 @@
             "tmdb",
             "images"
           ],
-          "at": 10
+          "at": 10,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b203.flac",
+      "vo_dur": 6.56,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        0.88,
+        1.04,
+        1.2,
+        1.52,
+        1.92,
+        2.08,
+        2.4,
+        3.04,
+        3.36,
+        3.68,
+        4,
+        4.16,
+        4.4,
+        4.64,
+        4.88,
+        5.12,
+        5.28,
+        5.6
       ]
     },
     {
@@ -3852,7 +8412,8 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "tries": 1
         },
         {
           "kind": "photo",
@@ -3863,8 +8424,44 @@
             "tmdb",
             "images"
           ],
-          "at": 16
+          "at": 16,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b204.flac",
+      "vo_dur": 10.095,
+      "words": [
+        0.08,
+        0.32,
+        0.64,
+        0.88,
+        1.12,
+        1.44,
+        1.76,
+        2,
+        2.4,
+        2.8,
+        3.12,
+        3.28,
+        3.44,
+        3.68,
+        3.84,
+        4,
+        4.16,
+        4.32,
+        4.88,
+        5.28,
+        5.68,
+        6.52,
+        6.72,
+        7.2,
+        7.44,
+        7.695,
+        8.015,
+        8.175,
+        8.415,
+        8.575,
+        8.815
       ]
     },
     {
@@ -3878,7 +8475,12 @@
           "from": [
             "commons",
             "images"
-          ]
+          ],
+          "src": "assets/b205-0.jpg",
+          "credit": "how-to-get-rid-of-mice.com",
+          "source": "https://how-to-get-rid-of-mice.com/keep-mice-out-of-storage-unit/",
+          "w": 533,
+          "h": 800
         },
         {
           "kind": "photo",
@@ -3889,8 +8491,38 @@
             "tmdb",
             "images"
           ],
-          "at": 10
+          "at": 10,
+          "src": "assets/b205-1.jpg",
+          "credit": "www.ladbible.com",
+          "source": "https://www.ladbible.com/news/us-news/us-storage-unit-man-finds-millions-inside-safe-dan-dotson-442877-20251111",
+          "w": 1440,
+          "h": 884
         }
+      ],
+      "vo": "vo/b205.flac",
+      "vo_dur": 5.44,
+      "words": [
+        0.08,
+        0.24,
+        0.48,
+        0.72,
+        0.88,
+        0.96,
+        1.2,
+        1.36,
+        1.52,
+        1.84,
+        2,
+        2.16,
+        2.4,
+        2.56,
+        2.72,
+        3.2,
+        3.52,
+        3.68,
+        3.84,
+        4.16,
+        4.4
       ]
     },
     {
@@ -3904,7 +8536,12 @@
           "from": [
             "images",
             "commons"
-          ]
+          ],
+          "src": "assets/b206-0.jpg",
+          "credit": "mediamikes.com",
+          "source": "https://mediamikes.com/2011/08/dvd-review-storage-wars-season-1/",
+          "w": 1024,
+          "h": 646
         },
         {
           "kind": "photo",
@@ -3914,8 +8551,46 @@
             "images",
             "commons"
           ],
-          "at": 14
+          "at": 14,
+          "src": "assets/b206-1.jpg",
+          "credit": "www.ibtimes.com",
+          "source": "https://www.ibtimes.com/storage-wars-original-cast-where-are-they-now-2017-2611528",
+          "w": 736,
+          "h": 530
         }
+      ],
+      "vo": "vo/b206.flac",
+      "vo_dur": 7.817,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.64,
+        0.8,
+        0.96,
+        1.04,
+        1.12,
+        1.36,
+        1.76,
+        2.16,
+        2.24,
+        2.48,
+        2.72,
+        2.88,
+        3.28,
+        3.52,
+        3.76,
+        4,
+        4.16,
+        4.48,
+        4.88,
+        5.12,
+        5.36,
+        5.6,
+        5.92,
+        6.08,
+        6.48,
+        6.72
       ]
     },
     {
@@ -3930,8 +8605,30 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "src": "assets/b207-0.jpg",
+          "credit": "storage.googleapis.com",
+          "source": "https://storage.googleapis.com/dnklodeqicswce/storage-wars-cast-who-died.html",
+          "w": 688,
+          "h": 1065
         }
+      ],
+      "vo": "vo/b207.flac",
+      "vo_dur": 3.63,
+      "words": [
+        0.08,
+        0.4,
+        0.72,
+        0.96,
+        1.12,
+        1.52,
+        1.68,
+        1.84,
+        2.08,
+        2.32,
+        2.64,
+        2.88,
+        3.04
       ]
     }
   ],
@@ -3955,5 +8652,6 @@
       "Mellowtron Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/",
       "Undaunted Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/"
     ]
-  }
+  },
+  "rejected": []
 }
