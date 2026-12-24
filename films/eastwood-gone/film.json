@@ -1,0 +1,4337 @@
+{
+  "title": "Clint Eastwood Is Gone. Hollywood Will Never See Another Like Him",
+  "star": {
+    "name": "Clint Eastwood",
+    "era": [
+      1955,
+      2026
+    ]
+  },
+  "look": {
+    "grain": 0.06,
+    "vignette": 0.45
+  },
+  "beats": [
+    {
+      "seg": "chapter",
+      "title": "The Photograph",
+      "year": "2026"
+    },
+    {
+      "seg": "line",
+      "text": "Of all the pictures of Clint Eastwood that have turned up since we lost him, there's one I'd like you to see before we get to the cowboy hat.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "A Fistful of Dollars 1964",
+          "film": "A Fistful of Dollars",
+          "year": 1964,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Frances Fisher",
+          "who": "Frances Fisher",
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 14
+        }
+      ],
+      "kinetic": {
+        "text": "Clint Eastwood · 1930–2026",
+        "kind": "title",
+        "dur": 4.5
+      }
+    },
+    {
+      "seg": "line",
+      "text": "Frances Fisher put it up.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Frances Fisher",
+          "who": "Frances Fisher",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ],
+      "lower": {
+        "name": "Frances Fisher",
+        "role": "Actress, Unforgiven"
+      }
+    },
+    {
+      "seg": "line",
+      "text": "It was taken in 1993.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Francesca Eastwood",
+          "who": "Francesca Eastwood",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ],
+      "year": 1993
+    },
+    {
+      "seg": "line",
+      "text": "That little baby Clint's holding is their daughter, Francesca.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Frances Fisher",
+          "who": "Frances Fisher",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Keep an eye on that little girl.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Francesca Eastwood",
+          "who": "Francesca Eastwood",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Thirty-one years after this picture was taken, her father gave her a part in the last film he directed.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Francesca Eastwood",
+          "who": "Francesca Eastwood",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Clint Eastwood",
+          "who": "Clint Eastwood",
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 10
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "And once you know which part she played, I think you'll understand why I wanted to start here.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Carmel-by-the-Sea California",
+          "star": false,
+          "from": [
+            "commons"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Unforgiven 1992",
+          "film": "Unforgiven",
+          "year": 1992,
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 9
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "First, for those of you who've been trying to find out exactly what happened, the word from the family came through their spokesperson, Susie Arons.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Clint Eastwood",
+          "who": "Clint Eastwood",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "oak trees California hills",
+          "star": false,
+          "from": [
+            "commons"
+          ],
+          "at": 12
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Clint Eastwood died peacefully of natural causes on Tuesday, December twenty-second, at his ranch in Carmel, California.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "oak trees California hills",
+          "star": false,
+          "from": [
+            "commons"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "The Bridges of Madison County 1995",
+          "film": "The Bridges of Madison County",
+          "year": 1995,
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 8
+        }
+      ],
+      "year": 2026,
+      "mode": "offair",
+      "truth": "December 22, 2026: / Clint Eastwood dies at 96."
+    },
+    {
+      "seg": "line",
+      "text": "He was ninety-six years old.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Carmel-by-the-Sea California",
+          "star": false,
+          "from": [
+            "commons"
+          ]
+        }
+      ],
+      "figure": {
+        "value": 96,
+        "label": "Age at his death",
+        "at": 2
+      }
+    },
+    {
+      "seg": "line",
+      "text": "There's a lovely bit in the announcement where the family takes the trouble to tell you what kind of trees grow out there.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Clint Eastwood",
+          "who": "Clint Eastwood",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Clint Eastwood",
+          "who": "Clint Eastwood",
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 12
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Oaks, madrones and pines.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "oak trees California hills",
+          "star": false,
+          "from": [
+            "commons"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "I'm glad somebody thought to leave that in.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Dirty Harry 1971",
+          "film": "Dirty Harry",
+          "year": 1971,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Frances put up three photographs.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Frances Fisher",
+          "who": "Frances Fisher",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "In the second one, Francesca's a little older.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Monterey cypress coast California",
+          "star": false,
+          "from": [
+            "commons"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "In the last one, Clint and Frances are sitting at a dinner table, leaning in close, and she's laughing.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Juror #2 2024",
+          "film": "Juror #2",
+          "year": 2024,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "A Fistful of Dollars 1964",
+          "film": "A Fistful of Dollars",
+          "year": 1964,
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 10
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "She wrote three words.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Frances Fisher",
+          "who": "Frances Fisher",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "quote",
+      "text": "Cherished moments remain.",
+      "quote": "Cherished moments remain.",
+      "by": "Frances Fisher, Instagram"
+    },
+    {
+      "seg": "line",
+      "text": "Now, there are people far better qualified than I am to tell you what Clint Eastwood was like across a dinner table.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Francesca Eastwood",
+          "who": "Francesca Eastwood",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Clint Eastwood",
+          "who": "Clint Eastwood",
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 11
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "I know him the way most of you do.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Carmel-by-the-Sea California",
+          "star": false,
+          "from": [
+            "commons"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "I know how long it takes him to look up when some poor fool in a saloon says something he's going to regret.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Clint Eastwood",
+          "who": "Clint Eastwood",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Unforgiven 1992",
+          "film": "Unforgiven",
+          "year": 1992,
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 12
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "And I know that if you walked into the living room halfway through one of his movies and asked your dad what he was watching, there was a pretty good chance you'd get a two-word answer.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "living room television",
+          "star": false,
+          "from": [
+            "commons"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "oak trees California hills",
+          "star": false,
+          "from": [
+            "commons"
+          ],
+          "at": 18
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "An Eastwood.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "The Bridges of Madison County 1995",
+          "film": "The Bridges of Madison County",
+          "year": 1995,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ],
+      "kinetic": {
+        "text": "An Eastwood."
+      }
+    },
+    {
+      "seg": "line",
+      "text": "That was enough information.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Clint Eastwood",
+          "who": "Clint Eastwood",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Pull up a chair.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Dirty Harry 1971",
+          "film": "Dirty Harry",
+          "year": 1971,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "So that's what I'd like to do for a little while.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Monterey cypress coast California",
+          "star": false,
+          "from": [
+            "commons"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "And I'll tell you right now, the performance I think he ought to be remembered for involves a left turn in a pickup truck.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "pickup truck 1960s",
+          "star": false,
+          "from": [
+            "commons"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Juror #2 2024",
+          "film": "Juror #2",
+          "year": 2024,
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 12
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "I'm expecting considerable trouble from the Western crowd over that one.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "A Fistful of Dollars 1964",
+          "film": "A Fistful of Dollars",
+          "year": 1964,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "chapter",
+      "title": "The Living Room Test",
+      "year": "1964"
+    },
+    {
+      "seg": "line",
+      "text": "There's a particular kind of movie star you recognize from the next room.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Clint Eastwood",
+          "who": "Clint Eastwood",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "With John Wayne you could hear the rhythm of the sentence through the wall.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "John Wayne",
+          "who": "John Wayne",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "With Jimmy Stewart you had time to finish making your sandwich before he got to the end of it.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "James Stewart",
+          "who": "James Stewart",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "A Fistful of Dollars 1964",
+          "film": "A Fistful of Dollars",
+          "year": 1964,
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 10
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "With Eastwood, you'd hear some other poor devil doing an awful lot of talking.",
+      "shots": [
+        {
+          "kind": "poster",
+          "q": "A Fistful of Dollars 1964",
+          "film": "A Fistful of Dollars",
+          "year": 1964,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Take the undertaker in A Fistful of Dollars.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "A Fistful of Dollars 1964",
+          "film": "A Fistful of Dollars",
+          "year": 1964,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ],
+      "year": 1964,
+      "mode": "onair"
+    },
+    {
+      "seg": "line",
+      "text": "Clint goes past him and puts in an order for three coffins.",
+      "shots": [
+        {
+          "kind": "poster",
+          "q": "A Fistful of Dollars 1964",
+          "film": "A Fistful of Dollars",
+          "year": 1964,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Then he goes over to have a word with the gentlemen who've been entertaining themselves at the expense of his mule.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "A Fistful of Dollars 1964",
+          "film": "A Fistful of Dollars",
+          "year": 1964,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Sergio Leone",
+          "who": "Sergio Leone",
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 10
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "There are four of them.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "The Good, the Bad and the Ugly 1966",
+          "film": "The Good, the Bad and the Ugly",
+          "year": 1966,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ],
+      "kinetic": {
+        "text": "Four of them."
+      }
+    },
+    {
+      "seg": "line",
+      "text": "Now, the first time through, you're paying attention to the guns.",
+      "shots": [
+        {
+          "kind": "poster",
+          "q": "The Good, the Bad and the Ugly 1966",
+          "film": "The Good, the Bad and the Ugly",
+          "year": 1966,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "The second time through, you're counting.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Eli Wallach",
+          "who": "Eli Wallach",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "And the third time you're sitting there with somebody who's never seen it, waiting for Clint to go back past the undertaker and correct the order.",
+      "shots": [
+        {
+          "kind": "poster",
+          "q": "A Fistful of Dollars 1964",
+          "film": "A Fistful of Dollars",
+          "year": 1964,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Lee Van Cleef",
+          "who": "Lee Van Cleef",
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 13
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "I would argue that the third time is the best.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "John Wayne",
+          "who": "John Wayne",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "It's the same small pleasure you get when you put a favorite record on for somebody and try to keep your mouth shut because the good part's coming up.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "James Stewart",
+          "who": "James Stewart",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Almeria desert Spain",
+          "star": false,
+          "from": [
+            "commons"
+          ],
+          "at": 14
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "A fair number of Americans had already had Clint in the house for years by the time they saw that picture.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Eric Fleming",
+          "who": "Eric Fleming",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "For a Few Dollars More 1965",
+          "film": "For a Few Dollars More",
+          "year": 1965,
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 10
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "On Rawhide he was Rowdy Yates.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Eric Fleming",
+          "who": "Eric Fleming",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ],
+      "year": 1959,
+      "mode": "onair"
+    },
+    {
+      "seg": "line",
+      "text": "Eric Fleming, as Gil Favor, was the man in charge of getting the cattle where they were going.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Clint Eastwood",
+          "who": "Clint Eastwood",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Old Western saloon",
+          "star": false,
+          "from": [
+            "commons"
+          ],
+          "at": 9
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Young Rowdy could be a handful.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Eric Fleming",
+          "who": "Eric Fleming",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "If that's where you came in, imagine seeing the same fellow show up in an Italian Western, squinting out from under that hat, looking like he'd cheerfully sell the entire herd twice and leave you to explain it to Mister Favor.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Clint Eastwood",
+          "who": "Clint Eastwood",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "A Fistful of Dollars 1964",
+          "film": "A Fistful of Dollars",
+          "year": 1964,
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 20
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Sergio Leone understood something about that face.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Sergio Leone",
+          "who": "Sergio Leone",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ],
+      "lower": {
+        "name": "Sergio Leone",
+        "role": "Director"
+      }
+    },
+    {
+      "seg": "line",
+      "text": "Give the audience a good long look at it and pretty soon we'll start doing some of the work ourselves.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Clint Eastwood",
+          "who": "Clint Eastwood",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "A Fistful of Dollars 1964",
+          "film": "A Fistful of Dollars",
+          "year": 1964,
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 10
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "We'll decide he's figured out where the other fellow's standing, how fast he is, whether there's anybody upstairs by the window.",
+      "shots": [
+        {
+          "kind": "poster",
+          "q": "A Fistful of Dollars 1964",
+          "film": "A Fistful of Dollars",
+          "year": 1964,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Sergio Leone",
+          "who": "Sergio Leone",
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 10
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "For all I know, Clint was wondering what they were having for lunch.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "The Good, the Bad and the Ugly 1966",
+          "film": "The Good, the Bad and the Ugly",
+          "year": 1966,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "By The Good, the Bad and the Ugly, Leone could hold up the end of a picture that runs nearly three hours for what felt like half the afternoon while three men in a cemetery tried to decide who was going to shoot whom.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "The Good, the Bad and the Ugly 1966",
+          "film": "The Good, the Bad and the Ugly",
+          "year": 1966,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "poster",
+          "q": "The Good, the Bad and the Ugly 1966",
+          "film": "The Good, the Bad and the Ugly",
+          "year": 1966,
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 22
+        }
+      ],
+      "year": 1966,
+      "mode": "onair"
+    },
+    {
+      "seg": "line",
+      "text": "And somehow you'd have taken it personally if anybody had suggested shortening it.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Eli Wallach",
+          "who": "Eli Wallach",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "I've got a confession about that movie.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Lee Van Cleef",
+          "who": "Lee Van Cleef",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "The older I get, the more of it I spend watching Eli Wallach.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Eli Wallach",
+          "who": "Eli Wallach",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ],
+      "lower": {
+        "name": "Eli Wallach",
+        "role": "Tuco in The Good, the Bad and the Ugly"
+      }
+    },
+    {
+      "seg": "line",
+      "text": "Tuco's hungry, he's tired, he wants his money, and every ten minutes he's got a fresh grievance.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Eli Wallach",
+          "who": "Eli Wallach",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "John Wayne",
+          "who": "John Wayne",
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 8
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "I understand that man a little better every year.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "James Stewart",
+          "who": "James Stewart",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "But the minute Clint rides out of the picture, I start looking down the road for him.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Almeria desert Spain",
+          "star": false,
+          "from": [
+            "commons"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Eric Fleming",
+          "who": "Eric Fleming",
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 8
+        }
+      ]
+    },
+    {
+      "seg": "chapter",
+      "title": "Five Shots or Six",
+      "year": "1971"
+    },
+    {
+      "seg": "line",
+      "text": "By 1971, you could put Eastwood in a sports jacket in the middle of San Francisco and get much the same effect.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Dirty Harry 1971",
+          "film": "Dirty Harry",
+          "year": 1971,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "poster",
+          "q": "Dirty Harry 1971",
+          "film": "Dirty Harry",
+          "year": 1971,
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 11
+        }
+      ],
+      "year": 1971
+    },
+    {
+      "seg": "line",
+      "text": "There's a detail in Dirty Harry that I think gets cheated every time somebody does the famous speech at a party.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Dirty Harry 1971",
+          "film": "Dirty Harry",
+          "year": 1971,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Don Siegel",
+          "who": "Don Siegel",
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 10
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "The bank robber on the pavement has a shotgun within reach.",
+      "shots": [
+        {
+          "kind": "poster",
+          "q": "Dirty Harry 1971",
+          "film": "Dirty Harry",
+          "year": 1971,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Harry Callahan has just explained the difficulty of remembering how many rounds he fired.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Dirty Harry 1971",
+          "film": "Dirty Harry",
+          "year": 1971,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "The fellow decides to leave the shotgun alone.",
+      "shots": [
+        {
+          "kind": "poster",
+          "q": "Dirty Harry 1971",
+          "film": "Dirty Harry",
+          "year": 1971,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Sensible decision. Harry starts to walk away.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "San Francisco City Hall",
+          "star": false,
+          "from": [
+            "commons"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "And then the man calls him back.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Clint Eastwood",
+          "who": "Clint Eastwood",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "He's got to know.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Play Misty for Me 1971",
+          "film": "Play Misty for Me",
+          "year": 1971,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "That poor fellow has just survived an encounter with a man carrying a forty-four Magnum, and curiosity is about to get him killed all over again.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Dirty Harry 1971",
+          "film": "Dirty Harry",
+          "year": 1971,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "poster",
+          "q": "Play Misty for Me 1971",
+          "film": "Play Misty for Me",
+          "year": 1971,
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 13
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Harry points the gun.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Jessica Walter",
+          "who": "Jessica Walter",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ],
+      "mode": "onair"
+    },
+    {
+      "seg": "line",
+      "text": "Click.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Carmel-by-the-Sea California",
+          "star": false,
+          "from": [
+            "commons"
+          ]
+        }
+      ],
+      "kinetic": {
+        "text": "Click."
+      }
+    },
+    {
+      "seg": "line",
+      "text": "Watch the little smile Eastwood gives him.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "San Francisco street 1970s",
+          "star": false,
+          "from": [
+            "commons"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "When I was younger I thought that was about the coolest thing a man could do on a movie screen.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Magnum Force 1973",
+          "film": "Magnum Force",
+          "year": 1973,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Frances Fisher",
+          "who": "Frances Fisher",
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 10
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "These days I find myself thinking, boy, I hope somebody at the police department knows what this fellow gets up to at lunchtime.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Dirty Harry 1971",
+          "film": "Dirty Harry",
+          "year": 1971,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "poster",
+          "q": "Dirty Harry 1971",
+          "film": "Dirty Harry",
+          "year": 1971,
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 12
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "I still love the scene.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Don Siegel",
+          "who": "Don Siegel",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "I've got considerably less interest in having Harry work my neighborhood.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "San Francisco City Hall",
+          "star": false,
+          "from": [
+            "commons"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "And here's what a strange year 1971 was for Clint Eastwood.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Clint Eastwood",
+          "who": "Clint Eastwood",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "While Don Siegel was directing him as a cop who could face down a bank robber in the street, Clint was directing himself in a picture about a disc jockey whose troubles start with a request from a listener.",
+      "shots": [
+        {
+          "kind": "poster",
+          "q": "Dirty Harry 1971",
+          "film": "Dirty Harry",
+          "year": 1971,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Don Siegel",
+          "who": "Don Siegel",
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 20
+        }
+      ],
+      "lower": {
+        "name": "Don Siegel",
+        "role": "Director, Dirty Harry"
+      }
+    },
+    {
+      "seg": "line",
+      "text": "Play Misty for Me was his first feature as a director.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Play Misty for Me 1971",
+          "film": "Play Misty for Me",
+          "year": 1971,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ],
+      "year": 1971,
+      "mode": "offair",
+      "truth": "1971: / His first film as a director."
+    },
+    {
+      "seg": "line",
+      "text": "He plays Dave Garver, who works the late hours on the radio in Carmel.",
+      "shots": [
+        {
+          "kind": "poster",
+          "q": "Play Misty for Me 1971",
+          "film": "Play Misty for Me",
+          "year": 1971,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "A woman calls in and asks to hear a particular tune.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Play Misty for Me 1971",
+          "film": "Play Misty for Me",
+          "year": 1971,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "He gets involved with her.",
+      "shots": [
+        {
+          "kind": "poster",
+          "q": "Play Misty for Me 1971",
+          "film": "Play Misty for Me",
+          "year": 1971,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "And by the time he understands what he's walked into, Jessica Walter has got the whole picture in her pocket.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Jessica Walter",
+          "who": "Jessica Walter",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Jessica Walter",
+          "who": "Jessica Walter",
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 10
+        }
+      ],
+      "lower": {
+        "name": "Jessica Walter",
+        "role": "Actress, Play Misty for Me"
+      }
+    },
+    {
+      "seg": "line",
+      "text": "I'll bet there were people who paid to see Clint Eastwood take care of business and spent the ride home arguing about Jessica Walter.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Jessica Walter",
+          "who": "Jessica Walter",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Carmel-by-the-Sea California",
+          "star": false,
+          "from": [
+            "commons"
+          ],
+          "at": 12
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Good for him for letting her have it.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "San Francisco street 1970s",
+          "star": false,
+          "from": [
+            "commons"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "He even found a job for his old director.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Magnum Force 1973",
+          "film": "Magnum Force",
+          "year": 1973,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Next time you see Play Misty for Me, take a good look at the bartender.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Play Misty for Me 1971",
+          "film": "Play Misty for Me",
+          "year": 1971,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "That's Don Siegel.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Dirty Harry 1971",
+          "film": "Dirty Harry",
+          "year": 1971,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Now I want to jump ahead to another actress Clint hired, because she's the woman who shared those family pictures.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Frances Fisher",
+          "who": "Frances Fisher",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Dirty Harry 1971",
+          "film": "Dirty Harry",
+          "year": 1971,
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 10
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "And if you remember her chiefly as the very proper mother in Titanic, you're in for a treat.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Titanic 1997",
+          "film": "Titanic",
+          "year": 1997,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "poster",
+          "q": "Dirty Harry 1971",
+          "film": "Dirty Harry",
+          "year": 1971,
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 9
+        }
+      ]
+    },
+    {
+      "seg": "chapter",
+      "title": "What the Horses Cost",
+      "year": "1992"
+    },
+    {
+      "seg": "line",
+      "text": "Frances Fisher is Strawberry Alice in Unforgiven.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Frances Fisher",
+          "who": "Frances Fisher",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "And if you want to know why people start dying in that movie, pay attention to who gets the horses.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Unforgiven 1992",
+          "film": "Unforgiven",
+          "year": 1992,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "poster",
+          "q": "Unforgiven 1992",
+          "film": "Unforgiven",
+          "year": 1992,
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 10
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "A cowboy has cut up the face of a young woman named Delilah.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Gene Hackman",
+          "who": "Gene Hackman",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "The sheriff, Little Bill, played by Gene Hackman, settles on a punishment.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Gene Hackman",
+          "who": "Gene Hackman",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ],
+      "lower": {
+        "name": "Gene Hackman",
+        "role": "Little Bill, Unforgiven"
+      }
+    },
+    {
+      "seg": "line",
+      "text": "The cowboys are going to have to turn over some horses.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Morgan Freeman",
+          "who": "Morgan Freeman",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "To whom?",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Frances Fisher",
+          "who": "Frances Fisher",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "To Skinny, the fellow who runs the place where Delilah works.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Richard Harris",
+          "who": "Richard Harris",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "He's going to suffer a financial loss.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Titanic 1997",
+          "film": "Titanic",
+          "year": 1997,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Well, that pretty much tells Alice what a woman's face is worth in Big Whiskey, Wyoming, and who owns it.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "David Webb Peoples",
+          "who": "David Webb Peoples",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Wyoming prairie ranch",
+          "star": false,
+          "from": [
+            "commons"
+          ],
+          "at": 10
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "So she and the other women scrape together enough money to hire somebody to kill the cowboys.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "pig farm",
+          "star": false,
+          "from": [
+            "commons"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Clint Eastwood",
+          "who": "Clint Eastwood",
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 8
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "I've heard Unforgiven described as a picture about an old gunfighter coming out of retirement.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Joel Cox",
+          "who": "Joel Cox",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "It takes on a somewhat different flavor when you watch the first fifteen minutes with Frances Fisher in mind.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Unforgiven 1992",
+          "film": "Unforgiven",
+          "year": 1992,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Old Western saloon",
+          "star": false,
+          "from": [
+            "commons"
+          ],
+          "at": 10
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "And where's our old friend Clint while all this is going on?",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Unforgiven 1992",
+          "film": "Unforgiven",
+          "year": 1992,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Down in the mud trying to make a living raising pigs.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Unforgiven 1992",
+          "film": "Unforgiven",
+          "year": 1992,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "William Munny's wife has died.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "pig farm",
+          "star": false,
+          "from": [
+            "commons"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "He's got two little children, the hogs are sick, and when he finally decides to go after the reward, he has a terrible time getting up on his horse.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Unforgiven 1992",
+          "film": "Unforgiven",
+          "year": 1992,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "poster",
+          "q": "Unforgiven 1992",
+          "film": "Unforgiven",
+          "year": 1992,
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 14
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Now that's a funny scene if you've never seen a Western in your life.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Gene Hackman",
+          "who": "Gene Hackman",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "If you grew up watching Rawhide, it's practically a private joke between you and the man trying to get into the saddle.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Eric Fleming",
+          "who": "Eric Fleming",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Morgan Freeman",
+          "who": "Morgan Freeman",
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 11
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "The story goes that Eastwood got David Webb Peoples' script and decided he ought to be older when he played the part.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "David Webb Peoples",
+          "who": "David Webb Peoples",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Frances Fisher",
+          "who": "Frances Fisher",
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 11
+        }
+      ],
+      "year": 1983
+    },
+    {
+      "seg": "line",
+      "text": "So he put it away for years.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Richard Harris",
+          "who": "Richard Harris",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Imagine an actor in Hollywood opening a really good script and saying, you know what would help me get this picture made?",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Titanic 1997",
+          "film": "Titanic",
+          "year": 1997,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "David Webb Peoples",
+          "who": "David Webb Peoples",
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 11
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Some more time around the eyes.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Wyoming prairie ranch",
+          "star": false,
+          "from": [
+            "commons"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "The wait paid off.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "pig farm",
+          "star": false,
+          "from": [
+            "commons"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Unforgiven won Best Picture, Eastwood won for directing, Hackman won for supporting actor, and Joel Cox won for editing.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Gene Hackman",
+          "who": "Gene Hackman",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "poster",
+          "q": "Unforgiven 1992",
+          "film": "Unforgiven",
+          "year": 1992,
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 10
+        }
+      ],
+      "year": 1993,
+      "figure": {
+        "value": 4,
+        "label": "Unforgiven, 1992",
+        "at": 3,
+        "suffix": " Oscars"
+      }
+    },
+    {
+      "seg": "line",
+      "text": "But there's a scene I'd happily give an award of its own.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Clint Eastwood",
+          "who": "Clint Eastwood",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "One of the cowboys has been shot.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Joel Cox",
+          "who": "Joel Cox",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "He's lying out there hurting, calling out for water.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Unforgiven 1992",
+          "film": "Unforgiven",
+          "year": 1992,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "And the men who shot him have to listen to how long it takes him to die.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Old Western saloon",
+          "star": false,
+          "from": [
+            "commons"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Unforgiven 1992",
+          "film": "Unforgiven",
+          "year": 1992,
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 8
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Remember that little business with the undertaker?",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "A Fistful of Dollars 1964",
+          "film": "A Fistful of Dollars",
+          "year": 1964,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "The whole joke depends on how quickly you can get four men into four coffins and be on your way.",
+      "shots": [
+        {
+          "kind": "poster",
+          "q": "A Fistful of Dollars 1964",
+          "film": "A Fistful of Dollars",
+          "year": 1964,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "poster",
+          "q": "Unforgiven 1992",
+          "film": "Unforgiven",
+          "year": 1992,
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 10
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Well, here we are almost thirty years later, sitting with one of them.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Gene Hackman",
+          "who": "Gene Hackman",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "I don't think that scene could possibly have done quite the same thing to me if another actor had played William Munny.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "pig farm",
+          "star": false,
+          "from": [
+            "commons"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Morgan Freeman",
+          "who": "Morgan Freeman",
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 11
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Clint had spent a good part of my viewing life teaching me to enjoy how quick he was with a gun.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Frances Fisher",
+          "who": "Frances Fisher",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Richard Harris",
+          "who": "Richard Harris",
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 10
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "He knew exactly how much fun I'd had.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Titanic 1997",
+          "film": "Titanic",
+          "year": 1997,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "That's an awfully intimate thing for a filmmaker to know about his audience.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "David Webb Peoples",
+          "who": "David Webb Peoples",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "chapter",
+      "title": "The Longest Red Light in Iowa",
+      "year": "1995"
+    },
+    {
+      "seg": "line",
+      "text": "All right. Let's get to that pickup truck.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "traffic light rain",
+          "star": false,
+          "from": [
+            "commons"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "I know there are people who've managed to go thirty years without seeing The Bridges of Madison County, some of them quite deliberately.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "The Bridges of Madison County 1995",
+          "film": "The Bridges of Madison County",
+          "year": 1995,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "poster",
+          "q": "The Bridges of Madison County 1995",
+          "film": "The Bridges of Madison County",
+          "year": 1995,
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 12
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "If you're one of them, I'm about to give away the ending.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Meryl Streep",
+          "who": "Meryl Streep",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "I'll also make you a promise.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Clint Eastwood",
+          "who": "Clint Eastwood",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "You can know every last thing that happens at that traffic light and it'll still get you.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "pickup truck 1960s",
+          "star": false,
+          "from": [
+            "commons"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Roseman Covered Bridge Iowa",
+          "star": false,
+          "from": [
+            "commons"
+          ],
+          "at": 8
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Meryl Streep plays Francesca Johnson, an Italian woman who married an American serviceman and wound up on an Iowa farm.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Meryl Streep",
+          "who": "Meryl Streep",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Roseman Covered Bridge Iowa",
+          "star": false,
+          "from": [
+            "commons"
+          ],
+          "at": 10
+        }
+      ],
+      "lower": {
+        "name": "Meryl Streep",
+        "role": "Francesca Johnson"
+      },
+      "year": 1995
+    },
+    {
+      "seg": "line",
+      "text": "Her husband and the kids go off to the state fair.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Iowa farm field",
+          "star": false,
+          "from": [
+            "commons"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "A photographer working for National Geographic pulls in looking for a covered bridge.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Iowa farm field",
+          "star": false,
+          "from": [
+            "commons"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "His name is Robert Kincaid.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Roseman Covered Bridge Iowa",
+          "star": false,
+          "from": [
+            "commons"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Clint Eastwood, with a camera slung over his shoulder, has arrived to ask a woman for directions.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Jim Haynie",
+          "who": "Jim Haynie",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "pickup truck 1960s",
+          "star": false,
+          "from": [
+            "commons"
+          ],
+          "at": 8
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "I suppose there was a first time for everything.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "traffic light rain",
+          "star": false,
+          "from": [
+            "commons"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "They have four days together.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Winterset Iowa",
+          "star": false,
+          "from": [
+            "commons"
+          ]
+        }
+      ],
+      "figure": {
+        "value": 4,
+        "label": "Four days in Iowa",
+        "at": 3,
+        "suffix": " days"
+      }
+    },
+    {
+      "seg": "line",
+      "text": "And one of the things I like about those four days is how much of the courtship consists of two grown people trying to work out whether it would be all right for the visitor to stay a little longer.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Sergio Leone",
+          "who": "Sergio Leone",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "The Good, the Bad and the Ugly 1966",
+          "film": "The Good, the Bad and the Ugly",
+          "year": 1966,
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 20
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "You can show somebody the road from the driveway.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "The Bridges of Madison County 1995",
+          "film": "The Bridges of Madison County",
+          "year": 1995,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Or you could get in and show him where to turn.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "The Bridges of Madison County 1995",
+          "film": "The Bridges of Madison County",
+          "year": 1995,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "And once you're back at the house, well, he's got to eat somewhere.",
+      "shots": [
+        {
+          "kind": "poster",
+          "q": "The Bridges of Madison County 1995",
+          "film": "The Bridges of Madison County",
+          "year": 1995,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "If you've ever washed a perfectly clean glass just to give somebody another minute to make up their mind about staying, you know how good those kitchen scenes are.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Meryl Streep",
+          "who": "Meryl Streep",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Clint Eastwood",
+          "who": "Clint Eastwood",
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 14
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "By the time the family comes home, Francesca has decided to stay with them.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Roseman Covered Bridge Iowa",
+          "star": false,
+          "from": [
+            "commons"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "She and her husband Richard go into town.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Jim Haynie",
+          "who": "Jim Haynie",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "It's pouring rain.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "traffic light rain",
+          "star": false,
+          "from": [
+            "commons"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "And there's Robert, standing out in it, looking across at her.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Iowa farm field",
+          "star": false,
+          "from": [
+            "commons"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Here's where I want to put in a word for the late Jim Haynie, who played Richard.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Jim Haynie",
+          "who": "Jim Haynie",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Jim Haynie",
+          "who": "Jim Haynie",
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 8
+        }
+      ],
+      "lower": {
+        "name": "Jim Haynie",
+        "role": "Richard Johnson"
+      }
+    },
+    {
+      "seg": "line",
+      "text": "It would've been the easiest thing in the world to make that husband a real son of a gun.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "pickup truck 1960s",
+          "star": false,
+          "from": [
+            "commons"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "traffic light rain",
+          "star": false,
+          "from": [
+            "commons"
+          ],
+          "at": 10
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Give him a nasty little remark about her cooking.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Winterset Iowa",
+          "star": false,
+          "from": [
+            "commons"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Let him boss her around in front of the kids.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Sergio Leone",
+          "who": "Sergio Leone",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Give the audience some tiny excuse to feel good about what we're hoping she'll do.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "The Good, the Bad and the Ugly 1966",
+          "film": "The Good, the Bad and the Ugly",
+          "year": 1966,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Instead, there's this perfectly decent man going about his errands with his wife.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "The Bridges of Madison County 1995",
+          "film": "The Bridges of Madison County",
+          "year": 1995,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "And I'm sitting there desperately hoping she'll leave him in the middle of the street.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "The Bridges of Madison County 1995",
+          "film": "The Bridges of Madison County",
+          "year": 1995,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "I'm a little ashamed of how badly I want her to open that door.",
+      "shots": [
+        {
+          "kind": "poster",
+          "q": "The Bridges of Madison County 1995",
+          "film": "The Bridges of Madison County",
+          "year": 1995,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Robert's truck winds up directly ahead of theirs at the light.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "traffic light rain",
+          "star": false,
+          "from": [
+            "commons"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "He hangs the little cross she gave him from his rearview mirror.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Meryl Streep",
+          "who": "Meryl Streep",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "She can see it.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Clint Eastwood",
+          "who": "Clint Eastwood",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Her hand goes around the door handle.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Roseman Covered Bridge Iowa",
+          "star": false,
+          "from": [
+            "commons"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "And the light changes.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Iowa farm field",
+          "star": false,
+          "from": [
+            "commons"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Now, Clint Eastwood had directed car chases.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Jim Haynie",
+          "who": "Jim Haynie",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "He knew a few ways of making a vehicle interesting to look at.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "pickup truck 1960s",
+          "star": false,
+          "from": [
+            "commons"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Here he's got the back end of an old pickup and a turn signal.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "pickup truck 1960s",
+          "star": false,
+          "from": [
+            "commons"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Blink.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "traffic light rain",
+          "star": false,
+          "from": [
+            "commons"
+          ]
+        }
+      ],
+      "kinetic": {
+        "text": "Blink."
+      }
+    },
+    {
+      "seg": "line",
+      "text": "Blink.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Winterset Iowa",
+          "star": false,
+          "from": [
+            "commons"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Richard would quite reasonably like the fellow in front of him to get a move on.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Jim Haynie",
+          "who": "Jim Haynie",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Robert waits.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Sergio Leone",
+          "who": "Sergio Leone",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ],
+      "kinetic": {
+        "text": "Robert waits."
+      }
+    },
+    {
+      "seg": "line",
+      "text": "And because we're behind him, we have to imagine what's going on in that cab.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "The Good, the Bad and the Ugly 1966",
+          "film": "The Good, the Bad and the Ugly",
+          "year": 1966,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Is he looking in the mirror?",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "The Bridges of Madison County 1995",
+          "film": "The Bridges of Madison County",
+          "year": 1995,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "How much longer can he sit there?",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "The Bridges of Madison County 1995",
+          "film": "The Bridges of Madison County",
+          "year": 1995,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "At what point does a man have to accept that the passenger door on the truck behind him is going to stay shut?",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "traffic light rain",
+          "star": false,
+          "from": [
+            "commons"
+          ]
+        },
+        {
+          "kind": "poster",
+          "q": "The Bridges of Madison County 1995",
+          "film": "The Bridges of Madison County",
+          "year": 1995,
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 12
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Eventually he makes the turn.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Meryl Streep",
+          "who": "Meryl Streep",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "I warned you I was going to pick a fight with the Western fans.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Clint Eastwood",
+          "who": "Clint Eastwood",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "There it is.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Roseman Covered Bridge Iowa",
+          "star": false,
+          "from": [
+            "commons"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "My favorite few seconds of Clint Eastwood acting, and I'm looking at the back of his truck.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "pickup truck 1960s",
+          "star": false,
+          "from": [
+            "commons"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Iowa farm field",
+          "star": false,
+          "from": [
+            "commons"
+          ],
+          "at": 8
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "I think about how much confidence it took to give Meryl Streep that close-up and let the audience find him somewhere on the other side of a wet windshield.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "The Bridges of Madison County 1995",
+          "film": "The Bridges of Madison County",
+          "year": 1995,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Jim Haynie",
+          "who": "Jim Haynie",
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 14
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Of course, he'd had a good teacher.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "pickup truck 1960s",
+          "star": false,
+          "from": [
+            "commons"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Sergio Leone once made people wait an eternity for Clint Eastwood to move his hand.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "The Good, the Bad and the Ugly 1966",
+          "film": "The Good, the Bad and the Ugly",
+          "year": 1966,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Thirty years later Clint had us watching Meryl Streep's.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Meryl Streep",
+          "who": "Meryl Streep",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "chapter",
+      "title": "The Little Girl in the Photograph",
+      "year": "2024"
+    },
+    {
+      "seg": "line",
+      "text": "Something crossed my mind while I was looking at Frances Fisher's pictures.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Francesca Eastwood",
+          "who": "Francesca Eastwood",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "The baby in that first photograph was about two years old when The Bridges of Madison County came out.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Juror #2 2024",
+          "film": "Juror #2",
+          "year": 2024,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "poster",
+          "q": "Juror #2 2024",
+          "film": "Juror #2",
+          "year": 2024,
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 10
+        }
+      ],
+      "year": 1995
+    },
+    {
+      "seg": "line",
+      "text": "If you'd told me then that by the time that child was old enough to play a grown woman in one of her father's movies, he'd still be directing, I might've believed you.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Nicholas Hoult",
+          "who": "Nicholas Hoult",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Toni Collette",
+          "who": "Toni Collette",
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 16
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "If you'd told me he'd get around to making one of his most interesting courtroom pictures at ninety-four, I'd have asked you to sit down a while.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Juror #2 2024",
+          "film": "Juror #2",
+          "year": 2024,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Frances Fisher",
+          "who": "Frances Fisher",
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 14
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "In 2024, Francesca Eastwood played Kendall Carter in Juror Number Two.",
+      "shots": [
+        {
+          "kind": "poster",
+          "q": "Juror #2 2024",
+          "film": "Juror #2",
+          "year": 2024,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ],
+      "lower": {
+        "name": "Francesca Eastwood",
+        "role": "Kendall Carter"
+      },
+      "year": 2024,
+      "figure": {
+        "value": 31,
+        "label": "From the 1993 photo to Juror Number Two",
+        "at": 3,
+        "suffix": " years"
+      },
+      "mode": "offair",
+      "truth": "2024: / Juror Number Two, directed at 94."
+    },
+    {
+      "seg": "line",
+      "text": "In an interview with NewBeauty, she described her first reaction to the opportunity about as plainly as any daughter could.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Francesca Eastwood",
+          "who": "Francesca Eastwood",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "courtroom",
+          "star": false,
+          "from": [
+            "commons"
+          ],
+          "at": 10
+        }
+      ]
+    },
+    {
+      "seg": "quote",
+      "text": "Hey, I get to do my dad's movie!",
+      "quote": "Hey, I get to do my dad's movie!",
+      "by": "Francesca Eastwood, NewBeauty"
+    },
+    {
+      "seg": "line",
+      "text": "You'd think the fun of having your father direct a courtroom thriller would be getting to play the hotshot young lawyer who catches somebody in a lie.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Juror #2 2024",
+          "film": "Juror #2",
+          "year": 2024,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "rainy night street",
+          "star": false,
+          "from": [
+            "commons"
+          ],
+          "at": 14
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Her father gave her the part of the dead woman.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Dirty Harry 1971",
+          "film": "Dirty Harry",
+          "year": 1971,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ],
+      "kinetic": {
+        "text": "The dead woman."
+      }
+    },
+    {
+      "seg": "line",
+      "text": "We meet Kendall through the different accounts of what happened on a rainy night outside a bar.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "traffic light rain",
+          "star": false,
+          "from": [
+            "commons"
+          ]
+        },
+        {
+          "kind": "poster",
+          "q": "Juror #2 2024",
+          "film": "Juror #2",
+          "year": 2024,
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 8
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "She'd had a fight with her boyfriend.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Unforgiven 1992",
+          "film": "Unforgiven",
+          "year": 1992,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Now he's on trial for killing her.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "The Bridges of Madison County 1995",
+          "film": "The Bridges of Madison County",
+          "year": 1995,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "And one of the men selected to sit on that jury begins to suspect he may have hit her with his car on the way home.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Juror #2 2024",
+          "film": "Juror #2",
+          "year": 2024,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Clint Eastwood",
+          "who": "Clint Eastwood",
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 13
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Nicholas Hoult plays the juror.",
+      "shots": [
+        {
+          "kind": "poster",
+          "q": "Juror #2 2024",
+          "film": "Juror #2",
+          "year": 2024,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ],
+      "lower": {
+        "name": "Nicholas Hoult",
+        "role": "Juror Number Two"
+      }
+    },
+    {
+      "seg": "line",
+      "text": "He's got a wife, a baby on the way and a pretty good idea of what telling the truth might cost him.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Francesca Eastwood",
+          "who": "Francesca Eastwood",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Juror #2 2024",
+          "film": "Juror #2",
+          "year": 2024,
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 11
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "I'll spare you the ending of this one.",
+      "shots": [
+        {
+          "kind": "poster",
+          "q": "Juror #2 2024",
+          "film": "Juror #2",
+          "year": 2024,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "But I'd like to put two audiences in a room together.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Nicholas Hoult",
+          "who": "Nicholas Hoult",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "The crowd coming out of Dirty Harry in 1971 and the crowd coming out of Juror Number Two fifty-three years later.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Dirty Harry 1971",
+          "film": "Dirty Harry",
+          "year": 1971,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Juror #2 2024",
+          "film": "Juror #2",
+          "year": 2024,
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 10
+        }
+      ],
+      "split": {
+        "left": "DIRTY HARRY, 1971",
+        "right": "JUROR NUMBER TWO, 2024",
+        "left_text": "How long to put away a guilty man?",
+        "right_text": "How sure are we it is the right man?",
+        "diagonal": true
+      }
+    },
+    {
+      "seg": "line",
+      "text": "Ask the first bunch how long it ought to take to put a guilty man away when you know darn well he did it.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Toni Collette",
+          "who": "Toni Collette",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Frances Fisher",
+          "who": "Frances Fisher",
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 12
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Then ask the second bunch how sure they are they've got the right man.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "courtroom",
+          "star": false,
+          "from": [
+            "commons"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "There are directors whose views I could probably write down on the back of my ticket before the lights went down.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "rainy night street",
+          "star": false,
+          "from": [
+            "commons"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Dirty Harry 1971",
+          "film": "Dirty Harry",
+          "year": 1971,
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 10
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Eastwood could still give me an argument in his nineties.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Unforgiven 1992",
+          "film": "Unforgiven",
+          "year": 1992,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "And think for a minute about the two parts that mother and daughter played for Clint.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "The Bridges of Madison County 1995",
+          "film": "The Bridges of Madison County",
+          "year": 1995,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ],
+      "split": {
+        "left": "UNFORGIVEN, 1992",
+        "right": "JUROR NUMBER TWO, 2024",
+        "left_text": "Frances Fisher: furious at a sheriff's ruling",
+        "right_text": "Francesca Eastwood: the woman at the center of a case",
+        "diagonal": true
+      }
+    },
+    {
+      "seg": "line",
+      "text": "Frances Fisher in Unforgiven, furious at a sheriff for the way he's settled a case.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Clint Eastwood",
+          "who": "Clint Eastwood",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Her daughter, a generation later, playing the woman at the center of another case everybody's in an awful hurry to settle.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Francesca Eastwood",
+          "who": "Francesca Eastwood",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Juror #2 2024",
+          "film": "Juror #2",
+          "year": 2024,
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 10
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "I doubt anybody planned that.",
+      "shots": [
+        {
+          "kind": "poster",
+          "q": "Juror #2 2024",
+          "film": "Juror #2",
+          "year": 2024,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "I'm glad I lived long enough to see both pictures.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Nicholas Hoult",
+          "who": "Nicholas Hoult",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "chapter",
+      "title": "An Eastwood",
+      "year": "2026"
+    },
+    {
+      "seg": "line",
+      "text": "There's been a lot of talk about which film to put on tonight.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Clint Eastwood",
+          "who": "Clint Eastwood",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "I was pretty well settled on The Outlaw Josey Wales until I started thinking about that scene in the rain.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "traffic light rain",
+          "star": false,
+          "from": [
+            "commons"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "The Outlaw Josey Wales 1976",
+          "film": "The Outlaw Josey Wales",
+          "year": 1976,
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 10
+        }
+      ],
+      "year": 2026
+    },
+    {
+      "seg": "line",
+      "text": "Now I'm leaning toward Bridges.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "The Outlaw Josey Wales 1976",
+          "film": "The Outlaw Josey Wales",
+          "year": 1976,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "And I know exactly what's going to happen.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "The Bridges of Madison County 1995",
+          "film": "The Bridges of Madison County",
+          "year": 1995,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "I'll see that hand on the door handle and some ridiculous little part of me will think, well, maybe this time.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "living room television",
+          "star": false,
+          "from": [
+            "commons"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "drive-in theater",
+          "star": false,
+          "from": [
+            "commons"
+          ],
+          "at": 10
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "That's the funny privilege we have with people we've only ever known at the movies.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Carmel-by-the-Sea California",
+          "star": false,
+          "from": [
+            "commons"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "We can have him back for a couple of hours.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Frances Fisher",
+          "who": "Frances Fisher",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "We can go all the way back to the beginning if we like.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "A Fistful of Dollars 1964",
+          "film": "A Fistful of Dollars",
+          "year": 1964,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "I keep thinking of his children, and how close it is to Christmas.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Unforgiven 1992",
+          "film": "Unforgiven",
+          "year": 1992,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "I hope somebody makes a copy of that photograph at the dinner table for everybody who wants one.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Dirty Harry 1971",
+          "film": "Dirty Harry",
+          "year": 1971,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "movie theater audience",
+          "star": false,
+          "from": [
+            "commons"
+          ],
+          "at": 9
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "And if you've got somebody in your family who introduced you to Clint Eastwood, and you can still get them on the phone, here's a good excuse to call.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "living room television",
+          "star": false,
+          "from": [
+            "commons"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Francesca Eastwood",
+          "who": "Francesca Eastwood",
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 14
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Ask them which one you ought to watch tonight.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Clint Eastwood",
+          "who": "Clint Eastwood",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Give them a minute.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "The Outlaw Josey Wales 1976",
+          "film": "The Outlaw Josey Wales",
+          "year": 1976,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "They'll probably change their mind a couple of times.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "The Bridges of Madison County 1995",
+          "film": "The Bridges of Madison County",
+          "year": 1995,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "You might hear a story about a drive-in that's been a shopping center for forty years, or the first time they took your mother to the pictures.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "drive-in theater",
+          "star": false,
+          "from": [
+            "commons"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "living room television",
+          "star": false,
+          "from": [
+            "commons"
+          ],
+          "at": 14
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Let them tell you the long version.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "drive-in theater",
+          "star": false,
+          "from": [
+            "commons"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "And if the person you'd like to ask is gone, I'd love to hear which one you think they'd have picked.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Carmel-by-the-Sea California",
+          "star": false,
+          "from": [
+            "commons"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Frances Fisher",
+          "who": "Frances Fisher",
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 10
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Put their name down there with the movie if you'd like.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "A Fistful of Dollars 1964",
+          "film": "A Fistful of Dollars",
+          "year": 1964,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "I'd love to see how many of us grew up on the same one.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Unforgiven 1992",
+          "film": "Unforgiven",
+          "year": 1992,
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Well, I did say at the beginning you could ask what was on in the living room and get away with a two-word answer.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "living room television",
+          "star": false,
+          "from": [
+            "commons"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Dirty Harry 1971",
+          "film": "Dirty Harry",
+          "year": 1971,
+          "star": false,
+          "from": [
+            "tmdb"
+          ],
+          "at": 12
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "I think tonight, in an awful lot of houses, it'll be the same two words.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "movie theater audience",
+          "star": false,
+          "from": [
+            "commons"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "outro",
+      "text": "An Eastwood.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Francesca Eastwood",
+          "who": "Francesca Eastwood",
+          "star": false,
+          "from": [
+            "tmdb"
+          ]
+        }
+      ]
+    }
+  ],
+  "style": "broadcast",
+  "tv": "some",
+  "show_credits": false,
+  "voice": "aura-2-zeus-en",
+  "voice_speed": 0.9,
+  "hunt_minutes": 270,
+  "music": {
+    "level": -26,
+    "lowpass": 9000,
+    "credits": [
+      "Rite of Passage\nKevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/",
+      "Slow Burn\nKevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/",
+      "Sovereign\nKevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/",
+      "Deliberate Thought\nKevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/",
+      "Teller of the Tales\nKevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/",
+      "Lightless Dawn\nKevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/",
+      "Ethereal Relaxation\nKevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/",
+      "Folk Round\nKevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/",
+      "Mourning Song\nKevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/",
+      "Man Down\nKevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/"
+    ]
+  }
+}
