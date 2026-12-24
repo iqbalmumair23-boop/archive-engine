@@ -289,7 +289,12 @@
             "commons",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b07-0.jpg",
+          "credit": "storage.googleapis.com",
+          "source": "https://storage.googleapis.com/drskvgzhhwqfle/carmel-by-the-sea-beach-swimming.html",
+          "w": 1220,
+          "h": 813
         },
         {
           "kind": "photo",
@@ -358,7 +363,13 @@
             "images"
           ],
           "at": 12,
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b08-1.jpg",
+          "credit": "wallpaperaccess.com",
+          "source": "https://wallpaperaccess.com/oak-tree",
+          "w": 1024,
+          "h": 768,
+          "unchecked": true
         }
       ],
       "vo": "vo/b08.flac",
@@ -403,7 +414,12 @@
             "commons",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b09-0.jpg",
+          "credit": "x.com",
+          "source": "https://x.com/AefefefB81411/status/2135664282117571019",
+          "w": 725,
+          "h": 636
         },
         {
           "kind": "photo",
@@ -459,7 +475,12 @@
             "commons",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b10-0.jpg",
+          "credit": "familydestinationsguide.com",
+          "source": "https://familydestinationsguide.com/gorgeous-beach-towns-california/",
+          "w": 680,
+          "h": 680
         }
       ],
       "figure": {
@@ -551,7 +572,12 @@
             "commons",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b12-0.jpg",
+          "credit": "www.pexels.com",
+          "source": "https://www.pexels.com/photo/close-up-of-a-oak-tree-with-green-leaves-13327954/",
+          "w": 1260,
+          "h": 709
         }
       ],
       "vo": "vo/b12.flac",
@@ -637,7 +663,7 @@
             "commons",
             "images"
           ],
-          "tries": 1
+          "tries": 2
         }
       ],
       "vo": "vo/b15.flac",
@@ -726,7 +752,7 @@
             "tmdb",
             "images"
           ],
-          "tries": 1
+          "tries": 2
         }
       ],
       "vo": "vo/b17.flac",
@@ -764,7 +790,13 @@
             "tmdb",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b19-0.jpg",
+          "credit": "vogue.com",
+          "source": "https://www.vogue.com/article/who-plays-francesca-bridgerton-in-bridgerton-season-3",
+          "w": 1248,
+          "h": 936,
+          "unchecked": true
         },
         {
           "kind": "photo",
@@ -821,7 +853,12 @@
             "commons",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b20-0.jpg",
+          "credit": "exploratoryglory.com",
+          "source": "https://www.exploratoryglory.com/travel-blog/guide-to-travel-carmel-by-the-sea",
+          "w": 2500,
+          "h": 1666
         }
       ],
       "vo": "vo/b20.flac",
@@ -914,7 +951,13 @@
             "commons",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b22-0.jpg",
+          "credit": "costumewall.com",
+          "source": "https://costumewall.com/title/fallout/",
+          "w": 1000,
+          "h": 1250,
+          "unchecked": true
         },
         {
           "kind": "photo",
@@ -925,7 +968,12 @@
             "images"
           ],
           "at": 18,
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b22-1.jpg",
+          "credit": "msn.com",
+          "source": "https://www.msn.com/en-in/news/other/this-texas-oak-may-be-nearly-2-000-years-old-its-trunk-measures-over-35-feet-around/vi-AA2iDUan",
+          "w": 1280,
+          "h": 720
         }
       ],
       "vo": "vo/b22.flac",
@@ -1068,7 +1116,7 @@
             "commons",
             "images"
           ],
-          "tries": 1
+          "tries": 2
         }
       ],
       "vo": "vo/b26.flac",
@@ -1099,7 +1147,13 @@
             "commons",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b27-0.jpg",
+          "credit": "detroitchinatown.org",
+          "source": "https://detroitchinatown.org/do-truck-drivers-get-paid-overtime-in-california/",
+          "w": 1920,
+          "h": 1080,
+          "unchecked": true
         },
         {
           "kind": "photo",
@@ -1215,7 +1269,7 @@
         0.64,
         1.04,
         1.28,
-        1.44,
+        1.36,
         1.68,
         2,
         2.24,
@@ -1722,7 +1776,7 @@
             "images"
           ],
           "at": 14,
-          "tries": 1
+          "tries": 2
         }
       ],
       "vo": "vo/b42.flac",
@@ -1772,7 +1826,12 @@
             "tmdb",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b43-0.jpg",
+          "credit": "www.imdb.com",
+          "source": "https://www.imdb.com/name/nm0281661/mediaviewer/rm3898387200/",
+          "w": 1000,
+          "h": 1309
         },
         {
           "kind": "photo",
@@ -1877,7 +1936,7 @@
             "images"
           ],
           "at": 9,
-          "tries": 1
+          "tries": 2
         }
       ],
       "vo": "vo/b45.flac",
@@ -2124,7 +2183,13 @@
             "tmdb",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b50-0.jpg",
+          "credit": "A Fistful of Dollars (1964) / TMDB",
+          "source": "https://www.themoviedb.org/movie/391#lBwOEpwVeUAmrmglcstnaGcJq3Y.jpg",
+          "w": 1867,
+          "h": 2800,
+          "unchecked": true
         },
         {
           "kind": "photo",
@@ -2503,7 +2568,7 @@
             "commons",
             "images"
           ],
-          "tries": 1
+          "tries": 2
         },
         {
           "kind": "photo",
@@ -2515,7 +2580,13 @@
             "images"
           ],
           "at": 8,
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b58-1.jpg",
+          "credit": "www.pinterest.com",
+          "source": "https://www.pinterest.com/pin/eric-fleming-july-4-1925-september-28-1966-was-an-american-actor-known-primarily-for-his-role-as-gil-favo--360499145164098853/",
+          "w": 538,
+          "h": 677,
+          "unchecked": true
         }
       ],
       "vo": "vo/b58.flac",
@@ -2601,7 +2672,7 @@
         3.92,
         4.08,
         4.32,
-        4.72,
+        4.8,
         5.04,
         5.2,
         5.52,
@@ -2792,7 +2863,7 @@
             "commons",
             "images"
           ],
-          "tries": 1
+          "tries": 2
         }
       ],
       "vo": "vo/b65.flac",
@@ -2975,7 +3046,12 @@
             "commons",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b70-0.jpg",
+          "credit": "howtofoldaflag.com",
+          "source": "https://howtofoldaflag.com/carmel-by-the-sea-beach-carmel-beach/",
+          "w": 2800,
+          "h": 1866
         }
       ],
       "kinetic": {
@@ -2999,7 +3075,12 @@
             "commons",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b71-0.jpg",
+          "credit": "wallpaperbat.com",
+          "source": "https://wallpaperbat.com/san-francisco-bay-area-wallpapers",
+          "w": 1600,
+          "h": 1200
         }
       ],
       "vo": "vo/b71.flac",
@@ -3043,7 +3124,13 @@
             "images"
           ],
           "at": 10,
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b72-1.jpg",
+          "credit": "pexels.com",
+          "source": "https://www.pexels.com/search/Shakira's+buttocks+in+bikini/",
+          "w": 2800,
+          "h": 1718,
+          "unchecked": true
         }
       ],
       "vo": "vo/b72.flac",
@@ -3149,7 +3236,13 @@
             "tmdb",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b74-0.jpg",
+          "credit": "uk.pinterest.com",
+          "source": "https://uk.pinterest.com/pin/17-jawdropping-christmas-yard-decorating-ideas-thatll-wow-your-neighbors--424042121182064290/",
+          "w": 1024,
+          "h": 1792,
+          "unchecked": true
         }
       ],
       "vo": "vo/b74.flac",
@@ -3174,7 +3267,13 @@
             "commons",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b75-0.jpg",
+          "credit": "en.wikipedia.org",
+          "source": "https://en.wikipedia.org/wiki/San_Diego",
+          "w": 1033,
+          "h": 1633,
+          "unchecked": true
         }
       ],
       "vo": "vo/b75.flac",
@@ -3257,7 +3356,7 @@
             "images"
           ],
           "at": 20,
-          "tries": 1
+          "tries": 2
         }
       ],
       "lower": {
@@ -3481,7 +3580,7 @@
             "images"
           ],
           "at": 10,
-          "tries": 1
+          "tries": 2
         }
       ],
       "lower": {
@@ -3526,7 +3625,7 @@
             "tmdb",
             "images"
           ],
-          "tries": 1
+          "tries": 2
         },
         {
           "kind": "photo",
@@ -3537,7 +3636,12 @@
             "images"
           ],
           "at": 12,
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b83-1.jpg",
+          "credit": "seemonterey.com",
+          "source": "https://www.seemonterey.com/destinations/carmel-by-the-sea/",
+          "w": 1600,
+          "h": 1023
         }
       ],
       "vo": "vo/b83.flac",
@@ -3581,7 +3685,7 @@
             "commons",
             "images"
           ],
-          "tries": 1
+          "tries": 2
         }
       ],
       "vo": "vo/b84.flac",
@@ -3712,7 +3816,7 @@
             "tmdb",
             "images"
           ],
-          "tries": 1
+          "tries": 2
         },
         {
           "kind": "photo",
@@ -3746,7 +3850,7 @@
         1.84,
         2.972,
         3.305,
-        3.785,
+        3.865,
         4.025,
         4.345,
         4.505,
@@ -3834,7 +3938,7 @@
             "tmdb",
             "images"
           ],
-          "tries": 1
+          "tries": 2
         }
       ],
       "vo": "vo/b91.flac",
@@ -4036,7 +4140,7 @@
             "tmdb",
             "images"
           ],
-          "tries": 1
+          "tries": 2
         }
       ],
       "vo": "vo/b96.flac",
@@ -4140,7 +4244,12 @@
             "images"
           ],
           "at": 10,
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b99-1.jpg",
+          "credit": "wyomingisreal.com",
+          "source": "https://www.wyomingisreal.com/wyoming-guide/wyoming-property-taxes",
+          "w": 1024,
+          "h": 1024
         }
       ],
       "vo": "vo/b99.flac",
@@ -4180,7 +4289,12 @@
             "commons",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b100-0.jpg",
+          "credit": "creatures.com",
+          "source": "https://creatures.com/species/pig",
+          "w": 1536,
+          "h": 1024
         },
         {
           "kind": "photo",
@@ -4288,7 +4402,13 @@
             "images"
           ],
           "at": 10,
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b102-1.jpg",
+          "credit": "seaart.ai",
+          "source": "https://www.seaart.ai/explore/detail/cjjc5094msb35k71hl70",
+          "w": 1553,
+          "h": 2800,
+          "unchecked": true
         }
       ],
       "vo": "vo/b102.flac",
@@ -4400,7 +4520,12 @@
             "commons",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b105-0.jpg",
+          "credit": "zoo-guide.com",
+          "source": "https://zoo-guide.com/listing/domestic-pig/",
+          "w": 2048,
+          "h": 1537
         }
       ],
       "vo": "vo/b105.flac",
@@ -4535,7 +4660,12 @@
             "tmdb",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b108-0.jpg",
+          "credit": "moonagedaydream.film",
+          "source": "https://moonagedaydream.film/actors/actor-fleming",
+          "w": 1000,
+          "h": 801
         },
         {
           "kind": "photo",
@@ -4593,7 +4723,13 @@
             "tmdb",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b109-0.jpg",
+          "credit": "mymodernmet.com",
+          "source": "https://mymodernmet.com/michelangelo-david-facts/",
+          "w": 750,
+          "h": 1125,
+          "unchecked": true
         },
         {
           "kind": "photo",
@@ -4605,7 +4741,7 @@
             "images"
           ],
           "at": 11,
-          "tries": 1
+          "tries": 2
         }
       ],
       "year": 1983,
@@ -4696,7 +4832,13 @@
             "images"
           ],
           "at": 11,
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b111-1.jpg",
+          "credit": "www.jace.org.uk",
+          "source": "https://www.jace.org.uk/david-and-goliath-coloring-page/",
+          "w": 1251,
+          "h": 1500,
+          "unchecked": true
         }
       ],
       "vo": "vo/b111.flac",
@@ -4738,7 +4880,12 @@
             "commons",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b112-0.jpg",
+          "credit": "hoteis.melhoresdestinos.com.br",
+          "source": "https://hoteis.melhoresdestinos.com.br/article/celebrities-who-live-in-wyoming-stars-who-chose-the-wild-west",
+          "w": 1280,
+          "h": 768
         }
       ],
       "vo": "vo/b112.flac",
@@ -4764,7 +4911,12 @@
             "commons",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b113-0.jpg",
+          "credit": "creatures.com",
+          "source": "https://creatures.com/species/pig/chester-white",
+          "w": 1536,
+          "h": 1024
         }
       ],
       "vo": "vo/b113.flac",
@@ -4891,7 +5043,7 @@
             "tmdb",
             "images"
           ],
-          "tries": 1
+          "tries": 2
         }
       ],
       "vo": "vo/b116.flac",
@@ -4952,7 +5104,7 @@
             "commons",
             "images"
           ],
-          "tries": 1
+          "tries": 2
         },
         {
           "kind": "photo",
@@ -5039,7 +5191,13 @@
             "tmdb",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b120-0.jpg",
+          "credit": "www.news18.com",
+          "source": "https://www.news18.com/cricket/live-india-vs-australia-score-updates-world-cup-2023-cricket-match-today-08-october-2023-ind-vs-aus-odi-scorecard-ma-chidambaram-stadium-chennai-livenews-8607758.html",
+          "w": 1200,
+          "h": 675,
+          "unchecked": true
         },
         {
           "kind": "poster",
@@ -5133,7 +5291,12 @@
             "commons",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b122-0.jpg",
+          "credit": "www.freepik.com",
+          "source": "https://www.freepik.com/free-photo/domestic-pig-farm-outdoors_49685610.htm",
+          "w": 2000,
+          "h": 1333
         },
         {
           "kind": "photo",
@@ -5191,7 +5354,13 @@
             "tmdb",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b123-0.jpg",
+          "credit": "pinterest.com",
+          "source": "https://www.pinterest.com/pin/pom-pom-christmas-tree-how-to-make-mini-pom-poms-with-a-fork-keeping-it-simple--245446248427950854/",
+          "w": 736,
+          "h": 981,
+          "unchecked": true
         },
         {
           "kind": "photo",
@@ -5281,7 +5450,13 @@
             "tmdb",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b125-0.jpg",
+          "credit": "www.craiyon.com",
+          "source": "https://www.craiyon.com/image/mwjRijcNSxGVQcfTIRmBZg",
+          "w": 1024,
+          "h": 1024,
+          "unchecked": true
         }
       ],
       "vo": "vo/b125.flac",
@@ -5319,7 +5494,13 @@
             "commons",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b127-0.jpg",
+          "credit": "pixabay.com",
+          "source": "https://pixabay.com/photos/car-traffic-city-city-life-road-6810885/",
+          "w": 1280,
+          "h": 853,
+          "unchecked": true
         }
       ],
       "vo": "vo/b127.flac",
@@ -5478,7 +5659,13 @@
             "commons",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b131-0.jpg",
+          "credit": "cars.truckstrend.com",
+          "source": "https://cars.truckstrend.com/pickup-trucks-for-sale-in-dallas-your-ultimate-guide-to-finding-the-perfect-ride/",
+          "w": 1573,
+          "h": 1048,
+          "unchecked": true
         },
         {
           "kind": "photo",
@@ -5489,7 +5676,7 @@
             "images"
           ],
           "at": 8,
-          "tries": 1
+          "tries": 2
         }
       ],
       "vo": "vo/b131.flac",
@@ -5541,7 +5728,7 @@
             "images"
           ],
           "at": 10,
-          "tries": 1
+          "tries": 2
         }
       ],
       "lower": {
@@ -5586,7 +5773,13 @@
             "commons",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b133-0.jpg",
+          "credit": "pt.pngtree.com",
+          "source": "https://pt.pngtree.com/freepng/map-of-iowa-states-photo_13559316.html",
+          "w": 1200,
+          "h": 960,
+          "unchecked": true
         }
       ],
       "vo": "vo/b133.flac",
@@ -5617,7 +5810,13 @@
             "commons",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b134-0.jpg",
+          "credit": "tippie.uiowa.edu",
+          "source": "https://tippie.uiowa.edu/about/who-we-are",
+          "w": 1312,
+          "h": 1312,
+          "unchecked": true
         }
       ],
       "vo": "vo/b134.flac",
@@ -5650,11 +5849,17 @@
             "commons",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b135-0.jpg",
+          "credit": "www.youtube.com",
+          "source": "https://www.youtube.com/watch?v=MkOwSBZSaZg",
+          "w": 1280,
+          "h": 720,
+          "unchecked": true
         }
       ],
       "vo": "vo/b135.flac",
-      "vo_dur": 2.4,
+      "vo_dur": 2.32,
       "words": [
         0.08,
         0.32,
@@ -5676,7 +5881,13 @@
             "tmdb",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b136-0.jpg",
+          "credit": "mubi.com",
+          "source": "https://mubi.com/en/cast/jim-haynie",
+          "w": 1280,
+          "h": 1519,
+          "unchecked": true
         },
         {
           "kind": "photo",
@@ -5687,29 +5898,35 @@
             "images"
           ],
           "at": 8,
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b136-1.jpg",
+          "credit": "carbuzz.com",
+          "source": "https://carbuzz.com/cars/hybrid-trucks/",
+          "w": 2800,
+          "h": 1866,
+          "unchecked": true
         }
       ],
       "vo": "vo/b136.flac",
-      "vo_dur": 7.415,
+      "vo_dur": 7.495,
       "words": [
         0.08,
-        0.48,
-        1.475,
-        1.795,
-        1.955,
-        2.275,
-        2.755,
-        3.075,
-        3.315,
-        4.275,
-        4.515,
-        4.915,
-        5.075,
-        5.395,
-        5.555,
-        5.875,
-        6.115
+        0.56,
+        1.555,
+        1.875,
+        2.035,
+        2.355,
+        2.835,
+        3.155,
+        3.395,
+        4.355,
+        4.595,
+        4.995,
+        5.155,
+        5.475,
+        5.635,
+        5.955,
+        6.195
       ]
     },
     {
@@ -5724,7 +5941,13 @@
             "commons",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b137-0.jpg",
+          "credit": "pexels.com",
+          "source": "https://www.pexels.com/search/traffic/",
+          "w": 2800,
+          "h": 1721,
+          "unchecked": true
         }
       ],
       "vo": "vo/b137.flac",
@@ -5753,7 +5976,13 @@
             "commons",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b138-0.jpg",
+          "credit": "msn.com",
+          "source": "https://www.msn.com/en-us/news/other/clint-eastwood-s-lasting-legacy-in-madison-county-iowa/ar-AA2kdkgE",
+          "w": 768,
+          "h": 559,
+          "unchecked": true
         }
       ],
       "figure": {
@@ -5785,7 +6014,13 @@
             "tmdb",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b139-0.jpg",
+          "credit": "ifoodreal.com",
+          "source": "https://ifoodreal.com/healthy-banana-chocolate-chip-muffins/",
+          "w": 768,
+          "h": 1152,
+          "unchecked": true
         },
         {
           "kind": "photo",
@@ -5934,7 +6169,13 @@
             "tmdb",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b142-0.jpg",
+          "credit": "The Bridges of Madison County (1995) / TMDB",
+          "source": "https://www.themoviedb.org/movie/688#rvabPbgv2ybWxFAMiUjtiR6BPd9.jpg",
+          "w": 1867,
+          "h": 2800,
+          "unchecked": true
         }
       ],
       "vo": "vo/b142.flac",
@@ -6035,7 +6276,13 @@
             "commons",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b144-0.jpg",
+          "credit": "www.pinterest.com",
+          "source": "https://www.pinterest.com/pin/starship-concept--45528646226985545/",
+          "w": 600,
+          "h": 580,
+          "unchecked": true
         }
       ],
       "vo": "vo/b144.flac",
@@ -6070,7 +6317,12 @@
             "tmdb",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b145-0.jpg",
+          "credit": "csfd.cz",
+          "source": "https://www.csfd.cz/tvurce/104921-jim-haynie/galerie/",
+          "w": 936,
+          "h": 505
         }
       ],
       "vo": "vo/b145.flac",
@@ -6098,7 +6350,12 @@
             "commons",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b146-0.jpg",
+          "credit": "pixabay.com",
+          "source": "https://pixabay.com/images/search/traffic+control/",
+          "w": 1280,
+          "h": 853
         }
       ],
       "vo": "vo/b146.flac",
@@ -6121,7 +6378,13 @@
             "commons",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b147-0.jpg",
+          "credit": "nbdps.org",
+          "source": "https://nbdps.org/es/centros-de-estudio/iowa/",
+          "w": 768,
+          "h": 513,
+          "unchecked": true
         }
       ],
       "vo": "vo/b147.flac",
@@ -6153,7 +6416,13 @@
             "tmdb",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b148-0.jpg",
+          "credit": "www.listal.com",
+          "source": "https://www.listal.com/viewimage/22442196",
+          "w": 1118,
+          "h": 629,
+          "unchecked": true
         },
         {
           "kind": "photo",
@@ -6165,7 +6434,7 @@
             "images"
           ],
           "at": 8,
-          "tries": 1
+          "tries": 2
         }
       ],
       "lower": {
@@ -6206,7 +6475,13 @@
             "commons",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b149-0.jpg",
+          "credit": "pickup.truckstrend.com",
+          "source": "https://pickup.truckstrend.com/pickup-trucks-dodge-a-legacy-of-power-and-performance/",
+          "w": 1920,
+          "h": 1280,
+          "unchecked": true
         },
         {
           "kind": "photo",
@@ -6217,7 +6492,13 @@
             "images"
           ],
           "at": 10,
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b149-1.jpg",
+          "credit": "detroitchinatown.org",
+          "source": "https://detroitchinatown.org/what-does-a-traffic-camera-look-like/",
+          "w": 2176,
+          "h": 1224,
+          "unchecked": true
         }
       ],
       "vo": "vo/b149.flac",
@@ -6256,7 +6537,13 @@
             "commons",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b150-0.jpg",
+          "credit": "aol.com",
+          "source": "https://www.aol.com/articles/iowa-weather-snow-totals-3-215610000.html",
+          "w": 1280,
+          "h": 720,
+          "unchecked": true
         }
       ],
       "vo": "vo/b150.flac",
@@ -6286,7 +6573,13 @@
             "tmdb",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b151-0.jpg",
+          "credit": "hbhospital.org",
+          "source": "https://hbhospital.org/huntington-beach-hospital-nationally-recognized-by-healthgrades-for-specialty-care-and-patient-safety-excellence/",
+          "w": 960,
+          "h": 600,
+          "unchecked": true
         }
       ],
       "vo": "vo/b151.flac",
@@ -6473,7 +6766,13 @@
             "commons",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b156-0.jpg",
+          "credit": "newsinfo.inquirer.net",
+          "source": "https://newsinfo.inquirer.net/2153982/mmda-on-permanent-solution-to-traffic-time-to-decongest-metro-manila",
+          "w": 2560,
+          "h": 1703,
+          "unchecked": true
         }
       ],
       "vo": "vo/b156.flac",
@@ -6568,7 +6867,13 @@
             "commons",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b159-0.jpg",
+          "credit": "www.etsy.com",
+          "source": "https://www.etsy.com/listing/4645897849/sunbeam-cat-wall-art-hand-painted",
+          "w": 794,
+          "h": 794,
+          "unchecked": true
         }
       ],
       "vo": "vo/b159.flac",
@@ -6595,14 +6900,14 @@
             "commons",
             "images"
           ],
-          "tries": 1
+          "tries": 2
         }
       ],
       "vo": "vo/b160.flac",
       "vo_dur": 2.155,
       "words": [
         0.08,
-        0.32,
+        0.4,
         0.56,
         0.88
       ]
@@ -6620,7 +6925,13 @@
             "tmdb",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b161-0.jpg",
+          "credit": "brew.tv",
+          "source": "https://www.brew.tv/us/collection/235830-jim-haynie-movies",
+          "w": 1120,
+          "h": 630,
+          "unchecked": true
         }
       ],
       "vo": "vo/b161.flac",
@@ -6647,7 +6958,13 @@
             "commons",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b162-0.jpg",
+          "credit": "mael.wolfgang-janssen.de",
+          "source": "https://mael.wolfgang-janssen.de/trucks-trucks-deutschland-best-trucks-of-2025-and-2026/",
+          "w": 2048,
+          "h": 1152,
+          "unchecked": true
         }
       ],
       "vo": "vo/b162.flac",
@@ -6680,7 +6997,13 @@
             "commons",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b163-0.jpg",
+          "credit": "unsplash.com",
+          "source": "https://unsplash.com/s/photos/pickup-truck",
+          "w": 2800,
+          "h": 1867,
+          "unchecked": true
         }
       ],
       "vo": "vo/b163.flac",
@@ -6714,7 +7037,13 @@
             "commons",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b164-0.jpg",
+          "credit": "www.rawpixel.com",
+          "source": "https://www.rawpixel.com/image/14643846/traffic-the-city-transportation-architecture-automobile",
+          "w": 1000,
+          "h": 667,
+          "unchecked": true
         }
       ],
       "kinetic": {
@@ -6738,7 +7067,13 @@
             "commons",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b165-0.jpg",
+          "credit": "yahoo.com",
+          "source": "https://www.yahoo.com/news/weather-news/articles/iowa-winter-storm-live-updates-125034561.html",
+          "w": 1200,
+          "h": 800,
+          "unchecked": true
         }
       ],
       "vo": "vo/b165.flac",
@@ -6760,7 +7095,7 @@
             "tmdb",
             "images"
           ],
-          "tries": 1
+          "tries": 2
         }
       ],
       "vo": "vo/b166.flac",
@@ -6797,7 +7132,13 @@
             "tmdb",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b167-0.jpg",
+          "credit": "etsy.com",
+          "source": "https://www.etsy.com/listing/4395555360/67-plants-vs-brainrot-meme-figurine-3d",
+          "w": 1588,
+          "h": 1588,
+          "unchecked": true
         }
       ],
       "kinetic": {
@@ -6926,7 +7267,13 @@
             "commons",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b171-0.jpg",
+          "credit": "vietnamnet.vn",
+          "source": "https://vietnamnet.vn/en/hcmc-still-facing-tense-traffic-state-2068962.html",
+          "w": 840,
+          "h": 660,
+          "unchecked": true
         },
         {
           "kind": "poster",
@@ -7052,7 +7399,13 @@
             "commons",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b174-0.jpg",
+          "credit": "stablediffusionweb.com",
+          "source": "https://stablediffusionweb.com/image/22691615-adult-woman-wearing-satin-pajamas",
+          "w": 1024,
+          "h": 1024,
+          "unchecked": true
         }
       ],
       "vo": "vo/b174.flac",
@@ -7075,7 +7428,13 @@
             "commons",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b175-0.jpg",
+          "credit": "carbuzz.com",
+          "source": "https://carbuzz.com/kia-tasman-toyota-tacoma-pickup-truck-comparison/",
+          "w": 1920,
+          "h": 1080,
+          "unchecked": true
         },
         {
           "kind": "photo",
@@ -7086,7 +7445,7 @@
             "images"
           ],
           "at": 8,
-          "tries": 1
+          "tries": 2
         }
       ],
       "vo": "vo/b175.flac",
@@ -7140,7 +7499,7 @@
             "images"
           ],
           "at": 14,
-          "tries": 1
+          "tries": 2
         }
       ],
       "vo": "vo/b176.flac",
@@ -7189,7 +7548,13 @@
             "commons",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b177-0.jpg",
+          "credit": "careers.zebo-sanitaer.de",
+          "source": "https://careers.zebo-sanitaer.de/pickup-pickup-truck/",
+          "w": 1920,
+          "h": 1080,
+          "unchecked": true
         }
       ],
       "vo": "vo/b177.flac",
@@ -7295,7 +7660,13 @@
             "tmdb",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b181-0.jpg",
+          "credit": "face2faceafrica.com",
+          "source": "https://face2faceafrica.com/article/a-look-at-ethiopias-historic-coffee-ritual-jebena-buna",
+          "w": 886,
+          "h": 625,
+          "unchecked": true
         }
       ],
       "vo": "vo/b181.flac",
@@ -7478,7 +7849,13 @@
             "images"
           ],
           "at": 14,
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b184-1.jpg",
+          "credit": "www.youtube.com",
+          "source": "https://www.youtube.com/watch?v=pE7ul8VwVrY",
+          "w": 1280,
+          "h": 720,
+          "unchecked": true
         }
       ],
       "vo": "vo/b184.flac",
@@ -7576,7 +7953,13 @@
             "tmdb",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b186-0.jpg",
+          "credit": "screenrant.com",
+          "source": "https://screenrant.com/tag/francesca-farago/",
+          "w": 2100,
+          "h": 2800,
+          "unchecked": true
         },
         {
           "kind": "photo",
@@ -7587,7 +7970,13 @@
             "images"
           ],
           "at": 10,
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b186-1.jpg",
+          "credit": "www.freepik.com",
+          "source": "https://www.freepik.com/premium-ai-image/red-screen-with-red-background-that-says-no-one-is-bottom-right-corner_354721708.htm",
+          "w": 996,
+          "h": 534,
+          "unchecked": true
         }
       ],
       "vo": "vo/b186.flac",
@@ -7661,7 +8050,13 @@
             "images"
           ],
           "at": 14,
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b188-1.jpg",
+          "credit": "motoplanete.com",
+          "source": "https://www.motoplanete.com/harley-davidson/8857/1870-Street-Glide-Special-Arctic-Blast-Limited-Edition-FLHXS-2021/contact.html",
+          "w": 1062,
+          "h": 651,
+          "unchecked": true
         }
       ],
       "vo": "vo/b188.flac",
@@ -7747,7 +8142,13 @@
             "commons",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b190-0.jpg",
+          "credit": "stockcake.com",
+          "source": "https://stockcake.com/i/urban-traffic-scene_675932_1128218",
+          "w": 1456,
+          "h": 816,
+          "unchecked": true
         },
         {
           "kind": "poster",
@@ -7932,7 +8333,13 @@
             "tmdb",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b194-0.jpg",
+          "credit": "Juror #2 (2024) / TMDB",
+          "source": "https://www.themoviedb.org/movie/1106739#utLESWj433xnIc1ss9TZjRI9SSl.jpg",
+          "w": 1867,
+          "h": 2800,
+          "unchecked": true
         }
       ],
       "lower": {
@@ -7962,7 +8369,13 @@
             "tmdb",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b195-0.jpg",
+          "credit": "travelgumbo.com",
+          "source": "https://www.travelgumbo.com/top-6-tips-for-the-best-airport-parking-anywhere-anytime/",
+          "w": 999,
+          "h": 510,
+          "unchecked": true
         },
         {
           "kind": "photo",
@@ -8022,7 +8435,13 @@
             "tmdb",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b196-0.jpg",
+          "credit": "www.vecteezy.com",
+          "source": "https://www.vecteezy.com/vector-art/91384891-new-york-city-outline-skyline-nyc-line-silhouette-usa-tourist-and-travel-concept",
+          "w": 1920,
+          "h": 1235,
+          "unchecked": true
         }
       ],
       "vo": "vo/b196.flac",
@@ -8127,11 +8546,11 @@
         1.44,
         1.76,
         2.08,
-        3.24,
-        4.08,
+        3.32,
+        4.24,
         4.48,
         4.64,
-        4.96,
+        5.04,
         5.36,
         5.52,
         5.68,
@@ -8170,7 +8589,13 @@
             "images"
           ],
           "at": 12,
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b199-1.jpg",
+          "credit": "www.nba.com",
+          "source": "https://www.nba.com/bucks/category/highlights",
+          "w": 1920,
+          "h": 1080,
+          "unchecked": true
         }
       ],
       "vo": "vo/b199.flac",
@@ -8214,7 +8639,13 @@
             "commons",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b200-0.jpg",
+          "credit": "spanscribblehub.blogspot.com",
+          "source": "https://spanscribblehub.blogspot.com/2022/02/izuku-midoriya-hero-suit.html",
+          "w": 1822,
+          "h": 2475,
+          "unchecked": true
         }
       ],
       "vo": "vo/b200.flac",
@@ -8248,7 +8679,13 @@
             "commons",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b201-0.jpg",
+          "credit": "www.thetechoutlook.com",
+          "source": "https://www.thetechoutlook.com/news/apps/youtube-announces-three-updates-to-the-youtube-partner-programme-will-be-applicable-from-1st-february/",
+          "w": 1024,
+          "h": 576,
+          "unchecked": true
         },
         {
           "kind": "photo",
@@ -8428,7 +8865,13 @@
             "tmdb",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b205-0.jpg",
+          "credit": "hawtcelebs.com",
+          "source": "https://www.hawtcelebs.com/francesca-capaldi-at-good-night-oppy-special-screening-in-los-angeles-11-10-2022/",
+          "w": 1200,
+          "h": 1404,
+          "unchecked": true
         },
         {
           "kind": "photo",
@@ -8593,7 +9036,7 @@
             "commons",
             "images"
           ],
-          "tries": 1
+          "tries": 2
         },
         {
           "kind": "photo",
@@ -8713,7 +9156,13 @@
             "commons",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b213-0.jpg",
+          "credit": "tumblr.com",
+          "source": "https://www.tumblr.com/newmarravanna/708316901903826944/the-beautiful-linda-bareham",
+          "w": 590,
+          "h": 1280,
+          "unchecked": true
         },
         {
           "kind": "photo",
@@ -8724,7 +9173,13 @@
             "images"
           ],
           "at": 10,
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b213-1.jpg",
+          "credit": "en.wikipedia.org",
+          "source": "https://en.wikipedia.org/wiki/File:Google_Drive_icon_(2020).svg",
+          "w": 2800,
+          "h": 2502,
+          "unchecked": true
         }
       ],
       "vo": "vo/b213.flac",
@@ -8765,7 +9220,7 @@
             "commons",
             "images"
           ],
-          "tries": 1
+          "tries": 2
         }
       ],
       "vo": "vo/b214.flac",
@@ -8801,7 +9256,13 @@
             "tmdb",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b215-0.jpg",
+          "credit": "chefsmeals.com",
+          "source": "https://chefsmeals.com/iced-coffee-drink-recipe/",
+          "w": 960,
+          "h": 1200,
+          "unchecked": true
         }
       ],
       "vo": "vo/b215.flac",
@@ -8923,7 +9384,13 @@
             "images"
           ],
           "at": 9,
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b218-1.jpg",
+          "credit": "themoviedb.org",
+          "source": "https://www.themoviedb.org/movie/969681-spider-man-brand-new-day/images/posters",
+          "w": 1768,
+          "h": 2652,
+          "unchecked": true
         }
       ],
       "vo": "vo/b218.flac",
@@ -8961,7 +9428,13 @@
             "commons",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b219-0.jpg",
+          "credit": "deviantart.com",
+          "source": "https://www.deviantart.com/marmakar/art/GTA-6-Lucia-Vice-City-Stories-Artwork-Style-1016096559",
+          "w": 1280,
+          "h": 1551,
+          "unchecked": true
         },
         {
           "kind": "photo",
@@ -8973,7 +9446,13 @@
             "images"
           ],
           "at": 14,
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b219-1.jpg",
+          "credit": "people.com",
+          "source": "https://people.com/who-is-jesse-sullivan-francesca-farago-8630432",
+          "w": 1500,
+          "h": 2000,
+          "unchecked": true
         }
       ],
       "vo": "vo/b219.flac",
@@ -9118,7 +9597,13 @@
             "commons",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b223-0.jpg",
+          "credit": "howtogeek.com",
+          "source": "https://www.howtogeek.com/italy-accidentally-blocked-google-drive/",
+          "w": 2100,
+          "h": 1400,
+          "unchecked": true
         },
         {
           "kind": "photo",
@@ -9129,7 +9614,13 @@
             "images"
           ],
           "at": 14,
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b223-1.jpg",
+          "credit": "birminghammail.co.uk",
+          "source": "https://www.birminghammail.co.uk/whats-on/music/gallery/photos-beyonce-mrs-carter-show-3181887",
+          "w": 1860,
+          "h": 1227,
+          "unchecked": true
         }
       ],
       "vo": "vo/b223.flac",
@@ -9176,7 +9667,13 @@
             "commons",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b224-0.jpg",
+          "credit": "vi.wikipedia.org",
+          "source": "https://vi.wikipedia.org/wiki/Google_Drive",
+          "w": 1280,
+          "h": 1144,
+          "unchecked": true
         }
       ],
       "vo": "vo/b224.flac",
@@ -9203,7 +9700,13 @@
             "commons",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b225-0.jpg",
+          "credit": "learncalifornia.org",
+          "source": "https://learncalifornia.org/carmel-by-the-sea-in-december/",
+          "w": 1365,
+          "h": 1024,
+          "unchecked": true
         },
         {
           "kind": "photo",
@@ -9215,7 +9718,13 @@
             "images"
           ],
           "at": 10,
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b225-1.jpg",
+          "credit": "es.vexels.com",
+          "source": "https://es.vexels.com/vectores/vista-previa/75563/coleccion-de-banderas-del-mundo",
+          "w": 1171,
+          "h": 1269,
+          "unchecked": true
         }
       ],
       "vo": "vo/b225.flac",
@@ -9331,7 +9840,13 @@
             "commons",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b228-0.jpg",
+          "credit": "us-west-1-ping-orig.iracing.com",
+          "source": "https://us-west-1-ping-orig.iracing.com/christmas-tree-no-background/free-christmas-tree-clip-art-download-free-christmas-tree-clip-art-png-8554",
+          "w": 1886,
+          "h": 2106,
+          "unchecked": true
         },
         {
           "kind": "photo",
@@ -9391,7 +9906,13 @@
             "commons",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b229-0.jpg",
+          "credit": "deviantart.com",
+          "source": "https://www.deviantart.com/thekingblader995/art/2025-Movie-Posters-7th-Edition-1278418589",
+          "w": 1192,
+          "h": 670,
+          "unchecked": true
         }
       ],
       "vo": "vo/b229.flac",
@@ -9427,7 +9948,13 @@
             "tmdb",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b230-0.jpg",
+          "credit": "who.com.au",
+          "source": "https://www.who.com.au/entertainment/streaming/bridgerton-francesca-story/",
+          "w": 1500,
+          "h": 1000,
+          "unchecked": true
         }
       ],
       "vo": "vo/b230.flac",
