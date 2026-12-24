@@ -663,7 +663,13 @@
             "commons",
             "images"
           ],
-          "tries": 2
+          "tries": 2,
+          "src": "assets/b07-0.jpg",
+          "credit": "storage.googleapis.com",
+          "source": "https://storage.googleapis.com/drskvgzhhwqfle/carmel-by-the-sea-beach-swimming.html",
+          "w": 1220,
+          "h": 813,
+          "reused": "b7-0"
         }
       ],
       "vo": "vo/b15.flac",
@@ -752,7 +758,13 @@
             "tmdb",
             "images"
           ],
-          "tries": 2
+          "tries": 2,
+          "src": "assets/b04-0.jpg",
+          "credit": "Frances Fisher / TMDB",
+          "source": "https://www.themoviedb.org/person/3713#3iNDgd54IIj8g8hGqhhUjM6TeWd.jpg",
+          "w": 1543,
+          "h": 2315,
+          "reused": "b4-0"
         }
       ],
       "vo": "vo/b17.flac",
@@ -791,12 +803,13 @@
             "images"
           ],
           "tries": 1,
-          "src": "assets/b19-0.jpg",
-          "credit": "vogue.com",
-          "source": "https://www.vogue.com/article/who-plays-francesca-bridgerton-in-bridgerton-season-3",
-          "w": 1248,
-          "h": 936,
-          "unchecked": true
+          "unchecked": true,
+          "src": "assets/b06-0.jpg",
+          "credit": "Francesca Eastwood / TMDB",
+          "source": "https://www.themoviedb.org/person/1274513#v9uMuqOotie3AtrenZPfRYML5bC.jpg",
+          "w": 1867,
+          "h": 2800,
+          "reused": "b6-0"
         },
         {
           "kind": "photo",
@@ -952,12 +965,12 @@
             "images"
           ],
           "tries": 1,
-          "src": "assets/b22-0.jpg",
-          "credit": "costumewall.com",
-          "source": "https://costumewall.com/title/fallout/",
-          "w": 1000,
-          "h": 1250,
-          "unchecked": true
+          "src": "assets/b11-0.jpg",
+          "credit": "Clint Eastwood / TMDB",
+          "source": "https://www.themoviedb.org/person/190#qbULP0F4gOlnQGxFSE51KWeKtPA.jpg",
+          "w": 1280,
+          "h": 1922,
+          "reused": "b11-0"
         },
         {
           "kind": "photo",
@@ -1116,7 +1129,13 @@
             "commons",
             "images"
           ],
-          "tries": 2
+          "tries": 2,
+          "src": "assets/b20-0.jpg",
+          "credit": "exploratoryglory.com",
+          "source": "https://www.exploratoryglory.com/travel-blog/guide-to-travel-carmel-by-the-sea",
+          "w": 2500,
+          "h": 1666,
+          "reused": "b20-0"
         }
       ],
       "vo": "vo/b26.flac",
@@ -1148,12 +1167,12 @@
             "images"
           ],
           "tries": 1,
-          "src": "assets/b27-0.jpg",
-          "credit": "detroitchinatown.org",
-          "source": "https://detroitchinatown.org/do-truck-drivers-get-paid-overtime-in-california/",
+          "src": "assets/b09-1.jpg",
+          "credit": "The Bridges of Madison County (1995) / TMDB",
+          "source": "https://www.themoviedb.org/movie/688#70N7NT8JPiOD2gr9BzRX8uXwcng.jpg",
           "w": 1920,
           "h": 1080,
-          "unchecked": true
+          "reused": "b9-1"
         },
         {
           "kind": "photo",
@@ -1776,7 +1795,13 @@
             "images"
           ],
           "at": 14,
-          "tries": 2
+          "tries": 2,
+          "src": "assets/b36-0.jpg",
+          "credit": "A Fistful of Dollars (1964) / TMDB",
+          "source": "https://www.themoviedb.org/movie/391#ajSdS9W7gqhYWeoFOZa9ZrbNx3V.jpg",
+          "w": 2800,
+          "h": 1575,
+          "reused": "b36-0"
         }
       ],
       "vo": "vo/b42.flac",
@@ -1936,7 +1961,13 @@
             "images"
           ],
           "at": 9,
-          "tries": 2
+          "tries": 2,
+          "src": "assets/b35-0.jpg",
+          "credit": "A Fistful of Dollars (1964) / TMDB",
+          "source": "https://www.themoviedb.org/movie/391#5atCNZkigxKfIU9hCPXo6BoZqAp.jpg",
+          "w": 1867,
+          "h": 2800,
+          "reused": "b35-0"
         }
       ],
       "vo": "vo/b45.flac",
@@ -2568,7 +2599,13 @@
             "commons",
             "images"
           ],
-          "tries": 2
+          "tries": 2,
+          "src": "assets/b50-0.jpg",
+          "credit": "A Fistful of Dollars (1964) / TMDB",
+          "source": "https://www.themoviedb.org/movie/391#lBwOEpwVeUAmrmglcstnaGcJq3Y.jpg",
+          "w": 1867,
+          "h": 2800,
+          "reused": "b50-0"
         },
         {
           "kind": "photo",
@@ -2863,7 +2900,13 @@
             "commons",
             "images"
           ],
-          "tries": 2
+          "tries": 2,
+          "src": "assets/b73-0.jpg",
+          "credit": "Dirty Harry (1971) / TMDB",
+          "source": "https://www.themoviedb.org/movie/984#l2QKoCF2sFCBRQxZyC0BavYUtid.jpg",
+          "w": 2800,
+          "h": 1575,
+          "reused": "b73-0"
         }
       ],
       "vo": "vo/b65.flac",
@@ -3125,12 +3168,12 @@
           ],
           "at": 10,
           "tries": 1,
-          "src": "assets/b72-1.jpg",
-          "credit": "pexels.com",
-          "source": "https://www.pexels.com/search/Shakira's+buttocks+in+bikini/",
-          "w": 2800,
-          "h": 1718,
-          "unchecked": true
+          "src": "assets/b14-0.jpg",
+          "credit": "Frances Fisher / TMDB",
+          "source": "https://www.themoviedb.org/person/3713#zT8EOr3fVw9j3mLH8LmJUJVPfMg.jpg",
+          "w": 630,
+          "h": 945,
+          "reused": "b14-0"
         }
       ],
       "vo": "vo/b72.flac",
@@ -3237,12 +3280,12 @@
             "images"
           ],
           "tries": 1,
-          "src": "assets/b74-0.jpg",
-          "credit": "uk.pinterest.com",
-          "source": "https://uk.pinterest.com/pin/17-jawdropping-christmas-yard-decorating-ideas-thatll-wow-your-neighbors--424042121182064290/",
-          "w": 1024,
-          "h": 1792,
-          "unchecked": true
+          "src": "assets/b61-1.jpg",
+          "credit": "Don Siegel / TMDB",
+          "source": "https://www.themoviedb.org/person/14773#wjhr8oJr3fVfOphN7lIlr0R6nF9.jpg",
+          "w": 1400,
+          "h": 2100,
+          "reused": "b61-1"
         }
       ],
       "vo": "vo/b74.flac",
@@ -3268,12 +3311,12 @@
             "images"
           ],
           "tries": 1,
-          "src": "assets/b75-0.jpg",
-          "credit": "en.wikipedia.org",
-          "source": "https://en.wikipedia.org/wiki/San_Diego",
-          "w": 1033,
-          "h": 1633,
-          "unchecked": true
+          "src": "assets/b68-0.jpg",
+          "credit": "Dirty Harry (1971) / TMDB",
+          "source": "https://www.themoviedb.org/movie/984#y9xIUJzpJsOjFSzuv4vGwvy3ZYl.jpg",
+          "w": 2800,
+          "h": 1575,
+          "reused": "b68-0"
         }
       ],
       "vo": "vo/b75.flac",
@@ -3356,7 +3399,13 @@
             "images"
           ],
           "at": 20,
-          "tries": 2
+          "tries": 2,
+          "src": "assets/b87-0.jpg",
+          "credit": "Dirty Harry (1971) / TMDB",
+          "source": "https://www.themoviedb.org/movie/984#cLuW60Tu4IiqWBhDtHuexEyv51j.jpg",
+          "w": 1600,
+          "h": 900,
+          "reused": "b87-0"
         }
       ],
       "lower": {
@@ -3580,7 +3629,13 @@
             "images"
           ],
           "at": 10,
-          "tries": 2
+          "tries": 2,
+          "src": "assets/b69-0.jpg",
+          "credit": "Jessica Walter / TMDB",
+          "source": "https://www.themoviedb.org/person/41232#dR7b2FmJGgjfSpwfz3AZzm6X13O.jpg",
+          "w": 1200,
+          "h": 1800,
+          "reused": "b69-0"
         }
       ],
       "lower": {
@@ -3625,7 +3680,13 @@
             "tmdb",
             "images"
           ],
-          "tries": 2
+          "tries": 2,
+          "src": "assets/b76-0.jpg",
+          "credit": "Clint Eastwood / TMDB",
+          "source": "https://www.themoviedb.org/person/190#kCzQmc8sJqlopeouSnINsC5Qzn1.jpg",
+          "w": 1000,
+          "h": 1500,
+          "reused": "b76-0"
         },
         {
           "kind": "photo",
@@ -3685,7 +3746,13 @@
             "commons",
             "images"
           ],
-          "tries": 2
+          "tries": 2,
+          "src": "assets/b77-0.jpg",
+          "credit": "Dirty Harry (1971) / TMDB",
+          "source": "https://www.themoviedb.org/movie/984#UHxxkYe9tRdiPu0JFgcEL5hmQ4.jpg",
+          "w": 1867,
+          "h": 2800,
+          "reused": "b77-0"
         }
       ],
       "vo": "vo/b84.flac",
@@ -3816,7 +3883,13 @@
             "tmdb",
             "images"
           ],
-          "tries": 2
+          "tries": 2,
+          "src": "assets/b02-0.jpg",
+          "credit": "Frances Fisher / TMDB",
+          "source": "https://www.themoviedb.org/person/3713#tsyGcoXGRNM8KGLpLG3OuxAyxx2.jpg",
+          "w": 894,
+          "h": 1340,
+          "reused": "b2-0"
         },
         {
           "kind": "photo",
@@ -3938,7 +4011,13 @@
             "tmdb",
             "images"
           ],
-          "tries": 2
+          "tries": 2,
+          "src": "assets/b01-1.jpg",
+          "credit": "Frances Fisher / TMDB",
+          "source": "https://www.themoviedb.org/person/3713#yH2G55OWRrq9nRoK4A0SIyDuvdy.jpg",
+          "w": 660,
+          "h": 988,
+          "reused": "b1-1"
         }
       ],
       "vo": "vo/b91.flac",
@@ -4140,7 +4219,13 @@
             "tmdb",
             "images"
           ],
-          "tries": 2
+          "tries": 2,
+          "src": "assets/b14-0.jpg",
+          "credit": "Frances Fisher / TMDB",
+          "source": "https://www.themoviedb.org/person/3713#zT8EOr3fVw9j3mLH8LmJUJVPfMg.jpg",
+          "w": 630,
+          "h": 945,
+          "reused": "b14-0"
         }
       ],
       "vo": "vo/b96.flac",
@@ -4403,12 +4488,12 @@
           ],
           "at": 10,
           "tries": 1,
-          "src": "assets/b102-1.jpg",
-          "credit": "seaart.ai",
-          "source": "https://www.seaart.ai/explore/detail/cjjc5094msb35k71hl70",
-          "w": 1553,
-          "h": 2800,
-          "unchecked": true
+          "src": "assets/b119-0.jpg",
+          "credit": "A Fistful of Dollars (1964) / TMDB",
+          "source": "https://www.themoviedb.org/movie/391#7NL2SCLmR8m4bckvTJlU1X7KdVa.jpg",
+          "w": 1280,
+          "h": 720,
+          "reused": "b119-0"
         }
       ],
       "vo": "vo/b102.flac",
@@ -4724,12 +4809,12 @@
             "images"
           ],
           "tries": 1,
-          "src": "assets/b109-0.jpg",
-          "credit": "mymodernmet.com",
-          "source": "https://mymodernmet.com/michelangelo-david-facts/",
-          "w": 750,
-          "h": 1125,
-          "unchecked": true
+          "src": "assets/b99-0.jpg",
+          "credit": "David Webb Peoples / TMDB",
+          "source": "https://www.themoviedb.org/person/7191#pmF9STG9uJZzNnwRuqIqDzKYTXf.jpg",
+          "w": 900,
+          "h": 1350,
+          "reused": "b99-0"
         },
         {
           "kind": "photo",
@@ -4741,7 +4826,13 @@
             "images"
           ],
           "at": 11,
-          "tries": 2
+          "tries": 2,
+          "src": "assets/b04-0.jpg",
+          "credit": "Frances Fisher / TMDB",
+          "source": "https://www.themoviedb.org/person/3713#3iNDgd54IIj8g8hGqhhUjM6TeWd.jpg",
+          "w": 1543,
+          "h": 2315,
+          "reused": "b4-0"
         }
       ],
       "year": 1983,
@@ -4833,12 +4924,12 @@
           ],
           "at": 11,
           "tries": 1,
-          "src": "assets/b111-1.jpg",
-          "credit": "www.jace.org.uk",
-          "source": "https://www.jace.org.uk/david-and-goliath-coloring-page/",
-          "w": 1251,
-          "h": 1500,
-          "unchecked": true
+          "src": "assets/b117-0.jpg",
+          "credit": "Unforgiven (1992) / TMDB",
+          "source": "https://www.themoviedb.org/movie/33#jDUPkNHa7LKEF2wPwRlR9zUKp4k.jpg",
+          "w": 1280,
+          "h": 720,
+          "reused": "b117-0"
         }
       ],
       "vo": "vo/b111.flac",
@@ -5043,7 +5134,13 @@
             "tmdb",
             "images"
           ],
-          "tries": 2
+          "tries": 2,
+          "src": "assets/b101-0.jpg",
+          "credit": "Joel Cox / TMDB",
+          "source": "https://www.themoviedb.org/person/384#sUl1DuP8F7WmNxnoRQwd2Q8B4uM.jpg",
+          "w": 1366,
+          "h": 2048,
+          "reused": "b101-0"
         }
       ],
       "vo": "vo/b116.flac",
@@ -5104,7 +5201,13 @@
             "commons",
             "images"
           ],
-          "tries": 2
+          "tries": 2,
+          "src": "assets/b49-1.jpg",
+          "credit": "A Fistful of Dollars (1964) / TMDB",
+          "source": "https://www.themoviedb.org/movie/391#1WpHOEFaOoP3cxVaPzEefcSLlJX.jpg",
+          "w": 1920,
+          "h": 1080,
+          "reused": "b49-1"
         },
         {
           "kind": "photo",
@@ -5192,12 +5295,12 @@
             "images"
           ],
           "tries": 1,
-          "src": "assets/b120-0.jpg",
-          "credit": "www.news18.com",
-          "source": "https://www.news18.com/cricket/live-india-vs-australia-score-updates-world-cup-2023-cricket-match-today-08-october-2023-ind-vs-aus-odi-scorecard-ma-chidambaram-stadium-chennai-livenews-8607758.html",
-          "w": 1200,
-          "h": 675,
-          "unchecked": true
+          "src": "assets/b47-1.jpg",
+          "credit": "A Fistful of Dollars (1964) / TMDB",
+          "source": "https://www.themoviedb.org/movie/391#tpmwYp7u1jpz2S6yhe7oTaT2Zl0.jpg",
+          "w": 1920,
+          "h": 1080,
+          "reused": "b47-1"
         },
         {
           "kind": "poster",
@@ -5355,12 +5458,12 @@
             "images"
           ],
           "tries": 1,
-          "src": "assets/b123-0.jpg",
-          "credit": "pinterest.com",
-          "source": "https://www.pinterest.com/pin/pom-pom-christmas-tree-how-to-make-mini-pom-poms-with-a-fork-keeping-it-simple--245446248427950854/",
-          "w": 736,
-          "h": 981,
-          "unchecked": true
+          "src": "assets/b02-0.jpg",
+          "credit": "Frances Fisher / TMDB",
+          "source": "https://www.themoviedb.org/person/3713#tsyGcoXGRNM8KGLpLG3OuxAyxx2.jpg",
+          "w": 894,
+          "h": 1340,
+          "reused": "b2-0"
         },
         {
           "kind": "photo",
@@ -5451,12 +5554,12 @@
             "images"
           ],
           "tries": 1,
-          "src": "assets/b125-0.jpg",
-          "credit": "www.craiyon.com",
-          "source": "https://www.craiyon.com/image/mwjRijcNSxGVQcfTIRmBZg",
-          "w": 1024,
-          "h": 1024,
-          "unchecked": true
+          "src": "assets/b99-0.jpg",
+          "credit": "David Webb Peoples / TMDB",
+          "source": "https://www.themoviedb.org/person/7191#pmF9STG9uJZzNnwRuqIqDzKYTXf.jpg",
+          "w": 900,
+          "h": 1350,
+          "reused": "b99-0"
         }
       ],
       "vo": "vo/b125.flac",
@@ -5660,12 +5763,12 @@
             "images"
           ],
           "tries": 1,
-          "src": "assets/b131-0.jpg",
-          "credit": "cars.truckstrend.com",
-          "source": "https://cars.truckstrend.com/pickup-trucks-for-sale-in-dallas-your-ultimate-guide-to-finding-the-perfect-ride/",
-          "w": 1573,
-          "h": 1048,
-          "unchecked": true
+          "src": "assets/b140-0.jpg",
+          "credit": "The Bridges of Madison County (1995) / TMDB",
+          "source": "https://www.themoviedb.org/movie/688#sjekoVTFX6r3vadEL5EmRxp4dpZ.jpg",
+          "w": 2800,
+          "h": 1575,
+          "reused": "b140-0"
         },
         {
           "kind": "photo",
@@ -5676,7 +5779,13 @@
             "images"
           ],
           "at": 8,
-          "tries": 2
+          "tries": 2,
+          "src": "assets/b141-0.jpg",
+          "credit": "The Bridges of Madison County (1995) / TMDB",
+          "source": "https://www.themoviedb.org/movie/688#6I3lo1acSKh6ENEXe7Xo2yBvLcd.jpg",
+          "w": 2800,
+          "h": 1575,
+          "reused": "b141-0"
         }
       ],
       "vo": "vo/b131.flac",
@@ -5728,7 +5837,13 @@
             "images"
           ],
           "at": 10,
-          "tries": 2
+          "tries": 2,
+          "src": "assets/b142-0.jpg",
+          "credit": "The Bridges of Madison County (1995) / TMDB",
+          "source": "https://www.themoviedb.org/movie/688#rvabPbgv2ybWxFAMiUjtiR6BPd9.jpg",
+          "w": 1867,
+          "h": 2800,
+          "reused": "b142-0"
         }
       ],
       "lower": {
@@ -5774,12 +5889,12 @@
             "images"
           ],
           "tries": 1,
-          "src": "assets/b133-0.jpg",
-          "credit": "pt.pngtree.com",
-          "source": "https://pt.pngtree.com/freepng/map-of-iowa-states-photo_13559316.html",
-          "w": 1200,
-          "h": 960,
-          "unchecked": true
+          "src": "assets/b153-0.jpg",
+          "credit": "The Bridges of Madison County (1995) / TMDB",
+          "source": "https://www.themoviedb.org/movie/688#vqqfZQBwqVfTAMrK7d4H3H6bvyk.jpg",
+          "w": 1920,
+          "h": 1080,
+          "reused": "b153-0"
         }
       ],
       "vo": "vo/b133.flac",
@@ -5811,12 +5926,12 @@
             "images"
           ],
           "tries": 1,
-          "src": "assets/b134-0.jpg",
-          "credit": "tippie.uiowa.edu",
-          "source": "https://tippie.uiowa.edu/about/who-we-are",
-          "w": 1312,
-          "h": 1312,
-          "unchecked": true
+          "src": "assets/b128-0.jpg",
+          "credit": "The Bridges of Madison County (1995) / TMDB",
+          "source": "https://www.themoviedb.org/movie/688#3AbX7ggwaugyefxcJwuherbGptz.jpg",
+          "w": 2800,
+          "h": 1575,
+          "reused": "b128-0"
         }
       ],
       "vo": "vo/b134.flac",
@@ -5850,12 +5965,12 @@
             "images"
           ],
           "tries": 1,
-          "src": "assets/b135-0.jpg",
-          "credit": "www.youtube.com",
-          "source": "https://www.youtube.com/watch?v=MkOwSBZSaZg",
-          "w": 1280,
-          "h": 720,
-          "unchecked": true
+          "src": "assets/b128-1.jpg",
+          "credit": "The Bridges of Madison County (1995) / TMDB",
+          "source": "https://www.themoviedb.org/movie/688#aCBrhOQjhG397GLkEZ49zReQEKX.jpg",
+          "w": 1000,
+          "h": 1500,
+          "reused": "b128-1"
         }
       ],
       "vo": "vo/b135.flac",
@@ -5899,12 +6014,12 @@
           ],
           "at": 8,
           "tries": 1,
-          "src": "assets/b136-1.jpg",
-          "credit": "carbuzz.com",
-          "source": "https://carbuzz.com/cars/hybrid-trucks/",
+          "src": "assets/b154-0.jpg",
+          "credit": "The Bridges of Madison County (1995) / TMDB",
+          "source": "https://www.themoviedb.org/movie/688#icKtei2gU2D6dHueIwvVEyfT8OF.jpg",
           "w": 2800,
-          "h": 1866,
-          "unchecked": true
+          "h": 1575,
+          "reused": "b154-0"
         }
       ],
       "vo": "vo/b136.flac",
@@ -5942,12 +6057,12 @@
             "images"
           ],
           "tries": 1,
-          "src": "assets/b137-0.jpg",
-          "credit": "pexels.com",
-          "source": "https://www.pexels.com/search/traffic/",
-          "w": 2800,
-          "h": 1721,
-          "unchecked": true
+          "src": "assets/b155-0.jpg",
+          "credit": "The Bridges of Madison County (1995) / TMDB",
+          "source": "https://www.themoviedb.org/movie/688#8TfLAfIh5Qxp2J4ZjOafHYhWtDb.jpg",
+          "w": 800,
+          "h": 1200,
+          "reused": "b155-0"
         }
       ],
       "vo": "vo/b137.flac",
@@ -6015,12 +6130,12 @@
             "images"
           ],
           "tries": 1,
-          "src": "assets/b139-0.jpg",
-          "credit": "ifoodreal.com",
-          "source": "https://ifoodreal.com/healthy-banana-chocolate-chip-muffins/",
-          "w": 768,
-          "h": 1152,
-          "unchecked": true
+          "src": "assets/b50-1.jpg",
+          "credit": "Sergio Leone / TMDB",
+          "source": "https://www.themoviedb.org/person/4385#xF5CF2S7bdGbNQ2tGmGtB0Q2H8m.jpg",
+          "w": 589,
+          "h": 883,
+          "reused": "b50-1"
         },
         {
           "kind": "photo",
@@ -6277,12 +6392,12 @@
             "images"
           ],
           "tries": 1,
-          "src": "assets/b144-0.jpg",
-          "credit": "www.pinterest.com",
-          "source": "https://www.pinterest.com/pin/starship-concept--45528646226985545/",
-          "w": 600,
-          "h": 580,
-          "unchecked": true
+          "src": "assets/b169-0.jpg",
+          "credit": "The Bridges of Madison County (1995) / TMDB",
+          "source": "https://www.themoviedb.org/movie/688#mhp6jOGAU3KhTTzQ5sfpVr2gKCH.jpg",
+          "w": 2800,
+          "h": 1575,
+          "reused": "b169-0"
         }
       ],
       "vo": "vo/b144.flac",
@@ -6351,11 +6466,12 @@
             "images"
           ],
           "tries": 1,
-          "src": "assets/b146-0.jpg",
-          "credit": "pixabay.com",
-          "source": "https://pixabay.com/images/search/traffic+control/",
-          "w": 1280,
-          "h": 853
+          "src": "assets/b170-0.jpg",
+          "credit": "The Bridges of Madison County (1995) / TMDB",
+          "source": "https://www.themoviedb.org/movie/688#adbwZQfDT8dkK9GcuSHg6giPkqs.jpg",
+          "w": 2800,
+          "h": 1575,
+          "reused": "b170-0"
         }
       ],
       "vo": "vo/b146.flac",
@@ -6379,12 +6495,12 @@
             "images"
           ],
           "tries": 1,
-          "src": "assets/b147-0.jpg",
-          "credit": "nbdps.org",
-          "source": "https://nbdps.org/es/centros-de-estudio/iowa/",
-          "w": 768,
-          "h": 513,
-          "unchecked": true
+          "src": "assets/b171-1.jpg",
+          "credit": "The Bridges of Madison County (1995) / TMDB",
+          "source": "https://www.themoviedb.org/movie/688#qMWth4NXqT7SUcqllOJP3DsnG6a.jpg",
+          "w": 1026,
+          "h": 1539,
+          "reused": "b171-1"
         }
       ],
       "vo": "vo/b147.flac",
@@ -6434,7 +6550,13 @@
             "images"
           ],
           "at": 8,
-          "tries": 2
+          "tries": 2,
+          "src": "assets/b136-0.jpg",
+          "credit": "mubi.com",
+          "source": "https://mubi.com/en/cast/jim-haynie",
+          "w": 1280,
+          "h": 1519,
+          "reused": "b136-0"
         }
       ],
       "lower": {
@@ -6476,12 +6598,12 @@
             "images"
           ],
           "tries": 1,
-          "src": "assets/b149-0.jpg",
-          "credit": "pickup.truckstrend.com",
-          "source": "https://pickup.truckstrend.com/pickup-trucks-dodge-a-legacy-of-power-and-performance/",
-          "w": 1920,
-          "h": 1280,
-          "unchecked": true
+          "src": "assets/b176-0.jpg",
+          "credit": "The Bridges of Madison County (1995) / TMDB",
+          "source": "https://www.themoviedb.org/movie/688#iLjh2A2m44V2eCtG3lhWxBFSRGU.jpg",
+          "w": 1600,
+          "h": 900,
+          "reused": "b176-0"
         },
         {
           "kind": "photo",
@@ -6493,12 +6615,12 @@
           ],
           "at": 10,
           "tries": 1,
-          "src": "assets/b149-1.jpg",
-          "credit": "detroitchinatown.org",
-          "source": "https://detroitchinatown.org/what-does-a-traffic-camera-look-like/",
-          "w": 2176,
-          "h": 1224,
-          "unchecked": true
+          "src": "assets/b192-0.jpg",
+          "credit": "The Bridges of Madison County (1995) / TMDB",
+          "source": "https://www.themoviedb.org/movie/688#7qY4YjMeDityQcftHwBYFD5ZvWK.jpg",
+          "w": 1536,
+          "h": 864,
+          "reused": "b192-0"
         }
       ],
       "vo": "vo/b149.flac",
@@ -6538,12 +6660,12 @@
             "images"
           ],
           "tries": 1,
-          "src": "assets/b150-0.jpg",
-          "credit": "aol.com",
-          "source": "https://www.aol.com/articles/iowa-weather-snow-totals-3-215610000.html",
-          "w": 1280,
-          "h": 720,
-          "unchecked": true
+          "src": "assets/b203-0.jpg",
+          "credit": "The Bridges of Madison County (1995) / TMDB",
+          "source": "https://www.themoviedb.org/movie/688#etyQQpno01EM0Vr1E3NoPgBdcEC.jpg",
+          "w": 2240,
+          "h": 1260,
+          "reused": "b203-0"
         }
       ],
       "vo": "vo/b150.flac",
@@ -6574,12 +6696,12 @@
             "images"
           ],
           "tries": 1,
-          "src": "assets/b151-0.jpg",
-          "credit": "hbhospital.org",
-          "source": "https://hbhospital.org/huntington-beach-hospital-nationally-recognized-by-healthgrades-for-specialty-care-and-patient-safety-excellence/",
-          "w": 960,
-          "h": 600,
-          "unchecked": true
+          "src": "assets/b48-0.jpg",
+          "credit": "Sergio Leone / TMDB",
+          "source": "https://www.themoviedb.org/person/4385#5LsHPXYnix6TVxRgbHGhLVu84rH.jpg",
+          "w": 600,
+          "h": 900,
+          "reused": "b48-0"
         }
       ],
       "vo": "vo/b151.flac",
@@ -6767,12 +6889,12 @@
             "images"
           ],
           "tries": 1,
-          "src": "assets/b156-0.jpg",
-          "credit": "newsinfo.inquirer.net",
-          "source": "https://newsinfo.inquirer.net/2153982/mmda-on-permanent-solution-to-traffic-time-to-decongest-metro-manila",
-          "w": 2560,
-          "h": 1703,
-          "unchecked": true
+          "src": "assets/b212-0.jpg",
+          "credit": "The Bridges of Madison County (1995) / TMDB",
+          "source": "https://www.themoviedb.org/movie/688#pDQMlsJwQKXrqlRp9phQeU2Bkl9.jpg",
+          "w": 1575,
+          "h": 886,
+          "reused": "b212-0"
         }
       ],
       "vo": "vo/b156.flac",
@@ -6868,12 +6990,12 @@
             "images"
           ],
           "tries": 1,
-          "src": "assets/b159-0.jpg",
-          "credit": "www.etsy.com",
-          "source": "https://www.etsy.com/listing/4645897849/sunbeam-cat-wall-art-hand-painted",
-          "w": 794,
-          "h": 794,
-          "unchecked": true
+          "src": "assets/b222-0.jpg",
+          "credit": "The Bridges of Madison County (1995) / TMDB",
+          "source": "https://www.themoviedb.org/movie/688#yUonmlBcy38h1J2yuockIqJoMdV.jpg",
+          "w": 1365,
+          "h": 767,
+          "reused": "b222-0"
         }
       ],
       "vo": "vo/b159.flac",
@@ -6900,7 +7022,13 @@
             "commons",
             "images"
           ],
-          "tries": 2
+          "tries": 2,
+          "src": "assets/b23-0.jpg",
+          "credit": "The Bridges of Madison County (1995) / TMDB",
+          "source": "https://www.themoviedb.org/movie/688#4TnGcUsyd6ixuLWHaaEG5BGkAIp.jpg",
+          "w": 2800,
+          "h": 1575,
+          "reused": "b23-0"
         }
       ],
       "vo": "vo/b160.flac",
@@ -6959,12 +7087,12 @@
             "images"
           ],
           "tries": 1,
-          "src": "assets/b162-0.jpg",
-          "credit": "mael.wolfgang-janssen.de",
-          "source": "https://mael.wolfgang-janssen.de/trucks-trucks-deutschland-best-trucks-of-2025-and-2026/",
-          "w": 2048,
-          "h": 1152,
-          "unchecked": true
+          "src": "assets/b155-0.jpg",
+          "credit": "The Bridges of Madison County (1995) / TMDB",
+          "source": "https://www.themoviedb.org/movie/688#8TfLAfIh5Qxp2J4ZjOafHYhWtDb.jpg",
+          "w": 800,
+          "h": 1200,
+          "reused": "b155-0"
         }
       ],
       "vo": "vo/b162.flac",
@@ -6998,12 +7126,12 @@
             "images"
           ],
           "tries": 1,
-          "src": "assets/b163-0.jpg",
-          "credit": "unsplash.com",
-          "source": "https://unsplash.com/s/photos/pickup-truck",
+          "src": "assets/b169-0.jpg",
+          "credit": "The Bridges of Madison County (1995) / TMDB",
+          "source": "https://www.themoviedb.org/movie/688#mhp6jOGAU3KhTTzQ5sfpVr2gKCH.jpg",
           "w": 2800,
-          "h": 1867,
-          "unchecked": true
+          "h": 1575,
+          "reused": "b169-0"
         }
       ],
       "vo": "vo/b163.flac",
@@ -7038,12 +7166,12 @@
             "images"
           ],
           "tries": 1,
-          "src": "assets/b164-0.jpg",
-          "credit": "www.rawpixel.com",
-          "source": "https://www.rawpixel.com/image/14643846/traffic-the-city-transportation-architecture-automobile",
-          "w": 1000,
-          "h": 667,
-          "unchecked": true
+          "src": "assets/b170-0.jpg",
+          "credit": "The Bridges of Madison County (1995) / TMDB",
+          "source": "https://www.themoviedb.org/movie/688#adbwZQfDT8dkK9GcuSHg6giPkqs.jpg",
+          "w": 2800,
+          "h": 1575,
+          "reused": "b170-0"
         }
       ],
       "kinetic": {
@@ -7068,12 +7196,12 @@
             "images"
           ],
           "tries": 1,
-          "src": "assets/b165-0.jpg",
-          "credit": "yahoo.com",
-          "source": "https://www.yahoo.com/news/weather-news/articles/iowa-winter-storm-live-updates-125034561.html",
-          "w": 1200,
-          "h": 800,
-          "unchecked": true
+          "src": "assets/b171-1.jpg",
+          "credit": "The Bridges of Madison County (1995) / TMDB",
+          "source": "https://www.themoviedb.org/movie/688#qMWth4NXqT7SUcqllOJP3DsnG6a.jpg",
+          "w": 1026,
+          "h": 1539,
+          "reused": "b171-1"
         }
       ],
       "vo": "vo/b165.flac",
@@ -7095,7 +7223,13 @@
             "tmdb",
             "images"
           ],
-          "tries": 2
+          "tries": 2,
+          "src": "assets/b148-0.jpg",
+          "credit": "www.listal.com",
+          "source": "https://www.listal.com/viewimage/22442196",
+          "w": 1118,
+          "h": 629,
+          "reused": "b148-0"
         }
       ],
       "vo": "vo/b166.flac",
@@ -7133,12 +7267,12 @@
             "images"
           ],
           "tries": 1,
-          "src": "assets/b167-0.jpg",
-          "credit": "etsy.com",
-          "source": "https://www.etsy.com/listing/4395555360/67-plants-vs-brainrot-meme-figurine-3d",
-          "w": 1588,
-          "h": 1588,
-          "unchecked": true
+          "src": "assets/b36-1.jpg",
+          "credit": "Sergio Leone / TMDB",
+          "source": "https://www.themoviedb.org/person/4385#ufmrt45oBeimYjgNRWtZdSrwyJR.jpg",
+          "w": 623,
+          "h": 935,
+          "reused": "b36-1"
         }
       ],
       "kinetic": {
@@ -7268,12 +7402,12 @@
             "images"
           ],
           "tries": 1,
-          "src": "assets/b171-0.jpg",
-          "credit": "vietnamnet.vn",
-          "source": "https://vietnamnet.vn/en/hcmc-still-facing-tense-traffic-state-2068962.html",
-          "w": 840,
-          "h": 660,
-          "unchecked": true
+          "src": "assets/b154-0.jpg",
+          "credit": "The Bridges of Madison County (1995) / TMDB",
+          "source": "https://www.themoviedb.org/movie/688#icKtei2gU2D6dHueIwvVEyfT8OF.jpg",
+          "w": 2800,
+          "h": 1575,
+          "reused": "b154-0"
         },
         {
           "kind": "poster",
@@ -7400,12 +7534,12 @@
             "images"
           ],
           "tries": 1,
-          "src": "assets/b174-0.jpg",
-          "credit": "stablediffusionweb.com",
-          "source": "https://stablediffusionweb.com/image/22691615-adult-woman-wearing-satin-pajamas",
-          "w": 1024,
-          "h": 1024,
-          "unchecked": true
+          "src": "assets/b153-0.jpg",
+          "credit": "The Bridges of Madison County (1995) / TMDB",
+          "source": "https://www.themoviedb.org/movie/688#vqqfZQBwqVfTAMrK7d4H3H6bvyk.jpg",
+          "w": 1920,
+          "h": 1080,
+          "reused": "b153-0"
         }
       ],
       "vo": "vo/b174.flac",
@@ -7429,12 +7563,12 @@
             "images"
           ],
           "tries": 1,
-          "src": "assets/b175-0.jpg",
-          "credit": "carbuzz.com",
-          "source": "https://carbuzz.com/kia-tasman-toyota-tacoma-pickup-truck-comparison/",
-          "w": 1920,
-          "h": 1080,
-          "unchecked": true
+          "src": "assets/b142-0.jpg",
+          "credit": "The Bridges of Madison County (1995) / TMDB",
+          "source": "https://www.themoviedb.org/movie/688#rvabPbgv2ybWxFAMiUjtiR6BPd9.jpg",
+          "w": 1867,
+          "h": 2800,
+          "reused": "b142-0"
         },
         {
           "kind": "photo",
@@ -7445,7 +7579,13 @@
             "images"
           ],
           "at": 8,
-          "tries": 2
+          "tries": 2,
+          "src": "assets/b141-0.jpg",
+          "credit": "The Bridges of Madison County (1995) / TMDB",
+          "source": "https://www.themoviedb.org/movie/688#6I3lo1acSKh6ENEXe7Xo2yBvLcd.jpg",
+          "w": 2800,
+          "h": 1575,
+          "reused": "b141-0"
         }
       ],
       "vo": "vo/b175.flac",
@@ -7499,7 +7639,13 @@
             "images"
           ],
           "at": 14,
-          "tries": 2
+          "tries": 2,
+          "src": "assets/b161-0.jpg",
+          "credit": "brew.tv",
+          "source": "https://www.brew.tv/us/collection/235830-jim-haynie-movies",
+          "w": 1120,
+          "h": 630,
+          "reused": "b161-0"
         }
       ],
       "vo": "vo/b176.flac",
@@ -7549,12 +7695,12 @@
             "images"
           ],
           "tries": 1,
-          "src": "assets/b177-0.jpg",
-          "credit": "careers.zebo-sanitaer.de",
-          "source": "https://careers.zebo-sanitaer.de/pickup-pickup-truck/",
-          "w": 1920,
-          "h": 1080,
-          "unchecked": true
+          "src": "assets/b140-0.jpg",
+          "credit": "The Bridges of Madison County (1995) / TMDB",
+          "source": "https://www.themoviedb.org/movie/688#sjekoVTFX6r3vadEL5EmRxp4dpZ.jpg",
+          "w": 2800,
+          "h": 1575,
+          "reused": "b140-0"
         }
       ],
       "vo": "vo/b177.flac",
@@ -7661,12 +7807,12 @@
             "images"
           ],
           "tries": 1,
-          "src": "assets/b181-0.jpg",
-          "credit": "face2faceafrica.com",
-          "source": "https://face2faceafrica.com/article/a-look-at-ethiopias-historic-coffee-ritual-jebena-buna",
-          "w": 886,
-          "h": 625,
-          "unchecked": true
+          "src": "assets/b205-0.jpg",
+          "credit": "hawtcelebs.com",
+          "source": "https://www.hawtcelebs.com/francesca-capaldi-at-good-night-oppy-special-screening-in-los-angeles-11-10-2022/",
+          "w": 1200,
+          "h": 1404,
+          "reused": "b205-0"
         }
       ],
       "vo": "vo/b181.flac",
@@ -7850,12 +7996,12 @@
           ],
           "at": 14,
           "tries": 1,
-          "src": "assets/b184-1.jpg",
-          "credit": "www.youtube.com",
-          "source": "https://www.youtube.com/watch?v=pE7ul8VwVrY",
-          "w": 1280,
-          "h": 720,
-          "unchecked": true
+          "src": "assets/b01-1.jpg",
+          "credit": "Frances Fisher / TMDB",
+          "source": "https://www.themoviedb.org/person/3713#yH2G55OWRrq9nRoK4A0SIyDuvdy.jpg",
+          "w": 660,
+          "h": 988,
+          "reused": "b1-1"
         }
       ],
       "vo": "vo/b184.flac",
@@ -7954,12 +8100,13 @@
             "images"
           ],
           "tries": 1,
-          "src": "assets/b186-0.jpg",
-          "credit": "screenrant.com",
-          "source": "https://screenrant.com/tag/francesca-farago/",
-          "w": 2100,
-          "h": 2800,
-          "unchecked": true
+          "unchecked": true,
+          "src": "assets/b05-0.jpg",
+          "credit": "Francesca Eastwood / TMDB",
+          "source": "https://www.themoviedb.org/person/1274513#stVF1cGuXJliykckGShBCscgaFq.jpg",
+          "w": 1200,
+          "h": 1800,
+          "reused": "b5-0"
         },
         {
           "kind": "photo",
@@ -7971,12 +8118,12 @@
           ],
           "at": 10,
           "tries": 1,
-          "src": "assets/b186-1.jpg",
-          "credit": "www.freepik.com",
-          "source": "https://www.freepik.com/premium-ai-image/red-screen-with-red-background-that-says-no-one-is-bottom-right-corner_354721708.htm",
-          "w": 996,
-          "h": 534,
-          "unchecked": true
+          "src": "assets/b193-0.jpg",
+          "credit": "Juror #2 (2024) / TMDB",
+          "source": "https://www.themoviedb.org/movie/1106739#5VICHgKNmSzCEdpgYPLyYROUmOz.jpg",
+          "w": 1920,
+          "h": 1080,
+          "reused": "b193-0"
         }
       ],
       "vo": "vo/b186.flac",
@@ -8051,12 +8198,12 @@
           ],
           "at": 14,
           "tries": 1,
-          "src": "assets/b188-1.jpg",
-          "credit": "motoplanete.com",
-          "source": "https://www.motoplanete.com/harley-davidson/8857/1870-Street-Glide-Special-Arctic-Blast-Limited-Edition-FLHXS-2021/contact.html",
-          "w": 1062,
-          "h": 651,
-          "unchecked": true
+          "src": "assets/b203-0.jpg",
+          "credit": "The Bridges of Madison County (1995) / TMDB",
+          "source": "https://www.themoviedb.org/movie/688#etyQQpno01EM0Vr1E3NoPgBdcEC.jpg",
+          "w": 2240,
+          "h": 1260,
+          "reused": "b203-0"
         }
       ],
       "vo": "vo/b188.flac",
@@ -8143,12 +8290,12 @@
             "images"
           ],
           "tries": 1,
-          "src": "assets/b190-0.jpg",
-          "credit": "stockcake.com",
-          "source": "https://stockcake.com/i/urban-traffic-scene_675932_1128218",
-          "w": 1456,
-          "h": 816,
-          "unchecked": true
+          "src": "assets/b176-0.jpg",
+          "credit": "The Bridges of Madison County (1995) / TMDB",
+          "source": "https://www.themoviedb.org/movie/688#iLjh2A2m44V2eCtG3lhWxBFSRGU.jpg",
+          "w": 1600,
+          "h": 900,
+          "reused": "b176-0"
         },
         {
           "kind": "poster",
@@ -8370,12 +8517,12 @@
             "images"
           ],
           "tries": 1,
-          "src": "assets/b195-0.jpg",
-          "credit": "travelgumbo.com",
-          "source": "https://www.travelgumbo.com/top-6-tips-for-the-best-airport-parking-anywhere-anytime/",
-          "w": 999,
-          "h": 510,
-          "unchecked": true
+          "src": "assets/b03-0.jpg",
+          "credit": "Francesca Eastwood / TMDB",
+          "source": "https://www.themoviedb.org/person/1274513#6gfWW8t1PG5ZaHPQxolHvN7pXnd.jpg",
+          "w": 1867,
+          "h": 2800,
+          "reused": "b3-0"
         },
         {
           "kind": "photo",
@@ -8436,12 +8583,12 @@
             "images"
           ],
           "tries": 1,
-          "src": "assets/b196-0.jpg",
-          "credit": "www.vecteezy.com",
-          "source": "https://www.vecteezy.com/vector-art/91384891-new-york-city-outline-skyline-nyc-line-silhouette-usa-tourist-and-travel-concept",
-          "w": 1920,
-          "h": 1235,
-          "unchecked": true
+          "src": "assets/b190-1.jpg",
+          "credit": "Juror #2 (2024) / TMDB",
+          "source": "https://www.themoviedb.org/movie/1106739#cNEqVfI9ewJxR2ZyMTSYLEh3Lw2.jpg",
+          "w": 1867,
+          "h": 2800,
+          "reused": "b190-1"
         }
       ],
       "vo": "vo/b196.flac",
@@ -8590,12 +8737,12 @@
           ],
           "at": 12,
           "tries": 1,
-          "src": "assets/b199-1.jpg",
-          "credit": "www.nba.com",
-          "source": "https://www.nba.com/bucks/category/highlights",
-          "w": 1920,
-          "h": 1080,
-          "unchecked": true
+          "src": "assets/b14-0.jpg",
+          "credit": "Frances Fisher / TMDB",
+          "source": "https://www.themoviedb.org/person/3713#zT8EOr3fVw9j3mLH8LmJUJVPfMg.jpg",
+          "w": 630,
+          "h": 945,
+          "reused": "b14-0"
         }
       ],
       "vo": "vo/b199.flac",
@@ -8640,12 +8787,12 @@
             "images"
           ],
           "tries": 1,
-          "src": "assets/b200-0.jpg",
-          "credit": "spanscribblehub.blogspot.com",
-          "source": "https://spanscribblehub.blogspot.com/2022/02/izuku-midoriya-hero-suit.html",
-          "w": 1822,
-          "h": 2475,
-          "unchecked": true
+          "src": "assets/b194-0.jpg",
+          "credit": "Juror #2 (2024) / TMDB",
+          "source": "https://www.themoviedb.org/movie/1106739#utLESWj433xnIc1ss9TZjRI9SSl.jpg",
+          "w": 1867,
+          "h": 2800,
+          "reused": "b194-0"
         }
       ],
       "vo": "vo/b200.flac",
@@ -8680,12 +8827,12 @@
             "images"
           ],
           "tries": 1,
-          "src": "assets/b201-0.jpg",
-          "credit": "www.thetechoutlook.com",
-          "source": "https://www.thetechoutlook.com/news/apps/youtube-announces-three-updates-to-the-youtube-partner-programme-will-be-applicable-from-1st-february/",
-          "w": 1024,
-          "h": 576,
-          "unchecked": true
+          "src": "assets/b192-0.jpg",
+          "credit": "The Bridges of Madison County (1995) / TMDB",
+          "source": "https://www.themoviedb.org/movie/688#7qY4YjMeDityQcftHwBYFD5ZvWK.jpg",
+          "w": 1536,
+          "h": 864,
+          "reused": "b192-0"
         },
         {
           "kind": "photo",
@@ -9036,7 +9183,13 @@
             "commons",
             "images"
           ],
-          "tries": 2
+          "tries": 2,
+          "src": "assets/b222-0.jpg",
+          "credit": "The Bridges of Madison County (1995) / TMDB",
+          "source": "https://www.themoviedb.org/movie/688#yUonmlBcy38h1J2yuockIqJoMdV.jpg",
+          "w": 1365,
+          "h": 767,
+          "reused": "b222-0"
         },
         {
           "kind": "photo",
@@ -9157,12 +9310,12 @@
             "images"
           ],
           "tries": 1,
-          "src": "assets/b213-0.jpg",
-          "credit": "tumblr.com",
-          "source": "https://www.tumblr.com/newmarravanna/708316901903826944/the-beautiful-linda-bareham",
-          "w": 590,
-          "h": 1280,
-          "unchecked": true
+          "src": "assets/b220-0.jpg",
+          "credit": "Clint Eastwood / TMDB",
+          "source": "https://www.themoviedb.org/person/190#1xbZCKw9zIHwxaFp73OX8ALmO85.jpg",
+          "w": 750,
+          "h": 1125,
+          "reused": "b220-0"
         },
         {
           "kind": "photo",
@@ -9174,12 +9327,12 @@
           ],
           "at": 10,
           "tries": 1,
-          "src": "assets/b213-1.jpg",
-          "credit": "en.wikipedia.org",
-          "source": "https://en.wikipedia.org/wiki/File:Google_Drive_icon_(2020).svg",
-          "w": 2800,
-          "h": 2502,
-          "unchecked": true
+          "src": "assets/b204-0.jpg",
+          "credit": "Clint Eastwood / TMDB",
+          "source": "https://www.themoviedb.org/person/190#iTvT15g0s4k3aZqlZRjvwSBn9yE.jpg",
+          "w": 639,
+          "h": 958,
+          "reused": "b204-0"
         }
       ],
       "vo": "vo/b213.flac",
@@ -9220,7 +9373,13 @@
             "commons",
             "images"
           ],
-          "tries": 2
+          "tries": 2,
+          "src": "assets/b83-1.jpg",
+          "credit": "seemonterey.com",
+          "source": "https://www.seemonterey.com/destinations/carmel-by-the-sea/",
+          "w": 1600,
+          "h": 1023,
+          "reused": "b83-1"
         }
       ],
       "vo": "vo/b214.flac",
@@ -9257,12 +9416,12 @@
             "images"
           ],
           "tries": 1,
-          "src": "assets/b215-0.jpg",
-          "credit": "chefsmeals.com",
-          "source": "https://chefsmeals.com/iced-coffee-drink-recipe/",
-          "w": 960,
-          "h": 1200,
-          "unchecked": true
+          "src": "assets/b04-0.jpg",
+          "credit": "Frances Fisher / TMDB",
+          "source": "https://www.themoviedb.org/person/3713#3iNDgd54IIj8g8hGqhhUjM6TeWd.jpg",
+          "w": 1543,
+          "h": 2315,
+          "reused": "b4-0"
         }
       ],
       "vo": "vo/b215.flac",
@@ -9429,12 +9588,12 @@
             "images"
           ],
           "tries": 1,
-          "src": "assets/b219-0.jpg",
-          "credit": "deviantart.com",
-          "source": "https://www.deviantart.com/marmakar/art/GTA-6-Lucia-Vice-City-Stories-Artwork-Style-1016096559",
-          "w": 1280,
-          "h": 1551,
-          "unchecked": true
+          "src": "assets/b209-0.jpg",
+          "credit": "Clint Eastwood / TMDB",
+          "source": "https://www.themoviedb.org/person/190#yUHRHdYpcADqcogJrkJVR177e3s.jpg",
+          "w": 840,
+          "h": 1260,
+          "reused": "b209-0"
         },
         {
           "kind": "photo",
@@ -9447,12 +9606,12 @@
           ],
           "at": 14,
           "tries": 1,
-          "src": "assets/b219-1.jpg",
-          "credit": "people.com",
-          "source": "https://people.com/who-is-jesse-sullivan-francesca-farago-8630432",
-          "w": 1500,
-          "h": 2000,
-          "unchecked": true
+          "src": "assets/b205-0.jpg",
+          "credit": "hawtcelebs.com",
+          "source": "https://www.hawtcelebs.com/francesca-capaldi-at-good-night-oppy-special-screening-in-los-angeles-11-10-2022/",
+          "w": 1200,
+          "h": 1404,
+          "reused": "b205-0"
         }
       ],
       "vo": "vo/b219.flac",
@@ -9598,12 +9757,12 @@
             "images"
           ],
           "tries": 1,
-          "src": "assets/b223-0.jpg",
-          "credit": "howtogeek.com",
-          "source": "https://www.howtogeek.com/italy-accidentally-blocked-google-drive/",
-          "w": 2100,
-          "h": 1400,
-          "unchecked": true
+          "src": "assets/b193-1.jpg",
+          "credit": "Clint Eastwood / TMDB",
+          "source": "https://www.themoviedb.org/person/190#dOq9GvtpD7t4XbuuZzlUBFttym7.jpg",
+          "w": 600,
+          "h": 900,
+          "reused": "b193-1"
         },
         {
           "kind": "photo",
@@ -9615,12 +9774,12 @@
           ],
           "at": 14,
           "tries": 1,
-          "src": "assets/b223-1.jpg",
-          "credit": "birminghammail.co.uk",
-          "source": "https://www.birminghammail.co.uk/whats-on/music/gallery/photos-beyonce-mrs-carter-show-3181887",
-          "w": 1860,
-          "h": 1227,
-          "unchecked": true
+          "src": "assets/b173-0.jpg",
+          "credit": "Clint Eastwood / TMDB",
+          "source": "https://www.themoviedb.org/person/190#u1soeTqD48CNq2M1GkBZ6uYVZWA.jpg",
+          "w": 1179,
+          "h": 1769,
+          "reused": "b173-0"
         }
       ],
       "vo": "vo/b223.flac",
@@ -9668,12 +9827,12 @@
             "images"
           ],
           "tries": 1,
-          "src": "assets/b224-0.jpg",
-          "credit": "vi.wikipedia.org",
-          "source": "https://vi.wikipedia.org/wiki/Google_Drive",
-          "w": 1280,
-          "h": 1144,
-          "unchecked": true
+          "src": "assets/b158-0.jpg",
+          "credit": "Clint Eastwood / TMDB",
+          "source": "https://www.themoviedb.org/person/190#2Bps01oCPgXpmVHieT96tlfPkJI.jpg",
+          "w": 648,
+          "h": 972,
+          "reused": "b158-0"
         }
       ],
       "vo": "vo/b224.flac",
@@ -9701,12 +9860,12 @@
             "images"
           ],
           "tries": 1,
-          "src": "assets/b225-0.jpg",
-          "credit": "learncalifornia.org",
-          "source": "https://learncalifornia.org/carmel-by-the-sea-in-december/",
-          "w": 1365,
-          "h": 1024,
-          "unchecked": true
+          "src": "assets/b70-0.jpg",
+          "credit": "howtofoldaflag.com",
+          "source": "https://howtofoldaflag.com/carmel-by-the-sea-beach-carmel-beach/",
+          "w": 2800,
+          "h": 1866,
+          "reused": "b70-0"
         },
         {
           "kind": "photo",
@@ -9719,12 +9878,12 @@
           ],
           "at": 10,
           "tries": 1,
-          "src": "assets/b225-1.jpg",
-          "credit": "es.vexels.com",
-          "source": "https://es.vexels.com/vectores/vista-previa/75563/coleccion-de-banderas-del-mundo",
-          "w": 1171,
-          "h": 1269,
-          "unchecked": true
+          "src": "assets/b02-0.jpg",
+          "credit": "Frances Fisher / TMDB",
+          "source": "https://www.themoviedb.org/person/3713#tsyGcoXGRNM8KGLpLG3OuxAyxx2.jpg",
+          "w": 894,
+          "h": 1340,
+          "reused": "b2-0"
         }
       ],
       "vo": "vo/b225.flac",
@@ -9841,12 +10000,12 @@
             "images"
           ],
           "tries": 1,
-          "src": "assets/b228-0.jpg",
-          "credit": "us-west-1-ping-orig.iracing.com",
-          "source": "https://us-west-1-ping-orig.iracing.com/christmas-tree-no-background/free-christmas-tree-clip-art-download-free-christmas-tree-clip-art-png-8554",
-          "w": 1886,
-          "h": 2106,
-          "unchecked": true
+          "src": "assets/b143-1.jpg",
+          "credit": "Clint Eastwood / TMDB",
+          "source": "https://www.themoviedb.org/person/190#7uQ3vjJ3pTpQzN961JVqV5obbjl.jpg",
+          "w": 720,
+          "h": 1080,
+          "reused": "b143-1"
         },
         {
           "kind": "photo",
@@ -9907,12 +10066,12 @@
             "images"
           ],
           "tries": 1,
-          "src": "assets/b229-0.jpg",
-          "credit": "deviantart.com",
-          "source": "https://www.deviantart.com/thekingblader995/art/2025-Movie-Posters-7th-Edition-1278418589",
-          "w": 1192,
-          "h": 670,
-          "unchecked": true
+          "src": "assets/b130-0.jpg",
+          "credit": "Clint Eastwood / TMDB",
+          "source": "https://www.themoviedb.org/person/190#bU3oDF4zWeDSBKAJBlbw6uSlyC5.jpg",
+          "w": 600,
+          "h": 900,
+          "reused": "b130-0"
         }
       ],
       "vo": "vo/b229.flac",
@@ -9949,12 +10108,13 @@
             "images"
           ],
           "tries": 1,
-          "src": "assets/b230-0.jpg",
-          "credit": "who.com.au",
-          "source": "https://www.who.com.au/entertainment/streaming/bridgerton-francesca-story/",
-          "w": 1500,
-          "h": 1000,
-          "unchecked": true
+          "unchecked": true,
+          "src": "assets/b06-0.jpg",
+          "credit": "Francesca Eastwood / TMDB",
+          "source": "https://www.themoviedb.org/person/1274513#v9uMuqOotie3AtrenZPfRYML5bC.jpg",
+          "w": 1867,
+          "h": 2800,
+          "reused": "b6-0"
         }
       ],
       "vo": "vo/b230.flac",
