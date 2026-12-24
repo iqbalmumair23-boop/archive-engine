@@ -5,7 +5,8 @@
     "era": [
       1955,
       2026
-    ]
+    ],
+    "tmdb": 190
   },
   "look": {
     "grain": 0.06,
@@ -29,7 +30,12 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b01-0.jpg",
+          "credit": "A Fistful of Dollars (1964) / TMDB",
+          "source": "https://www.themoviedb.org/movie/391#9gMkOYzk7P9QXwndhLRAC8cMZcJ.jpg",
+          "w": 1920,
+          "h": 1080
         },
         {
           "kind": "photo",
@@ -39,14 +45,52 @@
           "from": [
             "tmdb"
           ],
-          "at": 14
+          "at": 14,
+          "src": "assets/b01-1.jpg",
+          "credit": "Frances Fisher / TMDB",
+          "source": "https://www.themoviedb.org/person/3713#yH2G55OWRrq9nRoK4A0SIyDuvdy.jpg",
+          "w": 660,
+          "h": 988
         }
       ],
       "kinetic": {
         "text": "Clint Eastwood · 1930–2026",
         "kind": "title",
         "dur": 4.5
-      }
+      },
+      "vo": "vo/b01.flac",
+      "vo_dur": 7.22,
+      "words": [
+        0.08,
+        0.48,
+        0.64,
+        0.8,
+        1.04,
+        1.2,
+        1.52,
+        1.92,
+        2.08,
+        2.24,
+        2.4,
+        2.56,
+        2.8,
+        2.96,
+        3.28,
+        3.52,
+        3.76,
+        3.92,
+        4.16,
+        4.24,
+        4.4,
+        4.56,
+        4.72,
+        5.04,
+        5.2,
+        5.36,
+        5.44,
+        5.6,
+        6
+      ]
     },
     {
       "seg": "line",
@@ -59,13 +103,27 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b02-0.jpg",
+          "credit": "Frances Fisher / TMDB",
+          "source": "https://www.themoviedb.org/person/3713#tsyGcoXGRNM8KGLpLG3OuxAyxx2.jpg",
+          "w": 894,
+          "h": 1340
         }
       ],
       "lower": {
         "name": "Frances Fisher",
         "role": "Actress, Unforgiven"
-      }
+      },
+      "vo": "vo/b02.flac",
+      "vo_dur": 2.22,
+      "words": [
+        0.08,
+        0.38,
+        0.78,
+        1.02,
+        1.1
+      ]
     },
     {
       "seg": "line",
@@ -78,10 +136,24 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b03-0.jpg",
+          "credit": "Francesca Eastwood / TMDB",
+          "source": "https://www.themoviedb.org/person/1274513#6gfWW8t1PG5ZaHPQxolHvN7pXnd.jpg",
+          "w": 1867,
+          "h": 2800
         }
       ],
-      "year": 1993
+      "year": 1993,
+      "vo": "vo/b03.flac",
+      "vo_dur": 2.72,
+      "words": [
+        0.08,
+        0.16,
+        0.4,
+        0.64,
+        1.18
+      ]
     },
     {
       "seg": "line",
@@ -94,8 +166,26 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b04-0.jpg",
+          "credit": "Frances Fisher / TMDB",
+          "source": "https://www.themoviedb.org/person/3713#3iNDgd54IIj8g8hGqhhUjM6TeWd.jpg",
+          "w": 1543,
+          "h": 2315
         }
+      ],
+      "vo": "vo/b04.flac",
+      "vo_dur": 3.715,
+      "words": [
+        0.08,
+        0.24,
+        0.48,
+        0.8,
+        1.2,
+        1.44,
+        1.6,
+        1.84,
+        2.32
       ]
     },
     {
@@ -109,8 +199,24 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b05-0.jpg",
+          "credit": "Francesca Eastwood / TMDB",
+          "source": "https://www.themoviedb.org/person/1274513#stVF1cGuXJliykckGShBCscgaFq.jpg",
+          "w": 1200,
+          "h": 1800
         }
+      ],
+      "vo": "vo/b05.flac",
+      "vo_dur": 2.24,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        0.72,
+        0.8,
+        0.96,
+        1.28
       ]
     },
     {
@@ -124,7 +230,12 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b06-0.jpg",
+          "credit": "Francesca Eastwood / TMDB",
+          "source": "https://www.themoviedb.org/person/1274513#v9uMuqOotie3AtrenZPfRYML5bC.jpg",
+          "w": 1867,
+          "h": 2800
         },
         {
           "kind": "photo",
@@ -134,8 +245,36 @@
           "from": [
             "tmdb"
           ],
-          "at": 10
+          "at": 10,
+          "src": "assets/b06-1.jpg",
+          "credit": "Clint Eastwood / TMDB",
+          "source": "https://www.themoviedb.org/person/190#tphaDw3WOWetygIxMl5VtBtp5Xh.jpg",
+          "w": 831,
+          "h": 1247
         }
+      ],
+      "vo": "vo/b06.flac",
+      "vo_dur": 5.84,
+      "words": [
+        0.08,
+        0.64,
+        0.88,
+        1.2,
+        1.36,
+        1.68,
+        1.92,
+        2.32,
+        2.56,
+        2.8,
+        3.12,
+        3.2,
+        3.36,
+        3.52,
+        3.68,
+        3.84,
+        4,
+        4.32,
+        4.56
       ]
     },
     {
@@ -148,7 +287,8 @@
           "star": false,
           "from": [
             "commons"
-          ]
+          ],
+          "tries": 1
         },
         {
           "kind": "photo",
@@ -159,8 +299,35 @@
           "from": [
             "tmdb"
           ],
-          "at": 9
+          "at": 9,
+          "src": "assets/b07-1.jpg",
+          "credit": "Unforgiven (1992) / TMDB",
+          "source": "https://www.themoviedb.org/movie/33#rvRGFevvZK48onX0PYI1eQLbuJd.jpg",
+          "w": 1920,
+          "h": 1080
         }
+      ],
+      "vo": "vo/b07.flac",
+      "vo_dur": 4.735,
+      "words": [
+        0.08,
+        0.32,
+        0.56,
+        0.72,
+        0.88,
+        1.04,
+        1.28,
+        1.44,
+        1.76,
+        1.92,
+        2,
+        2.24,
+        2.56,
+        2.8,
+        2.96,
+        3.2,
+        3.36,
+        3.68
       ]
     },
     {
@@ -174,7 +341,12 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b08-0.jpg",
+          "credit": "Clint Eastwood / TMDB",
+          "source": "https://www.themoviedb.org/person/190#8TwdCfeOZH7ucRlfLZ6wObxa7cO.jpg",
+          "w": 1171,
+          "h": 1757
         },
         {
           "kind": "photo",
@@ -183,8 +355,38 @@
           "from": [
             "commons"
           ],
-          "at": 12
+          "at": 12,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b08.flac",
+      "vo_dur": 7.76,
+      "words": [
+        0.08,
+        0.48,
+        0.64,
+        0.8,
+        0.96,
+        1.12,
+        1.36,
+        1.44,
+        1.84,
+        2,
+        2.16,
+        2.4,
+        2.8,
+        3.04,
+        3.44,
+        3.6,
+        3.76,
+        4,
+        4.16,
+        4.48,
+        4.8,
+        5.04,
+        5.28,
+        6.08,
+        6.78
       ]
     },
     {
@@ -197,7 +399,8 @@
           "star": false,
           "from": [
             "commons"
-          ]
+          ],
+          "tries": 1
         },
         {
           "kind": "photo",
@@ -208,12 +411,38 @@
           "from": [
             "tmdb"
           ],
-          "at": 8
+          "at": 8,
+          "src": "assets/b09-1.jpg",
+          "credit": "The Bridges of Madison County (1995) / TMDB",
+          "source": "https://www.themoviedb.org/movie/688#70N7NT8JPiOD2gr9BzRX8uXwcng.jpg",
+          "w": 1920,
+          "h": 1080
         }
       ],
       "year": 2026,
       "mode": "offair",
-      "truth": "December 22, 2026: / Clint Eastwood dies at 96."
+      "truth": "December 22, 2026: / Clint Eastwood dies at 96.",
+      "vo": "vo/b09.flac",
+      "vo_dur": 8.565,
+      "words": [
+        0.08,
+        0.48,
+        1.04,
+        1.6,
+        2.16,
+        2.4,
+        2.88,
+        3.28,
+        3.6,
+        4.16,
+        4.64,
+        5.765,
+        6.085,
+        6.325,
+        6.645,
+        6.805,
+        7.525
+      ]
     },
     {
       "seg": "line",
@@ -225,14 +454,24 @@
           "star": false,
           "from": [
             "commons"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "figure": {
         "value": 96,
         "label": "Age at his death",
         "at": 2
-      }
+      },
+      "vo": "vo/b10.flac",
+      "vo_dur": 2.32,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        1.12,
+        1.28
+      ]
     },
     {
       "seg": "line",
@@ -245,7 +484,12 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b11-0.jpg",
+          "credit": "Clint Eastwood / TMDB",
+          "source": "https://www.themoviedb.org/person/190#qbULP0F4gOlnQGxFSE51KWeKtPA.jpg",
+          "w": 1280,
+          "h": 1922
         },
         {
           "kind": "photo",
@@ -255,8 +499,40 @@
           "from": [
             "tmdb"
           ],
-          "at": 12
+          "at": 12,
+          "src": "assets/b11-1.jpg",
+          "credit": "Clint Eastwood / TMDB",
+          "source": "https://www.themoviedb.org/person/190#iGgljl8yozXF5WoGQy5zQD97i9Z.jpg",
+          "w": 817,
+          "h": 1225
         }
+      ],
+      "vo": "vo/b11.flac",
+      "vo_dur": 7.655,
+      "words": [
+        0.08,
+        0.48,
+        0.56,
+        0.96,
+        1.76,
+        2,
+        2.24,
+        2.88,
+        3.12,
+        3.36,
+        3.76,
+        4.08,
+        4.32,
+        4.64,
+        4.88,
+        5.04,
+        5.2,
+        5.44,
+        5.68,
+        5.84,
+        6.16,
+        6.48,
+        6.72
       ]
     },
     {
@@ -269,8 +545,17 @@
           "star": false,
           "from": [
             "commons"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b12.flac",
+      "vo_dur": 3.52,
+      "words": [
+        0.08,
+        0.96,
+        2.08,
+        2.32
       ]
     },
     {
@@ -285,8 +570,25 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b13-0.jpg",
+          "credit": "Dirty Harry (1971) / TMDB",
+          "source": "https://www.themoviedb.org/movie/984#3m9hY5uixci0XpUawRG0mGEUe4r.jpg",
+          "w": 1920,
+          "h": 1080
         }
+      ],
+      "vo": "vo/b13.flac",
+      "vo_dur": 2.74,
+      "words": [
+        0.08,
+        0.32,
+        0.56,
+        0.88,
+        1.12,
+        1.28,
+        1.52,
+        1.68
       ]
     },
     {
@@ -300,8 +602,22 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b14-0.jpg",
+          "credit": "Frances Fisher / TMDB",
+          "source": "https://www.themoviedb.org/person/3713#zT8EOr3fVw9j3mLH8LmJUJVPfMg.jpg",
+          "w": 630,
+          "h": 945
         }
+      ],
+      "vo": "vo/b14.flac",
+      "vo_dur": 2.62,
+      "words": [
+        0.08,
+        0.38,
+        0.62,
+        0.78,
+        1.1
       ]
     },
     {
@@ -314,8 +630,21 @@
           "star": false,
           "from": [
             "commons"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b15.flac",
+      "vo_dur": 2.915,
+      "words": [
+        0.08,
+        0.24,
+        0.4,
+        0.64,
+        0.96,
+        1.6,
+        1.76,
+        1.92
       ]
     },
     {
@@ -330,7 +659,12 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b16-0.jpg",
+          "credit": "Juror #2 (2024) / TMDB",
+          "source": "https://www.themoviedb.org/movie/1106739#wHXyGLjYPm4bHNKFQPCfYWiTeSH.jpg",
+          "w": 2400,
+          "h": 1350
         },
         {
           "kind": "photo",
@@ -341,8 +675,36 @@
           "from": [
             "tmdb"
           ],
-          "at": 10
+          "at": 10,
+          "src": "assets/b16-1.jpg",
+          "credit": "A Fistful of Dollars (1964) / TMDB",
+          "source": "https://www.themoviedb.org/movie/391#9XBzvj9LFtWASLTRupgGaddYqZk.jpg",
+          "w": 2800,
+          "h": 1575
         }
+      ],
+      "vo": "vo/b16.flac",
+      "vo_dur": 5.28,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        0.72,
+        1.04,
+        1.2,
+        1.56,
+        1.76,
+        2,
+        2.24,
+        2.4,
+        2.56,
+        2.72,
+        2.96,
+        3.36,
+        3.52,
+        3.84,
+        3.92,
+        4.24
       ]
     },
     {
@@ -356,15 +718,31 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b17.flac",
+      "vo_dur": 1.76,
+      "words": [
+        0.08,
+        0.32,
+        0.64,
+        0.88
       ]
     },
     {
       "seg": "quote",
       "text": "Cherished moments remain.",
       "quote": "Cherished moments remain.",
-      "by": "Frances Fisher, Instagram"
+      "by": "Frances Fisher, Instagram",
+      "vo": "vo/b18.flac",
+      "vo_dur": 1.54,
+      "words": [
+        0.08,
+        0.64,
+        1.04
+      ]
     },
     {
       "seg": "line",
@@ -377,7 +755,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         },
         {
           "kind": "photo",
@@ -387,8 +766,39 @@
           "from": [
             "tmdb"
           ],
-          "at": 11
+          "at": 11,
+          "src": "assets/b19-1.jpg",
+          "credit": "Clint Eastwood / TMDB",
+          "source": "https://www.themoviedb.org/person/190#jnaqpuEx636YUwmPJASYOmqGA0b.jpg",
+          "w": 1000,
+          "h": 1500
         }
+      ],
+      "vo": "vo/b19.flac",
+      "vo_dur": 6.405,
+      "words": [
+        0.08,
+        0.38,
+        1.18,
+        1.34,
+        1.5,
+        1.74,
+        1.98,
+        2.46,
+        2.7,
+        2.86,
+        3.02,
+        3.18,
+        3.34,
+        3.42,
+        3.58,
+        3.82,
+        4.22,
+        4.38,
+        4.54,
+        4.86,
+        5.02,
+        5.34
       ]
     },
     {
@@ -401,8 +811,22 @@
           "star": false,
           "from": [
             "commons"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b20.flac",
+      "vo_dur": 2.64,
+      "words": [
+        0.08,
+        0.32,
+        0.56,
+        0.72,
+        0.88,
+        1.04,
+        1.28,
+        1.44,
+        1.68
       ]
     },
     {
@@ -416,7 +840,13 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b21-0.jpg",
+          "credit": "Clint Eastwood / TMDB",
+          "source": "https://www.themoviedb.org/person/190#wJosJW9DNWHOA8h63bQr2HgHC48.jpg",
+          "w": 800,
+          "h": 1200,
+          "unchecked": true
         },
         {
           "kind": "photo",
@@ -427,8 +857,40 @@
           "from": [
             "tmdb"
           ],
-          "at": 12
+          "at": 12,
+          "src": "assets/b21-1.jpg",
+          "credit": "Unforgiven (1992) / TMDB",
+          "source": "https://www.themoviedb.org/movie/33#7O3ocR8n2ItqIgcxE1CY8ZHTJsz.jpg",
+          "w": 1920,
+          "h": 1080
         }
+      ],
+      "vo": "vo/b21.flac",
+      "vo_dur": 6.32,
+      "words": [
+        0.08,
+        0.24,
+        0.48,
+        0.64,
+        0.88,
+        1.04,
+        1.2,
+        1.36,
+        1.52,
+        1.76,
+        1.92,
+        2.16,
+        2.4,
+        2.72,
+        3.04,
+        3.28,
+        3.36,
+        3.76,
+        4.08,
+        4.4,
+        4.72,
+        4.96,
+        5.12
       ]
     },
     {
@@ -441,7 +903,8 @@
           "star": false,
           "from": [
             "commons"
-          ]
+          ],
+          "tries": 1
         },
         {
           "kind": "photo",
@@ -450,8 +913,49 @@
           "from": [
             "commons"
           ],
-          "at": 18
+          "at": 18,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b22.flac",
+      "vo_dur": 8.745,
+      "words": [
+        0.08,
+        0.24,
+        0.4,
+        0.56,
+        0.72,
+        0.88,
+        1.04,
+        1.28,
+        1.52,
+        1.68,
+        1.84,
+        2.08,
+        2.4,
+        2.64,
+        2.8,
+        2.96,
+        3.04,
+        3.36,
+        3.6,
+        3.76,
+        3.92,
+        4.16,
+        4.4,
+        4.56,
+        4.8,
+        5.525,
+        5.765,
+        5.925,
+        6.085,
+        6.325,
+        6.485,
+        6.725,
+        7.045,
+        7.125,
+        7.485,
+        7.685
       ]
     },
     {
@@ -466,12 +970,23 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b23-0.jpg",
+          "credit": "The Bridges of Madison County (1995) / TMDB",
+          "source": "https://www.themoviedb.org/movie/688#4TnGcUsyd6ixuLWHaaEG5BGkAIp.jpg",
+          "w": 2800,
+          "h": 1575
         }
       ],
       "kinetic": {
         "text": "An Eastwood."
-      }
+      },
+      "vo": "vo/b23.flac",
+      "vo_dur": 1.5,
+      "words": [
+        0.08,
+        0.38
+      ]
     },
     {
       "seg": "line",
@@ -484,8 +999,21 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b24-0.jpg",
+          "credit": "Clint Eastwood / TMDB",
+          "source": "https://www.themoviedb.org/person/190#e0kbQQwpinfV6R4dQOsnmqqDOLe.jpg",
+          "w": 600,
+          "h": 900
         }
+      ],
+      "vo": "vo/b24.flac",
+      "vo_dur": 2.16,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        0.88
       ]
     },
     {
@@ -500,8 +1028,21 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b25-0.jpg",
+          "credit": "Dirty Harry (1971) / TMDB",
+          "source": "https://www.themoviedb.org/movie/984#mJjOZSaTTqG3an5MkkOX3x18lYX.jpg",
+          "w": 2800,
+          "h": 1575
         }
+      ],
+      "vo": "vo/b25.flac",
+      "vo_dur": 1.68,
+      "words": [
+        0.08,
+        0.32,
+        0.56,
+        0.64
       ]
     },
     {
@@ -514,8 +1055,24 @@
           "star": false,
           "from": [
             "commons"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b26.flac",
+      "vo_dur": 2.88,
+      "words": [
+        0.08,
+        0.32,
+        0.56,
+        0.72,
+        0.96,
+        1.04,
+        1.12,
+        1.36,
+        1.52,
+        1.6,
+        1.76
       ]
     },
     {
@@ -528,7 +1085,8 @@
           "star": false,
           "from": [
             "commons"
-          ]
+          ],
+          "tries": 1
         },
         {
           "kind": "photo",
@@ -539,8 +1097,41 @@
           "from": [
             "tmdb"
           ],
-          "at": 12
+          "at": 12,
+          "src": "assets/b27-1.jpg",
+          "credit": "Juror #2 (2024) / TMDB",
+          "source": "https://www.themoviedb.org/movie/1106739#9Qq8InnodUYs8zdam8Zj967i6RO.jpg",
+          "w": 2800,
+          "h": 1575
         }
+      ],
+      "vo": "vo/b27.flac",
+      "vo_dur": 6.445,
+      "words": [
+        0.08,
+        0.32,
+        0.56,
+        0.64,
+        0.72,
+        0.96,
+        1.28,
+        1.36,
+        1.76,
+        1.92,
+        2.08,
+        2.32,
+        2.48,
+        2.64,
+        2.8,
+        3.2,
+        3.44,
+        3.92,
+        4.16,
+        4.365,
+        4.685,
+        4.925,
+        5.085,
+        5.325
       ]
     },
     {
@@ -555,8 +1146,28 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b28-0.jpg",
+          "credit": "A Fistful of Dollars (1964) / TMDB",
+          "source": "https://www.themoviedb.org/movie/391#rTJRWO9zHcB29JecTXHg0wUa4Xs.jpg",
+          "w": 2800,
+          "h": 1575
         }
+      ],
+      "vo": "vo/b28.flac",
+      "vo_dur": 4.19,
+      "words": [
+        0.08,
+        0.4,
+        0.88,
+        1.52,
+        1.84,
+        2.08,
+        2.16,
+        2.56,
+        2.88,
+        3.12,
+        3.36
       ]
     },
     {
@@ -575,8 +1186,30 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b30-0.jpg",
+          "credit": "Clint Eastwood / TMDB",
+          "source": "https://www.themoviedb.org/person/190#558etizblWNXDZlmPvpyaIy9dJT.jpg",
+          "w": 1867,
+          "h": 2800
         }
+      ],
+      "vo": "vo/b30.flac",
+      "vo_dur": 4.48,
+      "words": [
+        0.08,
+        0.48,
+        0.64,
+        1.04,
+        1.28,
+        1.44,
+        1.68,
+        2,
+        2.24,
+        2.8,
+        3.04,
+        3.2,
+        3.44
       ]
     },
     {
@@ -590,8 +1223,31 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b31-0.jpg",
+          "credit": "John Wayne / TMDB",
+          "source": "https://www.themoviedb.org/person/4165#4VmiGmCwSnratHtYmT2AyXrdQ64.jpg",
+          "w": 700,
+          "h": 1050
         }
+      ],
+      "vo": "vo/b31.flac",
+      "vo_dur": 3.835,
+      "words": [
+        0.08,
+        0.32,
+        0.56,
+        0.96,
+        1.04,
+        1.2,
+        1.36,
+        1.44,
+        1.76,
+        1.92,
+        2.08,
+        2.4,
+        2.72,
+        2.88
       ]
     },
     {
@@ -605,7 +1261,12 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b32-0.jpg",
+          "credit": "James Stewart / TMDB",
+          "source": "https://www.themoviedb.org/person/854#3CU3yG3rCTlG3SwxI9iUOzfHtfX.jpg",
+          "w": 1000,
+          "h": 1500
         },
         {
           "kind": "photo",
@@ -616,8 +1277,36 @@
           "from": [
             "tmdb"
           ],
-          "at": 10
+          "at": 10,
+          "src": "assets/b32-1.jpg",
+          "credit": "A Fistful of Dollars (1964) / TMDB",
+          "source": "https://www.themoviedb.org/movie/391#ApjqczKExVLnHqnXEkibbBTbyTc.jpg",
+          "w": 1920,
+          "h": 1080
         }
+      ],
+      "vo": "vo/b32.flac",
+      "vo_dur": 5.44,
+      "words": [
+        0.08,
+        0.48,
+        0.8,
+        1.36,
+        1.44,
+        1.6,
+        1.92,
+        2.08,
+        2.4,
+        2.72,
+        2.96,
+        3.36,
+        3.72,
+        3.76,
+        4,
+        4.16,
+        4.24,
+        4.4,
+        4.56
       ]
     },
     {
@@ -632,8 +1321,32 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b33-0.jpg",
+          "credit": "A Fistful of Dollars (1964) / TMDB",
+          "source": "https://www.themoviedb.org/movie/391#amPovxqBDZ8YNRiuz7B6f4sH22g.jpg",
+          "w": 1867,
+          "h": 2800,
+          "unchecked": true
         }
+      ],
+      "vo": "vo/b33.flac",
+      "vo_dur": 5.04,
+      "words": [
+        0.08,
+        0.4,
+        0.96,
+        1.2,
+        1.36,
+        1.52,
+        1.76,
+        2.08,
+        2.8,
+        3.12,
+        3.36,
+        3.6,
+        3.76,
+        3.92
       ]
     },
     {
@@ -648,11 +1361,28 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b34-0.jpg",
+          "credit": "A Fistful of Dollars (1964) / TMDB",
+          "source": "https://www.themoviedb.org/movie/391#bBZkRw7pumVUZOKfceCycYzG7Sc.jpg",
+          "w": 2800,
+          "h": 1575
         }
       ],
       "year": 1964,
-      "mode": "onair"
+      "mode": "onair",
+      "vo": "vo/b34.flac",
+      "vo_dur": 2.935,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        1.08,
+        1.2,
+        1.28,
+        1.68,
+        1.84
+      ]
     },
     {
       "seg": "line",
@@ -666,8 +1396,29 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b35-0.jpg",
+          "credit": "A Fistful of Dollars (1964) / TMDB",
+          "source": "https://www.themoviedb.org/movie/391#5atCNZkigxKfIU9hCPXo6BoZqAp.jpg",
+          "w": 1867,
+          "h": 2800
         }
+      ],
+      "vo": "vo/b35.flac",
+      "vo_dur": 4.16,
+      "words": [
+        0.08,
+        0.4,
+        0.72,
+        1.12,
+        1.28,
+        1.52,
+        1.76,
+        1.92,
+        2.08,
+        2.4,
+        2.56,
+        2.88
       ]
     },
     {
@@ -682,7 +1433,12 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b36-0.jpg",
+          "credit": "A Fistful of Dollars (1964) / TMDB",
+          "source": "https://www.themoviedb.org/movie/391#ajSdS9W7gqhYWeoFOZa9ZrbNx3V.jpg",
+          "w": 2800,
+          "h": 1575
         },
         {
           "kind": "photo",
@@ -692,8 +1448,38 @@
           "from": [
             "tmdb"
           ],
-          "at": 10
+          "at": 10,
+          "src": "assets/b36-1.jpg",
+          "credit": "Sergio Leone / TMDB",
+          "source": "https://www.themoviedb.org/person/4385#ufmrt45oBeimYjgNRWtZdSrwyJR.jpg",
+          "w": 623,
+          "h": 935
         }
+      ],
+      "vo": "vo/b36.flac",
+      "vo_dur": 5.52,
+      "words": [
+        0.08,
+        0.32,
+        0.4,
+        0.56,
+        0.72,
+        0.88,
+        1.04,
+        1.12,
+        1.28,
+        1.44,
+        1.6,
+        1.92,
+        2.24,
+        2.4,
+        2.8,
+        3.36,
+        3.6,
+        3.84,
+        4.16,
+        4.32,
+        4.48
       ]
     },
     {
@@ -708,12 +1494,26 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b37-0.jpg",
+          "credit": "The Good, the Bad and the Ugly (1966) / TMDB",
+          "source": "https://www.themoviedb.org/movie/429#x4biAVdPVCghBlsVIzB6NmbghIz.jpg",
+          "w": 1920,
+          "h": 1080
         }
       ],
       "kinetic": {
         "text": "Four of them."
-      }
+      },
+      "vo": "vo/b37.flac",
+      "vo_dur": 1.76,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.64,
+        0.8
+      ]
     },
     {
       "seg": "line",
@@ -727,8 +1527,29 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b38-0.jpg",
+          "credit": "The Good, the Bad and the Ugly (1966) / TMDB",
+          "source": "https://www.themoviedb.org/movie/429#6tis7qmFzgu1cNhnqAmpbm8Dfq3.jpg",
+          "w": 1867,
+          "h": 2800,
+          "unchecked": true
         }
+      ],
+      "vo": "vo/b38.flac",
+      "vo_dur": 3.445,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        0.72,
+        0.88,
+        1.28,
+        1.44,
+        1.76,
+        2.16,
+        2.32,
+        2.48
       ]
     },
     {
@@ -742,8 +1563,23 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b39-0.jpg",
+          "credit": "Eli Wallach / TMDB",
+          "source": "https://www.themoviedb.org/person/3265#tX1kYpW1K8XjEA3i9FXrgFqNAaw.jpg",
+          "w": 1281,
+          "h": 1922
         }
+      ],
+      "vo": "vo/b39.flac",
+      "vo_dur": 2.72,
+      "words": [
+        0.08,
+        0.4,
+        0.72,
+        0.88,
+        1.28,
+        1.44
       ]
     },
     {
@@ -758,7 +1594,12 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b40-0.jpg",
+          "credit": "A Fistful of Dollars (1964) / TMDB",
+          "source": "https://www.themoviedb.org/movie/391#dnKabOCUSKPuj8wFQd80jQ72oil.jpg",
+          "w": 1000,
+          "h": 1500
         },
         {
           "kind": "photo",
@@ -768,8 +1609,43 @@
           "from": [
             "tmdb"
           ],
-          "at": 13
+          "at": 13,
+          "src": "assets/b40-1.jpg",
+          "credit": "Lee Van Cleef / TMDB",
+          "source": "https://www.themoviedb.org/person/4078#yQc5wjNCdRZzPp5E2wRPRYsEq9a.jpg",
+          "w": 550,
+          "h": 825
         }
+      ],
+      "vo": "vo/b40.flac",
+      "vo_dur": 8.4,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.72,
+        0.88,
+        1.2,
+        1.36,
+        1.52,
+        1.76,
+        2,
+        2.32,
+        2.64,
+        2.88,
+        3.76,
+        4.08,
+        4.24,
+        4.56,
+        4.8,
+        4.96,
+        5.2,
+        5.52,
+        5.76,
+        6.32,
+        6.64,
+        6.96,
+        7.2
       ]
     },
     {
@@ -783,8 +1659,27 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b41-0.jpg",
+          "credit": "John Wayne / TMDB",
+          "source": "https://www.themoviedb.org/person/4165#oAJdLbam4C2C4rUBVEF2z34lJEa.jpg",
+          "w": 600,
+          "h": 900
         }
+      ],
+      "vo": "vo/b41.flac",
+      "vo_dur": 3.065,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.8,
+        0.96,
+        1.2,
+        1.44,
+        1.68,
+        1.84,
+        2
       ]
     },
     {
@@ -798,7 +1693,12 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b42-0.jpg",
+          "credit": "James Stewart / TMDB",
+          "source": "https://www.themoviedb.org/person/854#268grdwLf5jAaYgIRpGAxskvqv9.jpg",
+          "w": 1000,
+          "h": 1500
         },
         {
           "kind": "photo",
@@ -807,8 +1707,42 @@
           "from": [
             "commons"
           ],
-          "at": 14
+          "at": 14,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b42.flac",
+      "vo_dur": 6.88,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.72,
+        1.04,
+        1.36,
+        1.6,
+        1.68,
+        1.84,
+        2,
+        2.08,
+        2.24,
+        2.48,
+        2.88,
+        2.96,
+        3.2,
+        3.52,
+        3.76,
+        3.92,
+        4.08,
+        4.24,
+        4.4,
+        4.56,
+        4.8,
+        5.04,
+        5.2,
+        5.36,
+        5.68,
+        5.92
       ]
     },
     {
@@ -822,7 +1756,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         },
         {
           "kind": "photo",
@@ -833,8 +1768,38 @@
           "from": [
             "tmdb"
           ],
-          "at": 10
+          "at": 10,
+          "src": "assets/b43-1.jpg",
+          "credit": "For a Few Dollars More (1965) / TMDB",
+          "source": "https://www.themoviedb.org/movie/938#hs6OPto38fF589ScpGhl7uSU4MI.jpg",
+          "w": 1920,
+          "h": 1080
         }
+      ],
+      "vo": "vo/b43.flac",
+      "vo_dur": 6.225,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.72,
+        0.88,
+        1.28,
+        1.52,
+        1.76,
+        1.92,
+        2.24,
+        2.48,
+        2.64,
+        2.88,
+        3.12,
+        3.92,
+        4.24,
+        4.4,
+        4.56,
+        4.8,
+        5.04,
+        5.2
       ]
     },
     {
@@ -848,11 +1813,27 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b44-0.jpg",
+          "credit": "Eric Fleming / TMDB",
+          "source": "https://www.themoviedb.org/person/111192#e5sry2k9jYgQICa2antkYRuCRTL.jpg",
+          "w": 1039,
+          "h": 1558,
+          "unchecked": true
         }
       ],
       "year": 1959,
-      "mode": "onair"
+      "mode": "onair",
+      "vo": "vo/b44.flac",
+      "vo_dur": 2.96,
+      "words": [
+        0.08,
+        0.4,
+        1.04,
+        1.2,
+        1.36,
+        1.76
+      ]
     },
     {
       "seg": "line",
@@ -865,7 +1846,12 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b45-0.jpg",
+          "credit": "Clint Eastwood / TMDB",
+          "source": "https://www.themoviedb.org/person/190#7a0YWfbJsWdkbezoZXMgQtozqxv.jpg",
+          "w": 1024,
+          "h": 1536
         },
         {
           "kind": "photo",
@@ -874,8 +1860,31 @@
           "from": [
             "commons"
           ],
-          "at": 9
+          "at": 9,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b45.flac",
+      "vo_dur": 5.44,
+      "words": [
+        0.08,
+        0.32,
+        0.8,
+        1.2,
+        1.44,
+        1.68,
+        1.92,
+        2.16,
+        2.32,
+        2.56,
+        2.8,
+        2.96,
+        3.28,
+        3.44,
+        3.68,
+        3.92,
+        4.08,
+        4.32
       ]
     },
     {
@@ -889,8 +1898,23 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b46-0.jpg",
+          "credit": "Eric Fleming / TMDB",
+          "source": "https://www.themoviedb.org/person/111192#e57HzYa9n4b1Ylcm36wmK4Ci6r7.jpg",
+          "w": 554,
+          "h": 831
         }
+      ],
+      "vo": "vo/b46.flac",
+      "vo_dur": 2.4,
+      "words": [
+        0.08,
+        0.4,
+        0.8,
+        0.96,
+        1.04,
+        1.2
       ]
     },
     {
@@ -904,7 +1928,12 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b47-0.jpg",
+          "credit": "Clint Eastwood / TMDB",
+          "source": "https://www.themoviedb.org/person/190#vEV4rTA8kB27ilr7O0ldY5ec5Yd.jpg",
+          "w": 600,
+          "h": 900
         },
         {
           "kind": "photo",
@@ -915,8 +1944,58 @@
           "from": [
             "tmdb"
           ],
-          "at": 20
+          "at": 20,
+          "src": "assets/b47-1.jpg",
+          "credit": "A Fistful of Dollars (1964) / TMDB",
+          "source": "https://www.themoviedb.org/movie/391#tpmwYp7u1jpz2S6yhe7oTaT2Zl0.jpg",
+          "w": 1920,
+          "h": 1080
         }
+      ],
+      "vo": "vo/b47.flac",
+      "vo_dur": 11.005,
+      "words": [
+        0.08,
+        0.32,
+        0.56,
+        0.72,
+        0.8,
+        1.04,
+        1.36,
+        1.6,
+        1.92,
+        2.08,
+        2.32,
+        2.56,
+        2.88,
+        2.96,
+        3.12,
+        3.28,
+        3.6,
+        4.383,
+        4.525,
+        4.685,
+        4.845,
+        5.085,
+        5.245,
+        5.565,
+        5.805,
+        6.125,
+        6.285,
+        6.765,
+        7.005,
+        7.165,
+        7.485,
+        7.805,
+        8.045,
+        8.285,
+        8.525,
+        8.685,
+        8.845,
+        9.165,
+        9.245,
+        9.705,
+        10.005
       ]
     },
     {
@@ -930,13 +2009,29 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b48-0.jpg",
+          "credit": "Sergio Leone / TMDB",
+          "source": "https://www.themoviedb.org/person/4385#5LsHPXYnix6TVxRgbHGhLVu84rH.jpg",
+          "w": 600,
+          "h": 900
         }
       ],
       "lower": {
         "name": "Sergio Leone",
         "role": "Director"
-      }
+      },
+      "vo": "vo/b48.flac",
+      "vo_dur": 3.36,
+      "words": [
+        0.08,
+        0.56,
+        0.96,
+        1.44,
+        1.68,
+        2.08,
+        2.24
+      ]
     },
     {
       "seg": "line",
@@ -949,7 +2044,12 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b49-0.jpg",
+          "credit": "Clint Eastwood / TMDB",
+          "source": "https://www.themoviedb.org/person/190#5YJsrm2PPU0Zsrdly4IvGWtrZMz.jpg",
+          "w": 500,
+          "h": 750
         },
         {
           "kind": "photo",
@@ -960,8 +2060,38 @@
           "from": [
             "tmdb"
           ],
-          "at": 10
+          "at": 10,
+          "src": "assets/b49-1.jpg",
+          "credit": "A Fistful of Dollars (1964) / TMDB",
+          "source": "https://www.themoviedb.org/movie/391#1WpHOEFaOoP3cxVaPzEefcSLlJX.jpg",
+          "w": 1920,
+          "h": 1080,
+          "unchecked": true
         }
+      ],
+      "vo": "vo/b49.flac",
+      "vo_dur": 4.955,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        0.8,
+        1.04,
+        1.2,
+        1.44,
+        1.6,
+        1.76,
+        1.92,
+        2.08,
+        2.24,
+        2.48,
+        2.72,
+        2.88,
+        3.12,
+        3.28,
+        3.36,
+        3.44,
+        3.68
       ]
     },
     {
@@ -976,7 +2106,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         },
         {
           "kind": "photo",
@@ -986,8 +2117,38 @@
           "from": [
             "tmdb"
           ],
-          "at": 10
+          "at": 10,
+          "src": "assets/b50-1.jpg",
+          "credit": "Sergio Leone / TMDB",
+          "source": "https://www.themoviedb.org/person/4385#xF5CF2S7bdGbNQ2tGmGtB0Q2H8m.jpg",
+          "w": 589,
+          "h": 883
         }
+      ],
+      "vo": "vo/b50.flac",
+      "vo_dur": 6.88,
+      "words": [
+        0.08,
+        0.48,
+        0.88,
+        1.04,
+        1.28,
+        1.44,
+        1.68,
+        1.84,
+        2.24,
+        2.48,
+        2.96,
+        3.12,
+        3.36,
+        3.6,
+        3.92,
+        4.16,
+        4.48,
+        4.88,
+        5.28,
+        5.6,
+        5.76
       ]
     },
     {
@@ -1002,8 +2163,30 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b51-0.jpg",
+          "credit": "The Good, the Bad and the Ugly (1966) / TMDB",
+          "source": "https://www.themoviedb.org/movie/429#xnFmcq40R0umHHLXTpvOW5GTdMh.jpg",
+          "w": 1920,
+          "h": 1080
         }
+      ],
+      "vo": "vo/b51.flac",
+      "vo_dur": 3.6,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.64,
+        0.88,
+        1.12,
+        1.28,
+        1.52,
+        1.76,
+        1.92,
+        2.08,
+        2.4,
+        2.56
       ]
     },
     {
@@ -1018,7 +2201,12 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b52-0.jpg",
+          "credit": "The Good, the Bad and the Ugly (1966) / TMDB",
+          "source": "https://www.themoviedb.org/movie/429#Adrip2Jqzw56KeuV2nAxucKMNXA.jpg",
+          "w": 2800,
+          "h": 1575
         },
         {
           "kind": "poster",
@@ -1029,11 +2217,64 @@
           "from": [
             "tmdb"
           ],
-          "at": 22
+          "at": 22,
+          "src": "assets/b52-1.jpg",
+          "credit": "The Good, the Bad and the Ugly (1966) / TMDB",
+          "source": "https://www.themoviedb.org/movie/429#kVlPBP9kWc03J0LESTZUgd1vscW.jpg",
+          "w": 1100,
+          "h": 1650
         }
       ],
       "year": 1966,
-      "mode": "onair"
+      "mode": "onair",
+      "vo": "vo/b52.flac",
+      "vo_dur": 13.445,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.88,
+        0.96,
+        1.28,
+        1.36,
+        1.52,
+        2.485,
+        2.885,
+        3.125,
+        3.365,
+        3.525,
+        3.685,
+        3.925,
+        4.005,
+        4.165,
+        4.485,
+        4.725,
+        5.125,
+        5.525,
+        5.765,
+        6.085,
+        6.325,
+        6.565,
+        6.805,
+        7.045,
+        7.365,
+        7.605,
+        8.645,
+        8.885,
+        9.125,
+        9.365,
+        9.525,
+        9.765,
+        10.245,
+        10.565,
+        10.725,
+        11.125,
+        11.365,
+        11.605,
+        11.845,
+        12.005,
+        12.245
+      ]
     },
     {
       "seg": "line",
@@ -1046,8 +2287,30 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b53-0.jpg",
+          "credit": "Eli Wallach / TMDB",
+          "source": "https://www.themoviedb.org/person/3265#egLe8r2PwbTx9ocwS1Zu2vsYC9v.jpg",
+          "w": 953,
+          "h": 1429
         }
+      ],
+      "vo": "vo/b53.flac",
+      "vo_dur": 5.025,
+      "words": [
+        0.08,
+        0.32,
+        0.72,
+        0.96,
+        1.12,
+        1.36,
+        1.6,
+        1.92,
+        2.24,
+        2.56,
+        2.8,
+        3.28,
+        3.76
       ]
     },
     {
@@ -1061,8 +2324,24 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b54-0.jpg",
+          "credit": "Lee Van Cleef / TMDB",
+          "source": "https://www.themoviedb.org/person/4078#prcDQR2pp0b92j0G8rnX5kQeQk0.jpg",
+          "w": 780,
+          "h": 1170
         }
+      ],
+      "vo": "vo/b54.flac",
+      "vo_dur": 2.8,
+      "words": [
+        0.08,
+        0.52,
+        0.64,
+        0.72,
+        1.2,
+        1.52,
+        1.76
       ]
     },
     {
@@ -1076,13 +2355,35 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b55-0.jpg",
+          "credit": "Eli Wallach / TMDB",
+          "source": "https://www.themoviedb.org/person/3265#s452wxFLaOwAIs6juD0rrvxaFxL.jpg",
+          "w": 667,
+          "h": 1000
         }
       ],
       "lower": {
         "name": "Eli Wallach",
         "role": "Tuco in The Good, the Bad and the Ugly"
-      }
+      },
+      "vo": "vo/b55.flac",
+      "vo_dur": 3.92,
+      "words": [
+        0.08,
+        0.32,
+        0.56,
+        0.8,
+        1.12,
+        1.2,
+        1.44,
+        1.52,
+        1.6,
+        1.76,
+        2,
+        2.4,
+        2.8
+      ]
     },
     {
       "seg": "line",
@@ -1095,7 +2396,12 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b56-0.jpg",
+          "credit": "Eli Wallach / TMDB",
+          "source": "https://www.themoviedb.org/person/3265#dPHiwftkNUtjufZgojqkSR2NHYD.jpg",
+          "w": 600,
+          "h": 900
         },
         {
           "kind": "photo",
@@ -1105,8 +2411,34 @@
           "from": [
             "tmdb"
           ],
-          "at": 8
+          "at": 8,
+          "src": "assets/b56-1.jpg",
+          "credit": "John Wayne / TMDB",
+          "source": "https://www.themoviedb.org/person/4165#vI1DyoZxvz51Gxb8uwVLwladohk.jpg",
+          "w": 900,
+          "h": 1350
         }
+      ],
+      "vo": "vo/b56.flac",
+      "vo_dur": 5.325,
+      "words": [
+        0.08,
+        0.72,
+        1.12,
+        1.36,
+        1.68,
+        1.84,
+        2.08,
+        2.32,
+        2.64,
+        2.72,
+        2.96,
+        3.12,
+        3.44,
+        3.68,
+        3.76,
+        3.92,
+        4.16
       ]
     },
     {
@@ -1120,8 +2452,26 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b57-0.jpg",
+          "credit": "James Stewart / TMDB",
+          "source": "https://www.themoviedb.org/person/854#AbrpHiW4vc6mknXVDCLTO3EEHeT.jpg",
+          "w": 1360,
+          "h": 2040
         }
+      ],
+      "vo": "vo/b57.flac",
+      "vo_dur": 3.04,
+      "words": [
+        0.08,
+        0.4,
+        0.72,
+        0.96,
+        1.2,
+        1.36,
+        1.52,
+        1.76,
+        2
       ]
     },
     {
@@ -1134,7 +2484,8 @@
           "star": false,
           "from": [
             "commons"
-          ]
+          ],
+          "tries": 1
         },
         {
           "kind": "photo",
@@ -1144,8 +2495,30 @@
           "from": [
             "tmdb"
           ],
-          "at": 8
+          "at": 8,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b58.flac",
+      "vo_dur": 4.43,
+      "words": [
+        0.08,
+        0.32,
+        0.56,
+        0.72,
+        1.04,
+        1.36,
+        1.52,
+        1.68,
+        1.76,
+        2.16,
+        2.24,
+        2.48,
+        2.72,
+        2.96,
+        3.12,
+        3.36,
+        3.6
       ]
     },
     {
@@ -1165,7 +2538,12 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b60-0.jpg",
+          "credit": "Dirty Harry (1971) / TMDB",
+          "source": "https://www.themoviedb.org/movie/984#qlSEyROn26xUKtbi3IKVtNDOY49.jpg",
+          "w": 2800,
+          "h": 1575
         },
         {
           "kind": "poster",
@@ -1176,10 +2554,41 @@
           "from": [
             "tmdb"
           ],
-          "at": 11
+          "at": 11,
+          "src": "assets/b60-1.jpg",
+          "credit": "Dirty Harry (1971) / TMDB",
+          "source": "https://www.themoviedb.org/movie/984#btvuwA1j2MAkyynS5rlt4zjYlVQ.jpg",
+          "w": 1533,
+          "h": 2300
         }
       ],
-      "year": 1971
+      "year": 1971,
+      "vo": "vo/b60.flac",
+      "vo_dur": 7.195,
+      "words": [
+        0.08,
+        0.773,
+        1.147,
+        1.52,
+        1.68,
+        1.84,
+        2.48,
+        2.56,
+        2.72,
+        3.04,
+        3.44,
+        3.6,
+        3.76,
+        3.92,
+        4.08,
+        4.32,
+        4.72,
+        5.04,
+        5.2,
+        5.52,
+        5.76,
+        6
+      ]
     },
     {
       "seg": "line",
@@ -1193,7 +2602,12 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b61-0.jpg",
+          "credit": "Dirty Harry (1971) / TMDB",
+          "source": "https://www.themoviedb.org/movie/984#grGrgmAE3myjQzja1dCpe8Ah3Jq.jpg",
+          "w": 1920,
+          "h": 1080
         },
         {
           "kind": "photo",
@@ -1203,8 +2617,39 @@
           "from": [
             "tmdb"
           ],
-          "at": 10
+          "at": 10,
+          "src": "assets/b61-1.jpg",
+          "credit": "Don Siegel / TMDB",
+          "source": "https://www.themoviedb.org/person/14773#wjhr8oJr3fVfOphN7lIlr0R6nF9.jpg",
+          "w": 1400,
+          "h": 2100,
+          "unchecked": true
         }
+      ],
+      "vo": "vo/b61.flac",
+      "vo_dur": 6.32,
+      "words": [
+        0.08,
+        0.48,
+        0.64,
+        0.96,
+        1.2,
+        1.44,
+        1.76,
+        2,
+        2.16,
+        2.24,
+        2.48,
+        2.88,
+        3.2,
+        3.36,
+        3.76,
+        4,
+        4.16,
+        4.56,
+        4.88,
+        5.12,
+        5.28
       ]
     },
     {
@@ -1219,8 +2664,29 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b62-0.jpg",
+          "credit": "Dirty Harry (1971) / TMDB",
+          "source": "https://www.themoviedb.org/movie/984#kWgAt6wFcZmuaACR4zvkum3QmSn.jpg",
+          "w": 1650,
+          "h": 2475,
+          "unchecked": true
         }
+      ],
+      "vo": "vo/b62.flac",
+      "vo_dur": 4.32,
+      "words": [
+        0.08,
+        0.32,
+        0.64,
+        1.04,
+        1.2,
+        1.36,
+        1.84,
+        2.08,
+        2.24,
+        2.88,
+        3.28
       ]
     },
     {
@@ -1235,8 +2701,31 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b63-0.jpg",
+          "credit": "Dirty Harry (1971) / TMDB",
+          "source": "https://www.themoviedb.org/movie/984#4mC7ibIXtqVWuIjTkkq3sTTI6Gb.jpg",
+          "w": 1280,
+          "h": 720
         }
+      ],
+      "vo": "vo/b63.flac",
+      "vo_dur": 5.135,
+      "words": [
+        0.08,
+        0.4,
+        0.88,
+        1.12,
+        1.28,
+        1.68,
+        1.92,
+        2.32,
+        2.64,
+        2.96,
+        3.28,
+        3.52,
+        3.84,
+        4.08
       ]
     },
     {
@@ -1251,8 +2740,25 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b64-0.jpg",
+          "credit": "Dirty Harry (1971) / TMDB",
+          "source": "https://www.themoviedb.org/movie/984#3aMTKPbv6Uggrj3zRXOPlhlZSlw.jpg",
+          "w": 1773,
+          "h": 2791
         }
+      ],
+      "vo": "vo/b64.flac",
+      "vo_dur": 3.2,
+      "words": [
+        0.08,
+        0.4,
+        0.64,
+        1.04,
+        1.28,
+        1.44,
+        1.6,
+        1.84
       ]
     },
     {
@@ -1265,8 +2771,20 @@
           "star": false,
           "from": [
             "commons"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b65.flac",
+      "vo_dur": 3.28,
+      "words": [
+        0.08,
+        0.56,
+        1.12,
+        1.44,
+        1.76,
+        1.92,
+        2.24
       ]
     },
     {
@@ -1280,8 +2798,24 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b66-0.jpg",
+          "credit": "Clint Eastwood / TMDB",
+          "source": "https://www.themoviedb.org/person/190#cZWi2qjNrvB9G8hu5ymYg2Iduu1.jpg",
+          "w": 577,
+          "h": 866
         }
+      ],
+      "vo": "vo/b66.flac",
+      "vo_dur": 2.32,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.64,
+        0.8,
+        1.12,
+        1.36
       ]
     },
     {
@@ -1296,8 +2830,21 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b67-0.jpg",
+          "credit": "Play Misty for Me (1971) / TMDB",
+          "source": "https://www.themoviedb.org/movie/15393#1hVYX8rmxkMpifYsTERkUyrz3ay.jpg",
+          "w": 1920,
+          "h": 1080
         }
+      ],
+      "vo": "vo/b67.flac",
+      "vo_dur": 1.52,
+      "words": [
+        0.08,
+        0.48,
+        0.56,
+        0.64
       ]
     },
     {
@@ -1312,7 +2859,12 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b68-0.jpg",
+          "credit": "Dirty Harry (1971) / TMDB",
+          "source": "https://www.themoviedb.org/movie/984#y9xIUJzpJsOjFSzuv4vGwvy3ZYl.jpg",
+          "w": 2800,
+          "h": 1575
         },
         {
           "kind": "poster",
@@ -1323,8 +2875,43 @@
           "from": [
             "tmdb"
           ],
-          "at": 13
+          "at": 13,
+          "src": "assets/b68-1.jpg",
+          "credit": "Play Misty for Me (1971) / TMDB",
+          "source": "https://www.themoviedb.org/movie/15393#eQnmElivu2yTlNbmvtaXgg3wnW8.jpg",
+          "w": 950,
+          "h": 1425
         }
+      ],
+      "vo": "vo/b68.flac",
+      "vo_dur": 9.895,
+      "words": [
+        0.08,
+        0.32,
+        0.64,
+        1.04,
+        1.36,
+        1.6,
+        2.08,
+        2.32,
+        2.8,
+        2.96,
+        3.12,
+        3.44,
+        3.76,
+        4,
+        4.72,
+        5.628,
+        5.975,
+        6.615,
+        6.935,
+        7.255,
+        7.335,
+        7.575,
+        7.815,
+        8.215,
+        8.455,
+        8.775
       ]
     },
     {
@@ -1338,10 +2925,23 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b69-0.jpg",
+          "credit": "Jessica Walter / TMDB",
+          "source": "https://www.themoviedb.org/person/41232#dR7b2FmJGgjfSpwfz3AZzm6X13O.jpg",
+          "w": 1200,
+          "h": 1800
         }
       ],
-      "mode": "onair"
+      "mode": "onair",
+      "vo": "vo/b69.flac",
+      "vo_dur": 1.76,
+      "words": [
+        0.08,
+        0.4,
+        0.72,
+        0.88
+      ]
     },
     {
       "seg": "line",
@@ -1353,12 +2953,18 @@
           "star": false,
           "from": [
             "commons"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "kinetic": {
         "text": "Click."
-      }
+      },
+      "vo": "vo/b70.flac",
+      "vo_dur": 1.2,
+      "words": [
+        0.08
+      ]
     },
     {
       "seg": "line",
@@ -1370,8 +2976,20 @@
           "star": false,
           "from": [
             "commons"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b71.flac",
+      "vo_dur": 3.04,
+      "words": [
+        0.08,
+        0.4,
+        0.64,
+        0.88,
+        1.28,
+        1.76,
+        2.08
       ]
     },
     {
@@ -1386,7 +3004,12 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b72-0.jpg",
+          "credit": "Magnum Force (1973) / TMDB",
+          "source": "https://www.themoviedb.org/movie/10648#7QPcmXePg5U4hmUzugFPX44ntxK.jpg",
+          "w": 2800,
+          "h": 1575
         },
         {
           "kind": "photo",
@@ -1396,8 +3019,33 @@
           "from": [
             "tmdb"
           ],
-          "at": 10
+          "at": 10,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b72.flac",
+      "vo_dur": 4.615,
+      "words": [
+        0.08,
+        0.4,
+        0.48,
+        0.64,
+        1.04,
+        1.12,
+        1.2,
+        1.36,
+        1.52,
+        1.68,
+        1.84,
+        2.16,
+        2.32,
+        2.48,
+        2.72,
+        2.88,
+        2.96,
+        3.12,
+        3.28,
+        3.52
       ]
     },
     {
@@ -1412,7 +3060,13 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b73-0.jpg",
+          "credit": "Dirty Harry (1971) / TMDB",
+          "source": "https://www.themoviedb.org/movie/984#l2QKoCF2sFCBRQxZyC0BavYUtid.jpg",
+          "w": 2800,
+          "h": 1575,
+          "unchecked": true
         },
         {
           "kind": "poster",
@@ -1423,8 +3077,40 @@
           "from": [
             "tmdb"
           ],
-          "at": 12
+          "at": 12,
+          "src": "assets/b73-1.jpg",
+          "credit": "Dirty Harry (1971) / TMDB",
+          "source": "https://www.themoviedb.org/movie/984#nNtfofDGCJRD6gfvBwyqvD64eSH.jpg",
+          "w": 1867,
+          "h": 2800
         }
+      ],
+      "vo": "vo/b73.flac",
+      "vo_dur": 7.04,
+      "words": [
+        0.08,
+        0.4,
+        0.8,
+        0.88,
+        1.12,
+        1.52,
+        2.16,
+        2.48,
+        2.64,
+        2.8,
+        3.12,
+        3.28,
+        3.36,
+        3.68,
+        4,
+        4.32,
+        4.48,
+        4.64,
+        4.88,
+        5.2,
+        5.36,
+        5.52,
+        5.68
       ]
     },
     {
@@ -1438,8 +3124,18 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b74.flac",
+      "vo_dur": 2.08,
+      "words": [
+        0.08,
+        0.32,
+        0.64,
+        0.88,
+        1.04
       ]
     },
     {
@@ -1452,8 +3148,24 @@
           "star": false,
           "from": [
             "commons"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b75.flac",
+      "vo_dur": 4.125,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        1.12,
+        1.36,
+        1.68,
+        1.84,
+        2.08,
+        2.4,
+        2.64,
+        2.88
       ]
     },
     {
@@ -1467,8 +3179,28 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b76-0.jpg",
+          "credit": "Clint Eastwood / TMDB",
+          "source": "https://www.themoviedb.org/person/190#kCzQmc8sJqlopeouSnINsC5Qzn1.jpg",
+          "w": 1000,
+          "h": 1500
         }
+      ],
+      "vo": "vo/b76.flac",
+      "vo_dur": 4.32,
+      "words": [
+        0.08,
+        0.4,
+        0.64,
+        0.8,
+        0.96,
+        1.2,
+        2.04,
+        2.56,
+        2.8,
+        2.96,
+        3.2
       ]
     },
     {
@@ -1483,7 +3215,12 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b77-0.jpg",
+          "credit": "Dirty Harry (1971) / TMDB",
+          "source": "https://www.themoviedb.org/movie/984#UHxxkYe9tRdiPu0JFgcEL5hmQ4.jpg",
+          "w": 1867,
+          "h": 2800
         },
         {
           "kind": "photo",
@@ -1493,13 +3230,57 @@
           "from": [
             "tmdb"
           ],
-          "at": 20
+          "at": 20,
+          "tries": 1
         }
       ],
       "lower": {
         "name": "Don Siegel",
         "role": "Director, Dirty Harry"
-      }
+      },
+      "vo": "vo/b77.flac",
+      "vo_dur": 12.725,
+      "words": [
+        0.08,
+        0.4,
+        0.8,
+        1.28,
+        1.44,
+        1.76,
+        2.08,
+        2.24,
+        2.4,
+        2.64,
+        2.8,
+        3.04,
+        3.28,
+        3.6,
+        3.76,
+        4,
+        4.4,
+        4.56,
+        4.72,
+        5.36,
+        5.76,
+        6,
+        6.4,
+        6.8,
+        7.04,
+        7.2,
+        7.52,
+        7.84,
+        8,
+        8.32,
+        9.125,
+        9.605,
+        10.005,
+        10.325,
+        10.565,
+        10.725,
+        11.125,
+        11.365,
+        11.525
+      ]
     },
     {
       "seg": "line",
@@ -1513,12 +3294,33 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b78-0.jpg",
+          "credit": "Play Misty for Me (1971) / TMDB",
+          "source": "https://www.themoviedb.org/movie/15393#t7IeeXInCfUj8jz7coobeWjUX1e.jpg",
+          "w": 1920,
+          "h": 1080,
+          "unchecked": true
         }
       ],
       "year": 1971,
       "mode": "offair",
-      "truth": "1971: / His first film as a director."
+      "truth": "1971: / His first film as a director.",
+      "vo": "vo/b78.flac",
+      "vo_dur": 3.68,
+      "words": [
+        0.08,
+        0.48,
+        0.8,
+        0.96,
+        1.12,
+        1.36,
+        1.6,
+        1.84,
+        2.16,
+        2.4,
+        2.48
+      ]
     },
     {
       "seg": "line",
@@ -1532,8 +3334,31 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b79-0.jpg",
+          "credit": "Play Misty for Me (1971) / TMDB",
+          "source": "https://www.themoviedb.org/movie/15393#9f3JSecw8ru24ftCL6UAzpxHk0X.jpg",
+          "w": 1000,
+          "h": 1500
         }
+      ],
+      "vo": "vo/b79.flac",
+      "vo_dur": 4.24,
+      "words": [
+        0.08,
+        0.32,
+        0.56,
+        0.88,
+        1.36,
+        1.44,
+        1.68,
+        1.84,
+        2.08,
+        2.32,
+        2.48,
+        2.56,
+        2.88,
+        3.12
       ]
     },
     {
@@ -1548,8 +3373,28 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b80-0.jpg",
+          "credit": "Play Misty for Me (1971) / TMDB",
+          "source": "https://www.themoviedb.org/movie/15393#yMyDiHgxl48SrnLTrZ22FQ4nayh.jpg",
+          "w": 2800,
+          "h": 1575
         }
+      ],
+      "vo": "vo/b80.flac",
+      "vo_dur": 4.645,
+      "words": [
+        0.08,
+        0.4,
+        0.72,
+        1.04,
+        1.28,
+        1.52,
+        1.92,
+        2.08,
+        2.56,
+        2.96,
+        3.6
       ]
     },
     {
@@ -1564,8 +3409,22 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b81-0.jpg",
+          "credit": "Play Misty for Me (1971) / TMDB",
+          "source": "https://www.themoviedb.org/movie/15393#riP8FcKh8VK2kJ6u25IhnQnGsnI.jpg",
+          "w": 1056,
+          "h": 1584
         }
+      ],
+      "vo": "vo/b81.flac",
+      "vo_dur": 2.24,
+      "words": [
+        0.08,
+        0.4,
+        0.64,
+        0.96,
+        1.2
       ]
     },
     {
@@ -1579,7 +3438,12 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b82-0.jpg",
+          "credit": "Jessica Walter / TMDB",
+          "source": "https://www.themoviedb.org/person/41232#ySx1aERaDvSx47fYwTi07iIzWzF.jpg",
+          "w": 800,
+          "h": 1200
         },
         {
           "kind": "photo",
@@ -1589,13 +3453,38 @@
           "from": [
             "tmdb"
           ],
-          "at": 10
+          "at": 10,
+          "tries": 1
         }
       ],
       "lower": {
         "name": "Jessica Walter",
         "role": "Actress, Play Misty for Me"
-      }
+      },
+      "vo": "vo/b82.flac",
+      "vo_dur": 5.68,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.64,
+        0.8,
+        1.04,
+        1.36,
+        1.6,
+        1.84,
+        2.08,
+        2.48,
+        2.88,
+        3.2,
+        3.44,
+        3.6,
+        3.68,
+        3.92,
+        4.16,
+        4.4,
+        4.56
+      ]
     },
     {
       "seg": "line",
@@ -1608,7 +3497,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         },
         {
           "kind": "photo",
@@ -1617,8 +3507,37 @@
           "from": [
             "commons"
           ],
-          "at": 12
+          "at": 12,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b83.flac",
+      "vo_dur": 7.405,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        0.8,
+        0.96,
+        1.2,
+        1.36,
+        1.68,
+        1.84,
+        2,
+        2.32,
+        2.72,
+        2.96,
+        3.2,
+        3.36,
+        3.68,
+        3.92,
+        4.16,
+        4.4,
+        4.64,
+        4.88,
+        5.52,
+        5.76,
+        6.24
       ]
     },
     {
@@ -1631,8 +3550,21 @@
           "star": false,
           "from": [
             "commons"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b84.flac",
+      "vo_dur": 2.64,
+      "words": [
+        0.08,
+        0.48,
+        0.64,
+        0.8,
+        0.96,
+        1.2,
+        1.52,
+        1.68
       ]
     },
     {
@@ -1647,8 +3579,26 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b85-0.jpg",
+          "credit": "Magnum Force (1973) / TMDB",
+          "source": "https://www.themoviedb.org/movie/10648#le14c0VjhbBv475RAEQ13Wt2loo.jpg",
+          "w": 2048,
+          "h": 1152
         }
+      ],
+      "vo": "vo/b85.flac",
+      "vo_dur": 2.88,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.72,
+        0.88,
+        1.12,
+        1.28,
+        1.44,
+        1.68
       ]
     },
     {
@@ -1663,8 +3613,32 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b86-0.jpg",
+          "credit": "Play Misty for Me (1971) / TMDB",
+          "source": "https://www.themoviedb.org/movie/15393#rWHQ0fZBnD4wvarw4ITBEY0valf.jpg",
+          "w": 1301,
+          "h": 732
         }
+      ],
+      "vo": "vo/b86.flac",
+      "vo_dur": 4.16,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        0.8,
+        0.88,
+        1.2,
+        1.6,
+        1.76,
+        2,
+        2.16,
+        2.24,
+        2.48,
+        2.64,
+        2.72,
+        2.88
       ]
     },
     {
@@ -1679,8 +3653,20 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b87-0.jpg",
+          "credit": "Dirty Harry (1971) / TMDB",
+          "source": "https://www.themoviedb.org/movie/984#cLuW60Tu4IiqWBhDtHuexEyv51j.jpg",
+          "w": 1600,
+          "h": 900
         }
+      ],
+      "vo": "vo/b87.flac",
+      "vo_dur": 1.92,
+      "words": [
+        0.08,
+        0.6,
+        0.72
       ]
     },
     {
@@ -1694,7 +3680,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         },
         {
           "kind": "photo",
@@ -1705,8 +3692,38 @@
           "from": [
             "tmdb"
           ],
-          "at": 10
+          "at": 10,
+          "src": "assets/b88-1.jpg",
+          "credit": "Dirty Harry (1971) / TMDB",
+          "source": "https://www.themoviedb.org/movie/984#qhs11ZoBFyE06AboF7QaZCbw6oC.jpg",
+          "w": 1920,
+          "h": 1080,
+          "unchecked": true
         }
+      ],
+      "vo": "vo/b88.flac",
+      "vo_dur": 7.545,
+      "words": [
+        0.08,
+        0.32,
+        0.56,
+        0.64,
+        0.72,
+        0.96,
+        1.28,
+        1.44,
+        1.84,
+        2.972,
+        3.305,
+        3.785,
+        4.025,
+        4.345,
+        4.505,
+        4.825,
+        5.065,
+        5.465,
+        5.705,
+        6.185
       ]
     },
     {
@@ -1721,7 +3738,12 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b89-0.jpg",
+          "credit": "Titanic (1997) / TMDB",
+          "source": "https://www.themoviedb.org/movie/597#sCzcYW9h55WcesOqA12cgEr9Exw.jpg",
+          "w": 2800,
+          "h": 1575
         },
         {
           "kind": "poster",
@@ -1732,8 +3754,35 @@
           "from": [
             "tmdb"
           ],
-          "at": 9
+          "at": 9,
+          "src": "assets/b89-1.jpg",
+          "credit": "Dirty Harry (1971) / TMDB",
+          "source": "https://www.themoviedb.org/movie/984#yv5HfulRTwscHnju9JYs4ZTpL5P.jpg",
+          "w": 1867,
+          "h": 2800
         }
+      ],
+      "vo": "vo/b89.flac",
+      "vo_dur": 5.23,
+      "words": [
+        0.08,
+        0.24,
+        0.48,
+        0.56,
+        0.88,
+        1.12,
+        1.6,
+        1.76,
+        1.92,
+        2.16,
+        2.48,
+        2.72,
+        2.96,
+        3.6,
+        3.84,
+        4,
+        4.16,
+        4.32
       ]
     },
     {
@@ -1752,8 +3801,20 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b91.flac",
+      "vo_dur": 3.035,
+      "words": [
+        0.08,
+        0.38,
+        0.86,
+        0.86,
+        1.18,
+        1.5,
+        1.66
       ]
     },
     {
@@ -1768,7 +3829,12 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b92-0.jpg",
+          "credit": "Unforgiven (1992) / TMDB",
+          "source": "https://www.themoviedb.org/movie/33#5zkrI7P70j8C03ThBOvrEG6VF8M.jpg",
+          "w": 2800,
+          "h": 1575
         },
         {
           "kind": "poster",
@@ -1779,8 +3845,38 @@
           "from": [
             "tmdb"
           ],
-          "at": 10
+          "at": 10,
+          "src": "assets/b92-1.jpg",
+          "credit": "Unforgiven (1992) / TMDB",
+          "source": "https://www.themoviedb.org/movie/33#zRw28WGohdILtvTqNpBfqpcUZ7G.jpg",
+          "w": 1867,
+          "h": 2800,
+          "unchecked": true
         }
+      ],
+      "vo": "vo/b92.flac",
+      "vo_dur": 5.6,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        0.8,
+        0.88,
+        0.96,
+        1.2,
+        1.44,
+        1.84,
+        2.16,
+        2.4,
+        2.64,
+        2.88,
+        3.28,
+        3.36,
+        3.68,
+        3.84,
+        4.08,
+        4.24,
+        4.4
       ]
     },
     {
@@ -1794,8 +3890,30 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b93-0.jpg",
+          "credit": "Gene Hackman / TMDB",
+          "source": "https://www.themoviedb.org/person/193#zDlv9vXjnRsvwNI0bARG0uOt5CJ.jpg",
+          "w": 1000,
+          "h": 1500
         }
+      ],
+      "vo": "vo/b93.flac",
+      "vo_dur": 4.16,
+      "words": [
+        0.08,
+        0.4,
+        0.8,
+        1.04,
+        1.28,
+        1.28,
+        1.52,
+        1.76,
+        1.92,
+        2.08,
+        2.32,
+        2.56,
+        2.88
       ]
     },
     {
@@ -1809,13 +3927,34 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b94-0.jpg",
+          "credit": "Gene Hackman / TMDB",
+          "source": "https://www.themoviedb.org/person/193#kMy5BJYiBYuPuDtXD7smRP2rdpk.jpg",
+          "w": 1000,
+          "h": 1500
         }
       ],
       "lower": {
         "name": "Gene Hackman",
         "role": "Little Bill, Unforgiven"
-      }
+      },
+      "vo": "vo/b94.flac",
+      "vo_dur": 5.805,
+      "words": [
+        0.08,
+        0.4,
+        1.52,
+        1.76,
+        2,
+        2.32,
+        2.68,
+        2.8,
+        3.84,
+        4.24,
+        4.48,
+        4.64
+      ]
     },
     {
       "seg": "line",
@@ -1828,8 +3967,28 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b95-0.jpg",
+          "credit": "Morgan Freeman / TMDB",
+          "source": "https://www.themoviedb.org/person/192#jPsLqiYGSofU4s6BjrxnefMfabb.jpg",
+          "w": 1800,
+          "h": 2700
         }
+      ],
+      "vo": "vo/b95.flac",
+      "vo_dur": 3.2,
+      "words": [
+        0.08,
+        0.4,
+        0.8,
+        1.013,
+        1.067,
+        1.12,
+        1.28,
+        1.36,
+        1.6,
+        1.84,
+        2.08
       ]
     },
     {
@@ -1843,8 +4002,15 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b96.flac",
+      "vo_dur": 1.12,
+      "words": [
+        0.08,
+        0.4
       ]
     },
     {
@@ -1858,8 +4024,28 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b97-0.jpg",
+          "credit": "Richard Harris / TMDB",
+          "source": "https://www.themoviedb.org/person/194#lCvcVMuxrg1f5A8OMqY9AqkkcZR.jpg",
+          "w": 1620,
+          "h": 2430
         }
+      ],
+      "vo": "vo/b97.flac",
+      "vo_dur": 4.16,
+      "words": [
+        0.08,
+        0.32,
+        0.88,
+        1.04,
+        1.2,
+        1.44,
+        1.76,
+        2,
+        2.24,
+        2.48,
+        3.04
       ]
     },
     {
@@ -1874,8 +4060,24 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b98-0.jpg",
+          "credit": "Titanic (1997) / TMDB",
+          "source": "https://www.themoviedb.org/movie/597#rzdPqYx7Um4FUZeD8wpXqjAUcEm.jpg",
+          "w": 2800,
+          "h": 1575
         }
+      ],
+      "vo": "vo/b98.flac",
+      "vo_dur": 2.96,
+      "words": [
+        0.08,
+        0.4,
+        0.64,
+        0.8,
+        1.04,
+        1.36,
+        1.84
       ]
     },
     {
@@ -1889,7 +4091,12 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b99-0.jpg",
+          "credit": "David Webb Peoples / TMDB",
+          "source": "https://www.themoviedb.org/person/7191#pmF9STG9uJZzNnwRuqIqDzKYTXf.jpg",
+          "w": 900,
+          "h": 1350
         },
         {
           "kind": "photo",
@@ -1898,8 +4105,33 @@
           "from": [
             "commons"
           ],
-          "at": 10
+          "at": 10,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b99.flac",
+      "vo_dur": 6.595,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        0.8,
+        0.96,
+        1.2,
+        1.52,
+        1.76,
+        1.92,
+        2.32,
+        2.595,
+        2.755,
+        2.915,
+        3.155,
+        3.475,
+        4.035,
+        4.675,
+        4.995,
+        5.235,
+        5.555
       ]
     },
     {
@@ -1912,7 +4144,8 @@
           "star": false,
           "from": [
             "commons"
-          ]
+          ],
+          "tries": 1
         },
         {
           "kind": "photo",
@@ -1922,8 +4155,35 @@
           "from": [
             "tmdb"
           ],
-          "at": 8
+          "at": 8,
+          "src": "assets/b100-1.jpg",
+          "credit": "Clint Eastwood / TMDB",
+          "source": "https://www.themoviedb.org/person/190#vjvmA9Alh0fcZyiu8laR43o3C4.jpg",
+          "w": 1867,
+          "h": 2800,
+          "unchecked": true
         }
+      ],
+      "vo": "vo/b100.flac",
+      "vo_dur": 7.2,
+      "words": [
+        0.08,
+        0.32,
+        0.64,
+        0.8,
+        0.96,
+        1.2,
+        1.68,
+        2.16,
+        3.2,
+        3.84,
+        4.16,
+        4.4,
+        4.72,
+        5.12,
+        5.28,
+        5.6,
+        5.76
       ]
     },
     {
@@ -1937,8 +4197,32 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b101-0.jpg",
+          "credit": "Joel Cox / TMDB",
+          "source": "https://www.themoviedb.org/person/384#sUl1DuP8F7WmNxnoRQwd2Q8B4uM.jpg",
+          "w": 1366,
+          "h": 2048
         }
+      ],
+      "vo": "vo/b101.flac",
+      "vo_dur": 5.515,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        1.12,
+        1.6,
+        1.84,
+        2,
+        2.32,
+        2.56,
+        2.72,
+        2.96,
+        3.6,
+        3.92,
+        4.08,
+        4.24
       ]
     },
     {
@@ -1953,7 +4237,12 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b102-0.jpg",
+          "credit": "Unforgiven (1992) / TMDB",
+          "source": "https://www.themoviedb.org/movie/33#tZ4SrBztjURQhR0VAmxDE4T7Vto.jpg",
+          "w": 1280,
+          "h": 720
         },
         {
           "kind": "photo",
@@ -1962,8 +4251,32 @@
           "from": [
             "commons"
           ],
-          "at": 10
+          "at": 10,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b102.flac",
+      "vo_dur": 6.22,
+      "words": [
+        0.08,
+        0.38,
+        0.7,
+        0.86,
+        1.02,
+        1.34,
+        1.66,
+        2.06,
+        2.3,
+        2.38,
+        2.62,
+        2.78,
+        3.02,
+        3.42,
+        3.66,
+        4.18,
+        4.38,
+        4.78,
+        5.02
       ]
     },
     {
@@ -1978,8 +4291,29 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b103-0.jpg",
+          "credit": "Unforgiven (1992) / TMDB",
+          "source": "https://www.themoviedb.org/movie/33#6lUtk36rR6TkVirOVPJQxIP64Qx.jpg",
+          "w": 2800,
+          "h": 1575
         }
+      ],
+      "vo": "vo/b103.flac",
+      "vo_dur": 3.52,
+      "words": [
+        0.08,
+        0.24,
+        0.48,
+        0.64,
+        0.88,
+        1.04,
+        1.44,
+        1.68,
+        1.84,
+        2,
+        2.24,
+        2.48
       ]
     },
     {
@@ -1994,8 +4328,28 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b104-0.jpg",
+          "credit": "Unforgiven (1992) / TMDB",
+          "source": "https://www.themoviedb.org/movie/33#1su80x64L0RqzaCmiW58fQAD2FP.jpg",
+          "w": 2800,
+          "h": 1575
         }
+      ],
+      "vo": "vo/b104.flac",
+      "vo_dur": 3.995,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        0.64,
+        0.88,
+        1.12,
+        1.28,
+        1.44,
+        1.6,
+        2.32,
+        2.72
       ]
     },
     {
@@ -2008,8 +4362,18 @@
           "star": false,
           "from": [
             "commons"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b105.flac",
+      "vo_dur": 2.48,
+      "words": [
+        0.08,
+        0.72,
+        0.96,
+        1.12,
+        1.44
       ]
     },
     {
@@ -2024,7 +4388,12 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b106-0.jpg",
+          "credit": "Unforgiven (1992) / TMDB",
+          "source": "https://www.themoviedb.org/movie/33#pj4C31InDyCtUALRevLGjanaJY1.jpg",
+          "w": 1920,
+          "h": 1080
         },
         {
           "kind": "poster",
@@ -2035,8 +4404,47 @@
           "from": [
             "tmdb"
           ],
-          "at": 14
+          "at": 14,
+          "src": "assets/b106-1.jpg",
+          "credit": "Unforgiven (1992) / TMDB",
+          "source": "https://www.themoviedb.org/movie/33#54roTwbX9fltg85zjsmrooXAs12.jpg",
+          "w": 1867,
+          "h": 2800,
+          "unchecked": true
         }
+      ],
+      "vo": "vo/b106.flac",
+      "vo_dur": 8.72,
+      "words": [
+        0.08,
+        0.4,
+        0.64,
+        0.8,
+        1.12,
+        1.6,
+        1.68,
+        2.08,
+        2.24,
+        3.12,
+        3.28,
+        3.44,
+        3.6,
+        3.92,
+        4.4,
+        4.56,
+        4.72,
+        5.04,
+        5.44,
+        5.68,
+        5.84,
+        6,
+        6.16,
+        6.64,
+        6.88,
+        7.2,
+        7.36,
+        7.52,
+        7.68
       ]
     },
     {
@@ -2050,8 +4458,31 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b107-0.jpg",
+          "credit": "Gene Hackman / TMDB",
+          "source": "https://www.themoviedb.org/person/193#xPmETCv0APDoIK5CvIIJwbTcjPA.jpg",
+          "w": 955,
+          "h": 1433
         }
+      ],
+      "vo": "vo/b107.flac",
+      "vo_dur": 3.915,
+      "words": [
+        0.08,
+        0.4,
+        0.64,
+        0.8,
+        0.96,
+        1.2,
+        1.36,
+        1.6,
+        1.76,
+        1.92,
+        2.16,
+        2.4,
+        2.64,
+        2.8
       ]
     },
     {
@@ -2065,7 +4496,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         },
         {
           "kind": "photo",
@@ -2075,8 +4507,39 @@
           "from": [
             "tmdb"
           ],
-          "at": 11
+          "at": 11,
+          "src": "assets/b108-1.jpg",
+          "credit": "Morgan Freeman / TMDB",
+          "source": "https://www.themoviedb.org/person/192#905k0RFzH0Kd6gx8oSxRdnr6FL.jpg",
+          "w": 1867,
+          "h": 2800
         }
+      ],
+      "vo": "vo/b108.flac",
+      "vo_dur": 8.24,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.72,
+        0.88,
+        1.44,
+        2.48,
+        2.8,
+        3.36,
+        3.6,
+        4.16,
+        4.48,
+        4.96,
+        5.2,
+        5.44,
+        5.6,
+        5.92,
+        6.24,
+        6.4,
+        6.56,
+        6.88,
+        7.04
       ]
     },
     {
@@ -2090,7 +4553,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         },
         {
           "kind": "photo",
@@ -2100,10 +4564,37 @@
           "from": [
             "tmdb"
           ],
-          "at": 11
+          "at": 11,
+          "tries": 1
         }
       ],
-      "year": 1983
+      "year": 1983,
+      "vo": "vo/b109.flac",
+      "vo_dur": 7.315,
+      "words": [
+        0.08,
+        0.32,
+        0.64,
+        0.88,
+        1.12,
+        1.6,
+        1.92,
+        2.32,
+        2.72,
+        3.36,
+        3.92,
+        4.24,
+        4.72,
+        4.88,
+        5.12,
+        5.2,
+        5.28,
+        5.6,
+        5.76,
+        5.92,
+        6.16,
+        6.32
+      ]
     },
     {
       "seg": "line",
@@ -2116,8 +4607,24 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b110-0.jpg",
+          "credit": "Richard Harris / TMDB",
+          "source": "https://www.themoviedb.org/person/194#51wDHVFNqrYgvUBMOcACAt4sJU9.jpg",
+          "w": 600,
+          "h": 900
         }
+      ],
+      "vo": "vo/b110.flac",
+      "vo_dur": 2.56,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        0.72,
+        0.88,
+        1.2,
+        1.36
       ]
     },
     {
@@ -2132,7 +4639,12 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b111-0.jpg",
+          "credit": "Titanic (1997) / TMDB",
+          "source": "https://www.themoviedb.org/movie/597#4MS3PY7syZUULFGlujYeqQqnIoG.jpg",
+          "w": 1920,
+          "h": 1080
         },
         {
           "kind": "photo",
@@ -2142,8 +4654,35 @@
           "from": [
             "tmdb"
           ],
-          "at": 11
+          "at": 11,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b111.flac",
+      "vo_dur": 8.48,
+      "words": [
+        0.08,
+        0.48,
+        0.72,
+        0.96,
+        1.2,
+        1.68,
+        2.08,
+        2.48,
+        3.04,
+        3.52,
+        4.08,
+        4.4,
+        5.2,
+        5.44,
+        5.6,
+        5.84,
+        6.08,
+        6.32,
+        6.48,
+        6.72,
+        7.04,
+        7.44
       ]
     },
     {
@@ -2156,8 +4695,19 @@
           "star": false,
           "from": [
             "commons"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b112.flac",
+      "vo_dur": 2.42,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        0.8,
+        1.04,
+        1.28
       ]
     },
     {
@@ -2170,8 +4720,17 @@
           "star": false,
           "from": [
             "commons"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b113.flac",
+      "vo_dur": 2.515,
+      "words": [
+        0.08,
+        0.38,
+        1.26,
+        1.42
       ]
     },
     {
@@ -2185,7 +4744,12 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b114-0.jpg",
+          "credit": "Gene Hackman / TMDB",
+          "source": "https://www.themoviedb.org/person/193#wN8brfOI8AjngGchkQtFqfEPam5.jpg",
+          "w": 800,
+          "h": 1200
         },
         {
           "kind": "poster",
@@ -2196,7 +4760,12 @@
           "from": [
             "tmdb"
           ],
-          "at": 10
+          "at": 10,
+          "src": "assets/b114-1.jpg",
+          "credit": "Unforgiven (1992) / TMDB",
+          "source": "https://www.themoviedb.org/movie/33#eMLf3eV0ZBXOKhQedJpg41KrqAH.jpg",
+          "w": 1867,
+          "h": 2800
         }
       ],
       "year": 1993,
@@ -2205,7 +4774,30 @@
         "label": "Unforgiven, 1992",
         "at": 3,
         "suffix": " Oscars"
-      }
+      },
+      "vo": "vo/b114.flac",
+      "vo_dur": 8,
+      "words": [
+        0.08,
+        0.8,
+        1.04,
+        1.36,
+        1.92,
+        2.4,
+        2.64,
+        2.8,
+        3.6,
+        4.16,
+        4.4,
+        4.56,
+        4.96,
+        5.52,
+        5.68,
+        6,
+        6.32,
+        6.64,
+        6.8
+      ]
     },
     {
       "seg": "line",
@@ -2218,8 +4810,29 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b115-0.jpg",
+          "credit": "Clint Eastwood / TMDB",
+          "source": "https://www.themoviedb.org/person/190#GMbPiaFm8Qqt77BCedu2jR6Cw0.jpg",
+          "w": 1000,
+          "h": 1500
         }
+      ],
+      "vo": "vo/b115.flac",
+      "vo_dur": 3.76,
+      "words": [
+        0.08,
+        0.32,
+        0.56,
+        0.72,
+        0.96,
+        1.28,
+        1.68,
+        1.92,
+        2.08,
+        2.4,
+        2.64,
+        2.8
       ]
     },
     {
@@ -2233,8 +4846,20 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b116.flac",
+      "vo_dur": 2.365,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.56,
+        1.04,
+        1.28,
+        1.44
       ]
     },
     {
@@ -2249,8 +4874,26 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b117-0.jpg",
+          "credit": "Unforgiven (1992) / TMDB",
+          "source": "https://www.themoviedb.org/movie/33#jDUPkNHa7LKEF2wPwRlR9zUKp4k.jpg",
+          "w": 1280,
+          "h": 720
         }
+      ],
+      "vo": "vo/b117.flac",
+      "vo_dur": 3.44,
+      "words": [
+        0.08,
+        0.48,
+        0.8,
+        0.96,
+        1.12,
+        1.76,
+        1.92,
+        2.16,
+        2.32
       ]
     },
     {
@@ -2263,7 +4906,8 @@
           "star": false,
           "from": [
             "commons"
-          ]
+          ],
+          "tries": 1
         },
         {
           "kind": "photo",
@@ -2274,8 +4918,34 @@
           "from": [
             "tmdb"
           ],
-          "at": 8
+          "at": 8,
+          "src": "assets/b118-1.jpg",
+          "credit": "Unforgiven (1992) / TMDB",
+          "source": "https://www.themoviedb.org/movie/33#2rSdzL2IoplXTaV1CZdG89fGs99.jpg",
+          "w": 1920,
+          "h": 1080
         }
+      ],
+      "vo": "vo/b118.flac",
+      "vo_dur": 4,
+      "words": [
+        0.08,
+        0.32,
+        0.4,
+        0.64,
+        0.8,
+        1.04,
+        1.2,
+        1.44,
+        1.52,
+        1.76,
+        1.92,
+        2.08,
+        2.24,
+        2.48,
+        2.64,
+        2.8,
+        3.04
       ]
     },
     {
@@ -2290,8 +4960,24 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b119-0.jpg",
+          "credit": "A Fistful of Dollars (1964) / TMDB",
+          "source": "https://www.themoviedb.org/movie/391#7NL2SCLmR8m4bckvTJlU1X7KdVa.jpg",
+          "w": 1280,
+          "h": 720
         }
+      ],
+      "vo": "vo/b119.flac",
+      "vo_dur": 3.2,
+      "words": [
+        0.08,
+        0.4,
+        0.64,
+        0.96,
+        1.44,
+        1.68,
+        1.84
       ]
     },
     {
@@ -2306,7 +4992,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         },
         {
           "kind": "poster",
@@ -2317,8 +5004,38 @@
           "from": [
             "tmdb"
           ],
-          "at": 10
+          "at": 10,
+          "src": "assets/b120-1.jpg",
+          "credit": "Unforgiven (1992) / TMDB",
+          "source": "https://www.themoviedb.org/movie/33#pqD1GeT7zRqAecXFKxgUj7CWsXT.jpg",
+          "w": 1000,
+          "h": 1500,
+          "unchecked": true
         }
+      ],
+      "vo": "vo/b120.flac",
+      "vo_dur": 5.375,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.72,
+        1.04,
+        1.2,
+        1.44,
+        1.68,
+        1.84,
+        2,
+        2.16,
+        2.4,
+        2.64,
+        2.96,
+        3.2,
+        3.6,
+        3.84,
+        4,
+        4.16,
+        4.32
       ]
     },
     {
@@ -2332,8 +5049,30 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b121-0.jpg",
+          "credit": "Gene Hackman / TMDB",
+          "source": "https://www.themoviedb.org/person/193#t4F1BDboF3iccgdSKaykmkmLmRf.jpg",
+          "w": 590,
+          "h": 885
         }
+      ],
+      "vo": "vo/b121.flac",
+      "vo_dur": 5.44,
+      "words": [
+        0.08,
+        0.8,
+        1.12,
+        1.28,
+        1.52,
+        1.92,
+        2.24,
+        2.56,
+        3.36,
+        3.92,
+        4.08,
+        4.32,
+        4.48
       ]
     },
     {
@@ -2346,7 +5085,8 @@
           "star": false,
           "from": [
             "commons"
-          ]
+          ],
+          "tries": 1
         },
         {
           "kind": "photo",
@@ -2356,8 +5096,39 @@
           "from": [
             "tmdb"
           ],
-          "at": 11
+          "at": 11,
+          "src": "assets/b122-1.jpg",
+          "credit": "Morgan Freeman / TMDB",
+          "source": "https://www.themoviedb.org/person/192#iRl1tJADZhnkTcirVm21zs8kJhH.jpg",
+          "w": 666,
+          "h": 999
         }
+      ],
+      "vo": "vo/b122.flac",
+      "vo_dur": 7.135,
+      "words": [
+        0.08,
+        0.24,
+        0.4,
+        0.56,
+        0.8,
+        1.12,
+        1.36,
+        1.84,
+        2.16,
+        2.4,
+        2.72,
+        2.88,
+        3.12,
+        3.36,
+        3.6,
+        4.08,
+        4.4,
+        4.72,
+        5.2,
+        5.44,
+        5.68,
+        6.38
       ]
     },
     {
@@ -2371,7 +5142,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         },
         {
           "kind": "photo",
@@ -2381,8 +5153,38 @@
           "from": [
             "tmdb"
           ],
-          "at": 10
+          "at": 10,
+          "src": "assets/b123-1.jpg",
+          "credit": "Richard Harris / TMDB",
+          "source": "https://www.themoviedb.org/person/194#cYgP5An0cOyzQZKuYMR3Dm2yAyb.jpg",
+          "w": 620,
+          "h": 930
         }
+      ],
+      "vo": "vo/b123.flac",
+      "vo_dur": 6.8,
+      "words": [
+        0.08,
+        0.48,
+        0.72,
+        0.96,
+        1.12,
+        1.36,
+        1.52,
+        1.68,
+        1.92,
+        2.72,
+        3.2,
+        3.68,
+        4,
+        4.16,
+        4.48,
+        4.8,
+        5.04,
+        5.28,
+        5.44,
+        5.68,
+        5.84
       ]
     },
     {
@@ -2397,8 +5199,25 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b124-0.jpg",
+          "credit": "Titanic (1997) / TMDB",
+          "source": "https://www.themoviedb.org/movie/597#xXCuto8YVp5RFqBJ7yKmVmLOWpF.jpg",
+          "w": 2800,
+          "h": 1575
         }
+      ],
+      "vo": "vo/b124.flac",
+      "vo_dur": 2.96,
+      "words": [
+        0.08,
+        0.32,
+        0.56,
+        1.04,
+        1.28,
+        1.52,
+        1.68,
+        2
       ]
     },
     {
@@ -2412,8 +5231,26 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b125.flac",
+      "vo_dur": 3.79,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        0.88,
+        1.36,
+        1.52,
+        1.76,
+        1.84,
+        2.4,
+        2.48,
+        2.64,
+        2.88,
+        3.12
       ]
     },
     {
@@ -2431,8 +5268,21 @@
           "star": false,
           "from": [
             "commons"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b127.flac",
+      "vo_dur": 2.94,
+      "words": [
+        0.08,
+        0.38,
+        0.78,
+        1.02,
+        1.18,
+        1.26,
+        1.42,
+        1.82
       ]
     },
     {
@@ -2447,7 +5297,13 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b128-0.jpg",
+          "credit": "The Bridges of Madison County (1995) / TMDB",
+          "source": "https://www.themoviedb.org/movie/688#3AbX7ggwaugyefxcJwuherbGptz.jpg",
+          "w": 2800,
+          "h": 1575,
+          "unchecked": true
         },
         {
           "kind": "poster",
@@ -2458,8 +5314,40 @@
           "from": [
             "tmdb"
           ],
-          "at": 12
+          "at": 12,
+          "src": "assets/b128-1.jpg",
+          "credit": "The Bridges of Madison County (1995) / TMDB",
+          "source": "https://www.themoviedb.org/movie/688#aCBrhOQjhG397GLkEZ49zReQEKX.jpg",
+          "w": 1000,
+          "h": 1500
         }
+      ],
+      "vo": "vo/b128.flac",
+      "vo_dur": 8.4,
+      "words": [
+        0.08,
+        0.32,
+        0.56,
+        0.72,
+        0.88,
+        1.12,
+        1.52,
+        1.84,
+        1.92,
+        2.16,
+        2.56,
+        2.88,
+        3.28,
+        3.52,
+        3.76,
+        4.16,
+        4.32,
+        4.88,
+        5.92,
+        6.24,
+        6.32,
+        6.56,
+        6.88
       ]
     },
     {
@@ -2473,8 +5361,29 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b129-0.jpg",
+          "credit": "Meryl Streep / TMDB",
+          "source": "https://www.themoviedb.org/person/5064#pSyM9cteYYWUBDalJzMPLH0SLgB.jpg",
+          "w": 1270,
+          "h": 1905
         }
+      ],
+      "vo": "vo/b129.flac",
+      "vo_dur": 3.375,
+      "words": [
+        0.08,
+        0.32,
+        0.56,
+        0.72,
+        0.88,
+        1.12,
+        1.28,
+        1.52,
+        1.68,
+        1.84,
+        2.16,
+        2.32
       ]
     },
     {
@@ -2488,8 +5397,23 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b130-0.jpg",
+          "credit": "Clint Eastwood / TMDB",
+          "source": "https://www.themoviedb.org/person/190#bU3oDF4zWeDSBKAJBlbw6uSlyC5.jpg",
+          "w": 600,
+          "h": 900
         }
+      ],
+      "vo": "vo/b130.flac",
+      "vo_dur": 2.56,
+      "words": [
+        0.08,
+        0.48,
+        0.72,
+        0.96,
+        1.12,
+        1.28
       ]
     },
     {
@@ -2502,7 +5426,8 @@
           "star": false,
           "from": [
             "commons"
-          ]
+          ],
+          "tries": 1
         },
         {
           "kind": "photo",
@@ -2511,8 +5436,30 @@
           "from": [
             "commons"
           ],
-          "at": 8
+          "at": 8,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b131.flac",
+      "vo_dur": 5.6,
+      "words": [
+        0.08,
+        0.24,
+        0.4,
+        0.64,
+        1.04,
+        1.28,
+        1.52,
+        1.76,
+        2.08,
+        2.24,
+        2.48,
+        2.88,
+        3.6,
+        3.76,
+        4.08,
+        4.4,
+        4.64
       ]
     },
     {
@@ -2526,7 +5473,12 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b132-0.jpg",
+          "credit": "Meryl Streep / TMDB",
+          "source": "https://www.themoviedb.org/person/5064#sE4O9ENBzCVzhDh2gboFk45ZwzB.jpg",
+          "w": 600,
+          "h": 900
         },
         {
           "kind": "photo",
@@ -2535,14 +5487,39 @@
           "from": [
             "commons"
           ],
-          "at": 10
+          "at": 10,
+          "tries": 1
         }
       ],
       "lower": {
         "name": "Meryl Streep",
         "role": "Francesca Johnson"
       },
-      "year": 1995
+      "year": 1995,
+      "vo": "vo/b132.flac",
+      "vo_dur": 7.805,
+      "words": [
+        0.08,
+        0.4,
+        0.72,
+        1.04,
+        1.68,
+        2.24,
+        2.4,
+        2.8,
+        3.68,
+        4.04,
+        4.16,
+        4.4,
+        4.8,
+        5.36,
+        5.6,
+        5.84,
+        6,
+        6.16,
+        6.4,
+        6.8
+      ]
     },
     {
       "seg": "line",
@@ -2554,8 +5531,24 @@
           "star": false,
           "from": [
             "commons"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b133.flac",
+      "vo_dur": 3.26,
+      "words": [
+        0.08,
+        0.38,
+        0.7,
+        0.94,
+        1.1,
+        1.34,
+        1.58,
+        1.74,
+        1.9,
+        2.06,
+        2.3
       ]
     },
     {
@@ -2568,8 +5561,26 @@
           "star": false,
           "from": [
             "commons"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b134.flac",
+      "vo_dur": 5.04,
+      "words": [
+        0.08,
+        0.32,
+        0.88,
+        1.2,
+        1.36,
+        1.84,
+        2.4,
+        2.8,
+        3.04,
+        3.36,
+        3.52,
+        3.68,
+        4
       ]
     },
     {
@@ -2582,8 +5593,18 @@
           "star": false,
           "from": [
             "commons"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b135.flac",
+      "vo_dur": 2.4,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.64,
+        1.12
       ]
     },
     {
@@ -2597,7 +5618,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         },
         {
           "kind": "photo",
@@ -2606,8 +5628,30 @@
           "from": [
             "commons"
           ],
-          "at": 8
+          "at": 8,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b136.flac",
+      "vo_dur": 7.415,
+      "words": [
+        0.08,
+        0.48,
+        1.475,
+        1.795,
+        1.955,
+        2.275,
+        2.755,
+        3.075,
+        3.315,
+        4.275,
+        4.515,
+        4.915,
+        5.075,
+        5.395,
+        5.555,
+        5.875,
+        6.115
       ]
     },
     {
@@ -2620,8 +5664,22 @@
           "star": false,
           "from": [
             "commons"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b137.flac",
+      "vo_dur": 3.18,
+      "words": [
+        0.08,
+        0.38,
+        0.86,
+        1.02,
+        1.18,
+        1.34,
+        1.5,
+        1.74,
+        1.98
       ]
     },
     {
@@ -2634,7 +5692,8 @@
           "star": false,
           "from": [
             "commons"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "figure": {
@@ -2642,7 +5701,16 @@
         "label": "Four days in Iowa",
         "at": 3,
         "suffix": " days"
-      }
+      },
+      "vo": "vo/b138.flac",
+      "vo_dur": 2.4,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.8,
+        1.12
+      ]
     },
     {
       "seg": "line",
@@ -2655,7 +5723,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         },
         {
           "kind": "photo",
@@ -2666,8 +5735,57 @@
           "from": [
             "tmdb"
           ],
-          "at": 20
+          "at": 20,
+          "src": "assets/b139-1.jpg",
+          "credit": "The Good, the Bad and the Ugly (1966) / TMDB",
+          "source": "https://www.themoviedb.org/movie/429#eoCSp75lxatmIa6aGqfnzwtbttd.jpg",
+          "w": 1920,
+          "h": 1080
         }
+      ],
+      "vo": "vo/b139.flac",
+      "vo_dur": 10.525,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        0.72,
+        0.8,
+        0.96,
+        1.12,
+        1.36,
+        1.6,
+        1.84,
+        2,
+        2.24,
+        2.4,
+        2.64,
+        2.8,
+        2.96,
+        3.04,
+        3.52,
+        4,
+        4.285,
+        4.685,
+        5.085,
+        5.485,
+        5.805,
+        6.045,
+        6.285,
+        6.445,
+        6.765,
+        7.005,
+        7.165,
+        7.458,
+        7.592,
+        7.725,
+        7.885,
+        8.045,
+        8.365,
+        8.685,
+        8.845,
+        9.085,
+        9.245
       ]
     },
     {
@@ -2682,8 +5800,26 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b140-0.jpg",
+          "credit": "The Bridges of Madison County (1995) / TMDB",
+          "source": "https://www.themoviedb.org/movie/688#sjekoVTFX6r3vadEL5EmRxp4dpZ.jpg",
+          "w": 2800,
+          "h": 1575
         }
+      ],
+      "vo": "vo/b140.flac",
+      "vo_dur": 3.12,
+      "words": [
+        0.08,
+        0.24,
+        0.4,
+        0.64,
+        0.96,
+        1.32,
+        1.44,
+        1.68,
+        1.84
       ]
     },
     {
@@ -2698,8 +5834,29 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b141-0.jpg",
+          "credit": "The Bridges of Madison County (1995) / TMDB",
+          "source": "https://www.themoviedb.org/movie/688#6I3lo1acSKh6ENEXe7Xo2yBvLcd.jpg",
+          "w": 2800,
+          "h": 1575,
+          "unchecked": true
         }
+      ],
+      "vo": "vo/b141.flac",
+      "vo_dur": 2.8,
+      "words": [
+        0.08,
+        0.32,
+        0.4,
+        0.56,
+        0.72,
+        0.88,
+        1.04,
+        1.28,
+        1.36,
+        1.52,
+        1.98
       ]
     },
     {
@@ -2714,8 +5871,26 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b142.flac",
+      "vo_dur": 5.225,
+      "words": [
+        0.08,
+        0.32,
+        0.64,
+        0.8,
+        0.96,
+        1.12,
+        1.28,
+        2.345,
+        3.145,
+        3.518,
+        3.572,
+        3.625,
+        3.865
       ]
     },
     {
@@ -2729,7 +5904,12 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b143-0.jpg",
+          "credit": "Meryl Streep / TMDB",
+          "source": "https://www.themoviedb.org/person/5064#vAzKggFbilf6eG1RY2lj6pdhrKl.jpg",
+          "w": 500,
+          "h": 750
         },
         {
           "kind": "photo",
@@ -2739,8 +5919,46 @@
           "from": [
             "tmdb"
           ],
-          "at": 14
+          "at": 14,
+          "src": "assets/b143-1.jpg",
+          "credit": "Clint Eastwood / TMDB",
+          "source": "https://www.themoviedb.org/person/190#7uQ3vjJ3pTpQzN961JVqV5obbjl.jpg",
+          "w": 720,
+          "h": 1080
         }
+      ],
+      "vo": "vo/b143.flac",
+      "vo_dur": 8.72,
+      "words": [
+        0.08,
+        0.4,
+        0.48,
+        0.72,
+        1.12,
+        1.36,
+        1.76,
+        2.16,
+        2.56,
+        2.8,
+        3.04,
+        3.2,
+        3.52,
+        3.92,
+        4.24,
+        4.4,
+        4.56,
+        4.72,
+        4.96,
+        5.2,
+        5.44,
+        5.92,
+        6.08,
+        6.24,
+        6.4,
+        6.64,
+        6.88,
+        7.28,
+        7.68
       ]
     },
     {
@@ -2753,8 +5971,27 @@
           "star": false,
           "from": [
             "commons"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b144.flac",
+      "vo_dur": 5.175,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        0.8,
+        0.96,
+        1.36,
+        1.6,
+        2,
+        2.72,
+        2.96,
+        3.36,
+        3.68,
+        3.92,
+        4.135
       ]
     },
     {
@@ -2768,8 +6005,21 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b145.flac",
+      "vo_dur": 3.04,
+      "words": [
+        0.08,
+        0.32,
+        0.56,
+        0.8,
+        1.12,
+        1.52,
+        1.84,
+        2.16
       ]
     },
     {
@@ -2782,8 +6032,16 @@
           "star": false,
           "from": [
             "commons"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b146.flac",
+      "vo_dur": 1.84,
+      "words": [
+        0.08,
+        0.4,
+        0.8
       ]
     },
     {
@@ -2796,8 +6054,24 @@
           "star": false,
           "from": [
             "commons"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b147.flac",
+      "vo_dur": 5.04,
+      "words": [
+        0.08,
+        0.32,
+        0.56,
+        1.44,
+        2,
+        2.16,
+        2.4,
+        3.2,
+        3.44,
+        3.76,
+        4.08
       ]
     },
     {
@@ -2811,7 +6085,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         },
         {
           "kind": "photo",
@@ -2821,13 +6096,35 @@
           "from": [
             "tmdb"
           ],
-          "at": 8
+          "at": 8,
+          "tries": 1
         }
       ],
       "lower": {
         "name": "Jim Haynie",
         "role": "Richard Johnson"
-      }
+      },
+      "vo": "vo/b148.flac",
+      "vo_dur": 4.665,
+      "words": [
+        0.08,
+        0.48,
+        0.64,
+        0.8,
+        0.88,
+        0.96,
+        1.12,
+        1.2,
+        1.36,
+        1.52,
+        1.68,
+        1.76,
+        2,
+        2.62,
+        2.92,
+        3.22,
+        3.52
+      ]
     },
     {
       "seg": "line",
@@ -2839,7 +6136,8 @@
           "star": false,
           "from": [
             "commons"
-          ]
+          ],
+          "tries": 1
         },
         {
           "kind": "photo",
@@ -2848,8 +6146,32 @@
           "from": [
             "commons"
           ],
-          "at": 10
+          "at": 10,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b149.flac",
+      "vo_dur": 4.12,
+      "words": [
+        0.08,
+        0.4,
+        0.64,
+        0.72,
+        0.88,
+        1.2,
+        1.36,
+        1.52,
+        1.6,
+        1.76,
+        1.92,
+        2.08,
+        2.24,
+        2.56,
+        2.72,
+        2.96,
+        3.12,
+        3.58,
+        3.88
       ]
     },
     {
@@ -2862,8 +6184,22 @@
           "star": false,
           "from": [
             "commons"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b150.flac",
+      "vo_dur": 3.3,
+      "words": [
+        0.08,
+        0.38,
+        0.68,
+        0.92,
+        1.24,
+        1.48,
+        1.88,
+        2.12,
+        2.36
       ]
     },
     {
@@ -2877,8 +6213,23 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b151.flac",
+      "vo_dur": 2.9,
+      "words": [
+        0.08,
+        0.38,
+        0.68,
+        0.98,
+        1.14,
+        1.3,
+        1.54,
+        1.62,
+        1.78,
+        1.86
       ]
     },
     {
@@ -2893,8 +6244,32 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b152-0.jpg",
+          "credit": "The Good, the Bad and the Ugly (1966) / TMDB",
+          "source": "https://www.themoviedb.org/movie/429#3XEo7MxJLQhZ7RKZlFRPXu2I6Ft.jpg",
+          "w": 2800,
+          "h": 1575
         }
+      ],
+      "vo": "vo/b152.flac",
+      "vo_dur": 4.985,
+      "words": [
+        0.08,
+        0.48,
+        0.64,
+        0.96,
+        1.2,
+        1.52,
+        2,
+        2.24,
+        2.48,
+        2.72,
+        2.96,
+        3.12,
+        3.36,
+        3.68,
+        4
       ]
     },
     {
@@ -2909,8 +6284,30 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b153-0.jpg",
+          "credit": "The Bridges of Madison County (1995) / TMDB",
+          "source": "https://www.themoviedb.org/movie/688#vqqfZQBwqVfTAMrK7d4H3H6bvyk.jpg",
+          "w": 1920,
+          "h": 1080
         }
+      ],
+      "vo": "vo/b153.flac",
+      "vo_dur": 6.8,
+      "words": [
+        0.08,
+        0.64,
+        0.8,
+        1.52,
+        2.08,
+        2.56,
+        3.52,
+        4,
+        4.24,
+        4.64,
+        5.12,
+        5.36,
+        5.6
       ]
     },
     {
@@ -2925,8 +6322,32 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b154-0.jpg",
+          "credit": "The Bridges of Madison County (1995) / TMDB",
+          "source": "https://www.themoviedb.org/movie/688#icKtei2gU2D6dHueIwvVEyfT8OF.jpg",
+          "w": 2800,
+          "h": 1575
         }
+      ],
+      "vo": "vo/b154.flac",
+      "vo_dur": 4.8,
+      "words": [
+        0.08,
+        0.32,
+        0.56,
+        0.72,
+        1.6,
+        2.08,
+        2.4,
+        2.84,
+        2.96,
+        3.12,
+        3.2,
+        3.28,
+        3.52,
+        3.6,
+        3.76
       ]
     },
     {
@@ -2941,8 +6362,31 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b155-0.jpg",
+          "credit": "The Bridges of Madison County (1995) / TMDB",
+          "source": "https://www.themoviedb.org/movie/688#8TfLAfIh5Qxp2J4ZjOafHYhWtDb.jpg",
+          "w": 800,
+          "h": 1200
         }
+      ],
+      "vo": "vo/b155.flac",
+      "vo_dur": 3.675,
+      "words": [
+        0.08,
+        0.4,
+        0.48,
+        0.64,
+        1.04,
+        1.2,
+        1.36,
+        1.68,
+        1.84,
+        2,
+        2.16,
+        2.32,
+        2.56,
+        2.72
       ]
     },
     {
@@ -2955,8 +6399,24 @@
           "star": false,
           "from": [
             "commons"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b156.flac",
+      "vo_dur": 3.76,
+      "words": [
+        0.08,
+        0.64,
+        0.88,
+        1.2,
+        1.44,
+        1.84,
+        2.08,
+        2.24,
+        2.4,
+        2.64,
+        2.8
       ]
     },
     {
@@ -2970,8 +6430,29 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b157-0.jpg",
+          "credit": "Meryl Streep / TMDB",
+          "source": "https://www.themoviedb.org/person/5064#mwimWeTiLoTKnYBsTy7E5P1IxDC.jpg",
+          "w": 1199,
+          "h": 1800
         }
+      ],
+      "vo": "vo/b157.flac",
+      "vo_dur": 3.52,
+      "words": [
+        0.08,
+        0.32,
+        0.72,
+        0.88,
+        1.04,
+        1.28,
+        1.52,
+        1.68,
+        1.84,
+        2,
+        2.16,
+        2.56
       ]
     },
     {
@@ -2985,8 +6466,21 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b158-0.jpg",
+          "credit": "Clint Eastwood / TMDB",
+          "source": "https://www.themoviedb.org/person/190#2Bps01oCPgXpmVHieT96tlfPkJI.jpg",
+          "w": 648,
+          "h": 972
         }
+      ],
+      "vo": "vo/b158.flac",
+      "vo_dur": 1.68,
+      "words": [
+        0.08,
+        0.4,
+        0.64,
+        0.8
       ]
     },
     {
@@ -2999,8 +6493,20 @@
           "star": false,
           "from": [
             "commons"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b159.flac",
+      "vo_dur": 2.56,
+      "words": [
+        0.08,
+        0.32,
+        0.56,
+        0.8,
+        1.12,
+        1.28,
+        1.44
       ]
     },
     {
@@ -3013,8 +6519,17 @@
           "star": false,
           "from": [
             "commons"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b160.flac",
+      "vo_dur": 2.155,
+      "words": [
+        0.08,
+        0.32,
+        0.56,
+        0.88
       ]
     },
     {
@@ -3028,8 +6543,20 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b161.flac",
+      "vo_dur": 3.5,
+      "words": [
+        0.08,
+        0.38,
+        0.78,
+        1.26,
+        1.5,
+        2.06,
+        2.38
       ]
     },
     {
@@ -3042,8 +6569,26 @@
           "star": false,
           "from": [
             "commons"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b162.flac",
+      "vo_dur": 3.84,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.64,
+        0.8,
+        0.96,
+        1.2,
+        1.44,
+        1.6,
+        2,
+        2.48,
+        2.64,
+        2.88
       ]
     },
     {
@@ -3056,8 +6601,27 @@
           "star": false,
           "from": [
             "commons"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b163.flac",
+      "vo_dur": 4,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        0.72,
+        0.88,
+        1.04,
+        1.28,
+        1.36,
+        1.52,
+        1.76,
+        2.08,
+        2.32,
+        2.48,
+        2.72
       ]
     },
     {
@@ -3070,12 +6634,18 @@
           "star": false,
           "from": [
             "commons"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "kinetic": {
         "text": "Blink."
-      }
+      },
+      "vo": "vo/b164.flac",
+      "vo_dur": 1.005,
+      "words": [
+        0.08
+      ]
     },
     {
       "seg": "line",
@@ -3087,8 +6657,14 @@
           "star": false,
           "from": [
             "commons"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b165.flac",
+      "vo_dur": 1.12,
+      "words": [
+        0.08
       ]
     },
     {
@@ -3102,8 +6678,29 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b166.flac",
+      "vo_dur": 4.24,
+      "words": [
+        0.08,
+        0.64,
+        0.88,
+        1.12,
+        1.52,
+        1.84,
+        2,
+        2.24,
+        2.48,
+        2.56,
+        2.64,
+        2.92,
+        2.96,
+        3.2,
+        3.28,
+        3.44
       ]
     },
     {
@@ -3117,12 +6714,19 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "kinetic": {
         "text": "Robert waits."
-      }
+      },
+      "vo": "vo/b167.flac",
+      "vo_dur": 1.84,
+      "words": [
+        0.08,
+        0.56
+      ]
     },
     {
       "seg": "line",
@@ -3136,8 +6740,32 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b168-0.jpg",
+          "credit": "The Good, the Bad and the Ugly (1966) / TMDB",
+          "source": "https://www.themoviedb.org/movie/429#jJGML1YYTMfEEfaOKSeBgPRI56H.jpg",
+          "w": 2800,
+          "h": 1575
         }
+      ],
+      "vo": "vo/b168.flac",
+      "vo_dur": 4.24,
+      "words": [
+        0.08,
+        0.32,
+        0.64,
+        0.88,
+        1.2,
+        1.52,
+        1.6,
+        1.68,
+        1.84,
+        2.24,
+        2.56,
+        2.72,
+        2.88,
+        3.04,
+        3.2
       ]
     },
     {
@@ -3152,8 +6780,24 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b169-0.jpg",
+          "credit": "The Bridges of Madison County (1995) / TMDB",
+          "source": "https://www.themoviedb.org/movie/688#mhp6jOGAU3KhTTzQ5sfpVr2gKCH.jpg",
+          "w": 2800,
+          "h": 1575,
+          "unchecked": true
         }
+      ],
+      "vo": "vo/b169.flac",
+      "vo_dur": 2.24,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.8,
+        0.96,
+        1.12
       ]
     },
     {
@@ -3168,8 +6812,24 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b170-0.jpg",
+          "credit": "The Bridges of Madison County (1995) / TMDB",
+          "source": "https://www.themoviedb.org/movie/688#adbwZQfDT8dkK9GcuSHg6giPkqs.jpg",
+          "w": 2800,
+          "h": 1575
         }
+      ],
+      "vo": "vo/b170.flac",
+      "vo_dur": 2.425,
+      "words": [
+        0.08,
+        0.32,
+        0.56,
+        0.88,
+        1.12,
+        1.2,
+        1.44
       ]
     },
     {
@@ -3182,7 +6842,8 @@
           "star": false,
           "from": [
             "commons"
-          ]
+          ],
+          "tries": 1
         },
         {
           "kind": "poster",
@@ -3193,8 +6854,40 @@
           "from": [
             "tmdb"
           ],
-          "at": 12
+          "at": 12,
+          "src": "assets/b171-1.jpg",
+          "credit": "The Bridges of Madison County (1995) / TMDB",
+          "source": "https://www.themoviedb.org/movie/688#qMWth4NXqT7SUcqllOJP3DsnG6a.jpg",
+          "w": 1026,
+          "h": 1539
         }
+      ],
+      "vo": "vo/b171.flac",
+      "vo_dur": 7.04,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        0.8,
+        1.04,
+        1.2,
+        1.44,
+        1.68,
+        1.92,
+        2.24,
+        2.48,
+        2.72,
+        3.28,
+        3.6,
+        3.84,
+        4,
+        4.32,
+        4.8,
+        5.04,
+        5.28,
+        5.52,
+        5.68,
+        5.92
       ]
     },
     {
@@ -3208,8 +6901,22 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b172-0.jpg",
+          "credit": "Meryl Streep / TMDB",
+          "source": "https://www.themoviedb.org/person/5064#vkYVP9SubmLZSywTtGxgQyR6CLx.jpg",
+          "w": 854,
+          "h": 1280
         }
+      ],
+      "vo": "vo/b172.flac",
+      "vo_dur": 3.12,
+      "words": [
+        0.08,
+        0.72,
+        0.8,
+        1.04,
+        1.28
       ]
     },
     {
@@ -3223,8 +6930,31 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b173-0.jpg",
+          "credit": "Clint Eastwood / TMDB",
+          "source": "https://www.themoviedb.org/person/190#u1soeTqD48CNq2M1GkBZ6uYVZWA.jpg",
+          "w": 1179,
+          "h": 1769
         }
+      ],
+      "vo": "vo/b173.flac",
+      "vo_dur": 4.045,
+      "words": [
+        0.08,
+        0.4,
+        0.72,
+        0.88,
+        1.04,
+        1.12,
+        1.36,
+        1.44,
+        1.68,
+        1.84,
+        2.08,
+        2.32,
+        2.48,
+        2.96
       ]
     },
     {
@@ -3237,8 +6967,16 @@
           "star": false,
           "from": [
             "commons"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b174.flac",
+      "vo_dur": 1.36,
+      "words": [
+        0.08,
+        0.4,
+        0.56
       ]
     },
     {
@@ -3251,7 +6989,8 @@
           "star": false,
           "from": [
             "commons"
-          ]
+          ],
+          "tries": 1
         },
         {
           "kind": "photo",
@@ -3260,8 +6999,30 @@
           "from": [
             "commons"
           ],
-          "at": 8
+          "at": 8,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b175.flac",
+      "vo_dur": 5.6,
+      "words": [
+        0.08,
+        0.4,
+        0.72,
+        1.04,
+        1.28,
+        1.52,
+        1.84,
+        2.32,
+        2.88,
+        3.04,
+        3.28,
+        3.52,
+        3.76,
+        3.84,
+        4.08,
+        4.24,
+        4.48
       ]
     },
     {
@@ -3276,7 +7037,12 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b176-0.jpg",
+          "credit": "The Bridges of Madison County (1995) / TMDB",
+          "source": "https://www.themoviedb.org/movie/688#iLjh2A2m44V2eCtG3lhWxBFSRGU.jpg",
+          "w": 1600,
+          "h": 900
         },
         {
           "kind": "photo",
@@ -3286,8 +7052,42 @@
           "from": [
             "tmdb"
           ],
-          "at": 14
+          "at": 14,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b176.flac",
+      "vo_dur": 8.325,
+      "words": [
+        0.08,
+        0.24,
+        0.48,
+        0.72,
+        0.88,
+        1.12,
+        1.52,
+        1.76,
+        2,
+        2.16,
+        2.32,
+        2.72,
+        3.04,
+        3.28,
+        3.76,
+        4,
+        4.16,
+        4.4,
+        4.72,
+        5.12,
+        5.36,
+        5.76,
+        5.92,
+        6.08,
+        6.32,
+        6.48,
+        6.64,
+        6.8,
+        7.04
       ]
     },
     {
@@ -3300,8 +7100,20 @@
           "star": false,
           "from": [
             "commons"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b177.flac",
+      "vo_dur": 2.24,
+      "words": [
+        0.08,
+        0.4,
+        0.68,
+        0.72,
+        0.88,
+        1.04,
+        1.2
       ]
     },
     {
@@ -3316,8 +7128,32 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b178-0.jpg",
+          "credit": "The Good, the Bad and the Ugly (1966) / TMDB",
+          "source": "https://www.themoviedb.org/movie/429#aUsg0SSlB2EI6qQeGNUJPJRfTsW.jpg",
+          "w": 1920,
+          "h": 1080
         }
+      ],
+      "vo": "vo/b178.flac",
+      "vo_dur": 5.6,
+      "words": [
+        0.08,
+        0.56,
+        1.04,
+        1.28,
+        1.6,
+        1.92,
+        2.24,
+        2.4,
+        2.88,
+        3.12,
+        3.44,
+        4,
+        4.16,
+        4.4,
+        4.56
       ]
     },
     {
@@ -3331,8 +7167,26 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b179-0.jpg",
+          "credit": "Meryl Streep / TMDB",
+          "source": "https://www.themoviedb.org/person/5064#p8JpWcTmpIssmZl6P1t10C844JB.jpg",
+          "w": 1867,
+          "h": 2800
         }
+      ],
+      "vo": "vo/b179.flac",
+      "vo_dur": 3.47,
+      "words": [
+        0.08,
+        0.4,
+        0.72,
+        1.12,
+        1.36,
+        1.6,
+        1.76,
+        2.08,
+        2.56
       ]
     },
     {
@@ -3351,8 +7205,25 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b181.flac",
+      "vo_dur": 4.48,
+      "words": [
+        0.08,
+        0.56,
+        0.88,
+        1.12,
+        1.36,
+        1.6,
+        1.68,
+        1.84,
+        2.08,
+        2.48,
+        2.72,
+        3.36
       ]
     },
     {
@@ -3367,7 +7238,12 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b182-0.jpg",
+          "credit": "Juror #2 (2024) / TMDB",
+          "source": "https://www.themoviedb.org/movie/1106739#7pwzjVL5A85zeQUjOVwQmDns8Za.jpg",
+          "w": 2800,
+          "h": 1575
         },
         {
           "kind": "poster",
@@ -3378,10 +7254,38 @@
           "from": [
             "tmdb"
           ],
-          "at": 10
+          "at": 10,
+          "src": "assets/b182-1.jpg",
+          "credit": "Juror #2 (2024) / TMDB",
+          "source": "https://www.themoviedb.org/movie/1106739#kZeuaxsstEK6WDAI5OSpctLjrov.jpg",
+          "w": 1867,
+          "h": 2800
         }
       ],
-      "year": 1995
+      "year": 1995,
+      "vo": "vo/b182.flac",
+      "vo_dur": 6.16,
+      "words": [
+        0.08,
+        0.32,
+        0.64,
+        0.96,
+        1.12,
+        1.44,
+        1.92,
+        2.24,
+        2.48,
+        2.72,
+        2.88,
+        3.12,
+        3.36,
+        3.52,
+        3.84,
+        4,
+        4.48,
+        4.88,
+        5.2
+      ]
     },
     {
       "seg": "line",
@@ -3394,7 +7298,12 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b183-0.jpg",
+          "credit": "Nicholas Hoult / TMDB",
+          "source": "https://www.themoviedb.org/person/3292#pXm8GWTm9eIA8pUGOjvmYjlxamu.jpg",
+          "w": 1200,
+          "h": 1800
         },
         {
           "kind": "photo",
@@ -3404,8 +7313,50 @@
           "from": [
             "tmdb"
           ],
-          "at": 16
+          "at": 16,
+          "src": "assets/b183-1.jpg",
+          "credit": "Toni Collette / TMDB",
+          "source": "https://www.themoviedb.org/person/3051#lzXRh16qe4HHeBN6tMyw0DHvaMn.jpg",
+          "w": 1719,
+          "h": 2579
         }
+      ],
+      "vo": "vo/b183.flac",
+      "vo_dur": 8.935,
+      "words": [
+        0.08,
+        0.32,
+        0.56,
+        0.72,
+        0.88,
+        1.12,
+        1.36,
+        1.6,
+        1.76,
+        1.92,
+        2.16,
+        2.48,
+        2.72,
+        2.96,
+        3.28,
+        3.335,
+        3.575,
+        3.735,
+        3.975,
+        4.295,
+        4.455,
+        4.615,
+        4.695,
+        4.855,
+        5.255,
+        5.655,
+        5.895,
+        6.135,
+        6.295,
+        7.015,
+        7.335,
+        7.655,
+        8.055
       ]
     },
     {
@@ -3420,7 +7371,13 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b184-0.jpg",
+          "credit": "Juror #2 (2024) / TMDB",
+          "source": "https://www.themoviedb.org/movie/1106739#5UURUcmSVCbyZpA2dEdDgaQMZy7.jpg",
+          "w": 2800,
+          "h": 1575,
+          "unchecked": true
         },
         {
           "kind": "photo",
@@ -3430,8 +7387,40 @@
           "from": [
             "tmdb"
           ],
-          "at": 14
+          "at": 14,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b184.flac",
+      "vo_dur": 7.325,
+      "words": [
+        0.08,
+        0.48,
+        0.56,
+        0.8,
+        0.88,
+        1.2,
+        1.36,
+        1.6,
+        1.76,
+        2.08,
+        2.24,
+        2.4,
+        2.56,
+        2.88,
+        3.28,
+        3.84,
+        4.16,
+        4.48,
+        5.04,
+        5.2,
+        5.36,
+        5.52,
+        5.68,
+        5.84,
+        6,
+        6.16,
+        6.4
       ]
     },
     {
@@ -3446,7 +7435,13 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b185-0.jpg",
+          "credit": "Juror #2 (2024) / TMDB",
+          "source": "https://www.themoviedb.org/movie/1106739#ugQkpGajKFQ8eyOEhGheR0HfWQ.jpg",
+          "w": 1867,
+          "h": 2800,
+          "unchecked": true
         }
       ],
       "lower": {
@@ -3461,7 +7456,22 @@
         "suffix": " years"
       },
       "mode": "offair",
-      "truth": "2024: / Juror Number Two, directed at 94."
+      "truth": "2024: / Juror Number Two, directed at 94.",
+      "vo": "vo/b185.flac",
+      "vo_dur": 6.16,
+      "words": [
+        0.08,
+        0.92,
+        1.44,
+        2.16,
+        2.64,
+        3.04,
+        3.52,
+        4,
+        4.32,
+        4.72,
+        5.04
+      ]
     },
     {
       "seg": "line",
@@ -3474,7 +7484,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         },
         {
           "kind": "photo",
@@ -3483,15 +7494,52 @@
           "from": [
             "commons"
           ],
-          "at": 10
+          "at": 10,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b186.flac",
+      "vo_dur": 7.895,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.88,
+        1.64,
+        2.24,
+        2.48,
+        2.96,
+        3.2,
+        3.52,
+        3.84,
+        4.16,
+        4.32,
+        4.96,
+        5.28,
+        5.52,
+        6,
+        6.24,
+        6.48,
+        6.88
       ]
     },
     {
       "seg": "quote",
       "text": "Hey, I get to do my dad's movie!",
       "quote": "Hey, I get to do my dad's movie!",
-      "by": "Francesca Eastwood, NewBeauty"
+      "by": "Francesca Eastwood, NewBeauty",
+      "vo": "vo/b187.flac",
+      "vo_dur": 2.58,
+      "words": [
+        0.08,
+        0.38,
+        0.54,
+        0.7,
+        0.86,
+        1.02,
+        1.18,
+        1.58
+      ]
     },
     {
       "seg": "line",
@@ -3505,7 +7553,12 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b188-0.jpg",
+          "credit": "Juror #2 (2024) / TMDB",
+          "source": "https://www.themoviedb.org/movie/1106739#kJv5qM3ZXx6xLm3VSZheCAKQiUF.jpg",
+          "w": 2800,
+          "h": 1575
         },
         {
           "kind": "photo",
@@ -3514,8 +7567,40 @@
           "from": [
             "commons"
           ],
-          "at": 14
+          "at": 14,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b188.flac",
+      "vo_dur": 7.88,
+      "words": [
+        0.08,
+        0.38,
+        0.68,
+        0.84,
+        1,
+        1.16,
+        1.48,
+        1.64,
+        1.96,
+        2.28,
+        2.52,
+        2.92,
+        3.52,
+        3.64,
+        3.76,
+        3.88,
+        4.12,
+        4.28,
+        4.44,
+        5,
+        5.24,
+        5.56,
+        5.88,
+        6.2,
+        6.6,
+        6.84,
+        7
       ]
     },
     {
@@ -3530,12 +7615,32 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b189-0.jpg",
+          "credit": "Dirty Harry (1971) / TMDB",
+          "source": "https://www.themoviedb.org/movie/984#NRu6ckbl99vLXqClujvb3eeyJi.jpg",
+          "w": 2800,
+          "h": 1575,
+          "unchecked": true
         }
       ],
       "kinetic": {
         "text": "The dead woman."
-      }
+      },
+      "vo": "vo/b189.flac",
+      "vo_dur": 2.675,
+      "words": [
+        0.08,
+        0.32,
+        0.56,
+        0.8,
+        0.88,
+        1.04,
+        1.2,
+        1.28,
+        1.44,
+        1.68
+      ]
     },
     {
       "seg": "line",
@@ -3547,7 +7652,8 @@
           "star": false,
           "from": [
             "commons"
-          ]
+          ],
+          "tries": 1
         },
         {
           "kind": "poster",
@@ -3558,8 +7664,34 @@
           "from": [
             "tmdb"
           ],
-          "at": 8
+          "at": 8,
+          "src": "assets/b190-1.jpg",
+          "credit": "Juror #2 (2024) / TMDB",
+          "source": "https://www.themoviedb.org/movie/1106739#cNEqVfI9ewJxR2ZyMTSYLEh3Lw2.jpg",
+          "w": 1867,
+          "h": 2800
         }
+      ],
+      "vo": "vo/b190.flac",
+      "vo_dur": 5.22,
+      "words": [
+        0.08,
+        0.4,
+        0.64,
+        1.04,
+        1.28,
+        1.44,
+        1.76,
+        2.08,
+        2.32,
+        2.56,
+        2.8,
+        3.04,
+        3.2,
+        3.44,
+        3.68,
+        4.08,
+        4.24
       ]
     },
     {
@@ -3574,8 +7706,24 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b191-0.jpg",
+          "credit": "Unforgiven (1992) / TMDB",
+          "source": "https://www.themoviedb.org/movie/33#odLcqvOXq4x3MsyFPGtq4XGN8Ev.jpg",
+          "w": 2800,
+          "h": 1575
         }
+      ],
+      "vo": "vo/b191.flac",
+      "vo_dur": 2.54,
+      "words": [
+        0.08,
+        0.38,
+        0.54,
+        0.7,
+        0.94,
+        1.1,
+        1.34
       ]
     },
     {
@@ -3590,8 +7738,24 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b192-0.jpg",
+          "credit": "The Bridges of Madison County (1995) / TMDB",
+          "source": "https://www.themoviedb.org/movie/688#7qY4YjMeDityQcftHwBYFD5ZvWK.jpg",
+          "w": 1536,
+          "h": 864
         }
+      ],
+      "vo": "vo/b192.flac",
+      "vo_dur": 2.56,
+      "words": [
+        0.08,
+        0.32,
+        0.64,
+        0.72,
+        0.96,
+        1.2,
+        1.52
       ]
     },
     {
@@ -3606,7 +7770,12 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b193-0.jpg",
+          "credit": "Juror #2 (2024) / TMDB",
+          "source": "https://www.themoviedb.org/movie/1106739#5VICHgKNmSzCEdpgYPLyYROUmOz.jpg",
+          "w": 1920,
+          "h": 1080
         },
         {
           "kind": "photo",
@@ -3616,8 +7785,43 @@
           "from": [
             "tmdb"
           ],
-          "at": 13
+          "at": 13,
+          "src": "assets/b193-1.jpg",
+          "credit": "Clint Eastwood / TMDB",
+          "source": "https://www.themoviedb.org/person/190#dOq9GvtpD7t4XbuuZzlUBFttym7.jpg",
+          "w": 600,
+          "h": 900
         }
+      ],
+      "vo": "vo/b193.flac",
+      "vo_dur": 6.655,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.56,
+        0.72,
+        0.96,
+        1.52,
+        1.68,
+        1.92,
+        2.08,
+        2.24,
+        2.56,
+        3.04,
+        3.2,
+        3.6,
+        3.84,
+        4,
+        4.16,
+        4.4,
+        4.48,
+        4.735,
+        4.815,
+        5.055,
+        5.295,
+        5.375,
+        5.615
       ]
     },
     {
@@ -3632,13 +7836,23 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "lower": {
         "name": "Nicholas Hoult",
         "role": "Juror Number Two"
-      }
+      },
+      "vo": "vo/b194.flac",
+      "vo_dur": 2.32,
+      "words": [
+        0.08,
+        0.48,
+        0.8,
+        1.04,
+        1.2
+      ]
     },
     {
       "seg": "line",
@@ -3651,7 +7865,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         },
         {
           "kind": "photo",
@@ -3662,8 +7877,39 @@
           "from": [
             "tmdb"
           ],
-          "at": 11
+          "at": 11,
+          "src": "assets/b195-1.jpg",
+          "credit": "Juror #2 (2024) / TMDB",
+          "source": "https://www.themoviedb.org/movie/1106739#o7uPo6y4XPc27scki42rkKPrMu5.jpg",
+          "w": 2800,
+          "h": 1575
         }
+      ],
+      "vo": "vo/b195.flac",
+      "vo_dur": 5.44,
+      "words": [
+        0.08,
+        0.4,
+        0.48,
+        0.64,
+        0.96,
+        1.04,
+        1.28,
+        1.52,
+        1.6,
+        2,
+        2.08,
+        2.24,
+        2.48,
+        2.64,
+        2.88,
+        3.04,
+        3.2,
+        3.52,
+        3.68,
+        3.92,
+        4.24,
+        4.48
       ]
     },
     {
@@ -3678,8 +7924,21 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b196.flac",
+      "vo_dur": 2.56,
+      "words": [
+        0.08,
+        0.4,
+        0.64,
+        0.8,
+        0.88,
+        1.2,
+        1.36,
+        1.52
       ]
     },
     {
@@ -3693,8 +7952,28 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b197-0.jpg",
+          "credit": "Nicholas Hoult / TMDB",
+          "source": "https://www.themoviedb.org/person/3292#aKWTEoujxOB2a5ZqUfaPtUuQoH6.jpg",
+          "w": 1335,
+          "h": 2000
         }
+      ],
+      "vo": "vo/b197.flac",
+      "vo_dur": 3.475,
+      "words": [
+        0.08,
+        0.32,
+        0.56,
+        0.64,
+        0.8,
+        0.96,
+        1.2,
+        1.76,
+        1.92,
+        2.08,
+        2.24
       ]
     },
     {
@@ -3709,7 +7988,12 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b198-0.jpg",
+          "credit": "Dirty Harry (1971) / TMDB",
+          "source": "https://www.themoviedb.org/movie/984#zAlnJw3twmdlf6aT6yqdFaCXDf5.jpg",
+          "w": 2800,
+          "h": 1575
         },
         {
           "kind": "photo",
@@ -3720,7 +8004,12 @@
           "from": [
             "tmdb"
           ],
-          "at": 10
+          "at": 10,
+          "src": "assets/b198-1.jpg",
+          "credit": "Juror #2 (2024) / TMDB",
+          "source": "https://www.themoviedb.org/movie/1106739#wTAB4XM39h4Yy0oJ7iHtz7goc7S.jpg",
+          "w": 2800,
+          "h": 1575
         }
       ],
       "split": {
@@ -3729,7 +8018,32 @@
         "left_text": "How long to put away a guilty man?",
         "right_text": "How sure are we it is the right man?",
         "diagonal": true
-      }
+      },
+      "vo": "vo/b198.flac",
+      "vo_dur": 9.12,
+      "words": [
+        0.08,
+        0.32,
+        0.72,
+        1.04,
+        1.28,
+        1.44,
+        1.76,
+        2.08,
+        3.24,
+        4.08,
+        4.48,
+        4.64,
+        4.96,
+        5.36,
+        5.52,
+        5.68,
+        6.08,
+        6.4,
+        6.72,
+        7.44,
+        7.84
+      ]
     },
     {
       "seg": "line",
@@ -3742,7 +8056,12 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b199-0.jpg",
+          "credit": "Toni Collette / TMDB",
+          "source": "https://www.themoviedb.org/person/3051#y892JoUEhea7arMVXbInU1jMVSQ.jpg",
+          "w": 960,
+          "h": 1440
         },
         {
           "kind": "photo",
@@ -3752,8 +8071,37 @@
           "from": [
             "tmdb"
           ],
-          "at": 12
+          "at": 12,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b199.flac",
+      "vo_dur": 5.935,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        0.72,
+        0.96,
+        1.28,
+        1.44,
+        1.6,
+        1.76,
+        1.92,
+        2.08,
+        2.24,
+        2.4,
+        2.56,
+        2.88,
+        3.2,
+        3.52,
+        3.76,
+        3.92,
+        4.08,
+        4.4,
+        4.64,
+        4.88,
+        5.12
       ]
     },
     {
@@ -3766,8 +8114,27 @@
           "star": false,
           "from": [
             "commons"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b200.flac",
+      "vo_dur": 3.92,
+      "words": [
+        0.08,
+        0.4,
+        0.64,
+        0.8,
+        1.04,
+        1.28,
+        1.6,
+        1.76,
+        1.92,
+        2.08,
+        2.36,
+        2.48,
+        2.64,
+        2.88
       ]
     },
     {
@@ -3780,7 +8147,8 @@
           "star": false,
           "from": [
             "commons"
-          ]
+          ],
+          "tries": 1
         },
         {
           "kind": "photo",
@@ -3791,8 +8159,38 @@
           "from": [
             "tmdb"
           ],
-          "at": 10
+          "at": 10,
+          "src": "assets/b201-1.jpg",
+          "credit": "Dirty Harry (1971) / TMDB",
+          "source": "https://www.themoviedb.org/movie/984#yTrhxkZzYKGp723wlKpPTVBYWXi.jpg",
+          "w": 2800,
+          "h": 1576
         }
+      ],
+      "vo": "vo/b201.flac",
+      "vo_dur": 5.84,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.8,
+        1.2,
+        1.44,
+        1.68,
+        1.84,
+        2.16,
+        2.4,
+        2.72,
+        2.72,
+        2.88,
+        3.12,
+        3.28,
+        3.44,
+        3.76,
+        4.08,
+        4.24,
+        4.48,
+        4.8
       ]
     },
     {
@@ -3807,8 +8205,27 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b202-0.jpg",
+          "credit": "Unforgiven (1992) / TMDB",
+          "source": "https://www.themoviedb.org/movie/33#ibrZ4mTkRJbFJ8UAFTCW590DM38.jpg",
+          "w": 1920,
+          "h": 1080
         }
+      ],
+      "vo": "vo/b202.flac",
+      "vo_dur": 4.005,
+      "words": [
+        0.08,
+        0.64,
+        0.88,
+        1.04,
+        1.2,
+        1.36,
+        1.52,
+        2.347,
+        2.533,
+        2.72
       ]
     },
     {
@@ -3823,7 +8240,12 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b203-0.jpg",
+          "credit": "The Bridges of Madison County (1995) / TMDB",
+          "source": "https://www.themoviedb.org/movie/688#etyQQpno01EM0Vr1E3NoPgBdcEC.jpg",
+          "w": 2240,
+          "h": 1260
         }
       ],
       "split": {
@@ -3832,7 +8254,27 @@
         "left_text": "Frances Fisher: furious at a sheriff's ruling",
         "right_text": "Francesca Eastwood: the woman at the center of a case",
         "diagonal": true
-      }
+      },
+      "vo": "vo/b203.flac",
+      "vo_dur": 4.64,
+      "words": [
+        0.08,
+        0.38,
+        0.62,
+        0.78,
+        0.94,
+        1.1,
+        1.34,
+        1.5,
+        1.74,
+        1.9,
+        2.14,
+        2.46,
+        2.62,
+        2.86,
+        3.18,
+        3.34
+      ]
     },
     {
       "seg": "line",
@@ -3845,8 +8287,32 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b204-0.jpg",
+          "credit": "Clint Eastwood / TMDB",
+          "source": "https://www.themoviedb.org/person/190#iTvT15g0s4k3aZqlZRjvwSBn9yE.jpg",
+          "w": 639,
+          "h": 958
         }
+      ],
+      "vo": "vo/b204.flac",
+      "vo_dur": 5.5,
+      "words": [
+        0.08,
+        0.38,
+        0.7,
+        0.94,
+        2.14,
+        2.54,
+        2.78,
+        2.86,
+        3.26,
+        3.42,
+        3.5,
+        3.66,
+        3.98,
+        4.3,
+        4.54
       ]
     },
     {
@@ -3860,7 +8326,8 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         },
         {
           "kind": "photo",
@@ -3871,8 +8338,39 @@
           "from": [
             "tmdb"
           ],
-          "at": 10
+          "at": 10,
+          "src": "assets/b205-1.jpg",
+          "credit": "Juror #2 (2024) / TMDB",
+          "source": "https://www.themoviedb.org/movie/1106739#wV1LjJgNMoTJijaIOX7hE4XPg6n.jpg",
+          "w": 2800,
+          "h": 1575,
+          "unchecked": true
         }
+      ],
+      "vo": "vo/b205.flac",
+      "vo_dur": 7.255,
+      "words": [
+        0.08,
+        0.4,
+        0.64,
+        0.88,
+        1.36,
+        2.055,
+        2.535,
+        2.695,
+        3.015,
+        3.175,
+        3.255,
+        3.575,
+        3.655,
+        4.055,
+        4.535,
+        4.935,
+        5.095,
+        5.255,
+        5.575,
+        5.895,
+        6.135
       ]
     },
     {
@@ -3887,8 +8385,23 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b206-0.jpg",
+          "credit": "Juror #2 (2024) / TMDB",
+          "source": "https://www.themoviedb.org/movie/1106739#gN1Imvej4GPw5c53ln7gls2nfqt.jpg",
+          "w": 1867,
+          "h": 2800,
+          "unchecked": true
         }
+      ],
+      "vo": "vo/b206.flac",
+      "vo_dur": 2.48,
+      "words": [
+        0.08,
+        0.32,
+        0.56,
+        1.04,
+        1.44
       ]
     },
     {
@@ -3902,8 +8415,27 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b207-0.jpg",
+          "credit": "Nicholas Hoult / TMDB",
+          "source": "https://www.themoviedb.org/person/3292#yMucQYLU51MiQARodS9op8SSuLr.jpg",
+          "w": 1000,
+          "h": 1500
         }
+      ],
+      "vo": "vo/b207.flac",
+      "vo_dur": 3.15,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        0.72,
+        0.96,
+        1.2,
+        1.44,
+        1.6,
+        1.76,
+        2
       ]
     },
     {
@@ -3922,8 +8454,30 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b209-0.jpg",
+          "credit": "Clint Eastwood / TMDB",
+          "source": "https://www.themoviedb.org/person/190#yUHRHdYpcADqcogJrkJVR177e3s.jpg",
+          "w": 840,
+          "h": 1260
         }
+      ],
+      "vo": "vo/b209.flac",
+      "vo_dur": 3.255,
+      "words": [
+        0.08,
+        0.533,
+        0.587,
+        0.64,
+        0.88,
+        0.96,
+        1.04,
+        1.28,
+        1.44,
+        1.68,
+        1.92,
+        2,
+        2.16
       ]
     },
     {
@@ -3936,7 +8490,8 @@
           "star": false,
           "from": [
             "commons"
-          ]
+          ],
+          "tries": 1
         },
         {
           "kind": "photo",
@@ -3947,10 +8502,39 @@
           "from": [
             "tmdb"
           ],
-          "at": 10
+          "at": 10,
+          "src": "assets/b210-1.jpg",
+          "credit": "The Outlaw Josey Wales (1976) / TMDB",
+          "source": "https://www.themoviedb.org/movie/10747#nEe0ziWyVhGTtuoXe2msdkz6NlO.jpg",
+          "w": 1920,
+          "h": 1080
         }
       ],
-      "year": 2026
+      "year": 2026,
+      "vo": "vo/b210.flac",
+      "vo_dur": 6.08,
+      "words": [
+        0.08,
+        0.32,
+        0.56,
+        0.8,
+        0.96,
+        1.28,
+        1.44,
+        1.6,
+        2.24,
+        2.4,
+        2.88,
+        3.04,
+        3.2,
+        3.52,
+        3.76,
+        4.16,
+        4.32,
+        4.76,
+        4.88,
+        5.04
+      ]
     },
     {
       "seg": "line",
@@ -3964,8 +8548,22 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b211-0.jpg",
+          "credit": "The Outlaw Josey Wales (1976) / TMDB",
+          "source": "https://www.themoviedb.org/movie/10747#qbFwkBt1r6DfsYtgv1UImoEceqL.jpg",
+          "w": 1280,
+          "h": 720
         }
+      ],
+      "vo": "vo/b211.flac",
+      "vo_dur": 2.4,
+      "words": [
+        0.08,
+        0.24,
+        0.48,
+        0.72,
+        1.04
       ]
     },
     {
@@ -3980,8 +8578,25 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b212-0.jpg",
+          "credit": "The Bridges of Madison County (1995) / TMDB",
+          "source": "https://www.themoviedb.org/movie/688#pDQMlsJwQKXrqlRp9phQeU2Bkl9.jpg",
+          "w": 1575,
+          "h": 886
         }
+      ],
+      "vo": "vo/b212.flac",
+      "vo_dur": 2.8,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.64,
+        1.04,
+        1.36,
+        1.52,
+        1.68
       ]
     },
     {
@@ -3994,7 +8609,8 @@
           "star": false,
           "from": [
             "commons"
-          ]
+          ],
+          "tries": 1
         },
         {
           "kind": "photo",
@@ -4003,8 +8619,34 @@
           "from": [
             "commons"
           ],
-          "at": 10
+          "at": 10,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b213.flac",
+      "vo_dur": 7.175,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        0.72,
+        1.04,
+        1.2,
+        1.36,
+        1.6,
+        2.16,
+        2.24,
+        2.775,
+        3.415,
+        3.655,
+        3.895,
+        4.055,
+        4.135,
+        4.375,
+        4.695,
+        5.415,
+        5.815,
+        6.055
       ]
     },
     {
@@ -4017,8 +8659,28 @@
           "star": false,
           "from": [
             "commons"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b214.flac",
+      "vo_dur": 4.16,
+      "words": [
+        0.08,
+        0.48,
+        0.64,
+        0.88,
+        1.2,
+        1.44,
+        1.52,
+        1.68,
+        1.92,
+        2.16,
+        2.32,
+        2.56,
+        2.72,
+        2.88,
+        3.04
       ]
     },
     {
@@ -4032,8 +8694,23 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b215.flac",
+      "vo_dur": 3.04,
+      "words": [
+        0.08,
+        0.32,
+        0.56,
+        0.8,
+        0.88,
+        1.04,
+        1.2,
+        1.36,
+        1.6,
+        1.76
       ]
     },
     {
@@ -4048,8 +8725,30 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b216-0.jpg",
+          "credit": "A Fistful of Dollars (1964) / TMDB",
+          "source": "https://www.themoviedb.org/movie/391#5q77OZuCwwAefSLY1dAY11IbwjT.jpg",
+          "w": 1936,
+          "h": 1089
         }
+      ],
+      "vo": "vo/b216.flac",
+      "vo_dur": 3.495,
+      "words": [
+        0.08,
+        0.32,
+        0.56,
+        0.72,
+        0.88,
+        1.04,
+        1.2,
+        1.36,
+        1.52,
+        1.68,
+        2.08,
+        2.24,
+        2.4
       ]
     },
     {
@@ -4064,8 +8763,30 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b217-0.jpg",
+          "credit": "Unforgiven (1992) / TMDB",
+          "source": "https://www.themoviedb.org/movie/33#nt5zMMe2Or5YdncpjcHSS09VdT4.jpg",
+          "w": 1280,
+          "h": 720
         }
+      ],
+      "vo": "vo/b217.flac",
+      "vo_dur": 4.24,
+      "words": [
+        0.08,
+        0.32,
+        0.56,
+        0.88,
+        1.12,
+        1.28,
+        1.6,
+        1.92,
+        2.08,
+        2.4,
+        2.56,
+        2.72,
+        2.88
       ]
     },
     {
@@ -4080,7 +8801,12 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b218-0.jpg",
+          "credit": "Dirty Harry (1971) / TMDB",
+          "source": "https://www.themoviedb.org/movie/984#6YCMYdH7PgPTdFVApxBOUqGXpGX.jpg",
+          "w": 2800,
+          "h": 1575
         },
         {
           "kind": "photo",
@@ -4089,8 +8815,31 @@
           "from": [
             "commons"
           ],
-          "at": 9
+          "at": 9,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b218.flac",
+      "vo_dur": 6.32,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.8,
+        1.12,
+        1.28,
+        1.52,
+        1.76,
+        2.56,
+        3.04,
+        3.28,
+        3.44,
+        3.68,
+        4,
+        4.16,
+        4.48,
+        4.72,
+        5.04
       ]
     },
     {
@@ -4103,7 +8852,8 @@
           "star": false,
           "from": [
             "commons"
-          ]
+          ],
+          "tries": 1
         },
         {
           "kind": "photo",
@@ -4113,8 +8863,42 @@
           "from": [
             "tmdb"
           ],
-          "at": 14
+          "at": 14,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b219.flac",
+      "vo_dur": 8.835,
+      "words": [
+        0.08,
+        0.32,
+        0.56,
+        0.8,
+        0.88,
+        1.2,
+        1.44,
+        1.6,
+        1.84,
+        2.08,
+        2.48,
+        2.72,
+        2.88,
+        3.12,
+        3.875,
+        4.195,
+        4.355,
+        4.595,
+        4.835,
+        4.995,
+        5.235,
+        5.395,
+        5.555,
+        6.515,
+        6.835,
+        6.995,
+        7.155,
+        7.555,
+        7.715
       ]
     },
     {
@@ -4128,8 +8912,26 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b220-0.jpg",
+          "credit": "Clint Eastwood / TMDB",
+          "source": "https://www.themoviedb.org/person/190#1xbZCKw9zIHwxaFp73OX8ALmO85.jpg",
+          "w": 750,
+          "h": 1125
         }
+      ],
+      "vo": "vo/b220.flac",
+      "vo_dur": 2.88,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        0.8,
+        0.96,
+        1.12,
+        1.28,
+        1.36,
+        1.6
       ]
     },
     {
@@ -4144,8 +8946,21 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b221-0.jpg",
+          "credit": "The Outlaw Josey Wales (1976) / TMDB",
+          "source": "https://www.themoviedb.org/movie/10747#kXsjmuBgRzsujspv4BiHsIgzOnD.jpg",
+          "w": 1920,
+          "h": 1080
         }
+      ],
+      "vo": "vo/b221.flac",
+      "vo_dur": 1.54,
+      "words": [
+        0.08,
+        0.4,
+        0.48,
+        0.56
       ]
     },
     {
@@ -4160,8 +8975,26 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b222-0.jpg",
+          "credit": "The Bridges of Madison County (1995) / TMDB",
+          "source": "https://www.themoviedb.org/movie/688#yUonmlBcy38h1J2yuockIqJoMdV.jpg",
+          "w": 1365,
+          "h": 767
         }
+      ],
+      "vo": "vo/b222.flac",
+      "vo_dur": 2.975,
+      "words": [
+        0.08,
+        0.38,
+        0.7,
+        1.02,
+        1.18,
+        1.42,
+        1.66,
+        1.82,
+        1.82
       ]
     },
     {
@@ -4174,7 +9007,8 @@
           "star": false,
           "from": [
             "commons"
-          ]
+          ],
+          "tries": 1
         },
         {
           "kind": "photo",
@@ -4183,8 +9017,40 @@
           "from": [
             "commons"
           ],
-          "at": 14
+          "at": 14,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b223.flac",
+      "vo_dur": 7.92,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        0.8,
+        0.88,
+        1.12,
+        1.36,
+        1.52,
+        1.92,
+        2.24,
+        2.32,
+        2.48,
+        2.8,
+        3.12,
+        3.36,
+        3.68,
+        4.6,
+        4.96,
+        5.12,
+        5.28,
+        5.44,
+        5.68,
+        5.84,
+        6,
+        6.32,
+        6.48,
+        6.64
       ]
     },
     {
@@ -4197,8 +9063,20 @@
           "star": false,
           "from": [
             "commons"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b224.flac",
+      "vo_dur": 2.56,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.72,
+        0.8,
+        0.96,
+        1.2
       ]
     },
     {
@@ -4211,7 +9089,8 @@
           "star": false,
           "from": [
             "commons"
-          ]
+          ],
+          "tries": 1
         },
         {
           "kind": "photo",
@@ -4221,8 +9100,34 @@
           "from": [
             "tmdb"
           ],
-          "at": 10
+          "at": 10,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b225.flac",
+      "vo_dur": 5.075,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.72,
+        0.88,
+        1.2,
+        1.36,
+        1.52,
+        1.68,
+        2.08,
+        2.24,
+        2.4,
+        2.56,
+        2.72,
+        2.88,
+        3.04,
+        3.28,
+        3.44,
+        3.6,
+        3.84,
+        4
       ]
     },
     {
@@ -4237,8 +9142,28 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b226-0.jpg",
+          "credit": "A Fistful of Dollars (1964) / TMDB",
+          "source": "https://www.themoviedb.org/movie/391#r8pvhnB4p8Q2M7Q1ZRVSjPQLu4Q.jpg",
+          "w": 1936,
+          "h": 1089
         }
+      ],
+      "vo": "vo/b226.flac",
+      "vo_dur": 3.2,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        0.8,
+        0.96,
+        1.12,
+        1.36,
+        1.44,
+        1.68,
+        1.92,
+        2.16
       ]
     },
     {
@@ -4253,8 +9178,31 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "src": "assets/b227-0.jpg",
+          "credit": "Unforgiven (1992) / TMDB",
+          "source": "https://www.themoviedb.org/movie/33#9wQ2Cdo36M2QhZbJQ81pdF3mnn9.jpg",
+          "w": 2800,
+          "h": 1575
         }
+      ],
+      "vo": "vo/b227.flac",
+      "vo_dur": 3.12,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        0.64,
+        0.8,
+        0.96,
+        1.12,
+        1.28,
+        1.44,
+        1.6,
+        1.68,
+        1.84,
+        2,
+        2.24
       ]
     },
     {
@@ -4267,7 +9215,8 @@
           "star": false,
           "from": [
             "commons"
-          ]
+          ],
+          "tries": 1
         },
         {
           "kind": "photo",
@@ -4278,8 +9227,41 @@
           "from": [
             "tmdb"
           ],
-          "at": 12
+          "at": 12,
+          "src": "assets/b228-1.jpg",
+          "credit": "Dirty Harry (1971) / TMDB",
+          "source": "https://www.themoviedb.org/movie/984#ezrb56YdkoG59fZj50IxE9OnADx.jpg",
+          "w": 1920,
+          "h": 1080
         }
+      ],
+      "vo": "vo/b228.flac",
+      "vo_dur": 6.094,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.64,
+        0.8,
+        0.96,
+        1.12,
+        1.52,
+        1.6,
+        1.76,
+        1.92,
+        2.16,
+        2.32,
+        2.8,
+        3.2,
+        3.36,
+        3.6,
+        3.84,
+        4,
+        4.16,
+        4.32,
+        4.48,
+        4.76,
+        4.96
       ]
     },
     {
@@ -4292,8 +9274,28 @@
           "star": false,
           "from": [
             "commons"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b229.flac",
+      "vo_dur": 4.8,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        1.36,
+        1.52,
+        1.68,
+        1.92,
+        2.08,
+        2.24,
+        2.64,
+        2.88,
+        2.96,
+        3.12,
+        3.36,
+        3.6
       ]
     },
     {
@@ -4307,8 +9309,15 @@
           "star": false,
           "from": [
             "tmdb"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b230.flac",
+      "vo_dur": 1.39,
+      "words": [
+        0.08,
+        0.4
       ]
     }
   ],
@@ -4333,5 +9342,6 @@
       "Mourning Song\nKevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/",
       "Man Down\nKevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/"
     ]
-  }
+  },
+  "rejected": []
 }
