@@ -119,7 +119,13 @@
             "images"
           ],
           "at": 12,
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b10-0.jpg",
+          "credit": "listennotes.com",
+          "source": "https://www.listennotes.com/podcasts/pawn-chick-radio-ashley-gold-cJE4_8HvNyP/",
+          "w": 1400,
+          "h": 1400,
+          "reused": "b10-0"
         }
       ],
       "vo": "vo/b02.flac",
@@ -236,7 +242,13 @@
           "from": [
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b19-0.jpg",
+          "credit": "express.co.uk",
+          "source": "https://www.express.co.uk/showbiz/tv-radio/1752081/Hardcore-Pawn-Ashley-Gold-Weight-Loss-Now",
+          "w": 1200,
+          "h": 712,
+          "reused": "b19-0"
         }
       ],
       "vo": "vo/b04.flac",
@@ -313,7 +325,13 @@
             "images"
           ],
           "at": 9,
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b14-0.jpg",
+          "credit": "distractify.com",
+          "source": "https://www.distractify.com/p/what-happened-to-rich-on-hardcore-pawn",
+          "w": 1200,
+          "h": 628,
+          "reused": "b14-0"
         }
       ],
       "vo": "vo/b06.flac",
@@ -352,11 +370,12 @@
             "tmdb",
             "images"
           ],
-          "src": "assets/b07-0.jpg",
-          "credit": "www.24-7pressrelease.com",
-          "source": "https://www.24-7pressrelease.com/press-release/485379/ashley-gold-celebrity-jewelry-designer-creates-an-augmented-reality-shopping-experience-at-ashleygoldcom",
-          "w": 600,
-          "h": 900
+          "src": "assets/b22-1.jpg",
+          "credit": "tvmovie.de",
+          "source": "https://www.tvmovie.de/tv/hardcore-pawn-das-haerteste-pfandhaus-detroits-epg-240238400",
+          "w": 910,
+          "h": 512,
+          "reused": "b22-1"
         }
       ],
       "vo": "vo/b07.flac",
@@ -403,7 +422,13 @@
             "images"
           ],
           "at": 10,
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b24-0.jpg",
+          "credit": "talkie-ai.com",
+          "source": "https://www.talkie-ai.com/chat/ashley-gold-94316961693788",
+          "w": 1005,
+          "h": 1005,
+          "reused": "b24-0"
         }
       ],
       "vo": "vo/b08.flac",
@@ -707,7 +732,13 @@
             "tmdb",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b09-0.jpg",
+          "credit": "hardtofindtv.com",
+          "source": "https://www.hardtofindtv.com/products/hardcore-pawn-2010-the-complete-series-dvd-trutv-reality-les-gold-seth-gold-ashley-broad",
+          "w": 780,
+          "h": 1147,
+          "reused": "b9-0"
         },
         {
           "kind": "photo",
@@ -724,10 +755,6 @@
           "h": 1080
         }
       ],
-      "lower": {
-        "name": "Rich Pyle",
-        "role": "Store manager, American Jewelry and Loan"
-      },
       "vo": "vo/b15.flac",
       "vo_dur": 4.16,
       "words": [
@@ -797,7 +824,13 @@
             "tmdb",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b16-0.jpg",
+          "credit": "dailystar.co.uk",
+          "source": "https://www.dailystar.co.uk/showbiz/us-showbiz/hardcore-pawn-star-confirms-what-29676319",
+          "w": 1200,
+          "h": 714,
+          "reused": "b16-0"
         },
         {
           "kind": "photo",
@@ -854,7 +887,13 @@
             "tmdb",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b80-0.jpg",
+          "credit": "www.mirmetalrecycling.com.au",
+          "source": "https://www.mirmetalrecycling.com.au/blog/what-happens-to-scrap-metal-after-pickup",
+          "w": 1059,
+          "h": 706,
+          "reused": "b80-0"
         }
       ],
       "vo": "vo/b18.flac",
@@ -925,13 +964,15 @@
             "tmdb",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b24-1.jpg",
+          "credit": "www.dailystar.co.uk",
+          "source": "https://www.dailystar.co.uk/showbiz/us-showbiz/hardcore-pawn-star-unrecognisable-after-32543204",
+          "w": 615,
+          "h": 576,
+          "reused": "b24-1"
         }
       ],
-      "lower": {
-        "name": "Karen Drew",
-        "role": "Reporter, Local 4 Detroit"
-      },
       "year": 2016,
       "vo": "vo/b21.flac",
       "vo_dur": 6.72,
@@ -966,7 +1007,13 @@
             "tmdb",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b27-0.jpg",
+          "credit": "www.freep.com",
+          "source": "https://www.freep.com/story/entertainment/television/2015/12/10/hardcore-pawn-ashley-gold/77093862/",
+          "w": 1421,
+          "h": 803,
+          "reused": "b27-0"
         },
         {
           "kind": "photo",
@@ -1027,7 +1074,13 @@
             "tmdb",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b29-0.jpg",
+          "credit": "news3lv.com",
+          "source": "https://news3lv.com/news/videos/pawn-chick-shopping-features-the-latest-trends-in-summer-jewelry-accessories",
+          "w": 1015,
+          "h": 571,
+          "reused": "b29-0"
         }
       ],
       "vo": "vo/b23.flac",
@@ -1130,7 +1183,13 @@
           "from": [
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b32-0.jpg",
+          "credit": "dailystar.co.uk",
+          "source": "https://www.dailystar.co.uk/showbiz/us-showbiz/hardcore-pawn-ashley-gold-unrecognisable-29809674",
+          "w": 615,
+          "h": 617,
+          "reused": "b32-0"
         }
       ],
       "year": 2011,
@@ -1190,7 +1249,13 @@
           "from": [
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b35-0.jpg",
+          "credit": "www.the-express.com",
+          "source": "https://www.the-express.com/entertainment/celebrity-news/101716/Hardcore-Pawn-Les-Ashley-Gold-unrecognizable-now",
+          "w": 1200,
+          "h": 712,
+          "reused": "b35-0"
         },
         {
           "kind": "photo",
@@ -1202,7 +1267,13 @@
             "images"
           ],
           "at": 12,
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b42-0.jpg",
+          "credit": "bobsvagene.club",
+          "source": "https://bobsvagene.club/ashley-pawn-stars/",
+          "w": 1280,
+          "h": 718,
+          "reused": "b42-0"
         }
       ],
       "vo": "vo/b28.flac",
@@ -1331,7 +1402,13 @@
             "tmdb",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b52-0.jpg",
+          "credit": "itinthed.com",
+          "source": "https://itinthed.com/18279/ep127-ashley-gold-pawn-chick-shopping-pawn-chick-radio-hardcore-pawn/",
+          "w": 720,
+          "h": 720,
+          "reused": "b52-0"
         }
       ],
       "vo": "vo/b31.flac",
@@ -1455,7 +1532,13 @@
           "from": [
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b11-1.jpg",
+          "credit": "escapistmagazine.com",
+          "source": "https://www.escapistmagazine.com/what-happened-to-les-gold-from-hardcore-pawn/",
+          "w": 1200,
+          "h": 674,
+          "reused": "b11-1"
         }
       ],
       "vo": "vo/b34.flac",
@@ -1524,7 +1607,13 @@
             "tmdb",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b212-0.jpg",
+          "credit": "yahoo.com",
+          "source": "https://www.yahoo.com/news/fathers-day-gift-ideas-ashley-141813416.html",
+          "w": 900,
+          "h": 675,
+          "reused": "b212-0"
         }
       ],
       "vo": "vo/b36.flac",
@@ -1559,7 +1648,13 @@
             "tmdb",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b215-0.jpg",
+          "credit": "school.oaktree-lodge.co.uk",
+          "source": "https://school.oaktree-lodge.co.uk/ashley-from-hardcore-pawn-husband/",
+          "w": 691,
+          "h": 557,
+          "reused": "b215-0"
         },
         {
           "kind": "photo",
@@ -1571,7 +1666,13 @@
             "images"
           ],
           "at": 8,
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b209-1.jpg",
+          "credit": "Fox News",
+          "source": "https://www.foxnews.com/entertainment/hardcore-pawns-ashley-gold-keeps-rowdy-cast-mates-in-line",
+          "w": 896,
+          "h": 500,
+          "reused": "b209-1"
         }
       ],
       "vo": "vo/b37.flac",
@@ -1609,11 +1710,12 @@
             "tmdb",
             "images"
           ],
-          "src": "assets/b38-0.jpg",
-          "credit": "scoopnest.com",
-          "source": "https://www.scoopnest.com/user/ashleyhcp/657264538438361088-tbt-is-pic-on-left-neveragain-pawnchick-newyear-newme-50lb-weightloss-boom",
-          "w": 1024,
-          "h": 1024
+          "src": "assets/b05-0.jpg",
+          "credit": "youtube.com",
+          "source": "https://www.youtube.com/watch?v=gatJxcjTwgg",
+          "w": 1280,
+          "h": 720,
+          "reused": "b5-0"
         },
         {
           "kind": "photo",
@@ -1669,7 +1771,13 @@
             "tmdb",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b01-0.jpg",
+          "credit": "www.tvmovie.de",
+          "source": "https://www.tvmovie.de/tv/hardcore-pawn-das-haerteste-pfandhaus-detroits-epg-240238124",
+          "w": 910,
+          "h": 512,
+          "reused": "b1-0"
         }
       ],
       "vo": "vo/b39.flac",
@@ -1698,7 +1806,13 @@
             "tmdb",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b51-1.jpg",
+          "credit": "www.releasewire.com",
+          "source": "http://www.releasewire.com/multimedia/photos/ashley-gold-and-pawn-chick-shopping-reveal-the-hottest-trend-117914.htm",
+          "w": 500,
+          "h": 749,
+          "reused": "b51-1"
         },
         {
           "kind": "photo",
@@ -1708,11 +1822,12 @@
             "images"
           ],
           "at": 14,
-          "src": "assets/b40-1.jpg",
-          "credit": "www.cash4pawn.com",
-          "source": "https://www.cash4pawn.com/single-post/how-pawn-shops-work-a-comprehensive-guide",
-          "w": 980,
-          "h": 551
+          "src": "assets/b03-1.jpg",
+          "credit": "www.freepik.com",
+          "source": "https://www.freepik.com/premium-ai-image/display-case-with-lot-diamonds-it_170512824.htm",
+          "w": 2000,
+          "h": 1121,
+          "reused": "b3-1"
         }
       ],
       "vo": "vo/b40.flac",
@@ -1760,7 +1875,13 @@
           "from": [
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b185-0.jpg",
+          "credit": "loc8nearme.com",
+          "source": "https://www.loc8nearme.com/michigan/detroit/american-jewelry-and-loan/3029392/",
+          "w": 750,
+          "h": 1000,
+          "reused": "b185-0"
         },
         {
           "kind": "photo",
@@ -1770,11 +1891,12 @@
             "images"
           ],
           "at": 10,
-          "src": "assets/b41-1.jpg",
-          "credit": "jewelry-business-blog.com",
-          "source": "https://jewelry-business-blog.com/starting-jewelry-business-usa/",
-          "w": 1024,
-          "h": 1024
+          "src": "assets/b48-1.jpg",
+          "credit": "walmart.com",
+          "source": "https://www.walmart.com/ip/Engagement-Ring-Box-Premium-3-Slot-Octagon-Wedding-Ring-Jewelry-Box-Vintage-Velvet-Ring-Jewelry-Box-Engagement-Wedding-Ceremony-Velvet-Ring-Box-Jewel/17121601152",
+          "w": 1223,
+          "h": 1500,
+          "reused": "b48-1"
         }
       ],
       "vo": "vo/b41.flac",
@@ -1836,7 +1958,13 @@
             "tmdb",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b10-0.jpg",
+          "credit": "listennotes.com",
+          "source": "https://www.listennotes.com/podcasts/pawn-chick-radio-ashley-gold-cJE4_8HvNyP/",
+          "w": 1400,
+          "h": 1400,
+          "reused": "b10-0"
         }
       ],
       "vo": "vo/b43.flac",
@@ -1860,11 +1988,12 @@
           "from": [
             "images"
           ],
-          "src": "assets/b44-0.jpg",
-          "credit": "shorespj.com",
-          "source": "https://shorespj.com/pawn-loans-ocala-florida/",
-          "w": 1024,
-          "h": 1024
+          "src": "assets/b186-1.jpg",
+          "credit": "watch.plex.tv",
+          "source": "https://watch.plex.tv/show/hardcore-pawn",
+          "w": 1440,
+          "h": 2160,
+          "reused": "b186-1"
         }
       ],
       "vo": "vo/b44.flac",
@@ -1893,7 +2022,13 @@
             "tmdb",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b13-0.jpg",
+          "credit": "moonagedaydream.film",
+          "source": "https://moonagedaydream.film/tvshow/american-jewelry-and-loan-tv-show",
+          "w": 1000,
+          "h": 1000,
+          "reused": "b13-0"
         }
       ],
       "vo": "vo/b45.flac",
@@ -1926,7 +2061,13 @@
           "from": [
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b19-0.jpg",
+          "credit": "express.co.uk",
+          "source": "https://www.express.co.uk/showbiz/tv-radio/1752081/Hardcore-Pawn-Ashley-Gold-Weight-Loss-Now",
+          "w": 1200,
+          "h": 712,
+          "reused": "b19-0"
         }
       ],
       "vo": "vo/b46.flac",
@@ -1989,7 +2130,13 @@
             "tmdb",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b22-1.jpg",
+          "credit": "tvmovie.de",
+          "source": "https://www.tvmovie.de/tv/hardcore-pawn-das-haerteste-pfandhaus-detroits-epg-240238400",
+          "w": 910,
+          "h": 512,
+          "reused": "b22-1"
         },
         {
           "kind": "photo",
@@ -2047,7 +2194,13 @@
             "tmdb",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b24-0.jpg",
+          "credit": "talkie-ai.com",
+          "source": "https://www.talkie-ai.com/chat/ashley-gold-94316961693788",
+          "w": 1005,
+          "h": 1005,
+          "reused": "b24-0"
         }
       ],
       "vo": "vo/b49.flac",
@@ -2071,7 +2224,13 @@
             "tmdb",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b24-1.jpg",
+          "credit": "www.dailystar.co.uk",
+          "source": "https://www.dailystar.co.uk/showbiz/us-showbiz/hardcore-pawn-star-unrecognisable-after-32543204",
+          "w": 615,
+          "h": 576,
+          "reused": "b24-1"
         },
         {
           "kind": "photo",
@@ -2083,7 +2242,13 @@
             "images"
           ],
           "at": 8,
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b27-0.jpg",
+          "credit": "www.freep.com",
+          "source": "https://www.freep.com/story/entertainment/television/2015/12/10/hardcore-pawn-ashley-gold/77093862/",
+          "w": 1421,
+          "h": 803,
+          "reused": "b27-0"
         }
       ],
       "vo": "vo/b50.flac",
@@ -2251,11 +2416,12 @@
           "from": [
             "images"
           ],
-          "src": "assets/b54-0.jpg",
-          "credit": "pinterest.com",
-          "source": "https://www.pinterest.com/pin/502292164701309577/",
-          "w": 1080,
-          "h": 810
+          "src": "assets/b51-0.jpg",
+          "credit": "freepik.com",
+          "source": "https://www.freepik.com/premium-photo/gold-jewelry-diamond-rings-show-luxury-retail-store-display-showcase_29298096.htm",
+          "w": 2000,
+          "h": 1333,
+          "reused": "b51-0"
         },
         {
           "kind": "photo",
@@ -2309,7 +2475,13 @@
           "from": [
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b29-0.jpg",
+          "credit": "news3lv.com",
+          "source": "https://news3lv.com/news/videos/pawn-chick-shopping-features-the-latest-trends-in-summer-jewelry-accessories",
+          "w": 1015,
+          "h": 571,
+          "reused": "b29-0"
         },
         {
           "kind": "photo",
@@ -2321,7 +2493,13 @@
             "images"
           ],
           "at": 8,
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b32-0.jpg",
+          "credit": "dailystar.co.uk",
+          "source": "https://www.dailystar.co.uk/showbiz/us-showbiz/hardcore-pawn-ashley-gold-unrecognisable-29809674",
+          "w": 615,
+          "h": 617,
+          "reused": "b32-0"
         }
       ],
       "year": 2017,
@@ -2360,7 +2538,13 @@
             "tmdb",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b35-0.jpg",
+          "credit": "www.the-express.com",
+          "source": "https://www.the-express.com/entertainment/celebrity-news/101716/Hardcore-Pawn-Les-Ashley-Gold-unrecognizable-now",
+          "w": 1200,
+          "h": 712,
+          "reused": "b35-0"
         }
       ],
       "vo": "vo/b56.flac",
@@ -2385,7 +2569,13 @@
           "from": [
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b42-0.jpg",
+          "credit": "bobsvagene.club",
+          "source": "https://bobsvagene.club/ashley-pawn-stars/",
+          "w": 1280,
+          "h": 718,
+          "reused": "b42-0"
         }
       ]
     },
@@ -2402,7 +2592,13 @@
             "tmdb",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b52-0.jpg",
+          "credit": "itinthed.com",
+          "source": "https://itinthed.com/18279/ep127-ashley-gold-pawn-chick-shopping-pawn-chick-radio-hardcore-pawn/",
+          "w": 720,
+          "h": 720,
+          "reused": "b52-0"
         }
       ],
       "vo": "vo/b58.flac",
@@ -2431,12 +2627,13 @@
             "tmdb",
             "images"
           ],
-          "src": "assets/b59-0.jpg",
-          "credit": "megatoday.co.uk",
-          "source": "https://megatoday.co.uk/jordan-broad-ashley-broad-husband/",
-          "w": 1024,
-          "h": 576,
-          "unchecked": true
+          "unchecked": true,
+          "src": "assets/b212-0.jpg",
+          "credit": "yahoo.com",
+          "source": "https://www.yahoo.com/news/fathers-day-gift-ideas-ashley-141813416.html",
+          "w": 900,
+          "h": 675,
+          "reused": "b212-0"
         }
       ],
       "vo": "vo/b59.flac",
@@ -2464,7 +2661,13 @@
           "from": [
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b215-0.jpg",
+          "credit": "school.oaktree-lodge.co.uk",
+          "source": "https://school.oaktree-lodge.co.uk/ashley-from-hardcore-pawn-husband/",
+          "w": 691,
+          "h": 557,
+          "reused": "b215-0"
         }
       ],
       "vo": "vo/b60.flac",
@@ -2511,7 +2714,13 @@
             "images"
           ],
           "at": 11,
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b209-1.jpg",
+          "credit": "Fox News",
+          "source": "https://www.foxnews.com/entertainment/hardcore-pawns-ashley-gold-keeps-rowdy-cast-mates-in-line",
+          "w": 896,
+          "h": 500,
+          "reused": "b209-1"
         }
       ],
       "vo": "vo/b61.flac",
@@ -2554,7 +2763,13 @@
             "tmdb",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b05-0.jpg",
+          "credit": "youtube.com",
+          "source": "https://www.youtube.com/watch?v=gatJxcjTwgg",
+          "w": 1280,
+          "h": 720,
+          "reused": "b5-0"
         }
       ],
       "vo": "vo/b62.flac",
@@ -2582,7 +2797,13 @@
           "from": [
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b01-0.jpg",
+          "credit": "www.tvmovie.de",
+          "source": "https://www.tvmovie.de/tv/hardcore-pawn-das-haerteste-pfandhaus-detroits-epg-240238124",
+          "w": 910,
+          "h": 512,
+          "reused": "b1-0"
         },
         {
           "kind": "photo",
@@ -2592,7 +2813,13 @@
             "images"
           ],
           "at": 10,
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b129-0.jpg",
+          "credit": "factsbio.com",
+          "source": "https://factsbio.com/les-gold/",
+          "w": 768,
+          "h": 768,
+          "reused": "b129-0"
         }
       ],
       "vo": "vo/b63.flac",
@@ -2632,7 +2859,13 @@
             "tmdb",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b08-0.jpg",
+          "credit": "forward.com",
+          "source": "https://forward.com/schmooze/141795/q-and-a-hardcore-pawn-stars-les-and-seth-gold/",
+          "w": 1300,
+          "h": 867,
+          "reused": "b8-0"
         }
       ],
       "vo": "vo/b64.flac",
@@ -2655,7 +2888,13 @@
           "from": [
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b51-1.jpg",
+          "credit": "www.releasewire.com",
+          "source": "http://www.releasewire.com/multimedia/photos/ashley-gold-and-pawn-chick-shopping-reveal-the-hottest-trend-117914.htm",
+          "w": 500,
+          "h": 749,
+          "reused": "b51-1"
         }
       ],
       "vo": "vo/b65.flac",
@@ -2680,11 +2919,12 @@
           "from": [
             "images"
           ],
-          "src": "assets/b66-0.jpg",
-          "credit": "decorsnug.com",
-          "source": "https://decorsnug.com/kids-play-area-in-living-room-ideas/",
-          "w": 1344,
-          "h": 768
+          "src": "assets/b02-0.jpg",
+          "credit": "deiviator.com",
+          "source": "https://deiviator.com/en/minibuses-school-transportation/",
+          "w": 2560,
+          "h": 1339,
+          "reused": "b2-0"
         },
         {
           "kind": "photo",
@@ -2694,7 +2934,13 @@
             "images"
           ],
           "at": 10,
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b173-0.jpg",
+          "credit": "www.youtube.com",
+          "source": "https://www.youtube.com/watch?v=mpIGG5YF-Wk",
+          "w": 1280,
+          "h": 720,
+          "reused": "b173-0"
         }
       ],
       "vo": "vo/b66.flac",
@@ -2734,7 +2980,13 @@
           "from": [
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b03-0.jpg",
+          "credit": "www.kidsnews.com.au",
+          "source": "https://www.kidsnews.com.au/health/call-to-turn-off-car-engines-at-school-pickup-to-protect-kids-health/news-story/eba96f254581ffe63b1a0eb3375ccf29",
+          "w": 1280,
+          "h": 720,
+          "reused": "b3-0"
         }
       ],
       "vo": "vo/b67.flac",
@@ -2800,11 +3052,12 @@
             "tmdb",
             "images"
           ],
-          "src": "assets/b69-0.jpg",
-          "credit": "pawndetroit.com",
-          "source": "https://pawndetroit.com/blog-2/",
-          "w": 2048,
-          "h": 1365
+          "src": "assets/b74-1.jpg",
+          "credit": "www.imdb.com",
+          "source": "https://www.imdb.com/title/tt1796953/characters/nm4241187",
+          "w": 630,
+          "h": 1200,
+          "reused": "b74-1"
         },
         {
           "kind": "photo",
@@ -2816,7 +3069,13 @@
             "images"
           ],
           "at": 10,
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b10-0.jpg",
+          "credit": "listennotes.com",
+          "source": "https://www.listennotes.com/podcasts/pawn-chick-radio-ashley-gold-cJE4_8HvNyP/",
+          "w": 1400,
+          "h": 1400,
+          "reused": "b10-0"
         }
       ],
       "vo": "vo/b69.flac",
@@ -2863,7 +3122,13 @@
             "tmdb",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b125-0.jpg",
+          "credit": "primevideo.com",
+          "source": "https://www.primevideo.com/detail/Hardcore-Pawn/0QQSG3SGQ43A3S8Q3J6WP0JOXY",
+          "w": 1600,
+          "h": 1200,
+          "reused": "b125-0"
         },
         {
           "kind": "photo",
@@ -2926,7 +3191,13 @@
             "tmdb",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b15-1.jpg",
+          "credit": "www.tvguide.com",
+          "source": "https://www.tvguide.com/tvshows/hardcore-pawn/cast/1030326412/",
+          "w": 1920,
+          "h": 1080,
+          "reused": "b15-1"
         }
       ],
       "vo": "vo/b72.flac",
@@ -2961,7 +3232,13 @@
             "tmdb",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b97-0.jpg",
+          "credit": "www.ed.nl",
+          "source": "https://www.ed.nl/tv-gids/national-geographic-nl/uitzending/aflevering/21eec3ee-dd92-4b49-a235-12b4351f9ea6",
+          "w": 1440,
+          "h": 960,
+          "reused": "b97-0"
         },
         {
           "kind": "photo",
@@ -2973,7 +3250,13 @@
             "images"
           ],
           "at": 8,
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b187-0.jpg",
+          "credit": "primevideo.com",
+          "source": "https://www.primevideo.com/detail/Hardcore-Pawn---Das-härteste-Pfandhaus-Detroits/0G7OHOPUJ3X25GU7SBG5RM8FEQ",
+          "w": 1600,
+          "h": 1200,
+          "reused": "b187-0"
         }
       ],
       "vo": "vo/b73.flac",
@@ -3009,7 +3292,13 @@
             "tmdb",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b193-0.jpg",
+          "credit": "www.youtube.com",
+          "source": "https://www.youtube.com/watch?v=6YHYQIRmOGs",
+          "w": 1280,
+          "h": 720,
+          "reused": "b193-0"
         },
         {
           "kind": "photo",
@@ -3086,7 +3375,13 @@
             "tmdb",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b109-1.jpg",
+          "credit": "itsabouttravelling.com",
+          "source": "https://www.itsabouttravelling.com/detroit-skyline/",
+          "w": 1024,
+          "h": 682,
+          "reused": "b109-1"
         }
       ],
       "vo": "vo/b75.flac",
@@ -3113,7 +3408,13 @@
             "tmdb",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b190-0.jpg",
+          "credit": "watch.plex.tv",
+          "source": "https://watch.plex.tv/show/hardcore-pawn/season/8",
+          "w": 1920,
+          "h": 1080,
+          "reused": "b190-0"
         }
       ],
       "vo": "vo/b76.flac",
@@ -3190,11 +3491,12 @@
             "images"
           ],
           "at": 12,
-          "src": "assets/b78-1.jpg",
-          "credit": "www.mlive.com",
-          "source": "https://www.mlive.com/news/jackson/2013/06/hardcore_pawn_star_bobby_janie.html",
+          "src": "assets/b77-0.jpg",
+          "credit": "moonagedaydream.film",
+          "source": "https://moonagedaydream.film/tvshow/hard-pawn-tv-show",
           "w": 1200,
-          "h": 800
+          "h": 712,
+          "reused": "b77-0"
         }
       ],
       "vo": "vo/b78.flac",
@@ -3238,7 +3540,13 @@
           "from": [
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b195-0.jpg",
+          "credit": "pawndetroit.com",
+          "source": "https://pawndetroit.com/store-shop/Autographed-Headshot-Photo-of-Les-Gold-p71251037",
+          "w": 1200,
+          "h": 1500,
+          "reused": "b195-0"
         },
         {
           "kind": "photo",
@@ -3248,7 +3556,13 @@
             "images"
           ],
           "at": 16,
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b186-0.jpg",
+          "credit": "masterffl.com",
+          "source": "https://masterffl.com/ffl-dealers/american-jewelry-and-loan-hazel-park-hazel-park-mi-108101567/",
+          "w": 2800,
+          "h": 1867,
+          "reused": "b186-0"
         }
       ],
       "figure": {
@@ -3348,7 +3662,13 @@
             "images"
           ],
           "at": 13,
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b130-1.jpg",
+          "credit": "displayarama.com",
+          "source": "https://displayarama.com/pawn-shop-display-cases-and-fixtures/",
+          "w": 1920,
+          "h": 1080,
+          "reused": "b130-1"
         }
       ],
       "year": 2010,
@@ -3396,7 +3716,13 @@
             "tmdb",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b133-1.jpg",
+          "credit": "mainlandpawnshop.com",
+          "source": "https://www.mainlandpawnshop.com/gallery/",
+          "w": 2560,
+          "h": 1920,
+          "reused": "b133-1"
         }
       ],
       "vo": "vo/b82.flac",
@@ -3433,7 +3759,13 @@
             "tmdb",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b119-0.jpg",
+          "credit": "rufafishspa.com",
+          "source": "https://www.rufafishspa.com/the-inner-workings-of-pawn-shops-a-comprehensive-guide/",
+          "w": 1200,
+          "h": 628,
+          "reused": "b119-0"
         },
         {
           "kind": "photo",
@@ -3445,13 +3777,15 @@
             "images"
           ],
           "at": 15,
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b78-0.jpg",
+          "credit": "www.express.co.uk",
+          "source": "https://www.express.co.uk/showbiz/tv-radio/1757148/Hardcore-Pawn-Brutal-Shop-Fights-Explained",
+          "w": 1200,
+          "h": 712,
+          "reused": "b78-0"
         }
       ],
-      "lower": {
-        "name": "Bobby Janiec",
-        "role": "Employee, American Jewelry and Loan"
-      },
       "vo": "vo/b83.flac",
       "vo_dur": 12.735,
       "words": [
@@ -3500,7 +3834,13 @@
             "tmdb",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b14-0.jpg",
+          "credit": "distractify.com",
+          "source": "https://www.distractify.com/p/what-happened-to-rich-on-hardcore-pawn",
+          "w": 1200,
+          "h": 628,
+          "reused": "b14-0"
         },
         {
           "kind": "photo",
@@ -3555,7 +3895,13 @@
             "tmdb",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b80-0.jpg",
+          "credit": "www.mirmetalrecycling.com.au",
+          "source": "https://www.mirmetalrecycling.com.au/blog/what-happens-to-scrap-metal-after-pickup",
+          "w": 1059,
+          "h": 706,
+          "reused": "b80-0"
         },
         {
           "kind": "photo",
@@ -3567,7 +3913,13 @@
             "images"
           ],
           "at": 8,
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b84-1.jpg",
+          "credit": "www.imdb.com",
+          "source": "https://www.imdb.com/title/tt2544668/",
+          "w": 1000,
+          "h": 750,
+          "reused": "b84-1"
         }
       ],
       "vo": "vo/b85.flac",
@@ -3605,7 +3957,13 @@
             "tmdb",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b103-0.jpg",
+          "credit": "the-express.com",
+          "source": "https://www.the-express.com/entertainment/tv/100368/Hardcore-Pawn-Bobby-J-Les-Seth-Ashley-Gold",
+          "w": 1200,
+          "h": 712,
+          "reused": "b103-0"
         }
       ],
       "vo": "vo/b86.flac",
@@ -3639,7 +3997,13 @@
             "tmdb",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b16-0.jpg",
+          "credit": "dailystar.co.uk",
+          "source": "https://www.dailystar.co.uk/showbiz/us-showbiz/hardcore-pawn-star-confirms-what-29676319",
+          "w": 1200,
+          "h": 714,
+          "reused": "b16-0"
         }
       ],
       "vo": "vo/b87.flac",
@@ -3665,7 +4029,13 @@
             "tmdb",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b97-0.jpg",
+          "credit": "www.ed.nl",
+          "source": "https://www.ed.nl/tv-gids/national-geographic-nl/uitzending/aflevering/21eec3ee-dd92-4b49-a235-12b4351f9ea6",
+          "w": 1440,
+          "h": 960,
+          "reused": "b97-0"
         }
       ],
       "vo": "vo/b88.flac",
@@ -3691,12 +4061,13 @@
           "from": [
             "images"
           ],
-          "src": "assets/b89-0.jpg",
-          "credit": "electro-news.eu",
-          "source": "https://electro-news.eu/une-soiree-hardcore-va-sinstaller-dans-les-trois-salles-du-plus-gros-club-de-lyon/",
-          "w": 1920,
-          "h": 1020,
-          "unchecked": true
+          "unchecked": true,
+          "src": "assets/b74-1.jpg",
+          "credit": "www.imdb.com",
+          "source": "https://www.imdb.com/title/tt1796953/characters/nm4241187",
+          "w": 630,
+          "h": 1200,
+          "reused": "b74-1"
         }
       ],
       "vo": "vo/b89.flac",
@@ -3727,7 +4098,13 @@
             "tmdb",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b125-0.jpg",
+          "credit": "primevideo.com",
+          "source": "https://www.primevideo.com/detail/Hardcore-Pawn/0QQSG3SGQ43A3S8Q3J6WP0JOXY",
+          "w": 1600,
+          "h": 1200,
+          "reused": "b125-0"
         },
         {
           "kind": "photo",
@@ -3739,7 +4116,13 @@
             "images"
           ],
           "at": 15,
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b15-1.jpg",
+          "credit": "www.tvguide.com",
+          "source": "https://www.tvguide.com/tvshows/hardcore-pawn/cast/1030326412/",
+          "w": 1920,
+          "h": 1080,
+          "reused": "b15-1"
         }
       ],
       "vo": "vo/b90.flac",
@@ -3846,7 +4229,13 @@
           "from": [
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b19-0.jpg",
+          "credit": "express.co.uk",
+          "source": "https://www.express.co.uk/showbiz/tv-radio/1752081/Hardcore-Pawn-Ashley-Gold-Weight-Loss-Now",
+          "w": 1200,
+          "h": 712,
+          "reused": "b19-0"
         }
       ],
       "vo": "vo/b93.flac",
@@ -3909,7 +4298,13 @@
             "tmdb",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b198-0.jpg",
+          "credit": "www.muhalif.com.tr",
+          "source": "https://www.muhalif.com.tr/bilgi-noktasi/les-gold-kimdir-kac-yasinda-serveti-ne-kadar-les-gold-oldu-mu/707446",
+          "w": 1280,
+          "h": 720,
+          "reused": "b198-0"
         }
       ],
       "vo": "vo/b95.flac",
@@ -3936,7 +4331,13 @@
             "tmdb",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b196-0.jpg",
+          "credit": "imdb.com",
+          "source": "https://www.imdb.com/title/tt29611142/mediaviewer/rm3051771393/",
+          "w": 2085,
+          "h": 2085,
+          "reused": "b196-0"
         },
         {
           "kind": "photo",
@@ -3946,7 +4347,13 @@
             "images"
           ],
           "at": 10,
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b187-0.jpg",
+          "credit": "primevideo.com",
+          "source": "https://www.primevideo.com/detail/Hardcore-Pawn---Das-härteste-Pfandhaus-Detroits/0G7OHOPUJ3X25GU7SBG5RM8FEQ",
+          "w": 1600,
+          "h": 1200,
+          "reused": "b187-0"
         }
       ],
       "vo": "vo/b96.flac",
@@ -4091,7 +4498,13 @@
             "tmdb",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b190-0.jpg",
+          "credit": "watch.plex.tv",
+          "source": "https://watch.plex.tv/show/hardcore-pawn/season/8",
+          "w": 1920,
+          "h": 1080,
+          "reused": "b190-0"
         }
       ],
       "vo": "vo/b100.flac",
@@ -4119,12 +4532,13 @@
           "from": [
             "images"
           ],
-          "src": "assets/b101-0.jpg",
-          "credit": "watch.plex.tv",
-          "source": "https://watch.plex.tv/show/hardcore-pawn-chicago",
-          "w": 1280,
-          "h": 720,
-          "unchecked": true
+          "unchecked": true,
+          "src": "assets/b186-0.jpg",
+          "credit": "masterffl.com",
+          "source": "https://masterffl.com/ffl-dealers/american-jewelry-and-loan-hazel-park-hazel-park-mi-108101567/",
+          "w": 2800,
+          "h": 1867,
+          "reused": "b186-0"
         },
         {
           "kind": "photo",
@@ -4184,7 +4598,13 @@
             "tmdb",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b185-0.jpg",
+          "credit": "loc8nearme.com",
+          "source": "https://www.loc8nearme.com/michigan/detroit/american-jewelry-and-loan/3029392/",
+          "w": 750,
+          "h": 1000,
+          "reused": "b185-0"
         }
       ],
       "vo": "vo/b102.flac",
@@ -4246,7 +4666,13 @@
             "tmdb",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b186-1.jpg",
+          "credit": "watch.plex.tv",
+          "source": "https://watch.plex.tv/show/hardcore-pawn",
+          "w": 1440,
+          "h": 2160,
+          "reused": "b186-1"
         },
         {
           "kind": "photo",
@@ -4258,7 +4684,13 @@
             "images"
           ],
           "at": 10,
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b109-1.jpg",
+          "credit": "itsabouttravelling.com",
+          "source": "https://www.itsabouttravelling.com/detroit-skyline/",
+          "w": 1024,
+          "h": 682,
+          "reused": "b109-1"
         }
       ],
       "vo": "vo/b104.flac",
@@ -4299,7 +4731,13 @@
             "tmdb",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b130-1.jpg",
+          "credit": "displayarama.com",
+          "source": "https://displayarama.com/pawn-shop-display-cases-and-fixtures/",
+          "w": 1920,
+          "h": 1080,
+          "reused": "b130-1"
         },
         {
           "kind": "photo",
@@ -4354,7 +4792,13 @@
             "tmdb",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b208-0.jpg",
+          "credit": "charitybuzz.com",
+          "source": "https://www.charitybuzz.com/catalog_items/auction-virtually-meet-cast-of-hardcore-pawn-seth-gold-2992316",
+          "w": 1000,
+          "h": 1409,
+          "reused": "b208-0"
         }
       ],
       "vo": "vo/b106.flac",
@@ -4381,7 +4825,13 @@
             "tmdb",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b80-0.jpg",
+          "credit": "www.mirmetalrecycling.com.au",
+          "source": "https://www.mirmetalrecycling.com.au/blog/what-happens-to-scrap-metal-after-pickup",
+          "w": 1059,
+          "h": 706,
+          "reused": "b80-0"
         },
         {
           "kind": "photo",
@@ -4391,7 +4841,13 @@
             "images"
           ],
           "at": 14,
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b201-1.jpg",
+          "credit": "jimspawnshop.com",
+          "source": "https://jimspawnshop.com/pawn/",
+          "w": 1200,
+          "h": 604,
+          "reused": "b201-1"
         }
       ],
       "vo": "vo/b107.flac",
@@ -4480,11 +4936,12 @@
             "tmdb",
             "images"
           ],
-          "src": "assets/b109-0.jpg",
-          "credit": "www.nationalgeographic.com",
-          "source": "https://www.nationalgeographic.com/magazine/article/glacial-meltdown",
-          "w": 2800,
-          "h": 2099
+          "src": "assets/b97-0.jpg",
+          "credit": "www.ed.nl",
+          "source": "https://www.ed.nl/tv-gids/national-geographic-nl/uitzending/aflevering/21eec3ee-dd92-4b49-a235-12b4351f9ea6",
+          "w": 1440,
+          "h": 960,
+          "reused": "b97-0"
         },
         {
           "kind": "photo",
@@ -4547,7 +5004,13 @@
             "tmdb",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b197-0.jpg",
+          "credit": "www.pinterest.com",
+          "source": "https://www.pinterest.com/pin/pawn-shop-decor-ideas--100275529199125675/",
+          "w": 736,
+          "h": 552,
+          "reused": "b197-0"
         }
       ],
       "kinetic": {
@@ -4580,7 +5043,13 @@
             "tmdb",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b205-0.jpg",
+          "credit": "www.fox2detroit.com",
+          "source": "https://www.fox2detroit.com/video/1504099",
+          "w": 1280,
+          "h": 720,
+          "reused": "b205-0"
         },
         {
           "kind": "photo",
@@ -4590,7 +5059,13 @@
             "images"
           ],
           "at": 10,
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b203-0.jpg",
+          "credit": "www.imdb.com",
+          "source": "https://www.imdb.com/name/nm3960771/bio/",
+          "w": 1000,
+          "h": 750,
+          "reused": "b203-0"
         }
       ],
       "vo": "vo/b112.flac",
@@ -4632,7 +5107,13 @@
             "tmdb",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b77-0.jpg",
+          "credit": "moonagedaydream.film",
+          "source": "https://moonagedaydream.film/tvshow/hard-pawn-tv-show",
+          "w": 1200,
+          "h": 712,
+          "reused": "b77-0"
         }
       ],
       "kinetic": {
@@ -4657,7 +5138,13 @@
             "tmdb",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b78-0.jpg",
+          "credit": "www.express.co.uk",
+          "source": "https://www.express.co.uk/showbiz/tv-radio/1757148/Hardcore-Pawn-Brutal-Shop-Fights-Explained",
+          "w": 1200,
+          "h": 712,
+          "reused": "b78-0"
         }
       ],
       "vo": "vo/b114.flac",
@@ -4681,7 +5168,13 @@
           "from": [
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b200-0.jpg",
+          "credit": "ezpawn.com",
+          "source": "https://ezpawn.com/pawnderings/the-history-of-pawn-shops-national-pawnbrokers-day/",
+          "w": 2800,
+          "h": 1867,
+          "reused": "b200-0"
         },
         {
           "kind": "photo",
@@ -4693,7 +5186,13 @@
             "images"
           ],
           "at": 15,
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b84-1.jpg",
+          "credit": "www.imdb.com",
+          "source": "https://www.imdb.com/title/tt2544668/",
+          "w": 1000,
+          "h": 750,
+          "reused": "b84-1"
         }
       ],
       "vo": "vo/b115.flac",
@@ -4744,7 +5243,13 @@
             "tmdb",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b103-0.jpg",
+          "credit": "the-express.com",
+          "source": "https://www.the-express.com/entertainment/tv/100368/Hardcore-Pawn-Bobby-J-Les-Seth-Ashley-Gold",
+          "w": 1200,
+          "h": 712,
+          "reused": "b103-0"
         }
       ],
       "vo": "vo/b116.flac",
@@ -4767,7 +5272,13 @@
           "from": [
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b221-0.jpg",
+          "credit": "solskc.com",
+          "source": "https://solskc.com/services/",
+          "w": 2800,
+          "h": 1869,
+          "reused": "b221-0"
         }
       ],
       "vo": "vo/b117.flac",
@@ -4870,7 +5381,13 @@
             "tmdb",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b133-1.jpg",
+          "credit": "mainlandpawnshop.com",
+          "source": "https://www.mainlandpawnshop.com/gallery/",
+          "w": 2560,
+          "h": 1920,
+          "reused": "b133-1"
         }
       ],
       "vo": "vo/b120.flac",
@@ -4903,7 +5420,13 @@
             "tmdb",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b119-0.jpg",
+          "credit": "rufafishspa.com",
+          "source": "https://www.rufafishspa.com/the-inner-workings-of-pawn-shops-a-comprehensive-guide/",
+          "w": 1200,
+          "h": 628,
+          "reused": "b119-0"
         }
       ],
       "vo": "vo/b121.flac",
@@ -4931,7 +5454,13 @@
             "tmdb",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b198-0.jpg",
+          "credit": "www.muhalif.com.tr",
+          "source": "https://www.muhalif.com.tr/bilgi-noktasi/les-gold-kimdir-kac-yasinda-serveti-ne-kadar-les-gold-oldu-mu/707446",
+          "w": 1280,
+          "h": 720,
+          "reused": "b198-0"
         },
         {
           "kind": "photo",
@@ -4997,7 +5526,13 @@
             "tmdb",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b14-0.jpg",
+          "credit": "distractify.com",
+          "source": "https://www.distractify.com/p/what-happened-to-rich-on-hardcore-pawn",
+          "w": 1200,
+          "h": 628,
+          "reused": "b14-0"
         }
       ],
       "vo": "vo/b123.flac",
@@ -5033,7 +5568,13 @@
             "tmdb",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b196-0.jpg",
+          "credit": "imdb.com",
+          "source": "https://www.imdb.com/title/tt29611142/mediaviewer/rm3051771393/",
+          "w": 2085,
+          "h": 2085,
+          "reused": "b196-0"
         }
       ],
       "vo": "vo/b124.flac",
@@ -5086,7 +5627,13 @@
             "images"
           ],
           "at": 14,
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b208-0.jpg",
+          "credit": "charitybuzz.com",
+          "source": "https://www.charitybuzz.com/catalog_items/auction-virtually-meet-cast-of-hardcore-pawn-seth-gold-2992316",
+          "w": 1000,
+          "h": 1409,
+          "reused": "b208-0"
         }
       ],
       "vo": "vo/b125.flac",
@@ -5152,12 +5699,13 @@
             "images"
           ],
           "at": 14,
-          "src": "assets/b127-1.jpg",
-          "credit": "express.co.uk",
-          "source": "https://www.express.co.uk/showbiz/tv-radio/1751488/Hardcore-Pawn-Staged-TV-Employee-Rumours",
-          "w": 1200,
-          "h": 712,
-          "unchecked": true
+          "unchecked": true,
+          "src": "assets/b141-0.jpg",
+          "credit": "freepik.com",
+          "source": "https://www.freepik.com/premium-ai-image/strobe-lights-police-car-night_176775718.htm",
+          "w": 2000,
+          "h": 1121,
+          "reused": "b141-0"
         }
       ],
       "vo": "vo/b127.flac",
@@ -5205,11 +5753,12 @@
           "from": [
             "images"
           ],
-          "src": "assets/b128-0.jpg",
-          "credit": "otakukart.com",
-          "source": "https://otakukart.com/what-happened-to-joe-from-hardcore-pawn-why-was-he-arrested/",
-          "w": 600,
-          "h": 600
+          "src": "assets/b71-1.jpg",
+          "credit": "www.youtube.com",
+          "source": "https://www.youtube.com/watch?v=-y2oTavhISA",
+          "w": 1280,
+          "h": 720,
+          "reused": "b71-1"
         }
       ],
       "vo": "vo/b128.flac",
@@ -5270,7 +5819,13 @@
           "from": [
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b222-0.jpg",
+          "credit": "panasiabiz.com",
+          "source": "https://panasiabiz.com/59882/no-les-gold-is-not-dead-how-the-american-pawnbroker-survived-a-fake-death-hoax/",
+          "w": 1280,
+          "h": 720,
+          "reused": "b222-0"
         },
         {
           "kind": "photo",
@@ -5331,13 +5886,15 @@
           "from": [
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b204-0.jpg",
+          "credit": "charitybuzz.com",
+          "source": "https://www.charitybuzz.com/catalog_items/auction-virtually-meet-cast-of-hardcore-pawn-seth-gold-2735511",
+          "w": 1536,
+          "h": 2048,
+          "reused": "b204-0"
         }
       ],
-      "lower": {
-        "name": "Joe",
-        "role": "Head of security, seasons 1 to 6"
-      },
       "vo": "vo/b131.flac",
       "vo_dur": 5.205,
       "words": [
@@ -5369,7 +5926,13 @@
           "from": [
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b217-1.jpg",
+          "credit": "movieweb.com",
+          "source": "https://movieweb.com/tv/hardcore-pawn/",
+          "w": 1080,
+          "h": 1080,
+          "reused": "b217-1"
         }
       ],
       "mode": "onair",
@@ -5402,7 +5965,13 @@
           "from": [
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b218-1.jpg",
+          "credit": "imdb.com",
+          "source": "https://www.imdb.com/title/tt1674417/",
+          "w": 1000,
+          "h": 1409,
+          "reused": "b218-1"
         },
         {
           "kind": "photo",
@@ -5462,7 +6031,13 @@
           "from": [
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b221-0.jpg",
+          "credit": "solskc.com",
+          "source": "https://solskc.com/services/",
+          "w": 2800,
+          "h": 1869,
+          "reused": "b221-0"
         }
       ],
       "vo": "vo/b134.flac",
@@ -5486,7 +6061,13 @@
           "from": [
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b141-0.jpg",
+          "credit": "freepik.com",
+          "source": "https://www.freepik.com/premium-ai-image/strobe-lights-police-car-night_176775718.htm",
+          "w": 2000,
+          "h": 1121,
+          "reused": "b141-0"
         }
       ],
       "vo": "vo/b135.flac",
@@ -5514,7 +6095,13 @@
           "from": [
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b71-1.jpg",
+          "credit": "www.youtube.com",
+          "source": "https://www.youtube.com/watch?v=-y2oTavhISA",
+          "w": 1280,
+          "h": 720,
+          "reused": "b71-1"
         }
       ],
       "vo": "vo/b136.flac",
@@ -5540,7 +6127,13 @@
           "from": [
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b200-0.jpg",
+          "credit": "ezpawn.com",
+          "source": "https://ezpawn.com/pawnderings/the-history-of-pawn-shops-national-pawnbrokers-day/",
+          "w": 2800,
+          "h": 1867,
+          "reused": "b200-0"
         }
       ],
       "vo": "vo/b137.flac",
@@ -5569,7 +6162,13 @@
           "from": [
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b197-0.jpg",
+          "credit": "www.pinterest.com",
+          "source": "https://www.pinterest.com/pin/pawn-shop-decor-ideas--100275529199125675/",
+          "w": 736,
+          "h": 552,
+          "reused": "b197-0"
         }
       ],
       "vo": "vo/b138.flac",
@@ -5594,12 +6193,13 @@
           "from": [
             "images"
           ],
-          "src": "assets/b139-0.jpg",
-          "credit": "primevideo.com",
-          "source": "https://www.primevideo.com/-/ja/detail/Hardcore-Pawn/0NBE568N5PIAIIJOXZDI775XH7",
-          "w": 1600,
-          "h": 1200,
-          "unchecked": true
+          "unchecked": true,
+          "src": "assets/b205-0.jpg",
+          "credit": "www.fox2detroit.com",
+          "source": "https://www.fox2detroit.com/video/1504099",
+          "w": 1280,
+          "h": 720,
+          "reused": "b205-0"
         }
       ],
       "vo": "vo/b139.flac",
@@ -5631,7 +6231,13 @@
           "from": [
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b204-0.jpg",
+          "credit": "charitybuzz.com",
+          "source": "https://www.charitybuzz.com/catalog_items/auction-virtually-meet-cast-of-hardcore-pawn-seth-gold-2735511",
+          "w": 1536,
+          "h": 2048,
+          "reused": "b204-0"
         }
       ],
       "vo": "vo/b140.flac",
@@ -5696,7 +6302,13 @@
             "tmdb",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b16-0.jpg",
+          "credit": "dailystar.co.uk",
+          "source": "https://www.dailystar.co.uk/showbiz/us-showbiz/hardcore-pawn-star-confirms-what-29676319",
+          "w": 1200,
+          "h": 714,
+          "reused": "b16-0"
         }
       ],
       "vo": "vo/b142.flac",
@@ -5724,7 +6336,13 @@
             "tmdb",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b77-0.jpg",
+          "credit": "moonagedaydream.film",
+          "source": "https://moonagedaydream.film/tvshow/hard-pawn-tv-show",
+          "w": 1200,
+          "h": 712,
+          "reused": "b77-0"
         }
       ],
       "vo": "vo/b143.flac",
@@ -5753,7 +6371,13 @@
             "tmdb",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b22-1.jpg",
+          "credit": "tvmovie.de",
+          "source": "https://www.tvmovie.de/tv/hardcore-pawn-das-haerteste-pfandhaus-detroits-epg-240238400",
+          "w": 910,
+          "h": 512,
+          "reused": "b22-1"
         }
       ],
       "vo": "vo/b144.flac",
@@ -5788,12 +6412,13 @@
           "from": [
             "images"
           ],
-          "src": "assets/b145-0.jpg",
-          "credit": "www.amazon.co.uk",
-          "source": "https://www.amazon.co.uk/Hardcore-Pawn-Season-2/dp/B07RPMZPRB",
-          "w": 1600,
-          "h": 1200,
-          "unchecked": true
+          "unchecked": true,
+          "src": "assets/b217-1.jpg",
+          "credit": "movieweb.com",
+          "source": "https://movieweb.com/tv/hardcore-pawn/",
+          "w": 1080,
+          "h": 1080,
+          "reused": "b217-1"
         }
       ],
       "vo": "vo/b145.flac",
@@ -5862,11 +6487,12 @@
           "from": [
             "images"
           ],
-          "src": "assets/b147-0.jpg",
-          "credit": "www.amazon.com",
-          "source": "https://www.amazon.com/Hardcore-Pawn-Season-10/dp/B00RY3WQYE",
-          "w": 1080,
-          "h": 608
+          "src": "assets/b218-1.jpg",
+          "credit": "imdb.com",
+          "source": "https://www.imdb.com/title/tt1674417/",
+          "w": 1000,
+          "h": 1409,
+          "reused": "b218-1"
         },
         {
           "kind": "photo",
@@ -5876,12 +6502,13 @@
             "images"
           ],
           "at": 14,
-          "src": "assets/b147-1.jpg",
-          "credit": "primevideo.com",
-          "source": "https://www.primevideo.com/detail/Hardcore-Pawn/0ST7XUP7SVAQ87BF3L9QZD4WVQ",
-          "w": 1600,
-          "h": 1200,
-          "unchecked": true
+          "unchecked": true,
+          "src": "assets/b141-0.jpg",
+          "credit": "freepik.com",
+          "source": "https://www.freepik.com/premium-ai-image/strobe-lights-police-car-night_176775718.htm",
+          "w": 2000,
+          "h": 1121,
+          "reused": "b141-0"
         }
       ],
       "vo": "vo/b147.flac",
@@ -5946,7 +6573,13 @@
             "images"
           ],
           "at": 12,
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b32-1.jpg",
+          "credit": "pawndetroit.com",
+          "source": "https://pawndetroit.com/hardcore-pawn/",
+          "w": 1000,
+          "h": 662,
+          "reused": "b32-1"
         }
       ],
       "vo": "vo/b148.flac",
@@ -5988,7 +6621,13 @@
           "from": [
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b71-1.jpg",
+          "credit": "www.youtube.com",
+          "source": "https://www.youtube.com/watch?v=-y2oTavhISA",
+          "w": 1280,
+          "h": 720,
+          "reused": "b71-1"
         },
         {
           "kind": "photo",
@@ -5998,7 +6637,13 @@
             "images"
           ],
           "at": 13,
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b221-0.jpg",
+          "credit": "solskc.com",
+          "source": "https://solskc.com/services/",
+          "w": 2800,
+          "h": 1869,
+          "reused": "b221-0"
         }
       ],
       "vo": "vo/b149.flac",
@@ -6043,7 +6688,13 @@
             "tmdb",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b152-1.jpg",
+          "credit": "snopes.com",
+          "source": "https://www.snopes.com/fact-check/les-gold-death-hoax/",
+          "w": 1200,
+          "h": 772,
+          "reused": "b152-1"
         }
       ],
       "vo": "vo/b150.flac",
@@ -6145,7 +6796,13 @@
             "tmdb",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b101-1.jpg",
+          "credit": "apawnusa.biz",
+          "source": "https://www.apawnusa.biz/post/hardcore-pawn-star-seth-gold",
+          "w": 1000,
+          "h": 1500,
+          "reused": "b101-1"
         }
       ],
       "vo": "vo/b153.flac",
@@ -6175,7 +6832,13 @@
             "tmdb",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b177-1.jpg",
+          "credit": "luxlux.net",
+          "source": "https://luxlux.net/en/celebrities/les-gold/",
+          "w": 2800,
+          "h": 1865,
+          "reused": "b177-1"
         },
         {
           "kind": "photo",
@@ -6232,7 +6895,13 @@
             "tmdb",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b146-0.jpg",
+          "credit": "pawndetroit.com",
+          "source": "https://pawndetroit.com/",
+          "w": 1024,
+          "h": 863,
+          "reused": "b146-0"
         }
       ],
       "vo": "vo/b155.flac",
@@ -6258,7 +6927,13 @@
             "tmdb",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b148-0.jpg",
+          "credit": "forbes.com",
+          "source": "https://www.forbes.com/sites/davidparnell/2014/12/22/trutv-hardcore-pawn-on-people-and-pawning/",
+          "w": 890,
+          "h": 720,
+          "reused": "b148-0"
         }
       ],
       "vo": "vo/b156.flac",
@@ -6283,7 +6958,13 @@
             "tmdb",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b163-1.jpg",
+          "credit": "yahoo.com",
+          "source": "https://www.yahoo.com/news/les-gold-american-jewelry-loan-212519894.html",
+          "w": 900,
+          "h": 675,
+          "reused": "b163-1"
         }
       ],
       "split": {
@@ -6314,7 +6995,13 @@
             "tmdb",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b188-0.jpg",
+          "credit": "www.wsj.com",
+          "source": "https://www.wsj.com/video/hardcore-pawn-star-les-gold-on-the-pawn-business/5174163D-AB75-457B-8537-39560B575EE5",
+          "w": 1280,
+          "h": 720,
+          "reused": "b188-0"
         },
         {
           "kind": "photo",
@@ -6324,7 +7011,13 @@
             "images"
           ],
           "at": 12,
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b183-1.jpg",
+          "credit": "www.youtube.com",
+          "source": "https://www.youtube.com/watch?v=2_7sifEUml0",
+          "w": 1280,
+          "h": 720,
+          "reused": "b183-1"
         }
       ],
       "vo": "vo/b158.flac",
@@ -6427,7 +7120,13 @@
           "from": [
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b166-0.jpg",
+          "credit": "www.fastcashma.com",
+          "source": "https://www.fastcashma.com/",
+          "w": 980,
+          "h": 735,
+          "reused": "b166-0"
         }
       ],
       "vo": "vo/b160.flac",
@@ -6465,6 +7164,23 @@
           "w": 1470,
           "h": 1470,
           "unchecked": true
+        },
+        {
+          "kind": "photo",
+          "q": "Seth Gold Hardcore Pawn",
+          "who": "Seth Gold",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ],
+          "at": 4,
+          "src": "assets/b148-0.jpg",
+          "credit": "forbes.com",
+          "source": "https://www.forbes.com/sites/davidparnell/2014/12/22/trutv-hardcore-pawn-on-people-and-pawning/",
+          "w": 890,
+          "h": 720,
+          "reused": "b148-0"
         }
       ],
       "year": 2013,
@@ -6639,7 +7355,13 @@
             "images"
           ],
           "at": 12,
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b152-0.jpg",
+          "credit": "YouTube > A Pawn USA",
+          "source": "https://www.youtube.com/watch?v=OuJUNJgMee8",
+          "w": 1280,
+          "h": 720,
+          "reused": "b152-0"
         }
       ],
       "vo": "vo/b164.flac",
@@ -6700,7 +7422,13 @@
             "images"
           ],
           "at": 13,
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b154-1.jpg",
+          "credit": "pawndetroit.com",
+          "source": "https://pawndetroit.com/seth/",
+          "w": 1000,
+          "h": 1000,
+          "reused": "b154-1"
         }
       ],
       "vo": "vo/b165.flac",
@@ -6762,7 +7490,13 @@
             "images"
           ],
           "at": 10,
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b163-0.jpg",
+          "credit": "www.youtube.com",
+          "source": "https://www.youtube.com/watch?v=EP6ZI5z7lvE",
+          "w": 1280,
+          "h": 720,
+          "reused": "b163-0"
         }
       ],
       "year": 2019,
@@ -6963,7 +7697,13 @@
             "tmdb",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b165-0.jpg",
+          "credit": "sethgold.com",
+          "source": "https://sethgold.com/aol-build-les-and-seth-gold/",
+          "w": 1024,
+          "h": 646,
+          "reused": "b165-0"
         }
       ],
       "vo": "vo/b172.flac",
@@ -7021,7 +7761,13 @@
             "tmdb",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b199-0.jpg",
+          "credit": "watch.plex.tv",
+          "source": "https://watch.plex.tv/show/hardcore-pawn/season/6",
+          "w": 1280,
+          "h": 1920,
+          "reused": "b199-0"
         }
       ],
       "vo": "vo/b174.flac",
@@ -7050,7 +7796,13 @@
             "tmdb",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b181-1.jpg",
+          "credit": "aim.dvu-nds.de",
+          "source": "https://aim.dvu-nds.de/10-interesting-behind-the-scenes-secrets-of-hardcore-pawn/",
+          "w": 1264,
+          "h": 711,
+          "reused": "b181-1"
         },
         {
           "kind": "photo",
@@ -7172,7 +7924,13 @@
             "tmdb",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b171-0.jpg",
+          "credit": "sethgold.com",
+          "source": "https://sethgold.com/midwest-pawnbrokers-convention/",
+          "w": 704,
+          "h": 1062,
+          "reused": "b171-0"
         },
         {
           "kind": "photo",
@@ -7290,7 +8048,13 @@
             "tmdb",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b211-1.jpg",
+          "credit": "www.motortrend.com",
+          "source": "https://www.motortrend.com/features/celebrity-drive-seth-gold-hardcore-pawn",
+          "w": 2048,
+          "h": 1360,
+          "reused": "b211-1"
         }
       ],
       "vo": "vo/b179.flac",
@@ -7312,12 +8076,13 @@
           "from": [
             "images"
           ],
-          "src": "assets/b180-0.jpg",
-          "credit": "x.com",
-          "source": "https://x.com/AmericanNstlg/status/2136221668808720588",
-          "w": 736,
-          "h": 1062,
-          "unchecked": true
+          "unchecked": true,
+          "src": "assets/b159-1.jpg",
+          "credit": "www.yelp.com",
+          "source": "https://www.yelp.com/biz/fast-cash-pawn-kenner-2",
+          "w": 1000,
+          "h": 669,
+          "reused": "b159-1"
         }
       ],
       "vo": "vo/b180.flac",
@@ -7474,7 +8239,13 @@
             "tmdb",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b11-0.jpg",
+          "credit": "iwmbuzz.de",
+          "source": "https://iwmbuzz.de/les-gold/",
+          "w": 1600,
+          "h": 900,
+          "reused": "b11-0"
         },
         {
           "kind": "photo",
@@ -7484,12 +8255,13 @@
             "images"
           ],
           "at": 11,
-          "src": "assets/b184-1.jpg",
-          "credit": "freepik.com",
-          "source": "https://www.freepik.com/premium-ai-image/fisheye-shot-pawn-shop-counter-capturing-reflection-various-items-curved_82227973.htm",
-          "w": 2000,
-          "h": 1415,
-          "unchecked": true
+          "unchecked": true,
+          "src": "assets/b206-1.jpg",
+          "credit": "foursquare.com",
+          "source": "https://foursquare.com/hardcorepawn",
+          "w": 600,
+          "h": 600,
+          "reused": "b206-1"
         }
       ],
       "kinetic": {
@@ -7718,7 +8490,13 @@
             "tmdb",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b203-1.jpg",
+          "credit": "www.celebritynetworth.com",
+          "source": "https://www.celebritynetworth.com/richest-celebrities/actors/ashley-gold-net-worth/",
+          "w": 1024,
+          "h": 690,
+          "reused": "b203-1"
         }
       ],
       "vo": "vo/b189.flac",
@@ -7801,7 +8579,13 @@
             "images"
           ],
           "at": 9,
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b169-0.jpg",
+          "credit": "primevideo.com",
+          "source": "https://www.primevideo.com/detail/0T86UNIWLFEAZWH6U37T5U0MYD/",
+          "w": 2560,
+          "h": 1920,
+          "reused": "b169-0"
         }
       ],
       "vo": "vo/b191.flac",
@@ -7918,7 +8702,13 @@
             "images"
           ],
           "at": 14,
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b191-0.jpg",
+          "credit": "www.themoviedb.org",
+          "source": "https://www.themoviedb.org/tv/33478-hardcore-pawn/images/posters",
+          "w": 1867,
+          "h": 2800,
+          "reused": "b191-0"
         }
       ],
       "vo": "vo/b194.flac",
@@ -8058,7 +8848,13 @@
             "images"
           ],
           "at": 13,
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b11-1.jpg",
+          "credit": "escapistmagazine.com",
+          "source": "https://www.escapistmagazine.com/what-happened-to-les-gold-from-hardcore-pawn/",
+          "w": 1200,
+          "h": 674,
+          "reused": "b11-1"
         }
       ],
       "vo": "vo/b197.flac",
@@ -8164,7 +8960,13 @@
             "images"
           ],
           "at": 11,
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b13-0.jpg",
+          "credit": "moonagedaydream.film",
+          "source": "https://moonagedaydream.film/tvshow/american-jewelry-and-loan-tv-show",
+          "w": 1000,
+          "h": 1000,
+          "reused": "b13-0"
         }
       ],
       "vo": "vo/b199.flac",
@@ -8319,7 +9121,13 @@
           "from": [
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b159-1.jpg",
+          "credit": "www.yelp.com",
+          "source": "https://www.yelp.com/biz/fast-cash-pawn-kenner-2",
+          "w": 1000,
+          "h": 669,
+          "reused": "b159-1"
         }
       ],
       "vo": "vo/b202.flac",
@@ -8520,7 +9328,13 @@
             "tmdb",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b129-0.jpg",
+          "credit": "factsbio.com",
+          "source": "https://factsbio.com/les-gold/",
+          "w": 768,
+          "h": 768,
+          "reused": "b129-0"
         },
         {
           "kind": "photo",
@@ -8619,7 +9433,13 @@
             "tmdb",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b173-0.jpg",
+          "credit": "www.youtube.com",
+          "source": "https://www.youtube.com/watch?v=mpIGG5YF-Wk",
+          "w": 1280,
+          "h": 720,
+          "reused": "b173-0"
         },
         {
           "kind": "photo",
@@ -8689,7 +9509,13 @@
             "tmdb",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b09-0.jpg",
+          "credit": "hardtofindtv.com",
+          "source": "https://www.hardtofindtv.com/products/hardcore-pawn-2010-the-complete-series-dvd-trutv-reality-les-gold-seth-gold-ashley-broad",
+          "w": 780,
+          "h": 1147,
+          "reused": "b9-0"
         }
       ],
       "vo": "vo/b210.flac",
@@ -8712,12 +9538,13 @@
             "tmdb",
             "images"
           ],
-          "src": "assets/b211-0.jpg",
-          "credit": "passion.thetearooms.org",
-          "source": "https://passion.thetearooms.org/ashley-broad-who-is-les-golds-wife-all-you-need-to-know-about-lili-gold/",
-          "w": 760,
-          "h": 550,
-          "unchecked": true
+          "unchecked": true,
+          "src": "assets/b24-0.jpg",
+          "credit": "talkie-ai.com",
+          "source": "https://www.talkie-ai.com/chat/ashley-gold-94316961693788",
+          "w": 1005,
+          "h": 1005,
+          "reused": "b24-0"
         },
         {
           "kind": "photo",
@@ -8798,7 +9625,13 @@
             "tmdb",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b193-0.jpg",
+          "credit": "www.youtube.com",
+          "source": "https://www.youtube.com/watch?v=6YHYQIRmOGs",
+          "w": 1280,
+          "h": 720,
+          "reused": "b193-0"
         }
       ],
       "vo": "vo/b213.flac",
@@ -8833,7 +9666,13 @@
             "tmdb",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b195-0.jpg",
+          "credit": "pawndetroit.com",
+          "source": "https://pawndetroit.com/store-shop/Autographed-Headshot-Photo-of-Les-Gold-p71251037",
+          "w": 1200,
+          "h": 1500,
+          "reused": "b195-0"
         }
       ],
       "vo": "vo/b214.flac",
@@ -8901,7 +9740,13 @@
             "tmdb",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b24-1.jpg",
+          "credit": "www.dailystar.co.uk",
+          "source": "https://www.dailystar.co.uk/showbiz/us-showbiz/hardcore-pawn-star-unrecognisable-after-32543204",
+          "w": 615,
+          "h": 576,
+          "reused": "b24-1"
         },
         {
           "kind": "photo",
@@ -8913,7 +9758,13 @@
             "images"
           ],
           "at": 11,
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b08-0.jpg",
+          "credit": "forward.com",
+          "source": "https://forward.com/schmooze/141795/q-and-a-hardcore-pawn-stars-les-and-seth-gold/",
+          "w": 1300,
+          "h": 867,
+          "reused": "b8-0"
         }
       ],
       "vo": "vo/b216.flac",
@@ -8954,7 +9805,13 @@
           "from": [
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b27-0.jpg",
+          "credit": "www.freep.com",
+          "source": "https://www.freep.com/story/entertainment/television/2015/12/10/hardcore-pawn-ashley-gold/77093862/",
+          "w": 1421,
+          "h": 803,
+          "reused": "b27-0"
         },
         {
           "kind": "photo",
@@ -9014,7 +9871,13 @@
             "tmdb",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b32-1.jpg",
+          "credit": "pawndetroit.com",
+          "source": "https://pawndetroit.com/hardcore-pawn/",
+          "w": 1000,
+          "h": 662,
+          "reused": "b32-1"
         },
         {
           "kind": "photo",
@@ -9137,7 +10000,13 @@
             "tmdb",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b29-0.jpg",
+          "credit": "news3lv.com",
+          "source": "https://news3lv.com/news/videos/pawn-chick-shopping-features-the-latest-trends-in-summer-jewelry-accessories",
+          "w": 1015,
+          "h": 571,
+          "reused": "b29-0"
         }
       ],
       "vo": "vo/b220.flac",
@@ -9218,7 +10087,13 @@
             "images"
           ],
           "at": 18,
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b32-0.jpg",
+          "credit": "dailystar.co.uk",
+          "source": "https://www.dailystar.co.uk/showbiz/us-showbiz/hardcore-pawn-ashley-gold-unrecognisable-29809674",
+          "w": 615,
+          "h": 617,
+          "reused": "b32-0"
         }
       ],
       "vo": "vo/b222.flac",
@@ -9276,7 +10151,13 @@
             "tmdb",
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b74-1.jpg",
+          "credit": "www.imdb.com",
+          "source": "https://www.imdb.com/title/tt1796953/characters/nm4241187",
+          "w": 630,
+          "h": 1200,
+          "reused": "b74-1"
         }
       ],
       "kinetic": {
