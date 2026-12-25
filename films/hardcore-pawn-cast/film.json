@@ -25,7 +25,12 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "src": "assets/b00-0.jpg",
+          "credit": "tvmovie.de",
+          "source": "https://www.tvmovie.de/tv/hardcore-pawn-das-haerteste-pfandhaus-detroits-epg-240202908",
+          "w": 910,
+          "h": 512
         }
       ],
       "lower": {
@@ -36,7 +41,18 @@
         "text": "What Really Happened to the Cast of Hardcore Pawn?",
         "kind": "title",
         "dur": 4.5
-      }
+      },
+      "vo": "vo/b00.flac",
+      "vo_dur": 3.76,
+      "words": [
+        0.08,
+        0.48,
+        0.88,
+        1.2,
+        1.44,
+        1.84,
+        2.48
+      ]
     },
     {
       "seg": "hook",
@@ -48,11 +64,32 @@
           "star": false,
           "from": [
             "images"
-          ]
+          ],
+          "src": "assets/b01-0.jpg",
+          "credit": "www.tvmovie.de",
+          "source": "https://www.tvmovie.de/tv/hardcore-pawn-das-haerteste-pfandhaus-detroits-epg-240238124",
+          "w": 910,
+          "h": 512
         }
       ],
       "mode": "offair",
-      "truth": "May 2011: / Ashley quits on the season three finale."
+      "truth": "May 2011: / Ashley quits on the season three finale.",
+      "vo": "vo/b01.flac",
+      "vo_dur": 3.36,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.72,
+        0.88,
+        1.04,
+        1.12,
+        1.36,
+        1.68,
+        2.16,
+        2.32,
+        2.48
+      ]
     },
     {
       "seg": "hook",
@@ -64,7 +101,13 @@
           "star": false,
           "from": [
             "images"
-          ]
+          ],
+          "src": "assets/b02-0.jpg",
+          "credit": "deiviator.com",
+          "source": "https://deiviator.com/en/minibuses-school-transportation/",
+          "w": 2560,
+          "h": 1339,
+          "unchecked": true
         },
         {
           "kind": "photo",
@@ -75,8 +118,36 @@
             "tmdb",
             "images"
           ],
-          "at": 12
+          "at": 12,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b02.flac",
+      "vo_dur": 8.025,
+      "words": [
+        0.08,
+        0.32,
+        0.64,
+        0.88,
+        1.12,
+        1.44,
+        1.76,
+        2.68,
+        2.88,
+        3.04,
+        3.2,
+        3.44,
+        3.68,
+        3.92,
+        4.32,
+        4.8,
+        5.28,
+        5.68,
+        5.84,
+        6.08,
+        6.24,
+        6.64,
+        6.88
       ]
     },
     {
@@ -89,7 +160,12 @@
           "star": false,
           "from": [
             "images"
-          ]
+          ],
+          "src": "assets/b03-0.jpg",
+          "credit": "www.kidsnews.com.au",
+          "source": "https://www.kidsnews.com.au/health/call-to-turn-off-car-engines-at-school-pickup-to-protect-kids-health/news-story/eba96f254581ffe63b1a0eb3375ccf29",
+          "w": 1280,
+          "h": 720
         },
         {
           "kind": "photo",
@@ -98,7 +174,12 @@
           "from": [
             "images"
           ],
-          "at": 16
+          "at": 16,
+          "src": "assets/b03-1.jpg",
+          "credit": "www.freepik.com",
+          "source": "https://www.freepik.com/premium-ai-image/display-case-with-lot-diamonds-it_170512824.htm",
+          "w": 2000,
+          "h": 1121
         }
       ],
       "split": {
@@ -107,7 +188,42 @@
         "left_text": "Pointing a finger at a customer twice her size",
         "right_text": "President of the PTO",
         "diagonal": true
-      }
+      },
+      "vo": "vo/b03.flac",
+      "vo_dur": 11.28,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        0.72,
+        1.12,
+        1.36,
+        1.76,
+        2.24,
+        2.56,
+        2.72,
+        3.12,
+        3.52,
+        3.92,
+        4.16,
+        4.48,
+        4.64,
+        5.04,
+        5.44,
+        5.68,
+        6.72,
+        7.04,
+        7.52,
+        7.76,
+        7.92,
+        8,
+        8.24,
+        8.4,
+        9.04,
+        9.36,
+        9.6,
+        10.16
+      ]
     },
     {
       "seg": "hook",
@@ -119,8 +235,19 @@
           "star": false,
           "from": [
             "images"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b04.flac",
+      "vo_dur": 2.615,
+      "words": [
+        0.08,
+        0.32,
+        0.56,
+        1.12,
+        1.36,
+        1.82
       ]
     },
     {
@@ -135,8 +262,30 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "src": "assets/b05-0.jpg",
+          "credit": "youtube.com",
+          "source": "https://www.youtube.com/watch?v=gatJxcjTwgg",
+          "w": 1280,
+          "h": 720
         }
+      ],
+      "vo": "vo/b05.flac",
+      "vo_dur": 4.32,
+      "words": [
+        0.08,
+        0.48,
+        0.64,
+        0.96,
+        1.2,
+        1.36,
+        1.84,
+        2,
+        2.24,
+        2.48,
+        2.72,
+        2.88,
+        3.12
       ]
     },
     {
@@ -149,7 +298,12 @@
           "star": false,
           "from": [
             "images"
-          ]
+          ],
+          "src": "assets/b06-0.jpg",
+          "credit": "stlroadpony.net",
+          "source": "https://stlroadpony.net/the-safe-and-fun-solution-for-school-transportation/",
+          "w": 1000,
+          "h": 600
         },
         {
           "kind": "photo",
@@ -158,8 +312,31 @@
           "from": [
             "images"
           ],
-          "at": 9
+          "at": 9,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b06.flac",
+      "vo_dur": 5.2,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        0.64,
+        0.88,
+        0.96,
+        1.12,
+        1.36,
+        1.52,
+        1.76,
+        2,
+        2.16,
+        2.56,
+        2.88,
+        3.12,
+        3.28,
+        3.44,
+        3.76
       ]
     },
     {
@@ -174,8 +351,26 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "src": "assets/b07-0.jpg",
+          "credit": "www.24-7pressrelease.com",
+          "source": "https://www.24-7pressrelease.com/press-release/485379/ashley-gold-celebrity-jewelry-designer-creates-an-augmented-reality-shopping-experience-at-ashleygoldcom",
+          "w": 600,
+          "h": 900
         }
+      ],
+      "vo": "vo/b07.flac",
+      "vo_dur": 2.765,
+      "words": [
+        0.08,
+        0.4,
+        0.48,
+        0.72,
+        0.96,
+        1.04,
+        1.12,
+        1.36,
+        1.52
       ]
     },
     {
@@ -188,7 +383,17 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "src": "assets/b08-0.jpg",
+          "credit": "forward.com",
+          "source": "https://forward.com/schmooze/141795/q-and-a-hardcore-pawn-stars-les-and-seth-gold/",
+          "w": 1300,
+          "h": 867,
+          "focus": {
+            "x": 0.388,
+            "y": 0.272
+          },
+          "face": 0.49
         },
         {
           "kind": "photo",
@@ -197,8 +402,32 @@
             "tmdb",
             "images"
           ],
-          "at": 10
+          "at": 10,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b08.flac",
+      "vo_dur": 6.64,
+      "words": [
+        0.08,
+        0.32,
+        0.88,
+        1.36,
+        1.68,
+        1.92,
+        2.16,
+        2.72,
+        2.96,
+        3.28,
+        3.44,
+        3.6,
+        3.92,
+        4.24,
+        4.72,
+        4.88,
+        5.12,
+        5.36,
+        5.6
       ]
     },
     {
@@ -213,13 +442,31 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "src": "assets/b09-0.jpg",
+          "credit": "hardtofindtv.com",
+          "source": "https://www.hardtofindtv.com/products/hardcore-pawn-2010-the-complete-series-dvd-trutv-reality-les-gold-seth-gold-ashley-broad",
+          "w": 780,
+          "h": 1147,
+          "unchecked": true
         }
       ],
       "lower": {
         "name": "Seth Gold",
         "role": "Co-owner, American Jewelry and Loan"
-      }
+      },
+      "vo": "vo/b09.flac",
+      "vo_dur": 3.04,
+      "words": [
+        0.08,
+        0.4,
+        0.72,
+        0.88,
+        1.04,
+        1.2,
+        1.36,
+        1.6
+      ]
     },
     {
       "seg": "hook",
@@ -233,8 +480,31 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "src": "assets/b10-0.jpg",
+          "credit": "listennotes.com",
+          "source": "https://www.listennotes.com/podcasts/pawn-chick-radio-ashley-gold-cJE4_8HvNyP/",
+          "w": 1400,
+          "h": 1400,
+          "unchecked": true
         }
+      ],
+      "vo": "vo/b10.flac",
+      "vo_dur": 4.335,
+      "words": [
+        0.08,
+        0.48,
+        0.8,
+        0.96,
+        1.12,
+        1.44,
+        1.6,
+        1.68,
+        2,
+        2.08,
+        2.32,
+        2.56,
+        2.8
       ]
     },
     {
@@ -247,7 +517,17 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "src": "assets/b11-0.jpg",
+          "credit": "iwmbuzz.de",
+          "source": "https://iwmbuzz.de/les-gold/",
+          "w": 1600,
+          "h": 900,
+          "focus": {
+            "x": 0.523,
+            "y": 0.254
+          },
+          "face": 0.76
         },
         {
           "kind": "photo",
@@ -256,13 +536,51 @@
             "tmdb",
             "images"
           ],
-          "at": 12
+          "at": 12,
+          "src": "assets/b11-1.jpg",
+          "credit": "escapistmagazine.com",
+          "source": "https://www.escapistmagazine.com/what-happened-to-les-gold-from-hardcore-pawn/",
+          "w": 1200,
+          "h": 674,
+          "focus": {
+            "x": 0.644,
+            "y": 0.382
+          },
+          "face": 0.66
         }
       ],
       "lower": {
         "name": "Les Gold",
         "role": "Owner, American Jewelry and Loan"
-      }
+      },
+      "vo": "vo/b11.flac",
+      "vo_dur": 7.08,
+      "words": [
+        0.08,
+        0.38,
+        0.68,
+        0.76,
+        0.92,
+        1.08,
+        1.24,
+        1.4,
+        1.72,
+        1.88,
+        2.28,
+        2.44,
+        2.76,
+        2.92,
+        3.16,
+        3.32,
+        3.48,
+        3.8,
+        4.12,
+        4.6,
+        4.84,
+        5.08,
+        5.4,
+        5.8
+      ]
     },
     {
       "seg": "hook",
@@ -274,8 +592,29 @@
           "star": false,
           "from": [
             "images"
-          ]
+          ],
+          "src": "assets/b12-0.jpg",
+          "credit": "schooltimetransport.com",
+          "source": "https://schooltimetransport.com/",
+          "w": 1600,
+          "h": 900
         }
+      ],
+      "vo": "vo/b12.flac",
+      "vo_dur": 3.6,
+      "words": [
+        0.08,
+        0.32,
+        0.56,
+        0.72,
+        0.96,
+        1.12,
+        1.52,
+        1.68,
+        1.84,
+        2.08,
+        2.24,
+        2.48
       ]
     },
     {
@@ -288,8 +627,32 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "src": "assets/b13-0.jpg",
+          "credit": "moonagedaydream.film",
+          "source": "https://moonagedaydream.film/tvshow/american-jewelry-and-loan-tv-show",
+          "w": 1000,
+          "h": 1000,
+          "focus": {
+            "x": 0.509,
+            "y": 0.245
+          },
+          "face": 0.76
         }
+      ],
+      "vo": "vo/b13.flac",
+      "vo_dur": 2.875,
+      "words": [
+        0.08,
+        0.4,
+        0.48,
+        0.72,
+        0.96,
+        1.2,
+        1.44,
+        1.6,
+        1.84,
+        2
       ]
     },
     {
@@ -304,8 +667,31 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "src": "assets/b14-0.jpg",
+          "credit": "distractify.com",
+          "source": "https://www.distractify.com/p/what-happened-to-rich-on-hardcore-pawn",
+          "w": 1200,
+          "h": 628
         }
+      ],
+      "vo": "vo/b14.flac",
+      "vo_dur": 4.36,
+      "words": [
+        0.08,
+        0.38,
+        0.68,
+        0.92,
+        1.08,
+        1.4,
+        1.64,
+        1.8,
+        2.12,
+        2.28,
+        2.44,
+        2.84,
+        3.08,
+        3.32
       ]
     },
     {
@@ -320,7 +706,8 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "tries": 1
         },
         {
           "kind": "photo",
@@ -329,13 +716,40 @@
           "from": [
             "images"
           ],
-          "at": 9
+          "at": 9,
+          "src": "assets/b15-1.jpg",
+          "credit": "www.tvguide.com",
+          "source": "https://www.tvguide.com/tvshows/hardcore-pawn/cast/1030326412/",
+          "w": 1920,
+          "h": 1080
         }
       ],
       "lower": {
         "name": "Rich Pyle",
         "role": "Store manager, American Jewelry and Loan"
-      }
+      },
+      "vo": "vo/b15.flac",
+      "vo_dur": 4.16,
+      "words": [
+        0.08,
+        0.24,
+        0.4,
+        0.64,
+        0.72,
+        0.8,
+        1.04,
+        1.2,
+        1.44,
+        1.52,
+        1.76,
+        1.92,
+        2.08,
+        2.24,
+        2.4,
+        2.48,
+        2.72,
+        2.88
+      ]
     },
     {
       "seg": "hook",
@@ -349,8 +763,25 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "src": "assets/b16-0.jpg",
+          "credit": "dailystar.co.uk",
+          "source": "https://www.dailystar.co.uk/showbiz/us-showbiz/hardcore-pawn-star-confirms-what-29676319",
+          "w": 1200,
+          "h": 714
         }
+      ],
+      "vo": "vo/b16.flac",
+      "vo_dur": 3.135,
+      "words": [
+        0.08,
+        0.24,
+        0.48,
+        0.72,
+        1.04,
+        1.28,
+        1.6,
+        2
       ]
     },
     {
@@ -365,7 +796,8 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "tries": 1
         },
         {
           "kind": "photo",
@@ -374,8 +806,39 @@
           "from": [
             "images"
           ],
-          "at": 11
+          "at": 11,
+          "src": "assets/b17-1.jpg",
+          "credit": "freepik.com",
+          "source": "https://www.freepik.com/premium-ai-image/fisheye-shot-pawn-shop-counter-capturing-reflection-various-items-curved_82227969.htm",
+          "w": 996,
+          "h": 705
         }
+      ],
+      "vo": "vo/b17.flac",
+      "vo_dur": 6.72,
+      "words": [
+        0.08,
+        0.4,
+        0.8,
+        0.96,
+        1.04,
+        1.2,
+        1.76,
+        2.16,
+        2.4,
+        2.96,
+        3.2,
+        3.44,
+        3.6,
+        3.76,
+        4,
+        4.16,
+        4.32,
+        4.48,
+        4.72,
+        5.12,
+        5.36,
+        5.52
       ]
     },
     {
@@ -390,8 +853,17 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b18.flac",
+      "vo_dur": 1.68,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        0.72
       ]
     },
     {
@@ -406,8 +878,33 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "src": "assets/b19-0.jpg",
+          "credit": "express.co.uk",
+          "source": "https://www.express.co.uk/showbiz/tv-radio/1752081/Hardcore-Pawn-Ashley-Gold-Weight-Loss-Now",
+          "w": 1200,
+          "h": 712
         }
+      ],
+      "vo": "vo/b19.flac",
+      "vo_dur": 3.95,
+      "words": [
+        0.08,
+        0.48,
+        0.64,
+        0.72,
+        0.88,
+        0.96,
+        1.12,
+        1.36,
+        1.68,
+        1.92,
+        2.16,
+        2.32,
+        2.56,
+        2.8,
+        3.12,
+        3.44
       ]
     },
     {
@@ -427,14 +924,34 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "lower": {
         "name": "Karen Drew",
         "role": "Reporter, Local 4 Detroit"
       },
-      "year": 2016
+      "year": 2016,
+      "vo": "vo/b21.flac",
+      "vo_dur": 6.72,
+      "words": [
+        0.08,
+        0.48,
+        0.8,
+        1.64,
+        2.32,
+        2.72,
+        3.12,
+        3.36,
+        3.52,
+        3.92,
+        4.16,
+        4.48,
+        4.96,
+        5.12,
+        5.36
+      ]
     },
     {
       "seg": "line",
@@ -448,7 +965,8 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "tries": 1
         },
         {
           "kind": "photo",
@@ -459,8 +977,41 @@
             "tmdb",
             "images"
           ],
-          "at": 12
+          "at": 12,
+          "src": "assets/b22-1.jpg",
+          "credit": "tvmovie.de",
+          "source": "https://www.tvmovie.de/tv/hardcore-pawn-das-haerteste-pfandhaus-detroits-epg-240238400",
+          "w": 910,
+          "h": 512
         }
+      ],
+      "vo": "vo/b22.flac",
+      "vo_dur": 7.065,
+      "words": [
+        0.08,
+        0.24,
+        0.48,
+        0.64,
+        0.72,
+        0.88,
+        0.96,
+        1.12,
+        1.44,
+        1.76,
+        1.92,
+        2.24,
+        2.4,
+        2.64,
+        2.8,
+        3.2,
+        3.52,
+        3.68,
+        4.08,
+        4.8,
+        4.96,
+        5.36,
+        5.92,
+        6.08
       ]
     },
     {
@@ -475,8 +1026,16 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b23.flac",
+      "vo_dur": 1.76,
+      "words": [
+        0.08,
+        0.48,
+        0.8
       ]
     },
     {
@@ -493,7 +1052,12 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "src": "assets/b24-0.jpg",
+          "credit": "talkie-ai.com",
+          "source": "https://www.talkie-ai.com/chat/ashley-gold-94316961693788",
+          "w": 1005,
+          "h": 1005
         },
         {
           "kind": "photo",
@@ -503,8 +1067,28 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "src": "assets/b24-1.jpg",
+          "credit": "www.dailystar.co.uk",
+          "source": "https://www.dailystar.co.uk/showbiz/us-showbiz/hardcore-pawn-star-unrecognisable-after-32543204",
+          "w": 615,
+          "h": 576
         }
+      ],
+      "vo": "vo/b24.flac",
+      "vo_dur": 3.12,
+      "words": [
+        0.08,
+        0.24,
+        0.48,
+        0.64,
+        0.8,
+        0.96,
+        1.12,
+        1.28,
+        1.52,
+        1.68,
+        1.84
       ]
     },
     {
@@ -519,8 +1103,20 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "src": "assets/b25-0.jpg",
+          "credit": "ashleygold.com",
+          "source": "https://ashleygold.com/",
+          "w": 1024,
+          "h": 708
         }
+      ],
+      "vo": "vo/b25.flac",
+      "vo_dur": 1.52,
+      "words": [
+        0.08,
+        0.24,
+        0.64
       ]
     },
     {
@@ -533,11 +1129,21 @@
           "star": false,
           "from": [
             "images"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "year": 2011,
-      "mode": "onair"
+      "mode": "onair",
+      "vo": "vo/b26.flac",
+      "vo_dur": 1.76,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        0.64,
+        0.96
+      ]
     },
     {
       "seg": "line",
@@ -551,12 +1157,27 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "src": "assets/b27-0.jpg",
+          "credit": "www.freep.com",
+          "source": "https://www.freep.com/story/entertainment/television/2015/12/10/hardcore-pawn-ashley-gold/77093862/",
+          "w": 1421,
+          "h": 803
         }
       ],
       "kinetic": {
         "text": "I Quit."
-      }
+      },
+      "vo": "vo/b27.flac",
+      "vo_dur": 2.56,
+      "words": [
+        0.08,
+        0.32,
+        0.72,
+        0.88,
+        1.12,
+        1.44
+      ]
     },
     {
       "seg": "line",
@@ -568,7 +1189,8 @@
           "star": false,
           "from": [
             "images"
-          ]
+          ],
+          "tries": 1
         },
         {
           "kind": "photo",
@@ -579,8 +1201,36 @@
             "tmdb",
             "images"
           ],
-          "at": 12
+          "at": 12,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b28.flac",
+      "vo_dur": 6.915,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.64,
+        0.96,
+        2.035,
+        2.355,
+        2.595,
+        2.755,
+        2.995,
+        3.315,
+        3.475,
+        3.635,
+        3.795,
+        4.035,
+        4.355,
+        4.515,
+        4.675,
+        4.915,
+        5.155,
+        5.395,
+        5.555,
+        5.715
       ]
     },
     {
@@ -595,7 +1245,12 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "src": "assets/b29-0.jpg",
+          "credit": "news3lv.com",
+          "source": "https://news3lv.com/news/videos/pawn-chick-shopping-features-the-latest-trends-in-summer-jewelry-accessories",
+          "w": 1015,
+          "h": 571
         },
         {
           "kind": "photo",
@@ -604,8 +1259,35 @@
           "from": [
             "images"
           ],
-          "at": 9
+          "at": 9,
+          "src": "assets/b29-1.jpg",
+          "credit": "medium.com",
+          "source": "https://medium.com/the-shadow/my-deeply-personal-hell-febaa1be3768",
+          "w": 1200,
+          "h": 549
         }
+      ],
+      "vo": "vo/b29.flac",
+      "vo_dur": 4.4,
+      "words": [
+        0.08,
+        0.32,
+        0.56,
+        0.72,
+        1.04,
+        1.44,
+        1.6,
+        1.84,
+        1.92,
+        2.08,
+        2.32,
+        2.56,
+        2.72,
+        2.88,
+        3.12,
+        3.6,
+        3.84,
+        4
       ]
     },
     {
@@ -618,8 +1300,22 @@
           "star": false,
           "from": [
             "images"
-          ]
+          ],
+          "src": "assets/b30-0.jpg",
+          "credit": "zakjewelrytools.com",
+          "source": "https://zakjewelrytools.com/products/durston-elite-hpl-jeweler-s-workbench",
+          "w": 1000,
+          "h": 1200
         }
+      ],
+      "vo": "vo/b30.flac",
+      "vo_dur": 2.24,
+      "words": [
+        0.08,
+        0.38,
+        0.68,
+        0.98,
+        1.28
       ]
     },
     {
@@ -634,8 +1330,16 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b31.flac",
+      "vo_dur": 2.115,
+      "words": [
+        0.08,
+        0.72,
+        0.96
       ]
     },
     {
@@ -650,7 +1354,12 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "src": "assets/b32-0.jpg",
+          "credit": "dailystar.co.uk",
+          "source": "https://www.dailystar.co.uk/showbiz/us-showbiz/hardcore-pawn-ashley-gold-unrecognisable-29809674",
+          "w": 615,
+          "h": 617
         },
         {
           "kind": "photo",
@@ -661,8 +1370,46 @@
             "tmdb",
             "images"
           ],
-          "at": 14
+          "at": 14,
+          "src": "assets/b32-1.jpg",
+          "credit": "pawndetroit.com",
+          "source": "https://pawndetroit.com/hardcore-pawn/",
+          "w": 1000,
+          "h": 662
         }
+      ],
+      "vo": "vo/b32.flac",
+      "vo_dur": 9.2,
+      "words": [
+        0.08,
+        0.48,
+        0.8,
+        0.96,
+        1.12,
+        1.2,
+        1.52,
+        1.68,
+        1.84,
+        2.16,
+        2.48,
+        2.72,
+        3.04,
+        3.36,
+        3.68,
+        4,
+        4.24,
+        4.56,
+        4.96,
+        5.28,
+        5.52,
+        5.76,
+        6.56,
+        6.72,
+        6.88,
+        7.2,
+        7.6,
+        7.92,
+        8.08
       ]
     },
     {
@@ -675,12 +1422,27 @@
           "star": false,
           "from": [
             "images"
-          ]
+          ],
+          "src": "assets/b33-0.jpg",
+          "credit": "rs.locationshub.com",
+          "source": "https://rs.locationshub.com/Home/LocationDetail?rsLocationId=014-10069511",
+          "w": 1600,
+          "h": 1067
         }
       ],
       "kinetic": {
         "text": "She came back."
-      }
+      },
+      "vo": "vo/b33.flac",
+      "vo_dur": 2.32,
+      "words": [
+        0.08,
+        0.4,
+        0.64,
+        0.96,
+        1.12,
+        1.36
+      ]
     },
     {
       "seg": "line",
@@ -692,8 +1454,25 @@
           "star": false,
           "from": [
             "images"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b34.flac",
+      "vo_dur": 3.945,
+      "words": [
+        0.08,
+        0.48,
+        0.64,
+        0.88,
+        1.12,
+        1.44,
+        1.6,
+        1.92,
+        2.16,
+        2.72,
+        2.96,
+        3.28
       ]
     },
     {
@@ -708,8 +1487,28 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "src": "assets/b35-0.jpg",
+          "credit": "www.the-express.com",
+          "source": "https://www.the-express.com/entertainment/celebrity-news/101716/Hardcore-Pawn-Les-Ashley-Gold-unrecognizable-now",
+          "w": 1200,
+          "h": 712
         }
+      ],
+      "vo": "vo/b35.flac",
+      "vo_dur": 2.88,
+      "words": [
+        0.08,
+        0.4,
+        0.64,
+        0.8,
+        0.96,
+        1.12,
+        1.2,
+        1.36,
+        1.6,
+        1.76,
+        2
       ]
     },
     {
@@ -724,8 +1523,27 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b36.flac",
+      "vo_dur": 4.56,
+      "words": [
+        0.08,
+        0.4,
+        0.48,
+        0.72,
+        1.2,
+        1.52,
+        1.68,
+        2.24,
+        2.48,
+        2.72,
+        2.8,
+        2.96,
+        3.2,
+        3.44
       ]
     },
     {
@@ -740,7 +1558,8 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "tries": 1
         },
         {
           "kind": "photo",
@@ -751,8 +1570,30 @@
             "tmdb",
             "images"
           ],
-          "at": 8
+          "at": 8,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b37.flac",
+      "vo_dur": 4.575,
+      "words": [
+        0.08,
+        0.32,
+        0.56,
+        0.72,
+        0.96,
+        1.12,
+        1.36,
+        1.6,
+        1.84,
+        2.08,
+        2.4,
+        2.56,
+        2.72,
+        2.96,
+        3.12,
+        3.36,
+        3.68
       ]
     },
     {
@@ -767,7 +1608,12 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "src": "assets/b38-0.jpg",
+          "credit": "scoopnest.com",
+          "source": "https://www.scoopnest.com/user/ashleyhcp/657264538438361088-tbt-is-pic-on-left-neveragain-pawnchick-newyear-newme-50lb-weightloss-boom",
+          "w": 1024,
+          "h": 1024
         },
         {
           "kind": "photo",
@@ -776,8 +1622,38 @@
           "from": [
             "images"
           ],
-          "at": 10
+          "at": 10,
+          "src": "assets/b38-1.jpg",
+          "credit": "www.placa.ai",
+          "source": "https://www.placa.ai/school-pickup-line-license-plate-recognition/",
+          "w": 1344,
+          "h": 768
         }
+      ],
+      "vo": "vo/b38.flac",
+      "vo_dur": 5.76,
+      "words": [
+        0.08,
+        0.48,
+        0.56,
+        0.72,
+        0.88,
+        1.04,
+        1.28,
+        1.44,
+        1.84,
+        2.08,
+        2.32,
+        3.04,
+        3.28,
+        3.36,
+        3.6,
+        3.76,
+        3.92,
+        4.16,
+        4.48,
+        4.64,
+        4.8
       ]
     },
     {
@@ -792,8 +1668,21 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b39.flac",
+      "vo_dur": 3.12,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.72,
+        1.04,
+        1.28,
+        1.6,
+        2.16
       ]
     },
     {
@@ -808,7 +1697,8 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "tries": 1
         },
         {
           "kind": "photo",
@@ -817,8 +1707,46 @@
           "from": [
             "images"
           ],
-          "at": 14
+          "at": 14,
+          "src": "assets/b40-1.jpg",
+          "credit": "www.cash4pawn.com",
+          "source": "https://www.cash4pawn.com/single-post/how-pawn-shops-work-a-comprehensive-guide",
+          "w": 980,
+          "h": 551
         }
+      ],
+      "vo": "vo/b40.flac",
+      "vo_dur": 9.205,
+      "words": [
+        0.08,
+        0.4,
+        0.64,
+        0.8,
+        1.04,
+        1.28,
+        1.52,
+        1.92,
+        2.16,
+        2.4,
+        2.64,
+        2.8,
+        3.04,
+        3.2,
+        3.52,
+        3.84,
+        4.16,
+        4.56,
+        4.8,
+        5.04,
+        5.845,
+        6.245,
+        6.405,
+        6.725,
+        7.125,
+        7.365,
+        7.525,
+        7.765,
+        8.005
       ]
     },
     {
@@ -831,7 +1759,8 @@
           "star": false,
           "from": [
             "images"
-          ]
+          ],
+          "tries": 1
         },
         {
           "kind": "photo",
@@ -840,8 +1769,37 @@
           "from": [
             "images"
           ],
-          "at": 10
+          "at": 10,
+          "src": "assets/b41-1.jpg",
+          "credit": "jewelry-business-blog.com",
+          "source": "https://jewelry-business-blog.com/starting-jewelry-business-usa/",
+          "w": 1024,
+          "h": 1024
         }
+      ],
+      "vo": "vo/b41.flac",
+      "vo_dur": 5.31,
+      "words": [
+        0.08,
+        0.32,
+        0.56,
+        0.64,
+        0.8,
+        0.96,
+        1.2,
+        1.36,
+        1.6,
+        1.84,
+        2.08,
+        2.24,
+        2.4,
+        2.8,
+        2.96,
+        3.28,
+        3.68,
+        3.92,
+        4,
+        4.32
       ]
     },
     {
@@ -856,7 +1814,12 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "src": "assets/b42-0.jpg",
+          "credit": "bobsvagene.club",
+          "source": "https://bobsvagene.club/ashley-pawn-stars/",
+          "w": 1280,
+          "h": 718
         }
       ]
     },
@@ -872,8 +1835,18 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b43.flac",
+      "vo_dur": 2.08,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        0.72,
+        1.04
       ]
     },
     {
@@ -886,8 +1859,27 @@
           "star": false,
           "from": [
             "images"
-          ]
+          ],
+          "src": "assets/b44-0.jpg",
+          "credit": "shorespj.com",
+          "source": "https://shorespj.com/pawn-loans-ocala-florida/",
+          "w": 1024,
+          "h": 1024
         }
+      ],
+      "vo": "vo/b44.flac",
+      "vo_dur": 2.755,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.64,
+        0.8,
+        0.96,
+        1.28,
+        1.44,
+        1.68,
+        1.84
       ]
     },
     {
@@ -900,8 +1892,27 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b45.flac",
+      "vo_dur": 4.64,
+      "words": [
+        0.08,
+        0.4,
+        0.72,
+        0.96,
+        1.12,
+        1.44,
+        1.6,
+        1.84,
+        2.16,
+        2.56,
+        2.8,
+        3.04,
+        3.52,
+        3.68
       ]
     },
     {
@@ -914,8 +1925,16 @@
           "star": false,
           "from": [
             "images"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b46.flac",
+      "vo_dur": 1.44,
+      "words": [
+        0.08,
+        0.4,
+        0.56
       ]
     },
     {
@@ -928,8 +1947,33 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "src": "assets/b47-0.jpg",
+          "credit": "buggingquestions.com",
+          "source": "https://buggingquestions.com/celeb-corner/les-gold-death-hoax-is-he-still-alive-or-dead/",
+          "w": 1024,
+          "h": 683,
+          "focus": {
+            "x": 0.497,
+            "y": 0.44
+          },
+          "face": 0.71
         }
+      ],
+      "vo": "vo/b47.flac",
+      "vo_dur": 3.04,
+      "words": [
+        0.08,
+        0.32,
+        0.56,
+        0.88,
+        1.04,
+        1.2,
+        1.36,
+        1.52,
+        1.6,
+        1.92,
+        2.16
       ]
     },
     {
@@ -944,7 +1988,8 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "tries": 1
         },
         {
           "kind": "photo",
@@ -953,8 +1998,40 @@
           "from": [
             "images"
           ],
-          "at": 12
+          "at": 12,
+          "src": "assets/b48-1.jpg",
+          "credit": "walmart.com",
+          "source": "https://www.walmart.com/ip/Engagement-Ring-Box-Premium-3-Slot-Octagon-Wedding-Ring-Jewelry-Box-Vintage-Velvet-Ring-Jewelry-Box-Engagement-Wedding-Ceremony-Velvet-Ring-Box-Jewel/17121601152",
+          "w": 1223,
+          "h": 1500
         }
+      ],
+      "vo": "vo/b48.flac",
+      "vo_dur": 6.265,
+      "words": [
+        0.08,
+        0.4,
+        0.72,
+        0.96,
+        1.28,
+        1.68,
+        1.84,
+        2,
+        2.16,
+        2.32,
+        2.56,
+        2.88,
+        3.04,
+        3.28,
+        3.6,
+        4.08,
+        4.32,
+        4.48,
+        4.56,
+        4.8,
+        5.04,
+        5.2,
+        5.36
       ]
     },
     {
@@ -969,8 +2046,16 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b49.flac",
+      "vo_dur": 1.68,
+      "words": [
+        0.08,
+        0.4,
+        0.64
       ]
     },
     {
@@ -985,7 +2070,8 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "tries": 1
         },
         {
           "kind": "photo",
@@ -996,8 +2082,30 @@
             "tmdb",
             "images"
           ],
-          "at": 8
+          "at": 8,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b50.flac",
+      "vo_dur": 5.92,
+      "words": [
+        0.08,
+        0.32,
+        0.56,
+        0.72,
+        0.96,
+        1.36,
+        1.68,
+        2.48,
+        2.64,
+        2.8,
+        2.96,
+        3.12,
+        3.36,
+        3.76,
+        4.08,
+        4.24,
+        4.4
       ]
     },
     {
@@ -1010,7 +2118,12 @@
           "star": false,
           "from": [
             "images"
-          ]
+          ],
+          "src": "assets/b51-0.jpg",
+          "credit": "freepik.com",
+          "source": "https://www.freepik.com/premium-photo/gold-jewelry-diamond-rings-show-luxury-retail-store-display-showcase_29298096.htm",
+          "w": 2000,
+          "h": 1333
         },
         {
           "kind": "photo",
@@ -1021,8 +2134,44 @@
             "tmdb",
             "images"
           ],
-          "at": 14
+          "at": 14,
+          "src": "assets/b51-1.jpg",
+          "credit": "www.releasewire.com",
+          "source": "http://www.releasewire.com/multimedia/photos/ashley-gold-and-pawn-chick-shopping-reveal-the-hottest-trend-117914.htm",
+          "w": 500,
+          "h": 749
         }
+      ],
+      "vo": "vo/b51.flac",
+      "vo_dur": 8.005,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        0.96,
+        1.2,
+        1.52,
+        2,
+        2.24,
+        2.4,
+        2.56,
+        2.8,
+        2.96,
+        3.2,
+        3.68,
+        4.08,
+        4.4,
+        4.64,
+        4.8,
+        5.12,
+        5.44,
+        5.76,
+        5.84,
+        6,
+        6.32,
+        6.64,
+        6.88,
+        7.2
       ]
     },
     {
@@ -1037,10 +2186,29 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "src": "assets/b52-0.jpg",
+          "credit": "itinthed.com",
+          "source": "https://itinthed.com/18279/ep127-ashley-gold-pawn-chick-shopping-pawn-chick-radio-hardcore-pawn/",
+          "w": 720,
+          "h": 720
         }
       ],
-      "year": 2016
+      "year": 2016,
+      "vo": "vo/b52.flac",
+      "vo_dur": 3.84,
+      "words": [
+        0.08,
+        0.4,
+        0.64,
+        0.72,
+        0.96,
+        1.12,
+        1.52,
+        1.84,
+        2.36,
+        2.64
+      ]
     },
     {
       "seg": "line",
@@ -1052,8 +2220,24 @@
           "star": false,
           "from": [
             "images"
-          ]
+          ],
+          "src": "assets/b53-0.jpg",
+          "credit": "www.placa.ai",
+          "source": "https://www.placa.ai/best-school-pickup-systems-2026/",
+          "w": 2048,
+          "h": 1637
         }
+      ],
+      "vo": "vo/b53.flac",
+      "vo_dur": 2.48,
+      "words": [
+        0.08,
+        0.4,
+        0.64,
+        0.88,
+        1.12,
+        1.36,
+        1.44
       ]
     },
     {
@@ -1066,7 +2250,12 @@
           "star": false,
           "from": [
             "images"
-          ]
+          ],
+          "src": "assets/b54-0.jpg",
+          "credit": "pinterest.com",
+          "source": "https://www.pinterest.com/pin/502292164701309577/",
+          "w": 1080,
+          "h": 810
         },
         {
           "kind": "photo",
@@ -1077,8 +2266,36 @@
             "tmdb",
             "images"
           ],
-          "at": 9
+          "at": 9,
+          "src": "assets/b54-1.jpg",
+          "credit": "www.lifestylenetworth.com",
+          "source": "https://www.lifestylenetworth.com/celebrity/karen-drew/",
+          "w": 1536,
+          "h": 2048,
+          "unchecked": true
         }
+      ],
+      "vo": "vo/b54.flac",
+      "vo_dur": 5.295,
+      "words": [
+        0.08,
+        0.4,
+        0.72,
+        1.04,
+        1.28,
+        1.44,
+        1.92,
+        2.08,
+        2.24,
+        2.48,
+        2.72,
+        2.96,
+        3.2,
+        3.36,
+        3.52,
+        3.68,
+        4.16,
+        4.48
       ]
     },
     {
@@ -1091,7 +2308,8 @@
           "star": false,
           "from": [
             "images"
-          ]
+          ],
+          "tries": 1
         },
         {
           "kind": "photo",
@@ -1102,10 +2320,32 @@
             "tmdb",
             "images"
           ],
-          "at": 8
+          "at": 8,
+          "tries": 1
         }
       ],
-      "year": 2017
+      "year": 2017,
+      "vo": "vo/b55.flac",
+      "vo_dur": 5.28,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        0.96,
+        1.12,
+        1.28,
+        1.44,
+        1.88,
+        2,
+        2.24,
+        2.56,
+        2.8,
+        2.96,
+        3.2,
+        3.6,
+        3.84,
+        4.08
+      ]
     },
     {
       "seg": "line",
@@ -1119,8 +2359,19 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b56.flac",
+      "vo_dur": 2.19,
+      "words": [
+        0.08,
+        0.4,
+        0.72,
+        0.8,
+        1.2,
+        1.36
       ]
     },
     {
@@ -1133,7 +2384,8 @@
           "star": false,
           "from": [
             "images"
-          ]
+          ],
+          "tries": 1
         }
       ]
     },
@@ -1149,8 +2401,21 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b58.flac",
+      "vo_dur": 2.72,
+      "words": [
+        0.08,
+        0.48,
+        0.64,
+        0.8,
+        0.96,
+        1.2,
+        1.28,
+        1.44
       ]
     },
     {
@@ -1165,8 +2430,27 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "src": "assets/b59-0.jpg",
+          "credit": "megatoday.co.uk",
+          "source": "https://megatoday.co.uk/jordan-broad-ashley-broad-husband/",
+          "w": 1024,
+          "h": 576,
+          "unchecked": true
         }
+      ],
+      "vo": "vo/b59.flac",
+      "vo_dur": 2.595,
+      "words": [
+        0.08,
+        0.24,
+        0.4,
+        0.56,
+        0.72,
+        0.88,
+        1.04,
+        1.52,
+        1.76
       ]
     },
     {
@@ -1179,8 +2463,23 @@
           "star": false,
           "from": [
             "images"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b60.flac",
+      "vo_dur": 3.04,
+      "words": [
+        0.08,
+        0.48,
+        0.56,
+        0.8,
+        1.04,
+        1.2,
+        1.36,
+        1.52,
+        1.68,
+        2
       ]
     },
     {
@@ -1195,7 +2494,12 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "src": "assets/b61-0.jpg",
+          "credit": "fox2detroit.com",
+          "source": "https://www.fox2detroit.com/video/1153887",
+          "w": 1280,
+          "h": 720
         },
         {
           "kind": "photo",
@@ -1206,8 +2510,35 @@
             "tmdb",
             "images"
           ],
-          "at": 11
+          "at": 11,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b61.flac",
+      "vo_dur": 7.76,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.72,
+        0.96,
+        1.12,
+        1.36,
+        2.24,
+        2.88,
+        3.44,
+        3.68,
+        4,
+        4.08,
+        4.4,
+        4.48,
+        4.72,
+        4.88,
+        5.32,
+        5.44,
+        5.76,
+        6,
+        6.24
       ]
     },
     {
@@ -1222,8 +2553,22 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b62.flac",
+      "vo_dur": 3.095,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.72,
+        0.96,
+        1.28,
+        1.6,
+        1.84,
+        2.08
       ]
     },
     {
@@ -1236,7 +2581,8 @@
           "star": false,
           "from": [
             "images"
-          ]
+          ],
+          "tries": 1
         },
         {
           "kind": "photo",
@@ -1245,8 +2591,34 @@
             "tmdb",
             "images"
           ],
-          "at": 10
+          "at": 10,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b63.flac",
+      "vo_dur": 6.56,
+      "words": [
+        0.08,
+        0.32,
+        0.56,
+        0.96,
+        1.44,
+        1.6,
+        1.76,
+        1.92,
+        2.4,
+        2.96,
+        3.2,
+        3.36,
+        3.68,
+        3.84,
+        4.08,
+        4.32,
+        4.48,
+        4.72,
+        5.04,
+        5.28,
+        5.36
       ]
     },
     {
@@ -1259,8 +2631,17 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b64.flac",
+      "vo_dur": 2.16,
+      "words": [
+        0.08,
+        0.48,
+        0.72,
+        0.88
       ]
     },
     {
@@ -1273,8 +2654,19 @@
           "star": false,
           "from": [
             "images"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b65.flac",
+      "vo_dur": 2.4,
+      "words": [
+        0.08,
+        0.32,
+        0.56,
+        0.72,
+        0.96,
+        1.2
       ]
     },
     {
@@ -1287,7 +2679,12 @@
           "star": false,
           "from": [
             "images"
-          ]
+          ],
+          "src": "assets/b66-0.jpg",
+          "credit": "decorsnug.com",
+          "source": "https://decorsnug.com/kids-play-area-in-living-room-ideas/",
+          "w": 1344,
+          "h": 768
         },
         {
           "kind": "photo",
@@ -1296,8 +2693,34 @@
           "from": [
             "images"
           ],
-          "at": 10
+          "at": 10,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b66.flac",
+      "vo_dur": 5.945,
+      "words": [
+        0.08,
+        0.4,
+        0.76,
+        0.88,
+        1.2,
+        1.6,
+        1.92,
+        2.08,
+        2.24,
+        2.64,
+        2.96,
+        3.12,
+        3.28,
+        3.44,
+        3.68,
+        4,
+        4.185,
+        4.505,
+        4.585,
+        4.745,
+        4.905
       ]
     },
     {
@@ -1310,8 +2733,21 @@
           "star": false,
           "from": [
             "images"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b67.flac",
+      "vo_dur": 2.64,
+      "words": [
+        0.08,
+        0.32,
+        0.56,
+        1.013,
+        1.147,
+        1.28,
+        1.52,
+        1.68
       ]
     },
     {
@@ -1324,8 +2760,31 @@
           "star": false,
           "from": [
             "images"
-          ]
+          ],
+          "src": "assets/b68-0.jpg",
+          "credit": "pinterest.com",
+          "source": "https://www.pinterest.com/pin/63754150966904181/",
+          "w": 1187,
+          "h": 1200
         }
+      ],
+      "vo": "vo/b68.flac",
+      "vo_dur": 3.76,
+      "words": [
+        0.08,
+        0.32,
+        0.56,
+        0.64,
+        0.8,
+        0.96,
+        1.12,
+        1.28,
+        1.44,
+        1.76,
+        1.92,
+        2.32,
+        2.48,
+        2.64
       ]
     },
     {
@@ -1340,7 +2799,12 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "src": "assets/b69-0.jpg",
+          "credit": "pawndetroit.com",
+          "source": "https://pawndetroit.com/blog-2/",
+          "w": 2048,
+          "h": 1365
         },
         {
           "kind": "photo",
@@ -1351,8 +2815,34 @@
             "tmdb",
             "images"
           ],
-          "at": 10
+          "at": 10,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b69.flac",
+      "vo_dur": 5.15,
+      "words": [
+        0.08,
+        0.48,
+        0.56,
+        0.72,
+        0.88,
+        1.04,
+        1.28,
+        1.52,
+        1.68,
+        2.16,
+        2.48,
+        2.88,
+        3.04,
+        3.2,
+        3.44,
+        3.6,
+        3.76,
+        3.84,
+        4.16,
+        4.32,
+        4.48
       ]
     },
     {
@@ -1372,7 +2862,8 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "tries": 1
         },
         {
           "kind": "photo",
@@ -1381,10 +2872,46 @@
           "from": [
             "images"
           ],
-          "at": 14
+          "at": 14,
+          "src": "assets/b71-1.jpg",
+          "credit": "www.youtube.com",
+          "source": "https://www.youtube.com/watch?v=-y2oTavhISA",
+          "w": 1280,
+          "h": 720
         }
       ],
-      "mode": "onair"
+      "mode": "onair",
+      "vo": "vo/b71.flac",
+      "vo_dur": 9.36,
+      "words": [
+        0.08,
+        0.4,
+        0.72,
+        0.96,
+        1.12,
+        1.28,
+        1.52,
+        2.4,
+        2.8,
+        3.04,
+        3.44,
+        3.84,
+        4,
+        4.48,
+        4.8,
+        5.6,
+        5.76,
+        6.16,
+        6.32,
+        6.48,
+        6.72,
+        6.88,
+        7.2,
+        7.52,
+        7.76,
+        7.92,
+        8.16
+      ]
     },
     {
       "seg": "line",
@@ -1398,8 +2925,27 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b72.flac",
+      "vo_dur": 4.815,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        0.72,
+        0.88,
+        1.04,
+        1.12,
+        1.6,
+        2.16,
+        2.64,
+        3.04,
+        3.28,
+        3.52,
+        3.84
       ]
     },
     {
@@ -1414,7 +2960,8 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "tries": 1
         },
         {
           "kind": "photo",
@@ -1425,8 +2972,30 @@
             "tmdb",
             "images"
           ],
-          "at": 8
+          "at": 8,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b73.flac",
+      "vo_dur": 5.7,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        0.8,
+        1.04,
+        1.36,
+        1.68,
+        1.92,
+        2.48,
+        2.72,
+        3.04,
+        3.6,
+        3.92,
+        4.16,
+        4.32,
+        4.56,
+        4.8
       ]
     },
     {
@@ -1439,7 +3008,8 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "tries": 1
         },
         {
           "kind": "photo",
@@ -1450,8 +3020,57 @@
             "tmdb",
             "images"
           ],
-          "at": 20
+          "at": 20,
+          "src": "assets/b74-1.jpg",
+          "credit": "www.imdb.com",
+          "source": "https://www.imdb.com/title/tt1796953/characters/nm4241187",
+          "w": 630,
+          "h": 1200
         }
+      ],
+      "vo": "vo/b74.flac",
+      "vo_dur": 12.355,
+      "words": [
+        0.08,
+        0.38,
+        0.78,
+        0.94,
+        1.18,
+        1.42,
+        1.74,
+        1.98,
+        2.22,
+        2.54,
+        2.7,
+        2.86,
+        3.1,
+        3.34,
+        3.66,
+        3.82,
+        4.06,
+        4.22,
+        5.18,
+        5.34,
+        5.66,
+        5.82,
+        6.06,
+        6.3,
+        6.62,
+        6.7,
+        6.86,
+        7.1,
+        7.34,
+        7.62,
+        7.74,
+        7.98,
+        8.54,
+        8.54,
+        8.86,
+        9.26,
+        9.5,
+        10.275,
+        10.675,
+        10.915
       ]
     },
     {
@@ -1466,8 +3085,19 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b75.flac",
+      "vo_dur": 1.84,
+      "words": [
+        0.08,
+        0.4,
+        0.4,
+        0.56,
+        0.72,
+        0.88
       ]
     },
     {
@@ -1482,8 +3112,16 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b76.flac",
+      "vo_dur": 1.92,
+      "words": [
+        0.08,
+        0.32,
+        0.48
       ]
     },
     {
@@ -1498,12 +3136,30 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "src": "assets/b77-0.jpg",
+          "credit": "moonagedaydream.film",
+          "source": "https://moonagedaydream.film/tvshow/hard-pawn-tv-show",
+          "w": 1200,
+          "h": 712
         }
       ],
       "year": 2013,
       "mode": "offair",
-      "truth": "2013: / Rich Pyle leaves the shop and the show."
+      "truth": "2013: / Rich Pyle leaves the shop and the show.",
+      "vo": "vo/b77.flac",
+      "vo_dur": 3.52,
+      "words": [
+        0.08,
+        0.32,
+        0.64,
+        0.8,
+        1.04,
+        1.2,
+        1.36,
+        1.6,
+        2.14
+      ]
     },
     {
       "seg": "line",
@@ -1517,7 +3173,12 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "src": "assets/b78-0.jpg",
+          "credit": "www.express.co.uk",
+          "source": "https://www.express.co.uk/showbiz/tv-radio/1757148/Hardcore-Pawn-Brutal-Shop-Fights-Explained",
+          "w": 1200,
+          "h": 712
         },
         {
           "kind": "photo",
@@ -1528,8 +3189,42 @@
             "tmdb",
             "images"
           ],
-          "at": 12
+          "at": 12,
+          "src": "assets/b78-1.jpg",
+          "credit": "www.mlive.com",
+          "source": "https://www.mlive.com/news/jackson/2013/06/hardcore_pawn_star_bobby_janie.html",
+          "w": 1200,
+          "h": 800
         }
+      ],
+      "vo": "vo/b78.flac",
+      "vo_dur": 6.615,
+      "words": [
+        0.08,
+        0.24,
+        0.48,
+        0.56,
+        0.72,
+        0.96,
+        1.6,
+        1.76,
+        2,
+        2.32,
+        2.64,
+        2.88,
+        3.12,
+        3.28,
+        3.52,
+        3.6,
+        3.84,
+        4.16,
+        4.48,
+        4.64,
+        4.72,
+        4.96,
+        5.2,
+        5.52,
+        5.68
       ]
     },
     {
@@ -1542,7 +3237,8 @@
           "star": false,
           "from": [
             "images"
-          ]
+          ],
+          "tries": 1
         },
         {
           "kind": "photo",
@@ -1551,7 +3247,8 @@
           "from": [
             "images"
           ],
-          "at": 16
+          "at": 16,
+          "tries": 1
         }
       ],
       "figure": {
@@ -1559,7 +3256,43 @@
         "label": "Rich Pyle at the shop",
         "at": 3,
         "suffix": "+ years"
-      }
+      },
+      "vo": "vo/b79.flac",
+      "vo_dur": 8.24,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        0.72,
+        0.88,
+        1.12,
+        1.28,
+        1.6,
+        1.84,
+        2.16,
+        2.32,
+        2.48,
+        2.64,
+        2.88,
+        3.2,
+        3.36,
+        3.52,
+        3.68,
+        3.92,
+        4.24,
+        4.4,
+        4.64,
+        4.88,
+        5.2,
+        5.36,
+        5.6,
+        5.76,
+        5.92,
+        6.08,
+        6.32,
+        6.48,
+        6.88
+      ]
     },
     {
       "seg": "line",
@@ -1571,8 +3304,21 @@
           "star": false,
           "from": [
             "images"
-          ]
+          ],
+          "src": "assets/b80-0.jpg",
+          "credit": "www.mirmetalrecycling.com.au",
+          "source": "https://www.mirmetalrecycling.com.au/blog/what-happens-to-scrap-metal-after-pickup",
+          "w": 1059,
+          "h": 706
         }
+      ],
+      "vo": "vo/b80.flac",
+      "vo_dur": 2.16,
+      "words": [
+        0.08,
+        0.4,
+        0.64,
+        0.96
       ]
     },
     {
@@ -1585,7 +3331,12 @@
           "star": false,
           "from": [
             "images"
-          ]
+          ],
+          "src": "assets/b81-0.jpg",
+          "credit": "gspawn.com",
+          "source": "https://gspawn.com/products/gold-silver-pawn-shop-sign-round-neck-t-shirt",
+          "w": 1445,
+          "h": 1445
         },
         {
           "kind": "photo",
@@ -1596,10 +3347,41 @@
             "tmdb",
             "images"
           ],
-          "at": 13
+          "at": 13,
+          "tries": 1
         }
       ],
-      "year": 2010
+      "year": 2010,
+      "vo": "vo/b81.flac",
+      "vo_dur": 8.545,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.8,
+        1.04,
+        1.28,
+        1.44,
+        1.68,
+        2.48,
+        2.64,
+        3.12,
+        3.8,
+        4.24,
+        4.48,
+        4.545,
+        4.705,
+        5.025,
+        5.185,
+        5.945,
+        6.305,
+        6.545,
+        6.705,
+        6.865,
+        7.105,
+        7.265,
+        7.425
+      ]
     },
     {
       "seg": "line",
@@ -1613,8 +3395,29 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b82.flac",
+      "vo_dur": 4.08,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.56,
+        0.72,
+        1.04,
+        1.12,
+        1.4,
+        1.52,
+        1.84,
+        2,
+        2.16,
+        2.32,
+        2.56,
+        2.8,
+        3.04
       ]
     },
     {
@@ -1629,7 +3432,8 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "tries": 1
         },
         {
           "kind": "photo",
@@ -1640,13 +3444,48 @@
             "tmdb",
             "images"
           ],
-          "at": 15
+          "at": 15,
+          "tries": 1
         }
       ],
       "lower": {
         "name": "Bobby Janiec",
         "role": "Employee, American Jewelry and Loan"
-      }
+      },
+      "vo": "vo/b83.flac",
+      "vo_dur": 12.735,
+      "words": [
+        0.08,
+        0.32,
+        0.64,
+        0.88,
+        1.92,
+        2.56,
+        2.8,
+        3.12,
+        3.28,
+        3.935,
+        4.335,
+        5.055,
+        5.695,
+        6.015,
+        6.255,
+        6.575,
+        6.815,
+        7.135,
+        7.375,
+        7.775,
+        8.175,
+        8.575,
+        9.055,
+        9.375,
+        9.615,
+        9.935,
+        10.495,
+        11.055,
+        11.375,
+        11.615
+      ]
     },
     {
       "seg": "line",
@@ -1660,7 +3499,8 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "tries": 1
         },
         {
           "kind": "photo",
@@ -1671,8 +3511,35 @@
             "tmdb",
             "images"
           ],
-          "at": 9
+          "at": 9,
+          "src": "assets/b84-1.jpg",
+          "credit": "www.imdb.com",
+          "source": "https://www.imdb.com/title/tt2544668/",
+          "w": 1000,
+          "h": 750
         }
+      ],
+      "vo": "vo/b84.flac",
+      "vo_dur": 5.995,
+      "words": [
+        0.08,
+        0.48,
+        0.72,
+        0.88,
+        1.04,
+        1.36,
+        1.84,
+        2.08,
+        2.56,
+        2.96,
+        3.2,
+        3.52,
+        3.76,
+        3.92,
+        4.16,
+        4.4,
+        4.88,
+        5.04
       ]
     },
     {
@@ -1687,7 +3554,8 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "tries": 1
         },
         {
           "kind": "photo",
@@ -1698,8 +3566,30 @@
             "tmdb",
             "images"
           ],
-          "at": 8
+          "at": 8,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b85.flac",
+      "vo_dur": 5.92,
+      "words": [
+        0.08,
+        0.4,
+        0.96,
+        1.52,
+        1.68,
+        1.84,
+        2.24,
+        2.56,
+        2.8,
+        3.04,
+        3.2,
+        3.44,
+        3.84,
+        4.08,
+        4.4,
+        4.64,
+        4.8
       ]
     },
     {
@@ -1714,8 +3604,26 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b86.flac",
+      "vo_dur": 4.48,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.8,
+        1.12,
+        1.36,
+        1.44,
+        1.76,
+        2.08,
+        2.32,
+        2.56,
+        2.88,
+        3.28
       ]
     },
     {
@@ -1730,8 +3638,18 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b87.flac",
+      "vo_dur": 1.795,
+      "words": [
+        0.08,
+        0.48,
+        0.64,
+        0.72,
+        0.88
       ]
     },
     {
@@ -1746,8 +3664,20 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b88.flac",
+      "vo_dur": 2.96,
+      "words": [
+        0.08,
+        0.48,
+        0.64,
+        0.96,
+        1.2,
+        1.44,
+        1.68
       ]
     },
     {
@@ -1760,8 +3690,28 @@
           "star": false,
           "from": [
             "images"
-          ]
+          ],
+          "src": "assets/b89-0.jpg",
+          "credit": "electro-news.eu",
+          "source": "https://electro-news.eu/une-soiree-hardcore-va-sinstaller-dans-les-trois-salles-du-plus-gros-club-de-lyon/",
+          "w": 1920,
+          "h": 1020,
+          "unchecked": true
         }
+      ],
+      "vo": "vo/b89.flac",
+      "vo_dur": 3.44,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        0.72,
+        0.96,
+        1.36,
+        1.6,
+        1.84,
+        1.92,
+        2.24
       ]
     },
     {
@@ -1776,7 +3726,8 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "tries": 1
         },
         {
           "kind": "photo",
@@ -1787,8 +3738,43 @@
             "tmdb",
             "images"
           ],
-          "at": 15
+          "at": 15,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b90.flac",
+      "vo_dur": 9.815,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.88,
+        1.04,
+        1.36,
+        1.52,
+        1.68,
+        2,
+        2.16,
+        2.4,
+        2.8,
+        2.96,
+        3.12,
+        3.36,
+        3.76,
+        4.56,
+        4.72,
+        5.04,
+        5.2,
+        5.44,
+        6.4,
+        6.8,
+        7.04,
+        7.2,
+        7.44,
+        7.84,
+        8.16,
+        8.4,
+        8.64
       ]
     },
     {
@@ -1803,8 +3789,22 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "src": "assets/b91-0.jpg",
+          "credit": "pawndetroit.com",
+          "source": "https://pawndetroit.com/history/",
+          "w": 1617,
+          "h": 1363
         }
+      ],
+      "vo": "vo/b91.flac",
+      "vo_dur": 1.76,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        0.72,
+        0.8
       ]
     },
     {
@@ -1819,8 +3819,20 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "src": "assets/b92-0.jpg",
+          "credit": "the-express.com",
+          "source": "https://www.the-express.com/entertainment/tv/100538/Hardcore-Pawn-Bobby-Janiec-hair-regrowth-device",
+          "w": 1200,
+          "h": 712,
+          "unchecked": true
         }
+      ],
+      "vo": "vo/b92.flac",
+      "vo_dur": 1.68,
+      "words": [
+        0.08,
+        0.48
       ]
     },
     {
@@ -1833,8 +3845,23 @@
           "star": false,
           "from": [
             "images"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b93.flac",
+      "vo_dur": 3.36,
+      "words": [
+        0.08,
+        0.32,
+        0.56,
+        0.72,
+        1.12,
+        1.6,
+        1.76,
+        1.92,
+        2.08,
+        2.32
       ]
     },
     {
@@ -1847,8 +3874,26 @@
           "star": false,
           "from": [
             "images"
-          ]
+          ],
+          "src": "assets/b94-0.jpg",
+          "credit": "avpawn.com",
+          "source": "https://avpawn.com/av-pawn-shop-bellflower/",
+          "w": 2800,
+          "h": 2100
         }
+      ],
+      "vo": "vo/b94.flac",
+      "vo_dur": 2.72,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        0.72,
+        0.96,
+        1.12,
+        1.28,
+        1.44,
+        1.52
       ]
     },
     {
@@ -1863,8 +3908,19 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b95.flac",
+      "vo_dur": 2.095,
+      "words": [
+        0.08,
+        0.4,
+        0.64,
+        0.8,
+        1.04,
+        1.2
       ]
     },
     {
@@ -1879,7 +3935,8 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "tries": 1
         },
         {
           "kind": "photo",
@@ -1888,8 +3945,32 @@
           "from": [
             "images"
           ],
-          "at": 10
+          "at": 10,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b96.flac",
+      "vo_dur": 5.28,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        0.96,
+        1.12,
+        1.28,
+        1.44,
+        1.6,
+        1.76,
+        2.08,
+        2.32,
+        2.48,
+        2.64,
+        2.96,
+        3.2,
+        3.52,
+        3.84,
+        4,
+        4.24
       ]
     },
     {
@@ -1902,8 +3983,28 @@
           "star": false,
           "from": [
             "images"
-          ]
+          ],
+          "src": "assets/b97-0.jpg",
+          "credit": "www.ed.nl",
+          "source": "https://www.ed.nl/tv-gids/national-geographic-nl/uitzending/aflevering/21eec3ee-dd92-4b49-a235-12b4351f9ea6",
+          "w": 1440,
+          "h": 960
         }
+      ],
+      "vo": "vo/b97.flac",
+      "vo_dur": 3.76,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        0.72,
+        0.8,
+        0.96,
+        1.2,
+        1.68,
+        1.92,
+        2.16,
+        2.32
       ]
     },
     {
@@ -1916,8 +4017,30 @@
           "star": false,
           "from": [
             "images"
-          ]
+          ],
+          "src": "assets/b98-0.jpg",
+          "credit": "www.hollywoodreporter.com",
+          "source": "https://www.hollywoodreporter.com/gallery/celebrities-taking-selfies-fans-737911/",
+          "w": 1296,
+          "h": 730
         }
+      ],
+      "vo": "vo/b98.flac",
+      "vo_dur": 4.475,
+      "words": [
+        0.08,
+        0.32,
+        0.64,
+        0.88,
+        1.12,
+        1.28,
+        1.6,
+        1.76,
+        2.32,
+        2.64,
+        2.88,
+        3.12,
+        3.28
       ]
     },
     {
@@ -1930,8 +4053,29 @@
           "star": false,
           "from": [
             "images"
-          ]
+          ],
+          "src": "assets/b99-0.jpg",
+          "credit": "gspawn.com",
+          "source": "https://gspawn.com/collections/clothing-and-souvenirs",
+          "w": 1066,
+          "h": 1066
         }
+      ],
+      "vo": "vo/b99.flac",
+      "vo_dur": 3.36,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        0.72,
+        0.88,
+        1.12,
+        1.36,
+        1.68,
+        1.84,
+        2,
+        2.16,
+        2.32
       ]
     },
     {
@@ -1946,8 +4090,22 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b100.flac",
+      "vo_dur": 3.6,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.88,
+        1.28,
+        1.64,
+        1.84,
+        2,
+        2.4
       ]
     },
     {
@@ -1960,7 +4118,13 @@
           "star": false,
           "from": [
             "images"
-          ]
+          ],
+          "src": "assets/b101-0.jpg",
+          "credit": "watch.plex.tv",
+          "source": "https://watch.plex.tv/show/hardcore-pawn-chicago",
+          "w": 1280,
+          "h": 720,
+          "unchecked": true
         },
         {
           "kind": "photo",
@@ -1971,8 +4135,40 @@
             "tmdb",
             "images"
           ],
-          "at": 12
+          "at": 12,
+          "src": "assets/b101-1.jpg",
+          "credit": "apawnusa.biz",
+          "source": "https://www.apawnusa.biz/post/hardcore-pawn-star-seth-gold",
+          "w": 1000,
+          "h": 1500
         }
+      ],
+      "vo": "vo/b101.flac",
+      "vo_dur": 6.405,
+      "words": [
+        0.08,
+        0.4,
+        0.48,
+        0.8,
+        1.12,
+        1.36,
+        1.76,
+        2.24,
+        2.32,
+        2.48,
+        2.56,
+        2.64,
+        2.88,
+        3.04,
+        3.2,
+        3.36,
+        3.52,
+        3.68,
+        4,
+        4.16,
+        4.48,
+        4.88,
+        5.28
       ]
     },
     {
@@ -1987,8 +4183,26 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b102.flac",
+      "vo_dur": 3.68,
+      "words": [
+        0.08,
+        0.48,
+        0.64,
+        0.8,
+        0.96,
+        1.12,
+        1.52,
+        1.68,
+        1.84,
+        2,
+        2.16,
+        2.48,
+        2.72
       ]
     },
     {
@@ -2003,8 +4217,20 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "src": "assets/b103-0.jpg",
+          "credit": "the-express.com",
+          "source": "https://www.the-express.com/entertainment/tv/100368/Hardcore-Pawn-Bobby-J-Les-Seth-Ashley-Gold",
+          "w": 1200,
+          "h": 712
         }
+      ],
+      "vo": "vo/b103.flac",
+      "vo_dur": 1.6,
+      "words": [
+        0.08,
+        0.48,
+        0.72
       ]
     },
     {
@@ -2019,7 +4245,8 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "tries": 1
         },
         {
           "kind": "photo",
@@ -2030,8 +4257,33 @@
             "tmdb",
             "images"
           ],
-          "at": 10
+          "at": 10,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b104.flac",
+      "vo_dur": 6.345,
+      "words": [
+        0.08,
+        0.32,
+        0.72,
+        0.88,
+        1.04,
+        1.28,
+        1.44,
+        1.68,
+        2.48,
+        2.8,
+        3.04,
+        3.36,
+        3.52,
+        3.76,
+        4.08,
+        4.32,
+        4.56,
+        4.72,
+        5.04,
+        5.28
       ]
     },
     {
@@ -2046,7 +4298,8 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "tries": 1
         },
         {
           "kind": "photo",
@@ -2057,8 +4310,35 @@
             "tmdb",
             "images"
           ],
-          "at": 9
+          "at": 9,
+          "src": "assets/b105-1.jpg",
+          "credit": "www.mapquest.com",
+          "source": "https://www.mapquest.com/us/michigan/american-jewelry-loan-6404042",
+          "w": 1200,
+          "h": 1600
         }
+      ],
+      "vo": "vo/b105.flac",
+      "vo_dur": 4.64,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        0.72,
+        0.96,
+        1.12,
+        1.28,
+        1.44,
+        1.68,
+        1.92,
+        2.16,
+        2.48,
+        2.88,
+        2.96,
+        3.12,
+        3.28,
+        3.6,
+        3.68
       ]
     },
     {
@@ -2073,8 +4353,19 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b106.flac",
+      "vo_dur": 1.92,
+      "words": [
+        0.08,
+        0.36,
+        0.48,
+        0.64,
+        0.8,
+        0.96
       ]
     },
     {
@@ -2089,7 +4380,8 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "tries": 1
         },
         {
           "kind": "photo",
@@ -2098,8 +4390,42 @@
           "from": [
             "images"
           ],
-          "at": 14
+          "at": 14,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b107.flac",
+      "vo_dur": 8.945,
+      "words": [
+        0.08,
+        0.56,
+        1.04,
+        1.44,
+        1.6,
+        1.76,
+        1.84,
+        2,
+        2.24,
+        3.04,
+        3.44,
+        3.68,
+        4.16,
+        4.32,
+        4.48,
+        4.8,
+        5.2,
+        5.36,
+        5.84,
+        6.28,
+        6.4,
+        6.56,
+        6.88,
+        7.12,
+        7.36,
+        7.52,
+        7.68,
+        7.84,
+        8.08
       ]
     },
     {
@@ -2112,8 +4438,33 @@
           "star": false,
           "from": [
             "images"
-          ]
+          ],
+          "src": "assets/b108-0.jpg",
+          "credit": "detroitmuscleusa.com",
+          "source": "https://www.detroitmuscleusa.com/products/copy-of-detroit-muscle-speedshop-detroit-muscle-logo-front-2-skulls-back",
+          "w": 1024,
+          "h": 968
         }
+      ],
+      "vo": "vo/b108.flac",
+      "vo_dur": 7.44,
+      "words": [
+        0.08,
+        0.4,
+        0.72,
+        0.96,
+        1.28,
+        1.44,
+        1.6,
+        2.08,
+        2.48,
+        3.4,
+        3.92,
+        4.32,
+        4.72,
+        5.28,
+        5.68,
+        6.16
       ]
     },
     {
@@ -2128,7 +4479,12 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "src": "assets/b109-0.jpg",
+          "credit": "www.nationalgeographic.com",
+          "source": "https://www.nationalgeographic.com/magazine/article/glacial-meltdown",
+          "w": 2800,
+          "h": 2099
         },
         {
           "kind": "photo",
@@ -2137,8 +4493,45 @@
           "from": [
             "images"
           ],
-          "at": 14
+          "at": 14,
+          "src": "assets/b109-1.jpg",
+          "credit": "itsabouttravelling.com",
+          "source": "https://www.itsabouttravelling.com/detroit-skyline/",
+          "w": 1024,
+          "h": 682
         }
+      ],
+      "vo": "vo/b109.flac",
+      "vo_dur": 8.355,
+      "words": [
+        0.08,
+        0.32,
+        0.64,
+        1.04,
+        1.36,
+        1.52,
+        2,
+        2.24,
+        2.56,
+        2.72,
+        2.96,
+        3.28,
+        3.44,
+        4.24,
+        4.48,
+        4.64,
+        5.12,
+        5.52,
+        5.68,
+        5.92,
+        6.08,
+        6.24,
+        6.4,
+        6.56,
+        6.8,
+        6.96,
+        7.2,
+        7.36
       ]
     },
     {
@@ -2153,12 +4546,21 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "kinetic": {
         "text": "I can see it."
-      }
+      },
+      "vo": "vo/b110.flac",
+      "vo_dur": 1.55,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.72
+      ]
     },
     {
       "seg": "chapter",
@@ -2177,7 +4579,8 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "tries": 1
         },
         {
           "kind": "photo",
@@ -2186,8 +4589,34 @@
           "from": [
             "images"
           ],
-          "at": 10
+          "at": 10,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b112.flac",
+      "vo_dur": 7.76,
+      "words": [
+        0.08,
+        0.76,
+        1.04,
+        1.52,
+        1.68,
+        1.84,
+        2,
+        2.24,
+        2.56,
+        2.8,
+        3.2,
+        3.44,
+        3.68,
+        4,
+        4.32,
+        4.48,
+        5.36,
+        5.68,
+        5.84,
+        6,
+        6.24
       ]
     },
     {
@@ -2202,12 +4631,18 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "kinetic": {
         "text": "Craigslist."
-      }
+      },
+      "vo": "vo/b113.flac",
+      "vo_dur": 1.36,
+      "words": [
+        0.08
+      ]
     },
     {
       "seg": "line",
@@ -2221,8 +4656,18 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b114.flac",
+      "vo_dur": 2.455,
+      "words": [
+        0.08,
+        0.48,
+        0.72,
+        0.88,
+        1.28
       ]
     },
     {
@@ -2235,7 +4680,8 @@
           "star": false,
           "from": [
             "images"
-          ]
+          ],
+          "tries": 1
         },
         {
           "kind": "photo",
@@ -2246,8 +4692,43 @@
             "tmdb",
             "images"
           ],
-          "at": 15
+          "at": 15,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b115.flac",
+      "vo_dur": 8.64,
+      "words": [
+        0.08,
+        0.4,
+        0.72,
+        0.96,
+        1.12,
+        1.28,
+        1.44,
+        1.68,
+        1.92,
+        2.08,
+        2.32,
+        2.88,
+        3.12,
+        3.28,
+        3.52,
+        3.76,
+        4.08,
+        4.24,
+        5.36,
+        5.52,
+        5.68,
+        5.92,
+        6.08,
+        6.24,
+        6.4,
+        6.64,
+        6.8,
+        6.96,
+        7.2,
+        7.6
       ]
     },
     {
@@ -2262,8 +4743,17 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b116.flac",
+      "vo_dur": 1.84,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        0.8
       ]
     },
     {
@@ -2276,8 +4766,20 @@
           "star": false,
           "from": [
             "images"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b117.flac",
+      "vo_dur": 2.825,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.8,
+        1.12,
+        1.36,
+        1.68
       ]
     },
     {
@@ -2290,8 +4792,33 @@
           "star": false,
           "from": [
             "images"
-          ]
+          ],
+          "src": "assets/b118-0.jpg",
+          "credit": "vectio.com",
+          "source": "https://vectio.com/blog/roads-unite/",
+          "w": 1024,
+          "h": 547
         }
+      ],
+      "vo": "vo/b118.flac",
+      "vo_dur": 5.28,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        0.8,
+        1.2,
+        1.6,
+        1.84,
+        2.16,
+        2.32,
+        2.48,
+        2.64,
+        2.8,
+        3.04,
+        3.2,
+        3.44,
+        3.68
       ]
     },
     {
@@ -2304,8 +4831,30 @@
           "star": false,
           "from": [
             "images"
-          ]
+          ],
+          "src": "assets/b119-0.jpg",
+          "credit": "rufafishspa.com",
+          "source": "https://www.rufafishspa.com/the-inner-workings-of-pawn-shops-a-comprehensive-guide/",
+          "w": 1200,
+          "h": 628
         }
+      ],
+      "vo": "vo/b119.flac",
+      "vo_dur": 3.12,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.64,
+        0.8,
+        0.96,
+        1.04,
+        1.2,
+        1.28,
+        1.44,
+        1.68,
+        2,
+        2.16
       ]
     },
     {
@@ -2320,8 +4869,25 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b120.flac",
+      "vo_dur": 3.84,
+      "words": [
+        0.08,
+        0.4,
+        0.72,
+        0.96,
+        1.12,
+        1.2,
+        1.36,
+        1.6,
+        1.76,
+        1.92,
+        2.16,
+        2.64
       ]
     },
     {
@@ -2336,8 +4902,20 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b121.flac",
+      "vo_dur": 2.315,
+      "words": [
+        0.08,
+        0.4,
+        0.48,
+        0.64,
+        0.96,
+        1.12,
+        1.28
       ]
     },
     {
@@ -2352,7 +4930,8 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "tries": 1
         },
         {
           "kind": "photo",
@@ -2361,8 +4940,48 @@
           "from": [
             "images"
           ],
-          "at": 16
+          "at": 16,
+          "src": "assets/b122-1.jpg",
+          "credit": "pinterest.com",
+          "source": "https://www.pinterest.com/pin/338755203195132681/",
+          "w": 2100,
+          "h": 2800
         }
+      ],
+      "vo": "vo/b122.flac",
+      "vo_dur": 10,
+      "words": [
+        0.08,
+        0.32,
+        0.56,
+        0.88,
+        1.04,
+        1.36,
+        1.44,
+        1.6,
+        1.84,
+        2,
+        2.24,
+        2.56,
+        2.8,
+        3.04,
+        3.36,
+        3.76,
+        4.16,
+        5.04,
+        5.2,
+        5.6,
+        5.84,
+        6.24,
+        6.48,
+        6.72,
+        7.12,
+        7.52,
+        7.76,
+        7.92,
+        8.32,
+        8.48,
+        8.72
       ]
     },
     {
@@ -2377,8 +4996,28 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b123.flac",
+      "vo_dur": 4.305,
+      "words": [
+        0.08,
+        0.4,
+        0.64,
+        0.72,
+        0.88,
+        1.2,
+        1.44,
+        1.76,
+        1.92,
+        2.16,
+        2.32,
+        2.56,
+        2.8,
+        2.96,
+        3.28
       ]
     },
     {
@@ -2393,8 +5032,28 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b124.flac",
+      "vo_dur": 4.56,
+      "words": [
+        0.08,
+        0.4,
+        0.64,
+        0.8,
+        0.96,
+        1.12,
+        1.28,
+        1.52,
+        1.6,
+        1.84,
+        2.32,
+        2.64,
+        2.96,
+        3.36,
+        3.52
       ]
     },
     {
@@ -2409,7 +5068,13 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "src": "assets/b125-0.jpg",
+          "credit": "primevideo.com",
+          "source": "https://www.primevideo.com/detail/Hardcore-Pawn/0QQSG3SGQ43A3S8Q3J6WP0JOXY",
+          "w": 1600,
+          "h": 1200,
+          "unchecked": true
         },
         {
           "kind": "photo",
@@ -2420,8 +5085,41 @@
             "tmdb",
             "images"
           ],
-          "at": 14
+          "at": 14,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b125.flac",
+      "vo_dur": 8.19,
+      "words": [
+        0.08,
+        0.48,
+        0.72,
+        0.96,
+        1.2,
+        1.36,
+        1.6,
+        1.92,
+        2.24,
+        2.56,
+        2.72,
+        2.88,
+        3.12,
+        3.92,
+        4.24,
+        4.56,
+        4.88,
+        5.2,
+        5.36,
+        5.52,
+        5.92,
+        6.16,
+        6.32,
+        6.56,
+        6.8,
+        7.04,
+        7.28,
+        7.6
       ]
     },
     {
@@ -2439,7 +5137,12 @@
           "star": false,
           "from": [
             "images"
-          ]
+          ],
+          "src": "assets/b127-0.jpg",
+          "credit": "PopSugar",
+          "source": "https://www.popsugar.com/celebrity/celebrities-taking-photos-fans-mtv-movie-awards-2015-37269350",
+          "w": 791,
+          "h": 526
         },
         {
           "kind": "photo",
@@ -2448,8 +5151,47 @@
           "from": [
             "images"
           ],
-          "at": 14
+          "at": 14,
+          "src": "assets/b127-1.jpg",
+          "credit": "express.co.uk",
+          "source": "https://www.express.co.uk/showbiz/tv-radio/1751488/Hardcore-Pawn-Staged-TV-Employee-Rumours",
+          "w": 1200,
+          "h": 712,
+          "unchecked": true
         }
+      ],
+      "vo": "vo/b127.flac",
+      "vo_dur": 8.48,
+      "words": [
+        0.08,
+        0.4,
+        0.64,
+        0.8,
+        1.04,
+        1.12,
+        1.28,
+        1.6,
+        1.76,
+        2.16,
+        2.56,
+        2.92,
+        3.04,
+        3.2,
+        3.36,
+        3.68,
+        3.92,
+        4.24,
+        4.56,
+        4.8,
+        4.96,
+        5.28,
+        5.52,
+        5.76,
+        6.24,
+        6.56,
+        6.88,
+        7.12,
+        7.28
       ]
     },
     {
@@ -2462,8 +5204,26 @@
           "star": false,
           "from": [
             "images"
-          ]
+          ],
+          "src": "assets/b128-0.jpg",
+          "credit": "otakukart.com",
+          "source": "https://otakukart.com/what-happened-to-joe-from-hardcore-pawn-why-was-he-arrested/",
+          "w": 600,
+          "h": 600
         }
+      ],
+      "vo": "vo/b128.flac",
+      "vo_dur": 2.96,
+      "words": [
+        0.08,
+        0.4,
+        0.72,
+        0.96,
+        1.2,
+        1.36,
+        1.52,
+        1.76,
+        1.92
       ]
     },
     {
@@ -2476,8 +5236,27 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "src": "assets/b129-0.jpg",
+          "credit": "factsbio.com",
+          "source": "https://factsbio.com/les-gold/",
+          "w": 768,
+          "h": 768,
+          "focus": {
+            "x": 0.509,
+            "y": 0.242
+          },
+          "face": 0.69
         }
+      ],
+      "vo": "vo/b129.flac",
+      "vo_dur": 2.075,
+      "words": [
+        0.08,
+        0.4,
+        0.64,
+        0.88,
+        1.12
       ]
     },
     {
@@ -2490,7 +5269,8 @@
           "star": false,
           "from": [
             "images"
-          ]
+          ],
+          "tries": 1
         },
         {
           "kind": "photo",
@@ -2499,8 +5279,45 @@
           "from": [
             "images"
           ],
-          "at": 14
+          "at": 14,
+          "src": "assets/b130-1.jpg",
+          "credit": "displayarama.com",
+          "source": "https://displayarama.com/pawn-shop-display-cases-and-fixtures/",
+          "w": 1920,
+          "h": 1080
         }
+      ],
+      "vo": "vo/b130.flac",
+      "vo_dur": 8.1,
+      "words": [
+        0.08,
+        0.4,
+        0.64,
+        0.88,
+        1.04,
+        1.36,
+        1.52,
+        1.68,
+        1.92,
+        2.24,
+        2.72,
+        2.96,
+        3.44,
+        3.76,
+        3.92,
+        4.32,
+        4.48,
+        4.64,
+        5.04,
+        5.12,
+        5.36,
+        5.52,
+        5.68,
+        6,
+        6.24,
+        6.4,
+        6.56,
+        7.04
       ]
     },
     {
@@ -2513,13 +5330,33 @@
           "star": false,
           "from": [
             "images"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "lower": {
         "name": "Joe",
         "role": "Head of security, seasons 1 to 6"
-      }
+      },
+      "vo": "vo/b131.flac",
+      "vo_dur": 5.205,
+      "words": [
+        0.08,
+        0.38,
+        0.62,
+        0.86,
+        1.02,
+        1.58,
+        1.82,
+        2.14,
+        2.38,
+        2.7,
+        3.18,
+        3.34,
+        3.58,
+        3.9,
+        4.22
+      ]
     },
     {
       "seg": "line",
@@ -2531,10 +5368,28 @@
           "star": false,
           "from": [
             "images"
-          ]
+          ],
+          "tries": 1
         }
       ],
-      "mode": "onair"
+      "mode": "onair",
+      "vo": "vo/b132.flac",
+      "vo_dur": 3.6,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        0.72,
+        1.08,
+        1.2,
+        1.36,
+        1.52,
+        1.6,
+        1.76,
+        1.84,
+        2,
+        2.4
+      ]
     },
     {
       "seg": "line",
@@ -2546,7 +5401,8 @@
           "star": false,
           "from": [
             "images"
-          ]
+          ],
+          "tries": 1
         },
         {
           "kind": "photo",
@@ -2555,11 +5411,45 @@
           "from": [
             "images"
           ],
-          "at": 12
+          "at": 12,
+          "src": "assets/b133-1.jpg",
+          "credit": "mainlandpawnshop.com",
+          "source": "https://www.mainlandpawnshop.com/gallery/",
+          "w": 2560,
+          "h": 1920
         }
       ],
       "year": 2013,
-      "mode": "onair"
+      "mode": "onair",
+      "vo": "vo/b133.flac",
+      "vo_dur": 8.18,
+      "words": [
+        0.08,
+        0.32,
+        0.64,
+        0.88,
+        1.2,
+        1.36,
+        1.68,
+        1.84,
+        2.56,
+        2.96,
+        3.12,
+        3.52,
+        3.68,
+        3.84,
+        4.48,
+        4.8,
+        5.12,
+        5.28,
+        5.44,
+        5.76,
+        5.92,
+        6.24,
+        6.72,
+        6.96,
+        7.12
+      ]
     },
     {
       "seg": "line",
@@ -2571,8 +5461,18 @@
           "star": false,
           "from": [
             "images"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b134.flac",
+      "vo_dur": 2.265,
+      "words": [
+        0.08,
+        0.38,
+        0.54,
+        0.86,
+        1.18
       ]
     },
     {
@@ -2585,8 +5485,22 @@
           "star": false,
           "from": [
             "images"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b135.flac",
+      "vo_dur": 3.2,
+      "words": [
+        0.08,
+        0.32,
+        0.56,
+        0.88,
+        1.04,
+        1.2,
+        1.76,
+        2.24,
+        2.48
       ]
     },
     {
@@ -2599,8 +5513,20 @@
           "star": false,
           "from": [
             "images"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b136.flac",
+      "vo_dur": 2.72,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.8,
+        1.28,
+        1.6,
+        1.76
       ]
     },
     {
@@ -2613,8 +5539,23 @@
           "star": false,
           "from": [
             "images"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b137.flac",
+      "vo_dur": 3.6,
+      "words": [
+        0.08,
+        0.32,
+        1.04,
+        1.28,
+        1.52,
+        1.68,
+        1.84,
+        2,
+        2.16,
+        2.32
       ]
     },
     {
@@ -2627,8 +5568,19 @@
           "star": false,
           "from": [
             "images"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b138.flac",
+      "vo_dur": 2.16,
+      "words": [
+        0.08,
+        0.32,
+        0.4,
+        0.56,
+        0.72,
+        1.04
       ]
     },
     {
@@ -2641,8 +5593,31 @@
           "star": false,
           "from": [
             "images"
-          ]
+          ],
+          "src": "assets/b139-0.jpg",
+          "credit": "primevideo.com",
+          "source": "https://www.primevideo.com/-/ja/detail/Hardcore-Pawn/0NBE568N5PIAIIJOXZDI775XH7",
+          "w": 1600,
+          "h": 1200,
+          "unchecked": true
         }
+      ],
+      "vo": "vo/b139.flac",
+      "vo_dur": 6.035,
+      "words": [
+        0.08,
+        0.32,
+        0.64,
+        1.04,
+        2.195,
+        2.515,
+        2.675,
+        3.155,
+        3.875,
+        4.195,
+        4.515,
+        4.755,
+        4.995
       ]
     },
     {
@@ -2655,8 +5630,21 @@
           "star": false,
           "from": [
             "images"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b140.flac",
+      "vo_dur": 2.48,
+      "words": [
+        0.08,
+        0.32,
+        0.64,
+        0.8,
+        0.88,
+        1.04,
+        1.28,
+        1.44
       ]
     },
     {
@@ -2669,8 +5657,30 @@
           "star": false,
           "from": [
             "images"
-          ]
+          ],
+          "src": "assets/b141-0.jpg",
+          "credit": "freepik.com",
+          "source": "https://www.freepik.com/premium-ai-image/strobe-lights-police-car-night_176775718.htm",
+          "w": 2000,
+          "h": 1121
         }
+      ],
+      "vo": "vo/b141.flac",
+      "vo_dur": 3.6,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.64,
+        0.72,
+        0.96,
+        1.2,
+        1.36,
+        1.44,
+        1.68,
+        2,
+        2.24,
+        2.72
       ]
     },
     {
@@ -2685,8 +5695,20 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b142.flac",
+      "vo_dur": 2.495,
+      "words": [
+        0.08,
+        0.4,
+        0.64,
+        0.8,
+        0.96,
+        1.12,
+        1.52
       ]
     },
     {
@@ -2701,8 +5723,21 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b143.flac",
+      "vo_dur": 2.88,
+      "words": [
+        0.08,
+        0.48,
+        0.72,
+        0.8,
+        1.04,
+        1.2,
+        1.36,
+        1.52
       ]
     },
     {
@@ -2717,8 +5752,29 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b144.flac",
+      "vo_dur": 4.96,
+      "words": [
+        0.08,
+        0.4,
+        0.64,
+        0.88,
+        1.12,
+        1.36,
+        1.76,
+        2.16,
+        2.4,
+        2.64,
+        2.88,
+        3.12,
+        3.28,
+        3.52,
+        3.76,
+        4
       ]
     },
     {
@@ -2731,8 +5787,27 @@
           "star": false,
           "from": [
             "images"
-          ]
+          ],
+          "src": "assets/b145-0.jpg",
+          "credit": "www.amazon.co.uk",
+          "source": "https://www.amazon.co.uk/Hardcore-Pawn-Season-2/dp/B07RPMZPRB",
+          "w": 1600,
+          "h": 1200,
+          "unchecked": true
         }
+      ],
+      "vo": "vo/b145.flac",
+      "vo_dur": 3.36,
+      "words": [
+        0.08,
+        0.32,
+        0.72,
+        1,
+        1.12,
+        1.44,
+        1.76,
+        2,
+        2.16
       ]
     },
     {
@@ -2745,8 +5820,35 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "src": "assets/b146-0.jpg",
+          "credit": "pawndetroit.com",
+          "source": "https://pawndetroit.com/",
+          "w": 1024,
+          "h": 863,
+          "focus": {
+            "x": 0.663,
+            "y": 0.551
+          },
+          "face": 0.69
         }
+      ],
+      "vo": "vo/b146.flac",
+      "vo_dur": 4.125,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.64,
+        0.88,
+        1.04,
+        1.2,
+        1.36,
+        1.6,
+        2,
+        2.56,
+        2.88,
+        3.42
       ]
     },
     {
@@ -2759,7 +5861,12 @@
           "star": false,
           "from": [
             "images"
-          ]
+          ],
+          "src": "assets/b147-0.jpg",
+          "credit": "www.amazon.com",
+          "source": "https://www.amazon.com/Hardcore-Pawn-Season-10/dp/B00RY3WQYE",
+          "w": 1080,
+          "h": 608
         },
         {
           "kind": "photo",
@@ -2768,8 +5875,46 @@
           "from": [
             "images"
           ],
-          "at": 14
+          "at": 14,
+          "src": "assets/b147-1.jpg",
+          "credit": "primevideo.com",
+          "source": "https://www.primevideo.com/detail/Hardcore-Pawn/0ST7XUP7SVAQ87BF3L9QZD4WVQ",
+          "w": 1600,
+          "h": 1200,
+          "unchecked": true
         }
+      ],
+      "vo": "vo/b147.flac",
+      "vo_dur": 9.76,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        0.8,
+        0.96,
+        1.28,
+        1.6,
+        1.84,
+        2.16,
+        2.4,
+        2.88,
+        3.04,
+        3.28,
+        4.32,
+        4.48,
+        4.8,
+        5.04,
+        5.2,
+        5.36,
+        5.6,
+        5.84,
+        6.32,
+        6.72,
+        6.88,
+        7.04,
+        7.44,
+        7.68,
+        8.08
       ]
     },
     {
@@ -2784,7 +5929,12 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "src": "assets/b148-0.jpg",
+          "credit": "forbes.com",
+          "source": "https://www.forbes.com/sites/davidparnell/2014/12/22/trutv-hardcore-pawn-on-people-and-pawning/",
+          "w": 890,
+          "h": 720
         },
         {
           "kind": "photo",
@@ -2795,8 +5945,36 @@
             "tmdb",
             "images"
           ],
-          "at": 12
+          "at": 12,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b148.flac",
+      "vo_dur": 5.385,
+      "words": [
+        0.08,
+        0.4,
+        0.72,
+        0.96,
+        1.04,
+        1.2,
+        1.28,
+        1.44,
+        1.6,
+        1.76,
+        1.92,
+        2.16,
+        2.32,
+        2.4,
+        2.56,
+        2.72,
+        3.12,
+        3.36,
+        3.6,
+        3.84,
+        3.92,
+        4.16,
+        4.24
       ]
     },
     {
@@ -2809,7 +5987,8 @@
           "star": false,
           "from": [
             "images"
-          ]
+          ],
+          "tries": 1
         },
         {
           "kind": "photo",
@@ -2818,8 +5997,39 @@
           "from": [
             "images"
           ],
-          "at": 13
+          "at": 13,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b149.flac",
+      "vo_dur": 7.84,
+      "words": [
+        0.08,
+        0.4,
+        0.64,
+        0.8,
+        1.2,
+        1.44,
+        1.68,
+        1.92,
+        2.08,
+        3.04,
+        3.44,
+        3.68,
+        3.92,
+        4,
+        4.16,
+        4.32,
+        4.56,
+        4.72,
+        4.88,
+        5.04,
+        5.28,
+        5.44,
+        5.68,
+        6.16,
+        6.32,
+        6.56
       ]
     },
     {
@@ -2832,8 +6042,28 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b150.flac",
+      "vo_dur": 3.63,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.72,
+        0.8,
+        1.04,
+        1.36,
+        1.6,
+        1.84,
+        2.08,
+        2.24,
+        2.48,
+        2.72,
+        2.88,
+        3.12
       ]
     },
     {
@@ -2853,7 +6083,12 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "src": "assets/b152-0.jpg",
+          "credit": "YouTube > A Pawn USA",
+          "source": "https://www.youtube.com/watch?v=OuJUNJgMee8",
+          "w": 1280,
+          "h": 720
         },
         {
           "kind": "photo",
@@ -2862,8 +6097,39 @@
             "tmdb",
             "images"
           ],
-          "at": 8
+          "at": 8,
+          "src": "assets/b152-1.jpg",
+          "credit": "snopes.com",
+          "source": "https://www.snopes.com/fact-check/les-gold-death-hoax/",
+          "w": 1200,
+          "h": 772,
+          "focus": {
+            "x": 0.412,
+            "y": 0.302
+          },
+          "face": 0.73
         }
+      ],
+      "vo": "vo/b152.flac",
+      "vo_dur": 5.28,
+      "words": [
+        0.08,
+        0.56,
+        0.72,
+        1.2,
+        1.44,
+        1.68,
+        1.84,
+        2.08,
+        2.4,
+        2.56,
+        2.8,
+        2.96,
+        3.36,
+        3.52,
+        3.76,
+        4.08,
+        4.32
       ]
     },
     {
@@ -2878,8 +6144,24 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b153.flac",
+      "vo_dur": 4.4,
+      "words": [
+        0.08,
+        0.4,
+        0.64,
+        0.88,
+        1.04,
+        1.84,
+        2.16,
+        2.48,
+        2.72,
+        2.88,
+        3.12
       ]
     },
     {
@@ -2892,7 +6174,8 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "tries": 1
         },
         {
           "kind": "photo",
@@ -2903,8 +6186,37 @@
             "tmdb",
             "images"
           ],
-          "at": 10
+          "at": 10,
+          "src": "assets/b154-1.jpg",
+          "credit": "pawndetroit.com",
+          "source": "https://pawndetroit.com/seth/",
+          "w": 1000,
+          "h": 1000
         }
+      ],
+      "vo": "vo/b154.flac",
+      "vo_dur": 5.555,
+      "words": [
+        0.08,
+        0.32,
+        0.56,
+        0.8,
+        1.04,
+        1.2,
+        1.36,
+        1.6,
+        1.84,
+        2.08,
+        2.4,
+        2.64,
+        2.72,
+        2.88,
+        3.04,
+        3.2,
+        3.92,
+        4.16,
+        4.32,
+        4.48
       ]
     },
     {
@@ -2919,8 +6231,18 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b155.flac",
+      "vo_dur": 2,
+      "words": [
+        0.08,
+        0.4,
+        0.64,
+        0.8,
+        0.96
       ]
     },
     {
@@ -2935,8 +6257,19 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b156.flac",
+      "vo_dur": 2.32,
+      "words": [
+        0.08,
+        0.48,
+        0.56,
+        0.8,
+        0.96,
+        1.28
       ]
     },
     {
@@ -2949,7 +6282,8 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "split": {
@@ -2958,7 +6292,16 @@
         "left_text": "The showman who could work any room",
         "right_text": "Pawnbroker of the Year, 2013",
         "diagonal": true
-      }
+      },
+      "vo": "vo/b157.flac",
+      "vo_dur": 2.24,
+      "words": [
+        0.08,
+        0.24,
+        0.72,
+        1.04,
+        1.2
+      ]
     },
     {
       "seg": "line",
@@ -2970,7 +6313,8 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "tries": 1
         },
         {
           "kind": "photo",
@@ -2979,8 +6323,37 @@
             "tmdb",
             "images"
           ],
-          "at": 12
+          "at": 12,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b158.flac",
+      "vo_dur": 6.915,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        0.88,
+        1.12,
+        1.44,
+        1.72,
+        1.84,
+        2.08,
+        2.32,
+        2.48,
+        2.72,
+        2.96,
+        3.2,
+        3.68,
+        3.92,
+        4.16,
+        4.48,
+        4.64,
+        4.8,
+        5.28,
+        5.44,
+        5.76,
+        5.92
       ]
     },
     {
@@ -2995,7 +6368,13 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "src": "assets/b159-0.jpg",
+          "credit": "www.youtube.com",
+          "source": "https://www.youtube.com/watch?v=wgk2KQqXOD8",
+          "w": 1280,
+          "h": 720,
+          "unchecked": true
         },
         {
           "kind": "photo",
@@ -3004,8 +6383,37 @@
           "from": [
             "images"
           ],
-          "at": 10
+          "at": 10,
+          "src": "assets/b159-1.jpg",
+          "credit": "www.yelp.com",
+          "source": "https://www.yelp.com/biz/fast-cash-pawn-kenner-2",
+          "w": 1000,
+          "h": 669
         }
+      ],
+      "vo": "vo/b159.flac",
+      "vo_dur": 5.44,
+      "words": [
+        0.08,
+        0.48,
+        0.64,
+        0.88,
+        1.12,
+        1.28,
+        1.52,
+        1.76,
+        2,
+        2.16,
+        2.32,
+        2.48,
+        2.64,
+        2.96,
+        3.12,
+        3.36,
+        3.44,
+        3.68,
+        3.92,
+        4.24
       ]
     },
     {
@@ -3018,8 +6426,26 @@
           "star": false,
           "from": [
             "images"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b160.flac",
+      "vo_dur": 3.84,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.72,
+        1.04,
+        1.2,
+        1.44,
+        1.68,
+        1.92,
+        2.08,
+        2.32,
+        2.48,
+        2.64
       ]
     },
     {
@@ -3032,7 +6458,13 @@
           "star": false,
           "from": [
             "images"
-          ]
+          ],
+          "src": "assets/b161-0.jpg",
+          "credit": "nationalpawnbrokers.org",
+          "source": "https://nationalpawnbrokers.org/npa-pawnbroker-benefits/",
+          "w": 1470,
+          "h": 1470,
+          "unchecked": true
         }
       ],
       "year": 2013,
@@ -3040,7 +6472,24 @@
         "value": 2013,
         "label": "Pawnbroker of the Year",
         "at": 3
-      }
+      },
+      "vo": "vo/b161.flac",
+      "vo_dur": 8.025,
+      "words": [
+        0.08,
+        0.88,
+        1.36,
+        1.6,
+        2,
+        3.625,
+        4.425,
+        4.905,
+        5.385,
+        5.785,
+        6.585,
+        6.825,
+        6.985
+      ]
     },
     {
       "seg": "line",
@@ -3052,8 +6501,27 @@
           "star": false,
           "from": [
             "images"
-          ]
+          ],
+          "src": "assets/b162-0.jpg",
+          "credit": "freepik.es",
+          "source": "https://www.freepik.es/foto-gratis/using-mobile-payment-app-on-smartphone-for-contactless-transaction-convenience_426279252.htm",
+          "w": 1480,
+          "h": 807,
+          "unchecked": true
         }
+      ],
+      "vo": "vo/b162.flac",
+      "vo_dur": 3.28,
+      "words": [
+        0.08,
+        0.4,
+        1.44,
+        1.6,
+        1.76,
+        1.84,
+        2.08,
+        2.24,
+        2.32
       ]
     },
     {
@@ -3068,7 +6536,13 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "src": "assets/b163-0.jpg",
+          "credit": "www.youtube.com",
+          "source": "https://www.youtube.com/watch?v=EP6ZI5z7lvE",
+          "w": 1280,
+          "h": 720,
+          "unchecked": true
         },
         {
           "kind": "photo",
@@ -3077,8 +6551,64 @@
             "tmdb",
             "images"
           ],
-          "at": 20
+          "at": 20,
+          "src": "assets/b163-1.jpg",
+          "credit": "yahoo.com",
+          "source": "https://www.yahoo.com/news/les-gold-american-jewelry-loan-212519894.html",
+          "w": 900,
+          "h": 675,
+          "unchecked": true,
+          "focus": {
+            "x": 0.299,
+            "y": 0.268
+          },
+          "face": 0.38
         }
+      ],
+      "vo": "vo/b163.flac",
+      "vo_dur": 10.135,
+      "words": [
+        0.08,
+        0.4,
+        0.64,
+        0.8,
+        0.96,
+        1.2,
+        1.44,
+        1.6,
+        1.76,
+        2.08,
+        2.32,
+        2.48,
+        2.72,
+        2.88,
+        3.04,
+        3.36,
+        3.44,
+        3.6,
+        4.295,
+        4.695,
+        4.935,
+        5.255,
+        5.415,
+        5.655,
+        5.815,
+        5.895,
+        6.055,
+        6.375,
+        6.615,
+        6.775,
+        6.935,
+        7.015,
+        7.335,
+        7.575,
+        7.895,
+        8.135,
+        8.295,
+        8.535,
+        8.695,
+        8.855,
+        9.095
       ]
     },
     {
@@ -3091,7 +6621,13 @@
           "star": false,
           "from": [
             "images"
-          ]
+          ],
+          "src": "assets/b164-0.jpg",
+          "credit": "campusinfo.umich.edu",
+          "source": "https://campusinfo.umich.edu/article/history",
+          "w": 1090,
+          "h": 1635,
+          "unchecked": true
         },
         {
           "kind": "photo",
@@ -3102,8 +6638,36 @@
             "tmdb",
             "images"
           ],
-          "at": 12
+          "at": 12,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b164.flac",
+      "vo_dur": 9.735,
+      "words": [
+        0.08,
+        0.4,
+        0.96,
+        1.12,
+        1.28,
+        1.68,
+        1.92,
+        2.56,
+        2.8,
+        3.2,
+        3.76,
+        4.32,
+        4.56,
+        4.72,
+        5.52,
+        5.92,
+        6.16,
+        6.56,
+        6.8,
+        7.2,
+        7.6,
+        7.84,
+        8.32
       ]
     },
     {
@@ -3118,7 +6682,13 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "src": "assets/b165-0.jpg",
+          "credit": "sethgold.com",
+          "source": "https://sethgold.com/aol-build-les-and-seth-gold/",
+          "w": 1024,
+          "h": 646,
+          "unchecked": true
         },
         {
           "kind": "photo",
@@ -3129,8 +6699,39 @@
             "tmdb",
             "images"
           ],
-          "at": 13
+          "at": 13,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b165.flac",
+      "vo_dur": 8.64,
+      "words": [
+        0.08,
+        0.4,
+        0.64,
+        0.96,
+        1.36,
+        1.52,
+        1.76,
+        2.16,
+        2.56,
+        2.72,
+        2.88,
+        3.2,
+        3.52,
+        3.84,
+        4.24,
+        4.88,
+        4.96,
+        5.12,
+        5.6,
+        5.92,
+        6.08,
+        6.64,
+        7.04,
+        7.28,
+        7.44,
+        7.6
       ]
     },
     {
@@ -3143,7 +6744,13 @@
           "star": false,
           "from": [
             "images"
-          ]
+          ],
+          "src": "assets/b166-0.jpg",
+          "credit": "www.fastcashma.com",
+          "source": "https://www.fastcashma.com/",
+          "w": 980,
+          "h": 735,
+          "unchecked": true
         },
         {
           "kind": "photo",
@@ -3154,12 +6761,38 @@
             "tmdb",
             "images"
           ],
-          "at": 10
+          "at": 10,
+          "tries": 1
         }
       ],
       "year": 2019,
       "mode": "offair",
-      "truth": "April 2015: / The final episode airs on truTV."
+      "truth": "April 2015: / The final episode airs on truTV.",
+      "vo": "vo/b166.flac",
+      "vo_dur": 7.705,
+      "words": [
+        0.08,
+        0.76,
+        1.2,
+        1.44,
+        1.76,
+        2.08,
+        2.24,
+        2.4,
+        2.64,
+        2.88,
+        2.96,
+        3.613,
+        4.025,
+        4.185,
+        4.425,
+        4.825,
+        4.985,
+        5.305,
+        5.705,
+        6.025,
+        6.725
+      ]
     },
     {
       "seg": "line",
@@ -3171,8 +6804,26 @@
           "star": false,
           "from": [
             "images"
-          ]
+          ],
+          "src": "assets/b167-0.jpg",
+          "credit": "www.kosdisplay.com",
+          "source": "https://www.kosdisplay.com/cash-payment-self-service-kiosk-p15",
+          "w": 800,
+          "h": 800,
+          "unchecked": true
         }
+      ],
+      "vo": "vo/b167.flac",
+      "vo_dur": 3.2,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        0.8,
+        0.96,
+        1.12,
+        1.68,
+        2.16
       ]
     },
     {
@@ -3185,8 +6836,30 @@
           "star": false,
           "from": [
             "images"
-          ]
+          ],
+          "src": "assets/b168-0.jpg",
+          "credit": "behance.net",
+          "source": "https://www.behance.net/gallery/158846933/Payment-mobile-app-design",
+          "w": 600,
+          "h": 514,
+          "unchecked": true
         }
+      ],
+      "vo": "vo/b168.flac",
+      "vo_dur": 4.96,
+      "words": [
+        0.08,
+        0.48,
+        0.8,
+        1.12,
+        1.36,
+        1.92,
+        2.32,
+        2.56,
+        2.72,
+        3.12,
+        3.52,
+        3.84
       ]
     },
     {
@@ -3199,8 +6872,22 @@
           "star": false,
           "from": [
             "images"
-          ]
+          ],
+          "src": "assets/b169-0.jpg",
+          "credit": "primevideo.com",
+          "source": "https://www.primevideo.com/detail/0T86UNIWLFEAZWH6U37T5U0MYD/",
+          "w": 2560,
+          "h": 1920,
+          "unchecked": true
         }
+      ],
+      "vo": "vo/b169.flac",
+      "vo_dur": 2.045,
+      "words": [
+        0.08,
+        0.4,
+        0.72,
+        0.96
       ]
     },
     {
@@ -3213,8 +6900,25 @@
           "star": false,
           "from": [
             "images"
-          ]
+          ],
+          "src": "assets/b170-0.jpg",
+          "credit": "crainsdetroit.com",
+          "source": "https://www.crainsdetroit.com/technology/american-jewelry-and-loan-bets-digital-pawn-game-changes",
+          "w": 1200,
+          "h": 630,
+          "unchecked": true
         }
+      ],
+      "vo": "vo/b170.flac",
+      "vo_dur": 2.48,
+      "words": [
+        0.08,
+        0.4,
+        0.64,
+        0.96,
+        1.04,
+        1.2,
+        1.36
       ]
     },
     {
@@ -3229,8 +6933,21 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "src": "assets/b171-0.jpg",
+          "credit": "sethgold.com",
+          "source": "https://sethgold.com/midwest-pawnbrokers-convention/",
+          "w": 704,
+          "h": 1062,
+          "unchecked": true
         }
+      ],
+      "vo": "vo/b171.flac",
+      "vo_dur": 1.52,
+      "words": [
+        0.08,
+        0.32,
+        0.64
       ]
     },
     {
@@ -3245,8 +6962,16 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b172.flac",
+      "vo_dur": 2,
+      "words": [
+        0.08,
+        0.4,
+        0.72
       ]
     },
     {
@@ -3259,8 +6984,30 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "src": "assets/b173-0.jpg",
+          "credit": "www.youtube.com",
+          "source": "https://www.youtube.com/watch?v=mpIGG5YF-Wk",
+          "w": 1280,
+          "h": 720,
+          "unchecked": true,
+          "focus": {
+            "x": 0.758,
+            "y": 0.325
+          },
+          "face": 0.68
         }
+      ],
+      "vo": "vo/b173.flac",
+      "vo_dur": 2.72,
+      "words": [
+        0.08,
+        0.32,
+        0.76,
+        0.88,
+        1.12,
+        1.28,
+        1.68
       ]
     },
     {
@@ -3273,8 +7020,23 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b174.flac",
+      "vo_dur": 3.135,
+      "words": [
+        0.08,
+        0.4,
+        0.773,
+        0.827,
+        0.88,
+        1.12,
+        1.28,
+        1.44,
+        1.76,
+        2
       ]
     },
     {
@@ -3287,7 +7049,8 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "tries": 1
         },
         {
           "kind": "photo",
@@ -3296,8 +7059,46 @@
           "from": [
             "images"
           ],
-          "at": 14
+          "at": 14,
+          "src": "assets/b175-1.jpg",
+          "credit": "amcn.com.au",
+          "source": "https://amcn.com.au/editorial/elvis-presleys-motorcycles/",
+          "w": 1000,
+          "h": 1260
         }
+      ],
+      "vo": "vo/b175.flac",
+      "vo_dur": 8.72,
+      "words": [
+        0.08,
+        0.48,
+        0.64,
+        0.8,
+        0.96,
+        1.2,
+        1.36,
+        1.6,
+        1.76,
+        2.16,
+        2.32,
+        2.64,
+        2.96,
+        3.36,
+        3.52,
+        3.84,
+        4.16,
+        4.4,
+        4.72,
+        4.88,
+        5.2,
+        5.6,
+        5.84,
+        6.08,
+        6.48,
+        6.72,
+        6.96,
+        7.12,
+        7.28
       ]
     },
     {
@@ -3310,7 +7111,13 @@
           "star": false,
           "from": [
             "images"
-          ]
+          ],
+          "src": "assets/b176-0.jpg",
+          "credit": "www.capitalpawn.co.za",
+          "source": "https://www.capitalpawn.co.za/",
+          "w": 800,
+          "h": 600,
+          "unchecked": true
         },
         {
           "kind": "photo",
@@ -3319,8 +7126,37 @@
           "from": [
             "images"
           ],
-          "at": 10
+          "at": 10,
+          "src": "assets/b176-1.jpg",
+          "credit": "hongzhou2.en.made-in-china.com",
+          "source": "https://hongzhou2.en.made-in-china.com/product/jGyYcutTOUhL/China-Hz-Custom-Free-Standing-Wall-Mounted-Ordering-Kiosk-Self-Service-Machine-Bill-Payment-Kiosk-for-Restuarant.html",
+          "w": 1280,
+          "h": 1707,
+          "unchecked": true
         }
+      ],
+      "vo": "vo/b176.flac",
+      "vo_dur": 5.965,
+      "words": [
+        0.08,
+        0.4,
+        0.64,
+        0.88,
+        1.12,
+        1.36,
+        1.52,
+        1.76,
+        1.92,
+        2.08,
+        2.48,
+        3.04,
+        3.2,
+        3.44,
+        3.6,
+        4,
+        4.32,
+        4.8,
+        5.82
       ]
     },
     {
@@ -3335,7 +7171,8 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "tries": 1
         },
         {
           "kind": "photo",
@@ -3344,8 +7181,42 @@
             "tmdb",
             "images"
           ],
-          "at": 10
+          "at": 10,
+          "src": "assets/b177-1.jpg",
+          "credit": "luxlux.net",
+          "source": "https://luxlux.net/en/celebrities/les-gold/",
+          "w": 2800,
+          "h": 1865,
+          "focus": {
+            "x": 0.776,
+            "y": 0.45
+          },
+          "face": 0.61
         }
+      ],
+      "vo": "vo/b177.flac",
+      "vo_dur": 6.64,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.72,
+        1.04,
+        1.36,
+        1.6,
+        1.76,
+        2,
+        2.24,
+        2.4,
+        2.64,
+        2.96,
+        3.44,
+        3.76,
+        3.92,
+        4.16,
+        4.72,
+        5.04,
+        5.28
       ]
     },
     {
@@ -3358,7 +7229,13 @@
           "star": false,
           "from": [
             "images"
-          ]
+          ],
+          "src": "assets/b178-0.jpg",
+          "credit": "amazon.com",
+          "source": "https://www.amazon.com/Ring-Stash-2-0-Engagement-Rotating/dp/B06XYZK9BZ",
+          "w": 2044,
+          "h": 2068,
+          "unchecked": true
         },
         {
           "kind": "photo",
@@ -3367,8 +7244,37 @@
           "from": [
             "images"
           ],
-          "at": 10
+          "at": 10,
+          "src": "assets/b178-1.jpg",
+          "credit": "touchlane.com",
+          "source": "https://touchlane.com/how-to-build-a-payment-app-key-steps-and-cost/",
+          "w": 2560,
+          "h": 1703,
+          "unchecked": true
         }
+      ],
+      "vo": "vo/b178.flac",
+      "vo_dur": 6.175,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.64,
+        0.88,
+        1.2,
+        1.44,
+        1.84,
+        2.32,
+        2.48,
+        2.72,
+        2.96,
+        3.36,
+        3.52,
+        3.84,
+        4.08,
+        4.24,
+        4.48,
+        5.12
       ]
     },
     {
@@ -3383,8 +7289,16 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b179.flac",
+      "vo_dur": 1.84,
+      "words": [
+        0.08,
+        0.48,
+        0.64
       ]
     },
     {
@@ -3397,8 +7311,27 @@
           "star": false,
           "from": [
             "images"
-          ]
+          ],
+          "src": "assets/b180-0.jpg",
+          "credit": "x.com",
+          "source": "https://x.com/AmericanNstlg/status/2136221668808720588",
+          "w": 736,
+          "h": 1062,
+          "unchecked": true
         }
+      ],
+      "vo": "vo/b180.flac",
+      "vo_dur": 3.28,
+      "words": [
+        0.08,
+        0.56,
+        0.72,
+        0.88,
+        1.12,
+        1.28,
+        1.36,
+        1.52,
+        2
       ]
     },
     {
@@ -3411,7 +7344,13 @@
           "star": false,
           "from": [
             "images"
-          ]
+          ],
+          "src": "assets/b181-0.jpg",
+          "credit": "customcollective.co",
+          "source": "https://customcollective.co/blogs/jewelry/gold-rings-for-women-timeless-elegance-for-every-occasion",
+          "w": 1213,
+          "h": 832,
+          "unchecked": true
         },
         {
           "kind": "photo",
@@ -3422,8 +7361,40 @@
             "tmdb",
             "images"
           ],
-          "at": 11
+          "at": 11,
+          "src": "assets/b181-1.jpg",
+          "credit": "aim.dvu-nds.de",
+          "source": "https://aim.dvu-nds.de/10-interesting-behind-the-scenes-secrets-of-hardcore-pawn/",
+          "w": 1264,
+          "h": 711,
+          "unchecked": true
         }
+      ],
+      "vo": "vo/b181.flac",
+      "vo_dur": 6.11,
+      "words": [
+        0.08,
+        0.32,
+        0.72,
+        0.88,
+        1.04,
+        1.2,
+        1.44,
+        1.6,
+        2,
+        2.16,
+        2.4,
+        2.88,
+        3.2,
+        3.44,
+        3.6,
+        3.84,
+        4.08,
+        4.4,
+        4.8,
+        5.04,
+        5.2,
+        5.44
       ]
     },
     {
@@ -3441,7 +7412,13 @@
           "star": false,
           "from": [
             "images"
-          ]
+          ],
+          "src": "assets/b183-0.jpg",
+          "credit": "pinterest.com",
+          "source": "https://www.pinterest.com/pin/detroit-pawnbroker-out-of-business--355080751854848873/",
+          "w": 500,
+          "h": 680,
+          "unchecked": true
         },
         {
           "kind": "photo",
@@ -3450,8 +7427,40 @@
             "tmdb",
             "images"
           ],
-          "at": 8
+          "at": 8,
+          "src": "assets/b183-1.jpg",
+          "credit": "www.youtube.com",
+          "source": "https://www.youtube.com/watch?v=2_7sifEUml0",
+          "w": 1280,
+          "h": 720,
+          "unchecked": true,
+          "focus": {
+            "x": 0.175,
+            "y": 0.419
+          },
+          "face": 0.63
         }
+      ],
+      "vo": "vo/b183.flac",
+      "vo_dur": 5.36,
+      "words": [
+        0.08,
+        0.4,
+        0.72,
+        0.88,
+        1.12,
+        1.28,
+        1.52,
+        1.76,
+        1.92,
+        2.08,
+        2.72,
+        3.28,
+        3.44,
+        3.6,
+        3.76,
+        4,
+        4.32
       ]
     },
     {
@@ -3464,7 +7473,8 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "tries": 1
         },
         {
           "kind": "photo",
@@ -3473,12 +7483,44 @@
           "from": [
             "images"
           ],
-          "at": 11
+          "at": 11,
+          "src": "assets/b184-1.jpg",
+          "credit": "freepik.com",
+          "source": "https://www.freepik.com/premium-ai-image/fisheye-shot-pawn-shop-counter-capturing-reflection-various-items-curved_82227973.htm",
+          "w": 2000,
+          "h": 1415,
+          "unchecked": true
         }
       ],
       "kinetic": {
         "text": "Seven."
-      }
+      },
+      "vo": "vo/b184.flac",
+      "vo_dur": 8.035,
+      "words": [
+        0.08,
+        1.2,
+        1.52,
+        1.68,
+        2,
+        2.16,
+        2.4,
+        2.72,
+        2.88,
+        3.12,
+        3.6,
+        3.84,
+        4,
+        4.8,
+        5.12,
+        5.2,
+        5.6,
+        6,
+        6.48,
+        6.72,
+        6.88,
+        7.12
+      ]
     },
     {
       "seg": "line",
@@ -3490,10 +7532,27 @@
           "star": false,
           "from": [
             "images"
-          ]
+          ],
+          "src": "assets/b185-0.jpg",
+          "credit": "loc8nearme.com",
+          "source": "https://www.loc8nearme.com/michigan/detroit/american-jewelry-and-loan/3029392/",
+          "w": 750,
+          "h": 1000,
+          "unchecked": true
         }
       ],
-      "year": 1978
+      "year": 1978,
+      "vo": "vo/b185.flac",
+      "vo_dur": 3.92,
+      "words": [
+        0.08,
+        0.64,
+        1.04,
+        1.2,
+        1.52,
+        1.84,
+        2.38
+      ]
     },
     {
       "seg": "line",
@@ -3505,7 +7564,13 @@
           "star": false,
           "from": [
             "images"
-          ]
+          ],
+          "src": "assets/b186-0.jpg",
+          "credit": "masterffl.com",
+          "source": "https://masterffl.com/ffl-dealers/american-jewelry-and-loan-hazel-park-hazel-park-mi-108101567/",
+          "w": 2800,
+          "h": 1867,
+          "unchecked": true
         },
         {
           "kind": "photo",
@@ -3514,7 +7579,13 @@
           "from": [
             "images"
           ],
-          "at": 9
+          "at": 9,
+          "src": "assets/b186-1.jpg",
+          "credit": "watch.plex.tv",
+          "source": "https://watch.plex.tv/show/hardcore-pawn",
+          "w": 1440,
+          "h": 2160,
+          "unchecked": true
         }
       ],
       "figure": {
@@ -3522,7 +7593,29 @@
         "label": "The Detroit flagship",
         "at": 3,
         "suffix": " sq ft"
-      }
+      },
+      "vo": "vo/b186.flac",
+      "vo_dur": 6.64,
+      "words": [
+        0.08,
+        0.32,
+        0.8,
+        1.12,
+        1.36,
+        1.52,
+        1.76,
+        2.32,
+        2.64,
+        2.8,
+        3.12,
+        3.44,
+        3.68,
+        4.08,
+        4.48,
+        4.8,
+        5.04,
+        5.28
+      ]
     },
     {
       "seg": "line",
@@ -3534,7 +7627,13 @@
           "star": false,
           "from": [
             "images"
-          ]
+          ],
+          "src": "assets/b187-0.jpg",
+          "credit": "primevideo.com",
+          "source": "https://www.primevideo.com/detail/Hardcore-Pawn---Das-härteste-Pfandhaus-Detroits/0G7OHOPUJ3X25GU7SBG5RM8FEQ",
+          "w": 1600,
+          "h": 1200,
+          "unchecked": true
         }
       ],
       "year": 2010,
@@ -3543,7 +7642,26 @@
         "label": "In business before truTV, 1978 to 2010",
         "at": 3,
         "suffix": " years"
-      }
+      },
+      "vo": "vo/b187.flac",
+      "vo_dur": 5.495,
+      "words": [
+        0.08,
+        0.24,
+        0.48,
+        1.04,
+        1.28,
+        1.52,
+        2.08,
+        2.4,
+        2.56,
+        2.8,
+        3.12,
+        3.36,
+        3.92,
+        4.24,
+        4.64
+      ]
     },
     {
       "seg": "line",
@@ -3555,8 +7673,38 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "src": "assets/b188-0.jpg",
+          "credit": "www.wsj.com",
+          "source": "https://www.wsj.com/video/hardcore-pawn-star-les-gold-on-the-pawn-business/5174163D-AB75-457B-8537-39560B575EE5",
+          "w": 1280,
+          "h": 720,
+          "unchecked": true,
+          "focus": {
+            "x": 0.413,
+            "y": 0.403
+          },
+          "face": 0.64
         }
+      ],
+      "vo": "vo/b188.flac",
+      "vo_dur": 4.88,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        0.8,
+        1.44,
+        1.92,
+        2.16,
+        2.32,
+        2.56,
+        2.88,
+        3.04,
+        3.28,
+        3.44,
+        3.68,
+        3.92
       ]
     },
     {
@@ -3569,8 +7717,26 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b189.flac",
+      "vo_dur": 4.72,
+      "words": [
+        0.08,
+        0.32,
+        0.64,
+        0.8,
+        0.96,
+        1.28,
+        1.44,
+        1.84,
+        2.24,
+        2.48,
+        2.72,
+        2.96,
+        3.6
       ]
     },
     {
@@ -3583,7 +7749,13 @@
           "star": false,
           "from": [
             "images"
-          ]
+          ],
+          "src": "assets/b190-0.jpg",
+          "credit": "watch.plex.tv",
+          "source": "https://watch.plex.tv/show/hardcore-pawn/season/8",
+          "w": 1920,
+          "h": 1080,
+          "unchecked": true
         }
       ],
       "figure": {
@@ -3591,7 +7763,17 @@
         "label": "Hardcore Pawn, 2010 to 2015",
         "at": 3,
         "suffix": " seasons"
-      }
+      },
+      "vo": "vo/b190.flac",
+      "vo_dur": 2.465,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.88,
+        1.28,
+        1.6
+      ]
     },
     {
       "seg": "line",
@@ -3603,7 +7785,13 @@
           "star": false,
           "from": [
             "images"
-          ]
+          ],
+          "src": "assets/b191-0.jpg",
+          "credit": "www.themoviedb.org",
+          "source": "https://www.themoviedb.org/tv/33478-hardcore-pawn/images/posters",
+          "w": 1867,
+          "h": 2800,
+          "unchecked": true
         },
         {
           "kind": "photo",
@@ -3612,8 +7800,31 @@
             "tmdb",
             "images"
           ],
-          "at": 9
+          "at": 9,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b191.flac",
+      "vo_dur": 5.44,
+      "words": [
+        0.08,
+        0.52,
+        0.64,
+        1.28,
+        1.52,
+        1.84,
+        2,
+        2.4,
+        2.56,
+        2.72,
+        2.96,
+        3.2,
+        3.44,
+        3.52,
+        3.68,
+        3.84,
+        4.08,
+        4.4
       ]
     },
     {
@@ -3626,8 +7837,26 @@
           "star": false,
           "from": [
             "images"
-          ]
+          ],
+          "src": "assets/b192-0.jpg",
+          "credit": "books.apple.com",
+          "source": "https://books.apple.com/us/book/for-what-its-worth/id582456445",
+          "w": 1200,
+          "h": 630,
+          "unchecked": true
         }
+      ],
+      "vo": "vo/b192.flac",
+      "vo_dur": 2.24,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.64,
+        0.88,
+        1.04,
+        1.2,
+        1.36
       ]
     },
     {
@@ -3640,8 +7869,27 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "src": "assets/b193-0.jpg",
+          "credit": "www.youtube.com",
+          "source": "https://www.youtube.com/watch?v=6YHYQIRmOGs",
+          "w": 1280,
+          "h": 720,
+          "unchecked": true,
+          "focus": {
+            "x": 0.778,
+            "y": 0.407
+          },
+          "face": 0.66
         }
+      ],
+      "vo": "vo/b193.flac",
+      "vo_dur": 1.54,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.72
       ]
     },
     {
@@ -3654,7 +7902,13 @@
           "star": false,
           "from": [
             "images"
-          ]
+          ],
+          "src": "assets/b194-0.jpg",
+          "credit": "peacocktv.com",
+          "source": "https://www.peacocktv.com/watch-online/tv/jerry-springer/5518464332211129112",
+          "w": 2800,
+          "h": 1575,
+          "unchecked": true
         },
         {
           "kind": "photo",
@@ -3663,8 +7917,41 @@
           "from": [
             "images"
           ],
-          "at": 14
+          "at": 14,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b194.flac",
+      "vo_dur": 8.345,
+      "words": [
+        0.08,
+        0.38,
+        0.7,
+        0.94,
+        1.1,
+        1.26,
+        1.42,
+        1.82,
+        2.06,
+        2.22,
+        2.7,
+        2.94,
+        3.18,
+        3.66,
+        4.14,
+        4.3,
+        4.46,
+        4.665,
+        4.905,
+        5.145,
+        5.305,
+        5.385,
+        5.545,
+        5.865,
+        6.425,
+        6.665,
+        6.825,
+        7.225
       ]
     },
     {
@@ -3677,8 +7964,27 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "src": "assets/b195-0.jpg",
+          "credit": "pawndetroit.com",
+          "source": "https://pawndetroit.com/store-shop/Autographed-Headshot-Photo-of-Les-Gold-p71251037",
+          "w": 1200,
+          "h": 1500,
+          "unchecked": true,
+          "focus": {
+            "x": 0.411,
+            "y": 0.393
+          },
+          "face": 0.69
         }
+      ],
+      "vo": "vo/b195.flac",
+      "vo_dur": 1.84,
+      "words": [
+        0.08,
+        0.4,
+        0.64,
+        0.88
       ]
     },
     {
@@ -3691,8 +7997,39 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "src": "assets/b196-0.jpg",
+          "credit": "imdb.com",
+          "source": "https://www.imdb.com/title/tt29611142/mediaviewer/rm3051771393/",
+          "w": 2085,
+          "h": 2085,
+          "unchecked": true,
+          "focus": {
+            "x": 0.513,
+            "y": 0.336
+          },
+          "face": 0.71
         }
+      ],
+      "vo": "vo/b196.flac",
+      "vo_dur": 4.72,
+      "words": [
+        0.08,
+        0.4,
+        0.64,
+        0.8,
+        0.96,
+        1.2,
+        1.36,
+        1.52,
+        1.92,
+        2.08,
+        2.24,
+        2.68,
+        2.8,
+        2.96,
+        3.2,
+        3.6
       ]
     },
     {
@@ -3705,7 +8042,13 @@
           "star": false,
           "from": [
             "images"
-          ]
+          ],
+          "src": "assets/b197-0.jpg",
+          "credit": "www.pinterest.com",
+          "source": "https://www.pinterest.com/pin/pawn-shop-decor-ideas--100275529199125675/",
+          "w": 736,
+          "h": 552,
+          "unchecked": true
         },
         {
           "kind": "photo",
@@ -3714,8 +8057,39 @@
             "tmdb",
             "images"
           ],
-          "at": 13
+          "at": 13,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b197.flac",
+      "vo_dur": 12.155,
+      "words": [
+        0.08,
+        0.48,
+        0.72,
+        0.88,
+        1.36,
+        2.16,
+        2.8,
+        3.12,
+        3.28,
+        3.52,
+        3.68,
+        4,
+        4.295,
+        4.695,
+        5.015,
+        5.255,
+        5.415,
+        6.615,
+        8.055,
+        8.215,
+        9.175,
+        9.895,
+        10.135,
+        10.535,
+        10.855,
+        11.175
       ]
     },
     {
@@ -3728,8 +8102,35 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "src": "assets/b198-0.jpg",
+          "credit": "www.muhalif.com.tr",
+          "source": "https://www.muhalif.com.tr/bilgi-noktasi/les-gold-kimdir-kac-yasinda-serveti-ne-kadar-les-gold-oldu-mu/707446",
+          "w": 1280,
+          "h": 720,
+          "unchecked": true,
+          "focus": {
+            "x": 0.57,
+            "y": 0.363
+          },
+          "face": 0.69
         }
+      ],
+      "vo": "vo/b198.flac",
+      "vo_dur": 3.66,
+      "words": [
+        0.08,
+        0.38,
+        0.7,
+        0.86,
+        1.02,
+        1.18,
+        1.42,
+        1.5,
+        1.82,
+        2.06,
+        2.38,
+        2.62
       ]
     },
     {
@@ -3742,7 +8143,18 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "src": "assets/b199-0.jpg",
+          "credit": "watch.plex.tv",
+          "source": "https://watch.plex.tv/show/hardcore-pawn/season/6",
+          "w": 1280,
+          "h": 1920,
+          "unchecked": true,
+          "focus": {
+            "x": 0.293,
+            "y": 0.226
+          },
+          "face": 0.65
         },
         {
           "kind": "photo",
@@ -3751,8 +8163,35 @@
             "tmdb",
             "images"
           ],
-          "at": 11
+          "at": 11,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b199.flac",
+      "vo_dur": 4.935,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.8,
+        0.96,
+        1.12,
+        1.2,
+        1.36,
+        1.52,
+        1.76,
+        1.84,
+        2,
+        2.24,
+        2.4,
+        2.48,
+        2.72,
+        3.04,
+        3.28,
+        3.52,
+        3.68,
+        3.84,
+        4
       ]
     },
     {
@@ -3765,8 +8204,25 @@
           "star": false,
           "from": [
             "images"
-          ]
+          ],
+          "src": "assets/b200-0.jpg",
+          "credit": "ezpawn.com",
+          "source": "https://ezpawn.com/pawnderings/the-history-of-pawn-shops-national-pawnbrokers-day/",
+          "w": 2800,
+          "h": 1867,
+          "unchecked": true
         }
+      ],
+      "vo": "vo/b200.flac",
+      "vo_dur": 2.64,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        0.72,
+        0.8,
+        1.2,
+        1.44
       ]
     },
     {
@@ -3779,7 +8235,18 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "src": "assets/b201-0.jpg",
+          "credit": "julietrome.de",
+          "source": "https://julietrome.de/les-gold/",
+          "w": 1920,
+          "h": 1080,
+          "unchecked": true,
+          "focus": {
+            "x": 0.508,
+            "y": 0.516
+          },
+          "face": 0.69
         },
         {
           "kind": "photo",
@@ -3788,8 +8255,57 @@
           "from": [
             "images"
           ],
-          "at": 20
+          "at": 20,
+          "src": "assets/b201-1.jpg",
+          "credit": "jimspawnshop.com",
+          "source": "https://jimspawnshop.com/pawn/",
+          "w": 1200,
+          "h": 604,
+          "unchecked": true
         }
+      ],
+      "vo": "vo/b201.flac",
+      "vo_dur": 11.595,
+      "words": [
+        0.08,
+        0.32,
+        0.72,
+        0.88,
+        1.12,
+        1.52,
+        1.68,
+        2.16,
+        2.32,
+        2.64,
+        3.04,
+        3.28,
+        3.68,
+        4.64,
+        4.8,
+        5.04,
+        5.28,
+        5.44,
+        5.6,
+        6,
+        6.16,
+        6.4,
+        6.64,
+        6.8,
+        6.96,
+        7.12,
+        7.36,
+        7.68,
+        8,
+        8.16,
+        8.24,
+        8.4,
+        9.12,
+        9.44,
+        9.68,
+        9.84,
+        10.08,
+        10.4,
+        10.56
       ]
     },
     {
@@ -3802,8 +8318,27 @@
           "star": false,
           "from": [
             "images"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b202.flac",
+      "vo_dur": 4.48,
+      "words": [
+        0.08,
+        0.56,
+        0.88,
+        1.04,
+        1.2,
+        1.36,
+        1.76,
+        1.92,
+        2.08,
+        2.32,
+        2.56,
+        2.8,
+        3.04,
+        3.28
       ]
     },
     {
@@ -3816,7 +8351,18 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "src": "assets/b203-0.jpg",
+          "credit": "www.imdb.com",
+          "source": "https://www.imdb.com/name/nm3960771/bio/",
+          "w": 1000,
+          "h": 750,
+          "unchecked": true,
+          "focus": {
+            "x": 0.3,
+            "y": 0.313
+          },
+          "face": 0.66
         },
         {
           "kind": "photo",
@@ -3825,8 +8371,43 @@
             "tmdb",
             "images"
           ],
-          "at": 10
+          "at": 10,
+          "src": "assets/b203-1.jpg",
+          "credit": "www.celebritynetworth.com",
+          "source": "https://www.celebritynetworth.com/richest-celebrities/actors/ashley-gold-net-worth/",
+          "w": 1024,
+          "h": 690,
+          "unchecked": true,
+          "focus": {
+            "x": 0.393,
+            "y": 0.341
+          },
+          "face": 0.7
         }
+      ],
+      "vo": "vo/b203.flac",
+      "vo_dur": 4.96,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        0.72,
+        0.96,
+        1.2,
+        1.36,
+        1.52,
+        1.68,
+        1.76,
+        2,
+        2.24,
+        2.48,
+        2.64,
+        2.88,
+        3.04,
+        3.28,
+        3.44,
+        3.76,
+        3.92
       ]
     },
     {
@@ -3839,8 +8420,29 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "src": "assets/b204-0.jpg",
+          "credit": "charitybuzz.com",
+          "source": "https://www.charitybuzz.com/catalog_items/auction-virtually-meet-cast-of-hardcore-pawn-seth-gold-2735511",
+          "w": 1536,
+          "h": 2048,
+          "unchecked": true,
+          "focus": {
+            "x": 0.541,
+            "y": 0.408
+          },
+          "face": 0.74
         }
+      ],
+      "vo": "vo/b204.flac",
+      "vo_dur": 2.935,
+      "words": [
+        0.08,
+        0.32,
+        0.64,
+        1.2,
+        1.44,
+        1.68
       ]
     },
     {
@@ -3853,7 +8455,13 @@
           "star": false,
           "from": [
             "images"
-          ]
+          ],
+          "src": "assets/b205-0.jpg",
+          "credit": "www.fox2detroit.com",
+          "source": "https://www.fox2detroit.com/video/1504099",
+          "w": 1280,
+          "h": 720,
+          "unchecked": true
         },
         {
           "kind": "photo",
@@ -3862,8 +8470,43 @@
             "tmdb",
             "images"
           ],
-          "at": 10
+          "at": 10,
+          "src": "assets/b205-1.jpg",
+          "credit": "imdb.com",
+          "source": "https://www.imdb.com/title/tt29611142/",
+          "w": 1000,
+          "h": 1000,
+          "unchecked": true,
+          "focus": {
+            "x": 0.511,
+            "y": 0.337
+          },
+          "face": 0.71
         }
+      ],
+      "vo": "vo/b205.flac",
+      "vo_dur": 5.2,
+      "words": [
+        0.08,
+        0.4,
+        0.8,
+        1.04,
+        1.12,
+        1.28,
+        1.52,
+        1.68,
+        2,
+        2.08,
+        2.32,
+        2.48,
+        2.56,
+        2.72,
+        3.2,
+        3.36,
+        3.52,
+        3.68,
+        3.84,
+        4
       ]
     },
     {
@@ -3876,7 +8519,8 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "tries": 1
         },
         {
           "kind": "photo",
@@ -3885,8 +8529,37 @@
           "from": [
             "images"
           ],
-          "at": 10
+          "at": 10,
+          "src": "assets/b206-1.jpg",
+          "credit": "foursquare.com",
+          "source": "https://foursquare.com/hardcorepawn",
+          "w": 600,
+          "h": 600,
+          "unchecked": true
         }
+      ],
+      "vo": "vo/b206.flac",
+      "vo_dur": 4.91,
+      "words": [
+        0.08,
+        0.48,
+        0.64,
+        0.8,
+        0.96,
+        1.2,
+        1.52,
+        1.68,
+        1.84,
+        2,
+        2.24,
+        2.48,
+        2.88,
+        3.04,
+        3.28,
+        3.6,
+        3.76,
+        3.92,
+        4
       ]
     },
     {
@@ -3904,8 +8577,35 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "src": "assets/b208-0.jpg",
+          "credit": "charitybuzz.com",
+          "source": "https://www.charitybuzz.com/catalog_items/auction-virtually-meet-cast-of-hardcore-pawn-seth-gold-2992316",
+          "w": 1000,
+          "h": 1409,
+          "unchecked": true,
+          "focus": {
+            "x": 0.501,
+            "y": 0.299
+          },
+          "face": 0.61
         }
+      ],
+      "vo": "vo/b208.flac",
+      "vo_dur": 3.685,
+      "words": [
+        0.08,
+        0.48,
+        0.56,
+        0.8,
+        1.04,
+        1.2,
+        1.36,
+        1.52,
+        1.68,
+        2,
+        2.4,
+        2.72
       ]
     },
     {
@@ -3918,7 +8618,8 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "tries": 1
         },
         {
           "kind": "photo",
@@ -3929,8 +8630,50 @@
             "tmdb",
             "images"
           ],
-          "at": 16
+          "at": 16,
+          "src": "assets/b209-1.jpg",
+          "credit": "Fox News",
+          "source": "https://www.foxnews.com/entertainment/hardcore-pawns-ashley-gold-keeps-rowdy-cast-mates-in-line",
+          "w": 896,
+          "h": 500,
+          "unchecked": true
         }
+      ],
+      "vo": "vo/b209.flac",
+      "vo_dur": 9.2,
+      "words": [
+        0.08,
+        0.4,
+        0.48,
+        0.8,
+        0.88,
+        1.12,
+        1.44,
+        1.52,
+        1.92,
+        2.56,
+        2.64,
+        2.8,
+        2.96,
+        3.04,
+        3.2,
+        3.36,
+        3.52,
+        3.76,
+        4.56,
+        4.72,
+        4.88,
+        5.12,
+        5.36,
+        5.52,
+        5.84,
+        6.48,
+        6.64,
+        6.96,
+        7.12,
+        7.36,
+        7.68,
+        8.24
       ]
     },
     {
@@ -3945,8 +8688,15 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b210.flac",
+      "vo_dur": 1.44,
+      "words": [
+        0.08,
+        0.48
       ]
     },
     {
@@ -3961,7 +8711,13 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "src": "assets/b211-0.jpg",
+          "credit": "passion.thetearooms.org",
+          "source": "https://passion.thetearooms.org/ashley-broad-who-is-les-golds-wife-all-you-need-to-know-about-lili-gold/",
+          "w": 760,
+          "h": 550,
+          "unchecked": true
         },
         {
           "kind": "photo",
@@ -3972,8 +8728,35 @@
             "tmdb",
             "images"
           ],
-          "at": 9
+          "at": 9,
+          "src": "assets/b211-1.jpg",
+          "credit": "www.motortrend.com",
+          "source": "https://www.motortrend.com/features/celebrity-drive-seth-gold-hardcore-pawn",
+          "w": 2048,
+          "h": 1360
         }
+      ],
+      "vo": "vo/b211.flac",
+      "vo_dur": 5.845,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        0.64,
+        0.88,
+        1.04,
+        1.553,
+        1.905,
+        2.385,
+        2.705,
+        2.945,
+        3.265,
+        3.425,
+        3.665,
+        3.985,
+        4.225,
+        4.465,
+        4.625
       ]
     },
     {
@@ -3988,8 +8771,20 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "src": "assets/b212-0.jpg",
+          "credit": "yahoo.com",
+          "source": "https://www.yahoo.com/news/fathers-day-gift-ideas-ashley-141813416.html",
+          "w": 900,
+          "h": 675,
+          "unchecked": true
         }
+      ],
+      "vo": "vo/b212.flac",
+      "vo_dur": 1.42,
+      "words": [
+        0.08,
+        0.38
       ]
     },
     {
@@ -4002,8 +8797,29 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b213.flac",
+      "vo_dur": 4.48,
+      "words": [
+        0.08,
+        0.4,
+        0.64,
+        0.8,
+        0.96,
+        1.2,
+        1.44,
+        1.6,
+        1.84,
+        2,
+        2.24,
+        2.48,
+        2.64,
+        2.88,
+        3.04,
+        3.36
       ]
     },
     {
@@ -4016,8 +8832,20 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b214.flac",
+      "vo_dur": 2.735,
+      "words": [
+        0.08,
+        0.48,
+        0.72,
+        0.88,
+        1.04,
+        1.28,
+        1.52
       ]
     },
     {
@@ -4032,8 +8860,34 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "src": "assets/b215-0.jpg",
+          "credit": "school.oaktree-lodge.co.uk",
+          "source": "https://school.oaktree-lodge.co.uk/ashley-from-hardcore-pawn-husband/",
+          "w": 691,
+          "h": 557,
+          "unchecked": true
         }
+      ],
+      "vo": "vo/b215.flac",
+      "vo_dur": 4.96,
+      "words": [
+        0.08,
+        0.4,
+        0.64,
+        0.8,
+        1.12,
+        1.44,
+        1.68,
+        2.24,
+        2.4,
+        2.72,
+        2.88,
+        3.04,
+        3.2,
+        3.36,
+        3.68,
+        3.92
       ]
     },
     {
@@ -4046,7 +8900,8 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "tries": 1
         },
         {
           "kind": "photo",
@@ -4057,8 +8912,35 @@
             "tmdb",
             "images"
           ],
-          "at": 11
+          "at": 11,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b216.flac",
+      "vo_dur": 7.635,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.64,
+        0.88,
+        1.04,
+        1.36,
+        1.6,
+        1.84,
+        2.24,
+        2.48,
+        2.72,
+        2.88,
+        3.12,
+        3.28,
+        4.56,
+        4.8,
+        5.12,
+        5.52,
+        5.76,
+        6.16,
+        6.4
       ]
     },
     {
@@ -4071,7 +8953,8 @@
           "star": false,
           "from": [
             "images"
-          ]
+          ],
+          "tries": 1
         },
         {
           "kind": "photo",
@@ -4080,8 +8963,44 @@
             "tmdb",
             "images"
           ],
-          "at": 10
+          "at": 10,
+          "src": "assets/b217-1.jpg",
+          "credit": "movieweb.com",
+          "source": "https://movieweb.com/tv/hardcore-pawn/",
+          "w": 1080,
+          "h": 1080,
+          "unchecked": true,
+          "focus": {
+            "x": 0.649,
+            "y": 0.288
+          },
+          "face": 0.76
         }
+      ],
+      "vo": "vo/b217.flac",
+      "vo_dur": 6.72,
+      "words": [
+        0.08,
+        0.56,
+        0.88,
+        1.04,
+        1.2,
+        1.44,
+        1.6,
+        1.76,
+        2,
+        2.4,
+        2.8,
+        3.12,
+        3.36,
+        3.52,
+        4.08,
+        4.48,
+        4.8,
+        4.96,
+        5.2,
+        5.44,
+        5.68
       ]
     },
     {
@@ -4094,7 +9013,8 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "tries": 1
         },
         {
           "kind": "photo",
@@ -4105,8 +9025,36 @@
             "tmdb",
             "images"
           ],
-          "at": 9
+          "at": 9,
+          "src": "assets/b218-1.jpg",
+          "credit": "imdb.com",
+          "source": "https://www.imdb.com/title/tt1674417/",
+          "w": 1000,
+          "h": 1409,
+          "unchecked": true
         }
+      ],
+      "vo": "vo/b218.flac",
+      "vo_dur": 5.215,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.64,
+        0.88,
+        1.04,
+        1.12,
+        1.44,
+        1.68,
+        1.92,
+        2.16,
+        2.8,
+        3.36,
+        3.52,
+        3.68,
+        3.92,
+        4.08,
+        4.24
       ]
     },
     {
@@ -4119,7 +9067,13 @@
           "star": false,
           "from": [
             "images"
-          ]
+          ],
+          "src": "assets/b219-0.jpg",
+          "credit": "wealthydriver.com",
+          "source": "https://www.wealthydriver.com/road/how-school-pickup-lines-became-americas-slowest-traffic-system",
+          "w": 1920,
+          "h": 1080,
+          "unchecked": true
         },
         {
           "kind": "photo",
@@ -4130,8 +9084,44 @@
             "tmdb",
             "images"
           ],
-          "at": 13
+          "at": 13,
+          "src": "assets/b219-1.jpg",
+          "credit": "primevideo.com",
+          "source": "https://www.primevideo.com/detail/0K6CZRWLLANT0I2WCAFDJ9PGVF/",
+          "w": 1600,
+          "h": 1200,
+          "unchecked": true
         }
+      ],
+      "vo": "vo/b219.flac",
+      "vo_dur": 9.2,
+      "words": [
+        0.08,
+        0.4,
+        0.64,
+        1.36,
+        1.68,
+        1.92,
+        2.08,
+        2.24,
+        2.56,
+        2.88,
+        3.04,
+        3.28,
+        4.24,
+        4.56,
+        4.96,
+        5.28,
+        5.44,
+        6.32,
+        6.48,
+        6.8,
+        7.04,
+        7.2,
+        7.44,
+        7.6,
+        7.68,
+        7.84
       ]
     },
     {
@@ -4146,8 +9136,18 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "tries": 1
         }
+      ],
+      "vo": "vo/b220.flac",
+      "vo_dur": 2.24,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.8,
+        1.04
       ]
     },
     {
@@ -4160,8 +9160,31 @@
           "star": false,
           "from": [
             "images"
-          ]
+          ],
+          "src": "assets/b221-0.jpg",
+          "credit": "solskc.com",
+          "source": "https://solskc.com/services/",
+          "w": 2800,
+          "h": 1869,
+          "unchecked": true
         }
+      ],
+      "vo": "vo/b221.flac",
+      "vo_dur": 4.005,
+      "words": [
+        0.08,
+        0.32,
+        0.48,
+        0.64,
+        0.88,
+        1.04,
+        1.2,
+        1.44,
+        1.84,
+        2.16,
+        2.4,
+        2.72,
+        3.04
       ]
     },
     {
@@ -4174,7 +9197,18 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "src": "assets/b222-0.jpg",
+          "credit": "panasiabiz.com",
+          "source": "https://panasiabiz.com/59882/no-les-gold-is-not-dead-how-the-american-pawnbroker-survived-a-fake-death-hoax/",
+          "w": 1280,
+          "h": 720,
+          "unchecked": true,
+          "focus": {
+            "x": 0.621,
+            "y": 0.429
+          },
+          "face": 0.75
         },
         {
           "kind": "photo",
@@ -4183,8 +9217,50 @@
             "tmdb",
             "images"
           ],
-          "at": 18
+          "at": 18,
+          "tries": 1
         }
+      ],
+      "vo": "vo/b222.flac",
+      "vo_dur": 7.92,
+      "words": [
+        0.08,
+        0.4,
+        0.56,
+        0.8,
+        1.04,
+        1.2,
+        1.52,
+        1.76,
+        1.92,
+        2.08,
+        2.24,
+        2.32,
+        2.48,
+        2.72,
+        2.88,
+        3.12,
+        3.28,
+        3.52,
+        3.68,
+        3.76,
+        3.92,
+        4.24,
+        4.48,
+        4.72,
+        4.96,
+        5.04,
+        5.28,
+        5.52,
+        5.68,
+        5.84,
+        6.08,
+        6.16,
+        6.32,
+        6.56,
+        6.72,
+        6.8,
+        6.96
       ]
     },
     {
@@ -4199,12 +9275,21 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "tries": 1
         }
       ],
       "kinetic": {
         "text": "I'm taking Rich."
-      }
+      },
+      "vo": "vo/b223.flac",
+      "vo_dur": 2,
+      "words": [
+        0.08,
+        0.4,
+        0.64,
+        1.04
+      ]
     },
     {
       "seg": "outro",
@@ -4218,8 +9303,30 @@
           "from": [
             "tmdb",
             "images"
-          ]
+          ],
+          "src": "assets/b224-0.jpg",
+          "credit": "primevideo.com",
+          "source": "https://www.primevideo.com/-/es/detail/0U71MDZMBB53IE7PKMTR556QN2/",
+          "w": 1600,
+          "h": 1200,
+          "unchecked": true
         }
+      ],
+      "vo": "vo/b224.flac",
+      "vo_dur": 4.43,
+      "words": [
+        0.08,
+        0.56,
+        0.72,
+        0.88,
+        1.84,
+        2.08,
+        2.4,
+        2.72,
+        2.8,
+        2.96,
+        3.28,
+        3.68
       ]
     }
   ],
@@ -4248,5 +9355,6 @@
       "Bathed in the Light\nKevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/",
       "Salty Ditty\nKevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/"
     ]
-  }
+  },
+  "rejected": []
 }
