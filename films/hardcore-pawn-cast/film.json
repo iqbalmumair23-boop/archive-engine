@@ -1,0 +1,4252 @@
+{
+  "title": "What Really Happened to the Cast of Hardcore Pawn?",
+  "star": {
+    "name": "Les Gold",
+    "era": [
+      2009,
+      2016
+    ],
+    "tmdb": 2995860
+  },
+  "look": {
+    "grain": 0.06,
+    "vignette": 0.45
+  },
+  "beats": [
+    {
+      "seg": "hook",
+      "text": "Ashley Gold quit her father's pawnshop twice.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Ashley Gold Hardcore Pawn",
+          "who": "Ashley Gold",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        }
+      ],
+      "lower": {
+        "name": "Ashley Gold",
+        "role": "Jewelry department, Hardcore Pawn"
+      },
+      "kinetic": {
+        "text": "What Really Happened to the Cast of Hardcore Pawn?",
+        "kind": "title",
+        "dur": 4.5
+      }
+    },
+    {
+      "seg": "hook",
+      "text": "The first time, they got a whole season finale out of it.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Hardcore Pawn I Quit",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ],
+      "mode": "offair",
+      "truth": "May 2011: / Ashley quits on the season three finale."
+    },
+    {
+      "seg": "hook",
+      "text": "The second time, a reporter from Detroit went to see how she was doing, and Ashley wanted to talk about driving the carpool.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "school carpool line minivans",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Ashley Gold Broad truTV",
+          "who": "Ashley Gold",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ],
+          "at": 12
+        }
+      ]
+    },
+    {
+      "seg": "hook",
+      "text": "Now, if you remember that woman standing behind the jewelry counter, pointing a finger at somebody twice her size, try picturing her in a line of minivans outside an elementary school.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "school pickup line cars",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "jewelry display case diamonds",
+          "star": false,
+          "from": [
+            "images"
+          ],
+          "at": 16
+        }
+      ],
+      "split": {
+        "left": "THE JEWELRY COUNTER",
+        "right": "THE CARPOOL LINE",
+        "left_text": "Pointing a finger at a customer twice her size",
+        "right_text": "President of the PTO",
+        "diagonal": true
+      }
+    },
+    {
+      "seg": "hook",
+      "text": "She was president of the PTO.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "PTO school meeting parents",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "hook",
+      "text": "That's my favorite piece of information I turned up looking for these people.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Ashley Gold Hardcore Pawn",
+          "who": "Ashley Gold",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "hook",
+      "text": "Although I do feel a little sorry for whoever had to negotiate the price of the school pictures.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "school carpool line minivans",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "fans taking photo with celebrity",
+          "star": false,
+          "from": [
+            "images"
+          ],
+          "at": 9
+        }
+      ]
+    },
+    {
+      "seg": "hook",
+      "text": "There's a reason I want to start with Ashley.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Ashley Gold jewelry designer",
+          "who": "Ashley Gold",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "hook",
+      "text": "For years, Hardcore Pawn had us arguing over which one of those kids deserved to take over from Les.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Les Gold Hardcore Pawn",
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Les Gold Seth Gold Ashley Gold",
+          "from": [
+            "tmdb",
+            "images"
+          ],
+          "at": 10
+        }
+      ]
+    },
+    {
+      "seg": "hook",
+      "text": "Seth figured he could run the place better.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Seth Gold Hardcore Pawn",
+          "who": "Seth Gold",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        }
+      ],
+      "lower": {
+        "name": "Seth Gold",
+        "role": "Co-owner, American Jewelry and Loan"
+      }
+    },
+    {
+      "seg": "hook",
+      "text": "Ashley figured a good portion of the place was hers to run already.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Ashley Gold Pawn Chick",
+          "who": "Ashley Gold",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "hook",
+      "text": "And Les, as far as I could tell, was planning on living to a hundred and forty and opening up again the following morning.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Les Gold pawnbroker",
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Les Gold Hardcore Pawn",
+          "from": [
+            "tmdb",
+            "images"
+          ],
+          "at": 12
+        }
+      ],
+      "lower": {
+        "name": "Les Gold",
+        "role": "Owner, American Jewelry and Loan"
+      }
+    },
+    {
+      "seg": "hook",
+      "text": "Well, we've had over a decade to see how that turned out.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "school carpool line minivans",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "hook",
+      "text": "One of those kids still goes to work with Dad.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Les Gold American Jewelry and Loan",
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "hook",
+      "text": "The other built a business you can visit right now without leaving your chair.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Rich Pyle Hardcore Pawn",
+          "who": "Rich Pyle",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "hook",
+      "text": "And the guy I'd have picked to run the floor if all three of them went on vacation?",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Seth Gold Hardcore Pawn",
+          "who": "Seth Gold",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Hardcore Pawn cast",
+          "star": false,
+          "from": [
+            "images"
+          ],
+          "at": 9
+        }
+      ],
+      "lower": {
+        "name": "Rich Pyle",
+        "role": "Store manager, American Jewelry and Loan"
+      }
+    },
+    {
+      "seg": "hook",
+      "text": "He was gone before the series even finished.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Rich Pyle Hardcore Pawn",
+          "who": "Rich Pyle",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "hook",
+      "text": "Years later, one of his coworkers offered an explanation that made me go back and look at Rich Pyle a little differently.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Rich Pyle",
+          "who": "Rich Pyle",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "pawn shop counter",
+          "star": false,
+          "from": [
+            "images"
+          ],
+          "at": 11
+        }
+      ]
+    },
+    {
+      "seg": "hook",
+      "text": "We'll get to Rich.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Rich Pyle Meltdown National Geographic",
+          "who": "Rich Pyle",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "hook",
+      "text": "First, I want you to hear what Ashley said about the job she walked away from.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Ashley Gold Hardcore Pawn",
+          "who": "Ashley Gold",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "chapter",
+      "title": "Ashley's Side of the Counter",
+      "year": "2016"
+    },
+    {
+      "seg": "line",
+      "text": "In March of 2016, Ashley sat down with Karen Drew from Local 4 in Detroit.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Karen Drew Local 4 WDIV",
+          "who": "Karen Drew",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        }
+      ],
+      "lower": {
+        "name": "Karen Drew",
+        "role": "Reporter, Local 4 Detroit"
+      },
+      "year": 2016
+    },
+    {
+      "seg": "line",
+      "text": "And there's a little bit of that interview I wish they'd run every time somebody puts up another compilation of Ashley losing her temper.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Ashley Gold Broad truTV",
+          "who": "Ashley Gold",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Ashley Gold Hardcore Pawn",
+          "who": "Ashley Gold",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ],
+          "at": 12
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "She said this.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Ashley Gold Broad truTV",
+          "who": "Ashley Gold",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "quote",
+      "text": "I thought this is what I was going to do forever.",
+      "quote": "I thought this is what I was going to do forever.",
+      "by": "Ashley Gold, Local 4 Detroit",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Ashley Gold Local 4 interview",
+          "who": "Ashley Gold",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Ashley Gold Hardcore Pawn",
+          "who": "Ashley Gold",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "I believe her.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Ashley Gold jewelry designer",
+          "who": "Ashley Gold",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Go back to season three.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Hardcore Pawn Ashley quits",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ],
+      "year": 2011,
+      "mode": "onair"
+    },
+    {
+      "seg": "line",
+      "text": "The episode is called I Quit.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Ashley Gold Hardcore Pawn",
+          "who": "Ashley Gold",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        }
+      ],
+      "kinetic": {
+        "text": "I Quit."
+      }
+    },
+    {
+      "seg": "line",
+      "text": "It was the season finale, and Les and Seth went head to head with Ashley in a battle over who was in control.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Hardcore Pawn I Quit",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Ashley Gold jewelry designer",
+          "who": "Ashley Gold",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ],
+          "at": 12
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "You watch a family argument like that and you already know how the next season's going to go.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Ashley Gold Pawn Chick",
+          "who": "Ashley Gold",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "school pickup line cars",
+          "star": false,
+          "from": [
+            "images"
+          ],
+          "at": 9
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Give her a little time.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "jewelry designer workbench",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Somebody'll call somebody.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Karen Drew Local 4 WDIV",
+          "who": "Karen Drew",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Pretty soon there'll be a customer at the jewelry counter who wants eight hundred dollars for something Seth thinks is worth seventy-five, and here comes Ashley around the corner.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Ashley Gold Pawn Chick",
+          "who": "Ashley Gold",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Seth Gold American Jewelry and Loan",
+          "who": "Seth Gold",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ],
+          "at": 14
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "And sure enough, she came back.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Detroit television news studio",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ],
+      "kinetic": {
+        "text": "She came back."
+      }
+    },
+    {
+      "seg": "line",
+      "text": "That's the trouble with watching a family on television for five years.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Hardcore Pawn truTV",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "You begin to think you know what they'll do every time.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Ashley Gold Hardcore Pawn",
+          "who": "Ashley Gold",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "By the time Ashley spoke to Local 4, she'd made a change that stuck.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Ashley Gold Hardcore Pawn",
+          "who": "Ashley Gold",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "She told them about the toll the job had taken on her health and her family life.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Ashley Gold Broad truTV",
+          "who": "Ashley Gold",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Ashley Gold jewelry designer",
+          "who": "Ashley Gold",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ],
+          "at": 8
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "She'd been in the business her whole life, loved doing it, and had reached a point where something had to give.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Ashley Gold Pawn Chick",
+          "who": "Ashley Gold",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "school pickup line cars",
+          "star": false,
+          "from": [
+            "images"
+          ],
+          "at": 10
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Now I owe Ashley a small apology here.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Ashley Gold Broad truTV",
+          "who": "Ashley Gold",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "If you'd asked me during the original run who I'd least like to spend eight hours beside at that counter, I'd have said Ashley before you finished the question.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Ashley Gold jewelry designer",
+          "who": "Ashley Gold",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "pawn shop jewelry counter",
+          "star": false,
+          "from": [
+            "images"
+          ],
+          "at": 14
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "She had a way of getting the last word in when the customer was already halfway to the parking lot.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "pawn shop interior Detroit",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "jewelry designer workbench",
+          "star": false,
+          "from": [
+            "images"
+          ],
+          "at": 10
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Ashley, you won.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Ashley Gold Pawn Chick",
+          "who": "Ashley Gold",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Let the man go home.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Karen Drew Local 4 WDIV",
+          "who": "Karen Drew",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "But look at the deal she got on that show.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "pawn shop customer counter",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "When Les dug his heels in over fifty bucks, we'd lean forward a little.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Les Gold truTV",
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Here we go.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Detroit television news studio",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "The old man's going to give us a lesson in business.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Les Gold interview",
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "When Ashley dug hers in, how long did it take before you found yourself wondering what kind of mood she was in today?",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Ashley Gold Hardcore Pawn",
+          "who": "Ashley Gold",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "engagement ring jewelry case",
+          "star": false,
+          "from": [
+            "images"
+          ],
+          "at": 12
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "I did it.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Ashley Gold Hardcore Pawn",
+          "who": "Ashley Gold",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "And once you catch yourself doing it, a few of those old episodes get a little uncomfortable.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Ashley Gold Broad truTV",
+          "who": "Ashley Gold",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Ashley Gold jewelry designer",
+          "who": "Ashley Gold",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ],
+          "at": 8
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "There's a perfectly good reason somebody might want to take all that experience selling jewelry and go someplace where she'd get to decide how people saw her.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "gold rings jewelry store",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Ashley Gold Pawn Chick",
+          "who": "Ashley Gold",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ],
+          "at": 14
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "At first, she ran an online business called Pawnchick Shopping.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Ashley Gold Pawn Chick",
+          "who": "Ashley Gold",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        }
+      ],
+      "year": 2016
+    },
+    {
+      "seg": "line",
+      "text": "Think about that name for a minute.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "school pickup line cars",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Even after she'd left the building, she was still taking a little piece of the pawnshop with her.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "jewelry designer workbench",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Karen Drew Local 4 WDIV",
+          "who": "Karen Drew",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ],
+          "at": 9
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "A year later, she went on Fox 2 in Detroit to show off jewelry she was designing.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Fox 2 Detroit studio",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Ashley Gold jewelry designer",
+          "who": "Ashley Gold",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ],
+          "at": 8
+        }
+      ],
+      "year": 2017
+    },
+    {
+      "seg": "line",
+      "text": "This time the address was AshleyGold.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Ashley Gold Broad truTV",
+          "who": "Ashley Gold",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "com.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Detroit television news studio",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "That's a pretty good name for a jeweler.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Ashley Gold Hardcore Pawn",
+          "who": "Ashley Gold",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "I don't know why it took anybody a year.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Ashley Gold Broad truTV",
+          "who": "Ashley Gold",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "You can still go there and see what she's selling.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "AshleyGold.com jewelry",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "And if you're looking for some big dramatic statement about how she'd put the whole thing behind her, read her own biography.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Ashley Gold jewelry designer",
+          "who": "Ashley Gold",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Ashley Gold jewelry designer",
+          "who": "Ashley Gold",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ],
+          "at": 11
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "She gives the family business credit right up front.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Ashley Gold Pawn Chick",
+          "who": "Ashley Gold",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "What she sounded proudest of in that Detroit interview, though, was having her kids and their friends over to the house.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "mother dancing with children kitchen",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Gold family Hardcore Pawn",
+          "from": [
+            "tmdb",
+            "images"
+          ],
+          "at": 10
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Dancing with her children.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Les Gold Seth Gold Hardcore Pawn",
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Going out to lunch with friends.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "friends lunch restaurant women",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Try telling a television producer you've got a terrific story about a woman who finally has time to go to lunch.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "kids playdate living room",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Hardcore Pawn cast",
+          "star": false,
+          "from": [
+            "images"
+          ],
+          "at": 10
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "See how quickly he gets back to you.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "school pickup line cars",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "I happen to think she got the best ending of anybody on the show.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "jewelry designer workbench",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Although if we're talking about who got the strangest second act, I'd give that one to the fellow with the hair.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Rich Pyle American Jewelry and Loan",
+          "who": "Rich Pyle",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Karen Drew Local 4 WDIV",
+          "who": "Karen Drew",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ],
+          "at": 10
+        }
+      ]
+    },
+    {
+      "seg": "chapter",
+      "title": "Where Did Rich Go?",
+      "year": "2013"
+    },
+    {
+      "seg": "line",
+      "text": "You could've taken the sound off Hardcore Pawn, put twelve employees in identical black shirts, and somebody who'd seen half an episode could point out Rich Pyle.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Rich Pyle Hardcore Pawn",
+          "who": "Rich Pyle",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Hardcore Pawn security guard",
+          "star": false,
+          "from": [
+            "images"
+          ],
+          "at": 14
+        }
+      ],
+      "mode": "onair"
+    },
+    {
+      "seg": "line",
+      "text": "There was quite a bit of engineering involved in getting that hair up there.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Rich Pyle",
+          "who": "Rich Pyle",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "What I liked about Rich was how ordinary the job sometimes looked when he was doing it.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Rich Pyle Meltdown National Geographic",
+          "who": "Rich Pyle",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Rich Pyle Hardcore Pawn",
+          "who": "Rich Pyle",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ],
+          "at": 8
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "You'd have Les up front working a crowd like he was playing the second show at the Sands, and somewhere in that building was a guy who looked like he'd really appreciate it if everybody could just finish the transaction.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Les Gold Hardcore Pawn",
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Rich Pyle",
+          "who": "Rich Pyle",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ],
+          "at": 20
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "I'd have put him in charge.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Rich Pyle Meltdown National Geographic",
+          "who": "Rich Pyle",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Then he disappeared.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Rich Pyle American Jewelry and Loan",
+          "who": "Rich Pyle",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "He left the shop and the show in 2013.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Bobby Janiec Hardcore Pawn",
+          "who": "Bobby Janiec",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        }
+      ],
+      "year": 2013,
+      "mode": "offair",
+      "truth": "2013: / Rich Pyle leaves the shop and the show."
+    },
+    {
+      "seg": "line",
+      "text": "And for a long time afterward, people kept asking a question that gets a little more serious when you know how long he'd been there.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Bobby J Hardcore Pawn",
+          "who": "Bobby Janiec",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Bobby Janiec",
+          "who": "Bobby Janiec",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ],
+          "at": 12
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "How do you spend more than twenty years working at a place and wind up with the public trying to piece together why you left from a few minutes of cable television?",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Hardcore Pawn poster",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "fans taking photo with celebrity",
+          "star": false,
+          "from": [
+            "images"
+          ],
+          "at": 16
+        }
+      ],
+      "figure": {
+        "value": 20,
+        "label": "Rich Pyle at the shop",
+        "at": 3,
+        "suffix": "+ years"
+      }
+    },
+    {
+      "seg": "line",
+      "text": "Think about twenty years.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Meltdown National Geographic scrap metal",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "If you started a job the night Hardcore Pawn premiered in 2010, you'd have to stay there until 2030 to put in that kind of time.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "black t-shirt employees pawn shop",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Rich Pyle Hardcore Pawn",
+          "who": "Rich Pyle",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ],
+          "at": 13
+        }
+      ],
+      "year": 2010
+    },
+    {
+      "seg": "line",
+      "text": "Rich had a whole career in that shop before most of us learned his last name.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Rich Pyle American Jewelry and Loan",
+          "who": "Rich Pyle",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Then along came Bobby Janiec, who worked with him, and Bobby's recollection puts a dent in my nice little theory about Rich being the guy keeping everybody else on task.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Rich Pyle Hardcore Pawn",
+          "who": "Rich Pyle",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Bobby Janiec Hardcore Pawn",
+          "who": "Bobby Janiec",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ],
+          "at": 15
+        }
+      ],
+      "lower": {
+        "name": "Bobby Janiec",
+        "role": "Employee, American Jewelry and Loan"
+      }
+    },
+    {
+      "seg": "line",
+      "text": "Bobby said he saw Rich spending time taking pictures with fans when there was work waiting for him.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Rich Pyle",
+          "who": "Rich Pyle",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Bobby J Hardcore Pawn",
+          "who": "Bobby Janiec",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ],
+          "at": 9
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "In Bobby's opinion, being on TV was getting to be more important to Rich than the job.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Rich Pyle Meltdown National Geographic",
+          "who": "Rich Pyle",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Bobby Janiec",
+          "who": "Bobby Janiec",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ],
+          "at": 8
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "And as Bobby tells it, he started getting more time on camera himself.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Bobby Janiec Hardcore Pawn",
+          "who": "Bobby Janiec",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Well, hang on a minute.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Rich Pyle",
+          "who": "Rich Pyle",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Say you've driven four hours to Detroit.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Rich Pyle Meltdown National Geographic",
+          "who": "Rich Pyle",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "You've got your wife standing there with the camera ready.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Hardcore Pawn fans",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "You see Rich, you holler over to him, he comes over, puts an arm around you, and you've got a picture you're going to show everybody at work on Monday.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Rich Pyle American Jewelry and Loan",
+          "who": "Rich Pyle",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Rich Pyle Hardcore Pawn",
+          "who": "Rich Pyle",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ],
+          "at": 15
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "How long does that take?",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Rich Pyle American Jewelry and Loan",
+          "who": "Rich Pyle",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Thirty seconds?",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Bobby Janiec Hardcore Pawn",
+          "who": "Bobby Janiec",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Now you're the fifteenth family to ask him since lunch.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "mother dancing with children kitchen",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "There's a guy waiting to look at a guitar.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "pawn shop guitars wall",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Your boss can see the guy.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Bobby J Hardcore Pawn",
+          "who": "Bobby Janiec",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "And the fellow who's going to wind up getting some of your screen time can see the whole thing.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Bobby Janiec",
+          "who": "Bobby Janiec",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "fans taking photo with celebrity",
+          "star": false,
+          "from": [
+            "images"
+          ],
+          "at": 10
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "I'd love to know what the instructions were for that situation.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Meltdown National Geographic scrap metal",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "How many fans are you allowed to disappoint before you're bad for business?",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "fans taking photo with celebrity",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "How many do you stop for before you're bad at your job?",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "black t-shirt employees pawn shop",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Go to American Jewelry and Loan's own website today.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Rich Pyle Hardcore Pawn",
+          "who": "Rich Pyle",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "There's a page devoted to Hardcore Pawn, and one of the things they tell you is that Les and Seth enjoy meeting fans.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Hardcore Pawn fans",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Seth Gold pawnbroker",
+          "who": "Seth Gold",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ],
+          "at": 12
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "That's why I'm a little reluctant to put the whole business on Rich.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Rich Pyle Hardcore Pawn",
+          "who": "Rich Pyle",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Bobby was there.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Bobby J Hardcore Pawn",
+          "who": "Bobby Janiec",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "I wasn't. He also made it pretty clear there was more to that story than he was prepared to tell.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Rich Pyle",
+          "who": "Rich Pyle",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Rich Pyle Meltdown National Geographic",
+          "who": "Rich Pyle",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ],
+          "at": 10
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "So if you're looking for the last word on why Rich left, I don't think we've heard it.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Rich Pyle",
+          "who": "Rich Pyle",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Rich Pyle American Jewelry and Loan",
+          "who": "Rich Pyle",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ],
+          "at": 9
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "We do know where he went.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Bobby Janiec Hardcore Pawn",
+          "who": "Bobby Janiec",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "National Geographic cast him in a show called Meltdown, back on television, in the business of finding precious metal in stuff other people were ready to get rid of.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Rich Pyle Meltdown National Geographic",
+          "who": "Rich Pyle",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Hardcore Pawn episode",
+          "star": false,
+          "from": [
+            "images"
+          ],
+          "at": 14
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "He also got involved in a clothing project called RPMGear with Darren Hamilton of Detroit Muscle.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "RPMGear Detroit Muscle clothing",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Which means somewhere along the line somebody looked at Rich Pyle and said, you know what, I'd like that guy to have a say in how I dress.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Rich Pyle Meltdown National Geographic",
+          "who": "Rich Pyle",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Detroit Muscle clothing",
+          "star": false,
+          "from": [
+            "images"
+          ],
+          "at": 14
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "I can see it.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Bobby J Hardcore Pawn",
+          "who": "Bobby Janiec",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        }
+      ],
+      "kinetic": {
+        "text": "I can see it."
+      }
+    },
+    {
+      "seg": "chapter",
+      "title": "The Guy Who Answered an Ad",
+      "year": "2011"
+    },
+    {
+      "seg": "line",
+      "text": "Bobby Janiec, meanwhile, might have the best answer of anybody in that building to the question, how'd you get into television?",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Bobby Janiec",
+          "who": "Bobby Janiec",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Hardcore Pawn truTV",
+          "star": false,
+          "from": [
+            "images"
+          ],
+          "at": 10
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Craigslist.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Bobby Janiec Hardcore Pawn",
+          "who": "Bobby Janiec",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        }
+      ],
+      "kinetic": {
+        "text": "Craigslist."
+      }
+    },
+    {
+      "seg": "line",
+      "text": "He's told the story himself.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Bobby Janiec Hardcore Pawn",
+          "who": "Bobby Janiec",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "He answered an ad for a job at a family pawnshop out on Eight Mile Road in Detroit, and it led to a whole lot more than he bargained for.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Eight Mile Road Detroit",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Bobby J Hardcore Pawn",
+          "who": "Bobby Janiec",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ],
+          "at": 15
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Now think about that.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Bobby Janiec",
+          "who": "Bobby Janiec",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "One day you're scrolling through job listings.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Craigslist jobs listing",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "A few years later, strangers are stopping you in the street to ask about your coworkers.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Eight Mile Road Detroit",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "And I think we ought to be a little fairer to him, too.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "pawn shop counter",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "It's easy enough for me to stick up for Rich taking pictures.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Rich Pyle American Jewelry and Loan",
+          "who": "Rich Pyle",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "I'm the guy who'd want the picture.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Rich Pyle Hardcore Pawn",
+          "who": "Rich Pyle",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "If I'm Bobby and I've got a line of people waiting and I'm covering somebody else's counter, I imagine I develop a very different opinion about the importance of your vacation.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Bobby J Hardcore Pawn",
+          "who": "Bobby Janiec",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "jewelry display case diamonds",
+          "star": false,
+          "from": [
+            "images"
+          ],
+          "at": 16
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "That's one of the pleasures of checking in on these people all these years later.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Rich Pyle Hardcore Pawn",
+          "who": "Rich Pyle",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "You get a chance to hear from the guy standing six feet outside the frame.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Bobby Janiec Hardcore Pawn",
+          "who": "Bobby Janiec",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "There's one person from that shop I'd especially like to hear from, because just about everything most of us remember about him now comes from one awful day.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Bobby J Hardcore Pawn",
+          "who": "Bobby Janiec",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Bobby Janiec",
+          "who": "Bobby Janiec",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ],
+          "at": 14
+        }
+      ]
+    },
+    {
+      "seg": "chapter",
+      "title": "Joe and the Security Footage",
+      "year": "2013"
+    },
+    {
+      "seg": "line",
+      "text": "If there was going to be trouble at American Jewelry and Loan, you could usually tell how serious it was by how far security had moved into the picture.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "fans taking photo with celebrity",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Hardcore Pawn head of security Joe",
+          "star": false,
+          "from": [
+            "images"
+          ],
+          "at": 14
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Somebody could yell quite a while in that place.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Hardcore Pawn head of security Joe",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Les could yell right back.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Les Gold pawnbroker",
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "But once a big fellow in a black shirt quietly got himself between the customer and the door, you knew we were getting close to the commercial break.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Hardcore Pawn customer argument",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "pawn shop shelves electronics guitars",
+          "star": false,
+          "from": [
+            "images"
+          ],
+          "at": 14
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Joe, the head of security, was somebody the family counted on when things went wrong.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Hardcore Pawn security guard",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ],
+      "lower": {
+        "name": "Joe",
+        "role": "Head of security, seasons 1 to 6"
+      }
+    },
+    {
+      "seg": "line",
+      "text": "Then the show put Joe on the other end of the security camera.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Hardcore Pawn Big Joe",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ],
+      "mode": "onair"
+    },
+    {
+      "seg": "line",
+      "text": "In a two-part episode that aired in early 2013, the Golds go through surveillance footage to find out who's been taking jewelry from the store.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Hardcore Pawn head of security Joe",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "pawn shop jewelry counter",
+          "star": false,
+          "from": [
+            "images"
+          ],
+          "at": 12
+        }
+      ],
+      "year": 2013,
+      "mode": "onair"
+    },
+    {
+      "seg": "line",
+      "text": "Joe is arrested on camera.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Hardcore Pawn security guard",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "I went looking for a reliable follow-up on Joe.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Hardcore Pawn Big Joe",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "You know what's incredibly easy to find?",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Hardcore Pawn security guard",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "The arrest. Clips of it are all over the internet.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Hardcore Pawn head of security Joe",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "You know what I couldn't verify?",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Hardcore Pawn Big Joe",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "A final court outcome, or a dependable account of where Joe is today.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Hardcore Pawn security guard",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "So that's as far as I'm taking it.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "security camera monitor footage",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "I do have a beef with the way that story lives on, though.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "police car lights night",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Rich gets to go on another show.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Rich Pyle Hardcore Pawn",
+          "who": "Rich Pyle",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Bobby gets to sit down with a microphone.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Bobby Janiec",
+          "who": "Bobby Janiec",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Ashley can invite a local reporter over and show people what her life looks like now.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Ashley Gold jewelry designer",
+          "who": "Ashley Gold",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "With Joe, the tape keeps stopping at the police.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Hardcore Pawn Big Joe",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "And I know some of you are already saying, well, what about Les?",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Les Gold American Jewelry and Loan",
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "If you run a business where people leave their valuables in your care, the person you put in charge of security has to be somebody you trust absolutely.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Hardcore Pawn head of security Joe",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Hardcore Pawn security",
+          "star": false,
+          "from": [
+            "images"
+          ],
+          "at": 14
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "I agree. That's the part of this whole thing that gives me a little more sympathy for Seth than I used to have.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Seth Gold truTV",
+          "who": "Seth Gold",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Seth Gold Hardcore Pawn",
+          "who": "Seth Gold",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ],
+          "at": 12
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Because every time something went wrong in that building, somebody was going to have to figure out how you keep it from happening a second time.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Hardcore Pawn head of security Joe",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Hardcore Pawn security guard",
+          "star": false,
+          "from": [
+            "images"
+          ],
+          "at": 13
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "And boy, did we hate watching that kid tell his father how to do things.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Les Gold truTV",
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "chapter",
+      "title": "I've Changed My Mind About Seth",
+      "year": "2013"
+    },
+    {
+      "seg": "line",
+      "text": "There's an expression Les would get when Seth was trying to explain a new idea to him.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Seth Gold Hardcore Pawn",
+          "who": "Seth Gold",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Les Gold interview",
+          "from": [
+            "tmdb",
+            "images"
+          ],
+          "at": 8
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Chin down a little bit, eyes coming up over the glasses.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Seth Gold Hardcore Pawn",
+          "who": "Seth Gold",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "If you've ever tried to show your father a quicker way to get to the airport, you know the look.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Les Gold Hardcore Pawn",
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Seth Gold American Jewelry and Loan",
+          "who": "Seth Gold",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ],
+          "at": 10
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "You're welcome to keep talking.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Seth Gold pawnbroker",
+          "who": "Seth Gold",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "We'll be taking the usual route.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Seth Gold truTV",
+          "who": "Seth Gold",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "I generally sided with Les.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Les Gold pawnbroker",
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        }
+      ],
+      "split": {
+        "left": "LES GOLD",
+        "right": "SETH GOLD",
+        "left_text": "The showman who could work any room",
+        "right_text": "Pawnbroker of the Year, 2013",
+        "diagonal": true
+      }
+    },
+    {
+      "seg": "line",
+      "text": "I'm a sucker for somebody who can walk into a room full of strangers and have half of them laughing in about a minute.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Les Gold Hardcore Pawn",
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Les Gold pawnbroker",
+          "from": [
+            "tmdb",
+            "images"
+          ],
+          "at": 12
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Seth could walk into that same room and make you feel like somebody was about to lose their parking space.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Seth Gold American Jewelry and Loan",
+          "who": "Seth Gold",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "FastPawn kiosk pawn shop",
+          "star": false,
+          "from": [
+            "images"
+          ],
+          "at": 10
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Then I came across a date that made me feel a little foolish.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "self service payment kiosk",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "In 2013, the National Pawnbrokers Association named Seth Gold Pawnbroker of the Year.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "National Pawnbrokers Association",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ],
+      "year": 2013,
+      "figure": {
+        "value": 2013,
+        "label": "Pawnbroker of the Year",
+        "at": 3
+      }
+    },
+    {
+      "seg": "line",
+      "text": "Twenty thirteen. Right in the middle of the show.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "smartphone mobile payment app",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "While half of us were sitting at home waiting for his father to put him in his place, people who actually did this for a living had taken a look at Seth and decided he was doing a pretty good job.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Seth Gold pawnbroker",
+          "who": "Seth Gold",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Les Gold American Jewelry and Loan",
+          "from": [
+            "tmdb",
+            "images"
+          ],
+          "at": 20
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "He graduated from the University of Michigan and earned gemologist credentials from the Gemological Institute of America in diamond grading and colored gemstones.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "University of Michigan campus",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Seth Gold Hardcore Pawn",
+          "who": "Seth Gold",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ],
+          "at": 12
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "But my favorite example of what Seth brought to the business is something so dull I can practically hear a producer begging us to cut it.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Seth Gold truTV",
+          "who": "Seth Gold",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Seth Gold American Jewelry and Loan",
+          "who": "Seth Gold",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ],
+          "at": 13
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "In 2019, four years after the show went off the air, Les and Seth announced a mobile payment system called FastPawn.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "FastPawn kiosk pawn shop",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Seth Gold Hardcore Pawn",
+          "who": "Seth Gold",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ],
+          "at": 10
+        }
+      ],
+      "year": 2019,
+      "mode": "offair",
+      "truth": "April 2015: / The final episode airs on truTV."
+    },
+    {
+      "seg": "line",
+      "text": "They were putting in a self-service kiosk, too.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "self service payment kiosk",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Customers could renew a loan or make a layaway payment more easily.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "smartphone mobile payment app",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Now picture the episode.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Hardcore Pawn fans",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "A lady needs to make a payment.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "FastPawn kiosk pawn shop",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "She makes it.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Seth Gold pawnbroker",
+          "who": "Seth Gold",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Good night, everybody.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Seth Gold truTV",
+          "who": "Seth Gold",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Except maybe that lady works until five.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Les Gold Hardcore Pawn",
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Maybe she's got to pick up a child by six.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Les Gold pawnbroker",
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Maybe the last time she went into that store she stood behind somebody who spent twenty minutes trying to convince Les Gold that Elvis once sat on his motorcycle.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Les Gold truTV",
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Elvis Presley motorcycle",
+          "star": false,
+          "from": [
+            "images"
+          ],
+          "at": 14
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Give that woman a way to take care of business quicker and you've done something pretty substantial for her.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "FastPawn kiosk pawn shop",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "self service payment kiosk",
+          "star": false,
+          "from": [
+            "images"
+          ],
+          "at": 10
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "I still think Seth could've picked a better time to have about eighty percent of those conversations with his father.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Seth Gold American Jewelry and Loan",
+          "who": "Seth Gold",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Les Gold interview",
+          "from": [
+            "tmdb",
+            "images"
+          ],
+          "at": 10
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "But if you're wondering who runs American Jewelry and Loan these days, the company gives a very straightforward answer.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "engagement ring jewelry case",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "smartphone mobile payment app",
+          "star": false,
+          "from": [
+            "images"
+          ],
+          "at": 10
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Les and Seth.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Seth Gold pawnbroker",
+          "who": "Seth Gold",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Together. They're still working out of the Detroit location.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "American Jewelry and Loan Detroit",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Which brings us to the one man who, by all rights, should've had his feet up somewhere warm a long time ago.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "gold rings jewelry store",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Seth Gold Hardcore Pawn",
+          "who": "Seth Gold",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ],
+          "at": 11
+        }
+      ]
+    },
+    {
+      "seg": "chapter",
+      "title": "Les Gold's Idea of Retirement",
+      "year": "1978"
+    },
+    {
+      "seg": "line",
+      "text": "Les says he made his first deal at his grandfather's pawnshop when he was seven years old.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "old pawn shop Detroit grandfather",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Les Gold Hardcore Pawn",
+          "from": [
+            "tmdb",
+            "images"
+          ],
+          "at": 8
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Seven. At that age, if you'd offered me two nickels for a dime, I'd have taken it because now I had two.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Les Gold American Jewelry and Loan",
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "pawn shop counter",
+          "star": false,
+          "from": [
+            "images"
+          ],
+          "at": 11
+        }
+      ],
+      "kinetic": {
+        "text": "Seven."
+      }
+    },
+    {
+      "seg": "line",
+      "text": "American Jewelry and Loan opened in 1978.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "American Jewelry and Loan Detroit",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ],
+      "year": 1978
+    },
+    {
+      "seg": "line",
+      "text": "The Detroit store we know from television gave the family more than fifty thousand square feet of space.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "American Jewelry and Loan storefront",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Hardcore Pawn cast",
+          "star": false,
+          "from": [
+            "images"
+          ],
+          "at": 9
+        }
+      ],
+      "figure": {
+        "value": 50000,
+        "label": "The Detroit flagship",
+        "at": 3,
+        "suffix": " sq ft"
+      }
+    },
+    {
+      "seg": "line",
+      "text": "And when truTV came along in 2010, the business already had thirty-two years behind it.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Hardcore Pawn poster",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ],
+      "year": 2010,
+      "figure": {
+        "value": 32,
+        "label": "In business before truTV, 1978 to 2010",
+        "at": 3,
+        "suffix": " years"
+      }
+    },
+    {
+      "seg": "line",
+      "text": "I think that arithmetic explains a lot about why we got the ending we did.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Les Gold Hardcore Pawn",
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "To us, the big event at American Jewelry and Loan was Hardcore Pawn.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Les Gold pawnbroker",
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "There were nine seasons of it.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Hardcore Pawn episode",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ],
+      "figure": {
+        "value": 9,
+        "label": "Hardcore Pawn, 2010 to 2015",
+        "at": 3,
+        "suffix": " seasons"
+      }
+    },
+    {
+      "seg": "line",
+      "text": "To Les, television was something that happened for a few years in the middle of his working life.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Hardcore Pawn truTV",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Les Gold pawnbroker",
+          "from": [
+            "tmdb",
+            "images"
+          ],
+          "at": 9
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "He got a book out of it, too.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Les Gold For What It's Worth book",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "For What It's Worth.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Les Gold Hardcore Pawn",
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "And if you'd like a little reminder of the particular moment in American culture when that book came out, one of the gentlemen recommending it was Jerry Springer.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Jerry Springer",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Les Gold For What It's Worth book",
+          "star": false,
+          "from": [
+            "images"
+          ],
+          "at": 14
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "I'm fond of Les.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Les Gold American Jewelry and Loan",
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "I also think he got away with murder on that show whenever the kids started fighting.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Les Gold Seth Gold Ashley Gold",
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "He'd stand there looking absolutely exhausted by the fact that he'd raised two people who were stubborn, argumentative and constitutionally incapable of accepting the first offer.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "pawn shop interior Detroit",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Les Gold American Jewelry and Loan",
+          "from": [
+            "tmdb",
+            "images"
+          ],
+          "at": 13
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Les. Where in the world do you suppose they picked that up?",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Les Gold truTV",
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "And yet there's one part of his job I don't think either of his kids could've done quite the way he did.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Gold family Hardcore Pawn",
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Les Gold truTV",
+          "from": [
+            "tmdb",
+            "images"
+          ],
+          "at": 11
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Watch him when a deal's almost finished.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "pawn shop customer counter",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "The money's pretty well settled, the customer's still sore because they wanted more, and Les has a few seconds to figure out how to let that person walk out of there feeling like they got one over on him.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Les Gold interview",
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "pawn shop shelves electronics guitars",
+          "star": false,
+          "from": [
+            "images"
+          ],
+          "at": 20
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Sometimes he'd make a great production out of giving up those last few dollars.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "pawn shop counter",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "You'd think the man was going to have to go home and tell his wife they were selling the house.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Les Gold interview",
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Les Gold Seth Gold Ashley Gold",
+          "from": [
+            "tmdb",
+            "images"
+          ],
+          "at": 10
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "That little performance was worth something.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Gold family Hardcore Pawn",
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "The customer got to go home and say, he tried to give me sixty, I made him give me seventy.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "pawn shop interior Detroit",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Les Gold Seth Gold Hardcore Pawn",
+          "from": [
+            "tmdb",
+            "images"
+          ],
+          "at": 10
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "I'd take a half hour of Les doing that over another parking lot fight any day of the week.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Les Gold Hardcore Pawn",
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "American Jewelry and Loan Detroit",
+          "star": false,
+          "from": [
+            "images"
+          ],
+          "at": 10
+        }
+      ]
+    },
+    {
+      "seg": "chapter",
+      "title": "Who Got the Family Business?",
+      "year": "2016"
+    },
+    {
+      "seg": "line",
+      "text": "There's a funny thing about the way the Gold kids turned out.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Les Gold Seth Gold Hardcore Pawn",
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "If you wanted to follow in Les Gold's footsteps, you could go to work in the family pawnshop, learn the trade from an older generation and spend the next several decades there.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Les Gold pawnbroker",
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Ashley Gold Hardcore Pawn",
+          "who": "Ashley Gold",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ],
+          "at": 16
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "That's Seth.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Seth Gold truTV",
+          "who": "Seth Gold",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Or you could take what you learned working for your family and go build something of your own.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Ashley Gold Broad truTV",
+          "who": "Ashley Gold",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Seth Gold Hardcore Pawn",
+          "who": "Seth Gold",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ],
+          "at": 9
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "That's Ashley.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Ashley Gold Pawn Chick",
+          "who": "Ashley Gold",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "I spent all that time trying to figure out which one was more like their father.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Les Gold American Jewelry and Loan",
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Depends what year you caught their father.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Les Gold truTV",
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "And there's one little detail about Ashley's life after the show I keep coming back to.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Ashley Gold Hardcore Pawn",
+          "who": "Ashley Gold",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Of all the things she could've told that reporter she was doing with her afternoons, she mentioned having her kids' friends over.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Les Gold Seth Gold Ashley Gold",
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Seth Gold American Jewelry and Loan",
+          "who": "Seth Gold",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ],
+          "at": 11
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Anybody who's had a house full of other people's children knows what a peculiar definition of peace and quiet that is.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "friends lunch restaurant women",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Gold family Hardcore Pawn",
+          "from": [
+            "tmdb",
+            "images"
+          ],
+          "at": 10
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "But you only get a few years when your kids want everybody to come over to your house.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Les Gold Seth Gold Hardcore Pawn",
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Rich Pyle Hardcore Pawn",
+          "who": "Rich Pyle",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ],
+          "at": 9
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Then one afternoon somebody you used to strap into a car seat asks to borrow the car, and that's pretty much the end of the carpool.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "school pickup line cars",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Bobby Janiec Hardcore Pawn",
+          "who": "Bobby Janiec",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ],
+          "at": 13
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "So I'm sticking with Ashley.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Ashley Gold Broad truTV",
+          "who": "Ashley Gold",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "I think she made the best deal anybody in that family ever made.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "pawn shop customer counter",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Now, if Les called you tomorrow and said he and the kids were taking a week off, here are the keys, pick somebody from the old crew to run the floor with you, who would you take?",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Les Gold interview",
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Les Gold Seth Gold Ashley Gold",
+          "from": [
+            "tmdb",
+            "images"
+          ],
+          "at": 18
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "I'm still taking Rich.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Rich Pyle",
+          "who": "Rich Pyle",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        }
+      ],
+      "kinetic": {
+        "text": "I'm taking Rich."
+      }
+    },
+    {
+      "seg": "outro",
+      "text": "Bobby, if you're watching, I promise we'll do the pictures after closing.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Bobby Janiec Hardcore Pawn",
+          "who": "Bobby Janiec",
+          "star": false,
+          "from": [
+            "tmdb",
+            "images"
+          ]
+        }
+      ]
+    }
+  ],
+  "style": "broadcast",
+  "tv": "some",
+  "show_credits": false,
+  "voice": "aura-2-zeus-en",
+  "voice_speed": 0.9,
+  "hunt_minutes": 270,
+  "music": {
+    "level": -26,
+    "lowpass": 9000,
+    "credits": [
+      "Wallpaper\nKevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/",
+      "Jazz Brunch\nKevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/",
+      "Hot Swing\nKevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/",
+      "Fluffing a Duck\nKevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/",
+      "Marty Gots a Plan\nKevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/",
+      "Funkorama\nKevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/",
+      "Inspired\nKevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/",
+      "Bossa Antigua\nKevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/",
+      "Smooth Lovin\nKevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/",
+      "Groove Grove\nKevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/",
+      "Shades of Spring\nKevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/",
+      "Monkeys Spinning Monkeys\nKevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/",
+      "Bathed in the Light\nKevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/",
+      "Salty Ditty\nKevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/"
+    ]
+  }
+}
