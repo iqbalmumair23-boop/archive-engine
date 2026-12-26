@@ -1,0 +1,4214 @@
+{
+  "title": "What Happened to American Pickers' Most Famous Finds?",
+  "star": {
+    "name": "Mike Wolfe",
+    "era": [
+      2010,
+      2024
+    ]
+  },
+  "look": {
+    "grain": 0.05,
+    "vignette": 0.4
+  },
+  "beats": [
+    {
+      "seg": "hook",
+      "text": "Frank Fritz paid eight thousand dollars for a toy train.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Lionel prewar passenger train set 1931",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Frank Fritz American Pickers",
+          "star": false,
+          "from": [
+            "images"
+          ],
+          "at": 5
+        }
+      ],
+      "year": 2012,
+      "kinetic": {
+        "text": "What Happened to American Pickers' Most Famous Finds?",
+        "kind": "title",
+        "dur": 4.5
+      }
+    },
+    {
+      "seg": "hook",
+      "text": "Later, it sold at auction for thirty-four hundred.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "auction gavel auctioneer",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "hook",
+      "text": "For years, people laughed about that.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Frank Fritz American Pickers",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "hook",
+      "text": "I did, too.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Lionel prewar passenger train set 1931",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "hook",
+      "text": "Then Frank died.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Frank Fritz antique toys",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "hook",
+      "text": "And I went back to watch the whole episode again, slowly, the way you watch something when you know how the story ends.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Mike Wolfe and Frank Fritz American Pickers",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "1922 Ace Sporting Solo motorcycle",
+          "star": false,
+          "from": [
+            "images"
+          ],
+          "at": 12
+        }
+      ]
+    },
+    {
+      "seg": "hook",
+      "text": "I did not laugh this time.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Jell-O wagon horse drawn antique",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "hook",
+      "text": "Here's what I wanted to know.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "taxidermy elephant head wall",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "hook",
+      "text": "We always saw the pick.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Aerosmith van American Pickers",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "hook",
+      "text": "The boys drive off, the numbers flash on the screen, and Mike and Frank figure they've made a nice profit.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Frank Fritz Mike Wolfe",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Mike Wolfe American Pickers",
+          "star": false,
+          "from": [
+            "images"
+          ],
+          "at": 10
+        }
+      ]
+    },
+    {
+      "seg": "hook",
+      "text": "Then the credits roll.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Ray Tabano Aerosmith",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "hook",
+      "text": "We never saw what happened to the thing afterward.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "American Pickers Mike Frank van",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Frank Fritz antique toys",
+          "star": false,
+          "from": [
+            "images"
+          ],
+          "at": 4
+        }
+      ]
+    },
+    {
+      "seg": "hook",
+      "text": "So I went looking.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Mike Wolfe American Pickers",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "hook",
+      "text": "I found a train that lost four thousand six hundred dollars.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Lionel standard gauge passenger cars",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "hundred dollar bills cash",
+          "star": false,
+          "from": [
+            "images"
+          ],
+          "at": 6
+        }
+      ]
+    },
+    {
+      "seg": "hook",
+      "text": "A motorcycle that sold for a hundred and ninety-eight thousand.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "auction house bidders paddles",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "1922 Ace Sporting Solo motorcycle",
+          "star": false,
+          "from": [
+            "images"
+          ],
+          "at": 5
+        }
+      ]
+    },
+    {
+      "seg": "hook",
+      "text": "A wagon that went home to Buffalo.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Jell-O wagon horse drawn antique",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "hook",
+      "text": "An elephant's head on a rock star's wall.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "taxidermy elephant head wall",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "hook",
+      "text": "And a rusty old van with a name on the side that Aerosmith paid to get back.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Aerosmith 1970s early band",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Aerosmith van American Pickers",
+          "star": false,
+          "from": [
+            "images"
+          ],
+          "at": 8
+        }
+      ]
+    },
+    {
+      "seg": "hook",
+      "text": "And in that last story, I found a man in a photograph.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Ray Tabano Aerosmith",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Frank Fritz American Pickers",
+          "star": false,
+          "from": [
+            "images"
+          ],
+          "at": 6
+        }
+      ]
+    },
+    {
+      "seg": "hook",
+      "text": "He was a young guitarist who got pushed out of the band before they ever made a record.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Aerosmith 1971 band photo",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Lionel prewar passenger train set 1931",
+          "star": false,
+          "from": [
+            "images"
+          ],
+          "at": 9
+        }
+      ]
+    },
+    {
+      "seg": "hook",
+      "text": "When he walked up to that van, he knew exactly what it was.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "1964 International Harvester Metro van",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Mike Wolfe and Frank Fritz American Pickers",
+          "star": false,
+          "from": [
+            "images"
+          ],
+          "at": 6
+        }
+      ]
+    },
+    {
+      "seg": "hook",
+      "text": "We'll get to him.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "1922 Ace Sporting Solo motorcycle",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "hook",
+      "text": "But first, I owe Frank a better telling of the train.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "antique Lionel train set boxes",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Frank Fritz portrait",
+          "star": false,
+          "from": [
+            "images"
+          ],
+          "at": 6
+        }
+      ]
+    },
+    {
+      "seg": "chapter",
+      "title": "The Train Everybody Laughed At",
+      "year": "2012"
+    },
+    {
+      "seg": "line",
+      "text": "The episode was called Train Wreck.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Lionel prewar passenger train set 1931",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ],
+      "year": 2012,
+      "mode": "onair"
+    },
+    {
+      "seg": "line",
+      "text": "So nobody was fooled about how it would end.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Lionel standard gauge passenger cars",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "The seller was an older man in Kentucky named Cecil.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Kentucky farm barn rural",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "He had four old Lionel passenger cars and an engine, dated to 1931.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "American Pickers Train Wreck episode",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "And Frank, who loved antique toys, wanted that set the way some of us want a good fishing spot.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "vintage Lionel locomotive",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Frank Fritz American Pickers History Channel",
+          "star": false,
+          "from": [
+            "images"
+          ],
+          "at": 10
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Cecil asked eight thousand dollars.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "old barn Kentucky",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ],
+      "figure": {
+        "value": 8000,
+        "label": "Cecil's asking price, in dollars",
+        "at": 2
+      }
+    },
+    {
+      "seg": "line",
+      "text": "Frank said yes.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Frank Fritz American Pickers",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ],
+      "kinetic": {
+        "text": "Frank said yes."
+      }
+    },
+    {
+      "seg": "line",
+      "text": "Now, Frank believed he was buying an original, untouched set.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Lionel prewar passenger train set 1931",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Anybody who collects anything knows that feeling.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "antique Lionel train set boxes",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "You hold it in your hands and you start doing the math in your head.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "American Pickers Train Wreck episode",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "If it's all original, in its boxes, an expert later said a set like that could bring thirty thousand dollars.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Lionel standard gauge passenger cars",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Lionel standard gauge passenger cars",
+          "star": false,
+          "from": [
+            "images"
+          ],
+          "at": 10
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Thirty thousand.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "money stack dollars",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "I'd have said yes too.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "vintage Lionel locomotive",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Then the pickers took it to an expert.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "antique Lionel train set boxes",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "And the expert looked closer.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "American Pickers Train Wreck episode",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "There was restored paint.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Lionel standard gauge passenger cars",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "There were small dings.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "antique Lionel train set boxes",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "There were details missing.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "American Pickers Train Wreck episode",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "It wasn't the set Frank thought he'd bought.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "antique Lionel train set boxes",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "The best the expert could say was that it might bring seventy-five hundred dollars on a very good day.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Lionel standard gauge passenger cars",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "auction gavel auctioneer",
+          "star": false,
+          "from": [
+            "images"
+          ],
+          "at": 10
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "That's already five hundred dollars less than Frank paid.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Frank Fritz antique toys",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "And Frank hadn't sold a thing yet.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "antique toy auction",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "So the set went to auction.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "auction gavel auctioneer",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Here's the part that hurts.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Frank Fritz American Pickers",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Nobody set a reserve.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "auction house bidders paddles",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ],
+      "kinetic": {
+        "text": "No reserve."
+      }
+    },
+    {
+      "seg": "line",
+      "text": "A reserve is the lowest price a seller will accept.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "antique toy auction",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Without one, the auctioneer keeps selling until the bidding stops.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "auction gavel auctioneer",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Reports say Danielle, who ran the sale from the office, forgot to set one.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Danielle Colby American Pickers",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Frank stood there and watched the price go up.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "auction house bidders paddles",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "And up. And then it stopped.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Frank Fritz antique toys",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Thirty-four hundred dollars.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "hundred dollar bills cash",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ],
+      "kinetic": {
+        "text": "$3,400"
+      }
+    },
+    {
+      "seg": "line",
+      "text": "Eight thousand in.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "money stack dollars",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ],
+      "split": {
+        "left": "WHAT FRANK PAID",
+        "right": "WHAT IT SOLD FOR",
+        "left_text": "$8,000 for a 1931 Lionel set",
+        "right_text": "$3,400 at auction, with no reserve",
+        "diagonal": true
+      }
+    },
+    {
+      "seg": "line",
+      "text": "Thirty-four hundred out.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "auction gavel auctioneer",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Four thousand six hundred dollars gone, before anyone counted the cost of selling it.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "hundred dollar bills cash",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Put yourself in his shoes for a minute.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Frank Fritz Mike Wolfe",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "You make your living knowing what things are worth.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Frank Fritz Mike Wolfe",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Millions of people watch you do it.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Kentucky farm barn rural",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "And one afternoon, a toy train from 1931 teaches you that sometimes nobody can tell.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "American Pickers Train Wreck episode",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "I think that's why the mistake stuck to him.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "old barn Kentucky",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "People remember a pick that goes wrong far longer than a pick that goes right.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "auction gavel auctioneer",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "And yet I keep coming back to one thing.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "auction house bidders paddles",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Frank loved antique toys.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Frank Fritz portrait",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "You could see it every time one came out of a box.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "antique toy auction",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Somewhere out there is a man who went to an auction and came home with a beautiful old Lionel for thirty-four hundred dollars.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "antique toy auction",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "vintage Lionel locomotive",
+          "star": false,
+          "from": [
+            "images"
+          ],
+          "at": 12
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "I'm only imagining him, but I'd bet money he's got it out every Christmas.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Lionel prewar passenger train set 1931",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "I hope he knows whose it was.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Lionel standard gauge passenger cars",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "chapter",
+      "title": "Mike's Holy Grail",
+      "year": "2012"
+    },
+    {
+      "seg": "line",
+      "text": "If you want to see Mike Wolfe lose his head over something, show him a motorcycle with a story.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Ace motorcycle 1920s four cylinder",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Mike Wolfe Antique Archaeology",
+          "star": false,
+          "from": [
+            "images"
+          ],
+          "at": 10
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "In 2012, he bought one for twenty-one thousand dollars.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "money stack dollars",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ],
+      "year": 2012
+    },
+    {
+      "seg": "line",
+      "text": "It's a 1966 custom built from Harley-Davidson and Volkswagen parts, put together by a man you probably know even if you don't know his name.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Mike Wolfe American Pickers",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Mike Wolfe Antique Archaeology",
+          "star": false,
+          "from": [
+            "images"
+          ],
+          "at": 12
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Von Dutch.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Von Dutch pinstriping Kenneth Howard",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "His real name was Kenneth Howard.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Von Dutch motorcycle",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Long before anyone sold trucker hats at the mall, he was painting thin, steady lines on cars and motorcycles by hand.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "auction gavel auctioneer",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Von Dutch pinstriping brush",
+          "star": false,
+          "from": [
+            "images"
+          ],
+          "at": 10
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Ask anyone who's ever held a brush that fine.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Von Dutch flying eyeball",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "It takes a lifetime to get a hand that steady.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Mike Wolfe motorcycle",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "And this bike had first belonged to Ed Roth.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Ed Roth Big Daddy Roth",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Big Daddy Roth.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Rat Fink Ed Roth",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "The man who gave the world Rat Fink.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Big Daddy Roth custom car",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "For a certain kind of American kid, that's like finding a car that belonged to the fellow who drew Superman.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Ed Roth Big Daddy Roth",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Mike Wolfe Nashville",
+          "star": false,
+          "from": [
+            "images"
+          ],
+          "at": 10
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Mike called it a holy grail.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Mike Wolfe motorcycle",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ],
+      "mode": "onair"
+    },
+    {
+      "seg": "line",
+      "text": "The episode was named for it.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Von Dutch pinstriping Kenneth Howard",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "I understand that feeling better than I'd like to admit.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Von Dutch motorcycle",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Some things are worth more to you than they'd ever be worth to anyone at auction.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "auction house bidders paddles",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "After he bought it, the bike was shown at Antique Archaeology in Nashville.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Antique Archaeology Nashville store",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "It also spent time at the National Motorcycle Museum in Anamosa, Iowa, which closed in 2023.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "National Motorcycle Museum Anamosa Iowa",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "As for where it is today, I couldn't confirm.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Von Dutch pinstriping brush",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "I looked for a straight answer and didn't find one.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Von Dutch flying eyeball",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "I'll say this much.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Ed Roth Big Daddy Roth",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "When Mike fell in love with a bike and paid twenty-one thousand for it, nobody cared.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Mike Wolfe Nashville",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "When Frank fell in love with a toy train, we're still bringing it up.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Lionel prewar passenger train set 1931",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "That seems a little unfair to me.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Rat Fink Ed Roth",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "But Mike's luck with old motorcycles was about to make up for a lot.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Ace Sporting Solo Mecum",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "chapter",
+      "title": "The Ace That Changed the Math",
+      "year": "2023"
+    },
+    {
+      "seg": "line",
+      "text": "This one came out of a barn full of bikes.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "barn full of antique motorcycles",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "More than a hundred and fifty of them.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "vintage motorcycle collection barn",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "In an episode called The Ninety Thousand Dollar Question, Mike and Frank walked past all those bikes and stopped at a rusty old 1922 Ace Sporting Solo.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Frank Fritz American Pickers History Channel",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "antique Ace motorcycle barn find",
+          "star": false,
+          "from": [
+            "images"
+          ],
+          "at": 14
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "It was complete.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "1922 Ace Sporting Solo motorcycle",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "It was original.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Ace motorcycle 1920s four cylinder",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "It looked its age.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Ace Sporting Solo Mecum",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "They paid forty-five thousand dollars for it.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "auction gavel auctioneer",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ],
+      "figure": {
+        "value": 45000,
+        "label": "Paid for the Ace, in dollars",
+        "at": 3
+      }
+    },
+    {
+      "seg": "line",
+      "text": "Think about what it takes to do that.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "antique Ace motorcycle barn find",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "A hundred and fifty motorcycles, and you walk up to the dusty one and say, this is the one.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "1922 Ace Sporting Solo American Pickers",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "rusty vintage motorcycle barn find",
+          "star": false,
+          "from": [
+            "images"
+          ],
+          "at": 10
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Ace was a real American motorcycle company.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Indian Motorcycle 1920s",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "It made four-cylinder bikes, fast and smooth for their day.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Henderson Ace motorcycle history",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "It was gone by 1927, when Indian bought it.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Ace motorcycle 1920s four cylinder",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "So a bike like this one is a little piece of a company that vanished a century ago.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "1922 Ace Sporting Solo American Pickers",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "barn full of antique motorcycles",
+          "star": false,
+          "from": [
+            "images"
+          ],
+          "at": 9
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "In January of 2023, that Ace went up for sale at the Mecum auction in Las Vegas.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "antique toy auction",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Mecum Las Vegas motorcycle auction 2023",
+          "star": false,
+          "from": [
+            "images"
+          ],
+          "at": 8
+        }
+      ],
+      "year": 2023,
+      "mode": "offair",
+      "truth": "January 2023: / The 1922 Ace goes to auction at Mecum, Las Vegas."
+    },
+    {
+      "seg": "line",
+      "text": "By then it was a hundred and one years old.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "hundred dollar bills cash",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Original paint. A known owner history that went back to the 1950s.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "vintage motorcycle collection barn",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "It sold for a hundred and ninety-eight thousand dollars.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "auction gavel auctioneer",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ],
+      "kinetic": {
+        "text": "$198,000"
+      }
+    },
+    {
+      "seg": "line",
+      "text": "Forty-five thousand going in.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "money stack dollars",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "A hundred and ninety-eight coming out.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "auction gavel auctioneer",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "The gap is a hundred and fifty-three thousand dollars.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "barn full of antique motorcycles",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Now, I'll be careful here.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "rusty vintage motorcycle barn find",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "That's the sale price.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Mecum Las Vegas motorcycle auction 2023",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "It isn't the profit.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Mecum auction Las Vegas Westgate",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "There are fees.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Mecum motorcycle auction block",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "There are years of storage.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Mike Wolfe American Pickers",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "I can't tell you who took home that check or how much was left.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Mike Wolfe Antique Archaeology",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "But I can tell you this.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Frank Fritz American Pickers",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "In Las Vegas, somebody looked at a rusty old motorcycle that two guys from Iowa had picked out of a barn, and they paid close to two hundred thousand dollars for it.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Mecum auction Las Vegas Westgate",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "1922 Ace Sporting Solo motorcycle",
+          "star": false,
+          "from": [
+            "images"
+          ],
+          "at": 16
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "The pickers had been right.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Frank Fritz antique toys",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Frank's train lost four thousand six hundred dollars.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Lionel standard gauge passenger cars",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "The Ace gained a hundred and fifty-three thousand.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Ace motorcycle 1920s four cylinder",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "You can argue about what that proves.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "1922 Ace Sporting Solo motorcycle",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "I think it proves this business has no mercy and no memory.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Ace motorcycle 1920s four cylinder",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "The next one has neither a price tag nor a dollar sign.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Ace Sporting Solo Mecum",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "It has a barn in Louisiana, and a woman who knew exactly what she was looking at.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "vintage motorcycle collection barn",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Louisiana barn rural",
+          "star": false,
+          "from": [
+            "images"
+          ],
+          "at": 8
+        }
+      ]
+    },
+    {
+      "seg": "chapter",
+      "title": "The Wagon That Came Home",
+      "year": "2017"
+    },
+    {
+      "seg": "line",
+      "text": "You've heard Danielle Colby on the phone.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Danielle Colby American Pickers",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "She'd call Mike and Frank with an address, and you could hear the boys grinning through the speaker.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Frank Fritz American Pickers",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Mike Wolfe American Pickers",
+          "star": false,
+          "from": [
+            "images"
+          ],
+          "at": 9
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "But in 2017, Danielle found something no one could have predicted.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Danielle Colby",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ],
+      "year": 2017
+    },
+    {
+      "seg": "line",
+      "text": "A horse-drawn Jell-O wagon, sitting in a barn in Louisiana.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "rusty vintage motorcycle barn find",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "It was built in Rochester, New York.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Rochester New York 1900s street",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "It was a hundred and thirteen years old.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "hundred dollar bills cash",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "And the lettering was still on the side.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Jell-O delivery wagon Rochester",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Original paint. Original gold leaf.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Jell-O wagon Buffalo Transportation Pierce-Arrow Museum",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Stop and think about that for a second.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Jell-O wagon horse drawn antique",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "For more than a century, somebody could have sanded that wagon down.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Jell-O wagon gold leaf lettering",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Painted over it.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Jell-O delivery wagon Rochester",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Put a farm's name on the door.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Jell-O wagon Buffalo Transportation Pierce-Arrow Museum",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Cut up the wheels to make a table.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Jell-O wagon gold leaf lettering",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "And nobody did.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Jell-O wagon Danielle Colby",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "That gold lettering waited in the dark for a hundred and thirteen years.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Jell-O wagon Danielle Colby",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "You might guess it went to the Jell-O museum in Le Roy, New York.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Buffalo Transportation Pierce-Arrow Museum",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "I did. But it went to the Buffalo Transportation Pierce-Arrow Museum, run by a man named Jim Sandoro.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Buffalo Transportation Pierce-Arrow Museum exterior",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Danielle Colby American Pickers",
+          "star": false,
+          "from": [
+            "images"
+          ],
+          "at": 9
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "The museum said the wagon kept all its original paint and gold leaf lettering.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Pierce-Arrow museum Buffalo New York",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "And the museum planned a ticketed unveiling on September 30th, with Danielle there, and the money going toward keeping the wagon safe.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Danielle Colby Antique Archaeology",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Buffalo Transportation Pierce-Arrow Museum",
+          "star": false,
+          "from": [
+            "images"
+          ],
+          "at": 11
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Think about how strange and wonderful that is.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Danielle Colby",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "A hundred and thirteen years ago, someone paid a painter to put a name on a wagon so people would buy a dessert.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Jell-O wagon horse drawn antique",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "money stack dollars",
+          "star": false,
+          "from": [
+            "images"
+          ],
+          "at": 12
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "And now people buy a ticket to stand in a room and look at it.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Danielle Colby Antique Archaeology",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "I'll take that over the Ace.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Ace Sporting Solo Mecum",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Keep the hundred and ninety-eight thousand.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "auction gavel auctioneer",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "I'd rather meet the person who drove that wagon and ask what the horse's name was.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Jell-O delivery wagon Rochester",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Because that's what a good pick does.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Buffalo Transportation Pierce-Arrow Museum",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "It gives something back to the town it came from.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Buffalo Transportation Pierce-Arrow Museum exterior",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "chapter",
+      "title": "The Elephant in the Room",
+      "year": "2012"
+    },
+    {
+      "seg": "line",
+      "text": "And then there's the pick nobody saw coming.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "taxidermy elephant head wall",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Mike and Frank bought a taxidermy elephant head.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Frank Fritz antique toys",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "The seller asked twelve thousand dollars.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "hundred dollar bills cash",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "They talked him down to nine thousand five hundred.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "money stack dollars",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "And somebody had to say it out loud.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Third Man Records elephant head",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Who on earth are we going to sell this to?",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "elephant head Third Man Records Nashville",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "It turned out they knew exactly who.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Jack White elephant head American Pickers",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "In an episode called The Elephant in the Room, which aired in January of 2012, they drove to Nashville to visit Jack White at Third Man Records.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Jack White Third Man Records",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Third Man Records Nashville building",
+          "star": false,
+          "from": [
+            "images"
+          ],
+          "at": 14
+        }
+      ],
+      "year": 2012,
+      "mode": "onair"
+    },
+    {
+      "seg": "line",
+      "text": "Jack collects taxidermy.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Third Man Records elephant head",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "He says he loves what he calls the majesty of it.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "American Pickers elephant head",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "The pickers priced the head at twelve thousand five hundred dollars, shipping included.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "auction gavel auctioneer",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ],
+      "figure": {
+        "value": 12500,
+        "label": "Asking price for the elephant head",
+        "at": 4
+      }
+    },
+    {
+      "seg": "line",
+      "text": "And Jack, being Jack, didn't say yes or no.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Jack White Third Man Records",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "He started showing them things.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Jack White Nashville",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "A jukebox. The very first one he'd ever owned.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "antique jukebox Wurlitzer",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "And a black-and-white photo booth from a Dead Weather music video.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Dead Weather photo booth Third Man",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "I can only imagine Mike and Frank's faces.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Frank Fritz Mike Wolfe",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Two men who can't resist an old machine, standing in a room full of them.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Jack White White Stripes",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "The reports say Jack paid six thousand dollars in cash.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Jack White Nashville",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "And the pickers took six thousand dollars' worth of things Jack threw in.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Jack White White Stripes",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Third Man Records posted about it.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Third Man Records live room",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "And the elephant head hung on the wall of their live room, with a name.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "elephant head Third Man Records Nashville",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "They called her Topsy.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Jack White elephant head American Pickers",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ],
+      "kinetic": {
+        "text": "Topsy"
+      }
+    },
+    {
+      "seg": "line",
+      "text": "I can't tell you where Topsy hangs today.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "American Pickers elephant head",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "But I like picturing it.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Jack White portrait",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "A rock star, an elephant, and two men from Iowa who came to sell and left with a photo booth.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "taxidermy elephant head wall",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "vintage black and white photo booth",
+          "star": false,
+          "from": [
+            "images"
+          ],
+          "at": 10
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "That's the other half of the pickers' job, the half we never talk about.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Third Man Records Nashville building",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Sometimes the best pick is the person who tells you he'd love to take it off your hands.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Third Man Records live room",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Third Man Records storefront",
+          "star": false,
+          "from": [
+            "images"
+          ],
+          "at": 9
+        }
+      ]
+    },
+    {
+      "seg": "chapter",
+      "title": "The Man in the Photograph",
+      "year": "2018"
+    },
+    {
+      "seg": "line",
+      "text": "Chesterfield, Massachusetts. Deep in the woods, rusting on a patch of land, sits a 1964 International Harvester Metro van.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "antique Lionel train set boxes",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "woods Massachusetts forest rusting van",
+          "star": false,
+          "from": [
+            "images"
+          ],
+          "at": 10
+        }
+      ],
+      "year": 2018
+    },
+    {
+      "seg": "line",
+      "text": "It has the word Aerosmith painted on the side.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Aerosmith Boston 1970s",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "The man who owned the property said it was there when he bought the land.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Aerosmith van American Pickers",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "He'd bought it from someone who used to work for the band.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Aerosmith van American Pickers",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Now, I don't believe a name on a van.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Aerosmith van Chesterfield Massachusetts",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Anybody can paint a name on a van.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "American Pickers Aerosmith van restored",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "If a brush and a steady hand were all it took, there'd be a dozen genuine Beatles tour buses in every county.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Von Dutch pinstriping Kenneth Howard",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "1964 International Harvester Metro van",
+          "star": false,
+          "from": [
+            "images"
+          ],
+          "at": 11
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "What you need is someone who rode in it.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Aerosmith van Chesterfield Massachusetts",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "So word went out to the band.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Aerosmith 1970s early band",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Reports differ on who passed it along, but it reached Joe Perry.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Joe Perry Aerosmith",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "And Joe Perry got in touch with a man named Ray Tabano.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Ray Tabano",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "You may not know Ray.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Ray Tabano Aerosmith van photograph",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "He was one of Aerosmith's founding guitarists.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Aerosmith 1971 band photo",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "But in 1971, Brad Whitford took his place.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Brad Whitford Aerosmith",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ],
+      "year": 1971
+    },
+    {
+      "seg": "line",
+      "text": "The band went on to make their first record without him.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Aerosmith Boston 1970s",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "And the world remembers Aerosmith as someone else's band.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Aerosmith van American Pickers",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "He brought a photograph.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Ray Tabano American Pickers",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ],
+      "kinetic": {
+        "text": "A photograph"
+      }
+    },
+    {
+      "seg": "line",
+      "text": "In that photograph, a young man is sitting in the van.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Ray Tabano Aerosmith",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Long hair, a big grin, a whole life ahead of him.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "American Pickers Aerosmith van restored",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "And now the same man was standing there, holding it up beside the real thing.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "International Harvester Metro van Aerosmith",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "I'd have ended the episode right there.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "woods Massachusetts forest rusting van",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Held the camera on that photograph, then on his face.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Ray Tabano",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Ray told them what the early days were like.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Ray Tabano Aerosmith van photograph",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "A show paid a hundred and twenty-five dollars.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "hundred dollar bills cash",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "By the time you paid for gas, tolls and something to eat, he said, you went home with about three dollars each.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "money stack dollars",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "hundred dollar bills cash",
+          "star": false,
+          "from": [
+            "images"
+          ],
+          "at": 11
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "He called the van their \"rolling hotel.\"",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "International Harvester Metro van Aerosmith",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Three dollars. And they drove all night anyway.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "money stack dollars",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Think about that.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "rusty old van in the woods",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Young guys, sleeping in a van, with nothing but a dream and a hundred and twenty-five dollars.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Aerosmith van American Pickers",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Aerosmith 1970s early band",
+          "star": false,
+          "from": [
+            "images"
+          ],
+          "at": 8
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "And the world hadn't even met them yet.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Chesterfield Massachusetts",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Mike and Frank paid twenty-five thousand dollars for the van.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Frank Fritz portrait",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ],
+      "figure": {
+        "value": 25000,
+        "label": "Paid for the Aerosmith van, in dollars",
+        "at": 4
+      }
+    },
+    {
+      "seg": "line",
+      "text": "It was in terrible shape.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Aerosmith 1970s early band",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "They found a second, identical van to use for parts.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "1964 International Harvester Metro van",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "The restoration crew put in a new frame, a new engine and a new rear end.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Aerosmith van Chesterfield Massachusetts",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "But they saved the painted side panel.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "American Pickers Aerosmith van restored",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "They saved everything they could.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Aerosmith 1971 band photo",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "I know some car people are shaking their heads right now.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Aerosmith Boston 1970s",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "If you change that much, is it still the original van?",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "International Harvester Metro van Aerosmith",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Normally, I'd agree with you.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Ray Tabano Aerosmith",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "But Ray's picture shows what mattered.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Ray Tabano American Pickers",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "The panel he could point to and say, that's ours.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Ray Tabano",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "They kept it.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Ray Tabano Aerosmith van photograph",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "When Aerosmith heard the van had been found, the band called.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Aerosmith 1970s early band",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "They wanted to buy it back, once it was restored.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Ray Tabano American Pickers",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "In July of 2019, Mike and Frank rolled it out in Las Vegas, where the band was playing a residency at the Park MGM.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Frank Fritz American Pickers History Channel",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Aerosmith 1971 band photo",
+          "star": false,
+          "from": [
+            "images"
+          ],
+          "at": 12
+        }
+      ],
+      "year": 2019
+    },
+    {
+      "seg": "line",
+      "text": "The band never told anyone what they paid.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Aerosmith Boston 1970s",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "But they put the van on display in the lobby outside their theater.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Aerosmith Deuces Wild Park MGM Las Vegas",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Joe Perry said he hoped it would end up in the Rock and Roll Hall of Fame someday.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Joe Perry guitar",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Park Theater Park MGM Las Vegas",
+          "star": false,
+          "from": [
+            "images"
+          ],
+          "at": 9
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Think about the distance between those two nights.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Joe Perry Aerosmith",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Three dollars in your pocket after a long drive home.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "auction gavel auctioneer",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "And years later, a crowd of strangers buying tickets to see you, and on their way to their seats, they stop to look at the thing you used to sleep in.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Joe Perry guitar",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Aerosmith Deuces Wild Park MGM Las Vegas",
+          "star": false,
+          "from": [
+            "images"
+          ],
+          "at": 16
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "That's the biggest pick Mike and Frank ever made.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Frank Fritz American Pickers",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "And the price had very little to do with it.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Park Theater Park MGM Las Vegas",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "chapter",
+      "title": "One More Ride",
+      "year": "2024"
+    },
+    {
+      "seg": "line",
+      "text": "When I started this, I thought I'd want the Von Dutch bike.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Von Dutch motorcycle",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Now I'd settle for a copy of Ray's photograph.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "American Pickers Train Wreck episode",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "And I'd ask you to do something next time you watch an old episode.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "highway driving passenger seat road trip",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Watch the windshield.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "highway driving passenger seat road trip",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Watch the road.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "American Pickers van on the road",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Mike's driving. Frank's in the passenger seat.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Frank Fritz antique toys",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ],
+      "mode": "onair"
+    },
+    {
+      "seg": "line",
+      "text": "They're arguing about directions, giving each other a hard time.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "rural highway Iowa sunset",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "And for a minute, you've forgotten what they went to buy.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "American Pickers van on the road",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Frank Fritz died on September 30th, 2024, in a hospice in Davenport, Iowa.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Frank Fritz Mike Wolfe",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ],
+      "year": 2024,
+      "mode": "offair",
+      "truth": "September 30, 2024: / Frank Fritz dies at 60 in Davenport, Iowa."
+    },
+    {
+      "seg": "line",
+      "text": "He was sixty years old.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Davenport Iowa riverfront",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "He'd had a stroke two years earlier.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Frank Fritz portrait",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "A friend who was there told the Associated Press that she and Mike Wolfe were at his bedside.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Frank Fritz American Pickers History Channel",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Mike Wolfe Antique Archaeology",
+          "star": false,
+          "from": [
+            "images"
+          ],
+          "at": 9
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Mike wrote a goodbye to him on Instagram.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Mike Wolfe American Pickers",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "He said he'd known Frank for more than half his life.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Frank Fritz portrait",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "quote",
+      "text": "a dreamer who was just as sensitive as he was funny",
+      "quote": "a dreamer who was just as sensitive as he was funny",
+      "by": "Mike Wolfe, Instagram",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Mike Wolfe Frank Fritz American Pickers",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Frank Fritz American Pickers History Channel",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "And he said he felt blessed to have been there by his side.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "rural highway Iowa sunset",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "I think that's what stays with me.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Mike Wolfe and Frank Fritz American Pickers",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Frank lost four thousand six hundred dollars on a toy train, and the internet never let him forget it.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "vintage Lionel locomotive",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Frank Fritz American Pickers History Channel",
+          "star": false,
+          "from": [
+            "images"
+          ],
+          "at": 10
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "But he also helped find a van that made a rock band cry.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Aerosmith van American Pickers",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "He helped find a motorcycle worth almost two hundred thousand dollars.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "antique Ace motorcycle barn find",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "He rode through 308 episodes with his best friend.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "American Pickers Mike Frank van",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ],
+      "figure": {
+        "value": 308,
+        "label": "Frank Fritz on American Pickers",
+        "at": 3,
+        "suffix": " episodes"
+      }
+    },
+    {
+      "seg": "line",
+      "text": "So here's what I hope.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "American Pickers cast Mike Frank Danielle",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "I hope the man who won that Lionel auction kept it.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "auction house bidders paddles",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "I hope he gets it out every December, lays the track across the living room floor, and tells his family the story of how he got it so cheap.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "American Pickers History Channel",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        },
+        {
+          "kind": "photo",
+          "q": "Frank Fritz American Pickers",
+          "star": false,
+          "from": [
+            "images"
+          ],
+          "at": 14
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "And I hope he knows it belonged to a man who loved it.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Frank Fritz antique toys",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "line",
+      "text": "Frank, wherever you are.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Frank Fritz American Pickers",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ]
+    },
+    {
+      "seg": "outro",
+      "text": "I hope the train's running.",
+      "shots": [
+        {
+          "kind": "photo",
+          "q": "Lionel prewar passenger train set 1931",
+          "star": false,
+          "from": [
+            "images"
+          ]
+        }
+      ],
+      "kinetic": {
+        "text": "I hope the train's running."
+      }
+    }
+  ],
+  "style": "broadcast",
+  "tv": "some",
+  "show_credits": false,
+  "hunt_minutes": 270,
+  "music": {
+    "level": -26,
+    "lowpass": 9000,
+    "credits": [
+      "Reminiscing\nKevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/",
+      "Peaceful Desolation\nKevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/",
+      "Windswept\nKevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/",
+      "Heartbreaking\nKevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/",
+      "Evening Melodrama\nKevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/",
+      "Mountain Emperor\nKevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/"
+    ]
+  }
+}
