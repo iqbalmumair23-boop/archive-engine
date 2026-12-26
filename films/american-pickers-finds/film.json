@@ -77,7 +77,13 @@
           "from": [
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b14-0.jpg",
+          "credit": "www.liveauctioneers.com",
+          "source": "https://www.liveauctioneers.com/price-result/lot-of-205-wooden-professional-auction-bidding-paddles/",
+          "w": 683,
+          "h": 512,
+          "reused": "b14-0"
         }
       ],
       "vo": "vo/b01.flac",
@@ -199,7 +205,13 @@
             "images"
           ],
           "at": 12,
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b14-1.jpg",
+          "credit": "www.mecum.com",
+          "source": "https://www.mecum.com/lots/545795/national-cash-register/",
+          "w": 1664,
+          "h": 936,
+          "reused": "b14-1"
         }
       ],
       "vo": "vo/b05.flac",
@@ -241,11 +253,12 @@
           "from": [
             "images"
           ],
-          "src": "assets/b06-0.jpg",
-          "credit": "wyrk.com",
-          "source": "https://wyrk.com/horse-drawn-jell-o-wagon-to-be-unveiled-at-buffalo-transportationpeirce-arrow-museum/",
+          "src": "assets/b157-0.jpg",
+          "credit": "tripadvisor.ca",
+          "source": "https://www.tripadvisor.ca/Attraction_Review-g48041-d215743-Reviews-Jell_O_Gallery_Museum-Le_Roy_New_York.html",
           "w": 1200,
-          "h": 982
+          "h": 1200,
+          "reused": "b157-0"
         }
       ],
       "vo": "vo/b06.flac",
@@ -270,12 +283,13 @@
           "from": [
             "images"
           ],
-          "src": "assets/b07-0.jpg",
-          "credit": "dollardays.com",
-          "source": "https://www.dollardays.com/g540649-wholesale-velvet-santa-hat-with-plush-trim.html",
-          "w": 1024,
-          "h": 939,
-          "unchecked": true
+          "unchecked": true,
+          "src": "assets/b166-0.jpg",
+          "credit": "Nashville Scene",
+          "source": "https://www.nashvillescene.com/food_drink/bites/third-man-records-opens-blue-room-bar/article_30388320-e2b5-11eb-b482-8f974899d5b8.html",
+          "w": 990,
+          "h": 743,
+          "reused": "b166-0"
         }
       ],
       "vo": "vo/b07.flac",
@@ -343,12 +357,13 @@
             "images"
           ],
           "at": 10,
-          "src": "assets/b09-1.jpg",
-          "credit": "getwallpapers.com",
-          "source": "http://getwallpapers.com/collection/sunset-screensavers-and-wallpaper",
-          "w": 2560,
-          "h": 1440,
-          "unchecked": true
+          "unchecked": true,
+          "src": "assets/b05-0.jpg",
+          "credit": "people.com",
+          "source": "https://people.com/american-pickers-mike-wolfe-held-frank-fritz-hand-final-moments-exclusive-8736909",
+          "w": 2000,
+          "h": 1333,
+          "reused": "b05-0"
         }
       ],
       "vo": "vo/b09.flac",
@@ -387,11 +402,12 @@
           "from": [
             "images"
           ],
-          "src": "assets/b10-0.jpg",
-          "credit": "www.goldminemag.com",
-          "source": "https://www.goldminemag.com/interviews/rock/interview-with-original-aerosmith-guitarist-ray-tabano/",
-          "w": 1200,
-          "h": 1420
+          "src": "assets/b17-0.jpg",
+          "credit": "people.com",
+          "source": "https://people.com/aerosmith-photos-from-the-1970s-8634558",
+          "w": 1500,
+          "h": 1000,
+          "reused": "b17-0"
         }
       ],
       "vo": "vo/b10.flac",
@@ -583,11 +599,12 @@
           "from": [
             "images"
           ],
-          "src": "assets/b15-0.jpg",
-          "credit": "pinterest.com",
-          "source": "https://www.pinterest.com/pin/23855072996175926/",
-          "w": 570,
-          "h": 570
+          "src": "assets/b157-0.jpg",
+          "credit": "tripadvisor.ca",
+          "source": "https://www.tripadvisor.ca/Attraction_Review-g48041-d215743-Reviews-Jell_O_Gallery_Museum-Le_Roy_New_York.html",
+          "w": 1200,
+          "h": 1200,
+          "reused": "b157-0"
         }
       ],
       "vo": "vo/b15.flac",
@@ -613,12 +630,13 @@
           "from": [
             "images"
           ],
-          "src": "assets/b16-0.jpg",
-          "credit": "www.cgtrader.com",
-          "source": "https://www.cgtrader.com/3d-models/interior/house-interior/faux-taxidermy-elephant-head-wall-mount",
-          "w": 1500,
-          "h": 1500,
-          "unchecked": true
+          "unchecked": true,
+          "src": "assets/b167-0.jpg",
+          "credit": "collider.com",
+          "source": "https://collider.com/american-pickers-jack-white-stripes-appearances/",
+          "w": 1650,
+          "h": 825,
+          "reused": "b167-0"
         }
       ],
       "vo": "vo/b16.flac",
@@ -699,11 +717,12 @@
           "from": [
             "images"
           ],
-          "src": "assets/b18-0.jpg",
-          "credit": "goldminemag.com",
-          "source": "https://www.goldminemag.com/news/books/exclusive-book-excerpt-aerosmith-on-tour-1973-85/",
-          "w": 1200,
-          "h": 2133
+          "src": "assets/b08-0.jpg",
+          "credit": "americasbestpics.com",
+          "source": "https://americasbestpics.com/picture/aerosmith-s-original-touring-van-discovered-in-woods-by-american-FtAahmRd9",
+          "w": 1080,
+          "h": 1030,
+          "reused": "b08-0"
         },
         {
           "kind": "photo",
@@ -805,11 +824,12 @@
           "from": [
             "images"
           ],
-          "src": "assets/b20-0.jpg",
-          "credit": "davidsclassiccars.com",
-          "source": "https://davidsclassiccars.com/international-harvester/518300-1964-international-harvester-metro.html",
-          "w": 1100,
-          "h": 825
+          "src": "assets/b191-0.jpg",
+          "credit": "www.billboard.com",
+          "source": "https://www.billboard.com/music/music-news/aerosmith-tour-van-restored-american-pickers-8519049/",
+          "w": 1024,
+          "h": 677,
+          "reused": "b191-0"
         },
         {
           "kind": "photo",
@@ -882,7 +902,13 @@
           "from": [
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b26-0.jpg",
+          "credit": "countrylifedreams.com",
+          "source": "https://countrylifedreams.com/circa-1910-farmhouse-for-sale-w-views-barns-creeks-and-ponds-on-214-5-acres-kentucky-689900/",
+          "w": 1920,
+          "h": 1279,
+          "reused": "b26-0"
         },
         {
           "kind": "photo",
@@ -1181,7 +1207,13 @@
           "from": [
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b27-0.jpg",
+          "credit": "programmetv.ouest-france.fr",
+          "source": "https://programmetv.ouest-france.fr/documentaire/societe/american-pickers-la-brocante-made-in-usa-m95770443/s05-train-wreck-c104143510/",
+          "w": 1260,
+          "h": 708,
+          "reused": "b27-0"
         }
       ],
       "vo": "vo/b31.flac",
@@ -1240,7 +1272,13 @@
           "from": [
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b29-0.jpg",
+          "credit": "www.flickr.com",
+          "source": "https://www.flickr.com/photos/85282472@N00/22489577455",
+          "w": 1024,
+          "h": 866,
+          "reused": "b29-0"
         }
       ],
       "vo": "vo/b33.flac",
@@ -1416,11 +1454,12 @@
           "from": [
             "images"
           ],
-          "src": "assets/b38-0.jpg",
-          "credit": "www.the-sun.com",
-          "source": "https://www.the-sun.com/tv/10901722/american-pickers-mike-wolfe-ratings-increase-new-episodes/",
-          "w": 960,
-          "h": 540
+          "src": "assets/b34-0.jpg",
+          "credit": "invaluable.com",
+          "source": "https://www.invaluable.com/auction-lot/lionel-prewar-standard-gauge-1766-1767-1768-passe-1348-c-e504caf83f",
+          "w": 714,
+          "h": 651,
+          "reused": "b34-0"
         }
       ],
       "vo": "vo/b38.flac",
@@ -1444,7 +1483,13 @@
           "from": [
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b43-0.jpg",
+          "credit": "invaluable.com",
+          "source": "https://www.invaluable.com/auction-lot/six-lionel-prewar-standard-gauge-passenger-cars-182-c-8a44eaea08",
+          "w": 1000,
+          "h": 535,
+          "reused": "b43-0"
         }
       ],
       "vo": "vo/b39.flac",
@@ -1494,11 +1539,12 @@
           "from": [
             "images"
           ],
-          "src": "assets/b41-0.jpg",
-          "credit": "the-sun.com",
-          "source": "https://www.the-sun.com/tv/10852945/american-pickers-ratings-drop-current-season-mike-wolfe/",
-          "w": 960,
-          "h": 540
+          "src": "assets/b37-0.jpg",
+          "credit": "Invaluable",
+          "source": "https://www.invaluable.com/auction-lot/vintage-lionel-train-set-w-tracks-boxes-85-c-c51400a807",
+          "w": 700,
+          "h": 689,
+          "reused": "b37-0"
         }
       ],
       "vo": "vo/b41.flac",
@@ -1791,7 +1837,13 @@
           "from": [
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b46-0.jpg",
+          "credit": "www.1stdibs.com",
+          "source": "https://www.1stdibs.com/furniture/more-furniture-collectibles/collectibles-curiosities/historical-memorabilia/20th-century-solid-silver-mounted-auctioneers-gavel-london-c1989/id-f_38788312/",
+          "w": 1200,
+          "h": 1200,
+          "reused": "b46-0"
         }
       ],
       "vo": "vo/b50.flac",
@@ -1918,7 +1970,13 @@
           "from": [
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b72-0.jpg",
+          "credit": "creativefabrica.com",
+          "source": "https://www.creativefabrica.com/product/big-pile-of-money-stack-of-dollars/",
+          "w": 1344,
+          "h": 896,
+          "reused": "b72-0"
         }
       ],
       "kinetic": {
@@ -1976,7 +2034,13 @@
           "from": [
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b52-0.jpg",
+          "credit": "www.therealestateshop.online",
+          "source": "https://www.therealestateshop.online/bidders-auction-paddles-pk-15",
+          "w": 1000,
+          "h": 1000,
+          "reused": "b52-0"
         }
       ],
       "vo": "vo/b56.flac",
@@ -1998,7 +2062,13 @@
           "from": [
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b35-0.jpg",
+          "credit": "pngtree.com",
+          "source": "https://pngtree.com/freepng/cash-paper-banknote-money-cash-heap-pile-and-stack-money_15075383.html",
+          "w": 640,
+          "h": 640,
+          "reused": "b35-0"
         }
       ],
       "vo": "vo/b57.flac",
@@ -2129,6 +2199,21 @@
           "source": "https://www.imdb.com/fr-ca/title/tt2313592/",
           "w": 1000,
           "h": 750
+        },
+        {
+          "kind": "photo",
+          "q": "Frank Fritz American Pickers",
+          "star": false,
+          "from": [
+            "images"
+          ],
+          "at": 7,
+          "src": "assets/b02-0.jpg",
+          "credit": "collider.com",
+          "source": "https://collider.com/american-pickers-frank-fritz-exit-details/",
+          "w": 1400,
+          "h": 700,
+          "reused": "b02-0"
         }
       ],
       "vo": "vo/b61.flac",
@@ -2194,7 +2279,13 @@
           "from": [
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b67-0.jpg",
+          "credit": "invaluable.com",
+          "source": "https://www.invaluable.com/auction-lot/set-of-vintage-toys-241a-c-8f147b48e3",
+          "w": 2800,
+          "h": 1465,
+          "reused": "b67-0"
         }
       ],
       "vo": "vo/b63.flac",
@@ -2228,11 +2319,12 @@
           "from": [
             "images"
           ],
-          "src": "assets/b64-0.jpg",
-          "credit": "kieferauctionsupply.com",
-          "source": "https://www.kieferauctionsupply.com/products/vustom-dxtra-bold-bid-paddles-100-per-set-volor-black",
-          "w": 800,
-          "h": 800
+          "src": "assets/b49-0.jpg",
+          "credit": "kraftauctions.com",
+          "source": "https://kraftauctions.com/service/antique-vintage-toys-pedal-cars/",
+          "w": 1152,
+          "h": 768,
+          "reused": "b49-0"
         }
       ],
       "vo": "vo/b64.flac",
@@ -2382,7 +2474,13 @@
           "from": [
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b62-0.jpg",
+          "credit": "www.kylumber.com",
+          "source": "https://www.kylumber.com/blog/down-the-lane-a-story-of",
+          "w": 2500,
+          "h": 1669,
+          "reused": "b62-0"
         }
       ],
       "vo": "vo/b68.flac",
@@ -2626,11 +2724,12 @@
           "from": [
             "images"
           ],
-          "src": "assets/b75-0.jpg",
-          "credit": "moto.zombdrive.com",
-          "source": "https://moto.zombdrive.com/von-dutch/",
-          "w": 1600,
-          "h": 952
+          "src": "assets/b80-0.jpg",
+          "credit": "icollector.com",
+          "source": "https://www.icollector.com/Ed-Big-Daddy-Roth-Signed-Rat-Fink-Art-Print_i39546119",
+          "w": 1211,
+          "h": 1500,
+          "reused": "b80-0"
         }
       ],
       "vo": "vo/b75.flac",
@@ -2655,7 +2754,13 @@
           "from": [
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b66-0.jpg",
+          "credit": "www.bertoiaauctions.com",
+          "source": "https://www.bertoiaauctions.com/toy-auctions/may-2023/",
+          "w": 1600,
+          "h": 500,
+          "reused": "b66-0"
         },
         {
           "kind": "photo",
@@ -2665,7 +2770,13 @@
             "images"
           ],
           "at": 10,
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b81-0.jpg",
+          "credit": "autoevolution.com",
+          "source": "https://www.autoevolution.com/news/remembering-the-beatnik-bandit-ed-big-daddy-roth-s-custom-masterpiece-261303.html",
+          "w": 1080,
+          "h": 720,
+          "reused": "b81-0"
         }
       ],
       "vo": "vo/b76.flac",
@@ -2770,7 +2881,13 @@
           "from": [
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b74-0.jpg",
+          "credit": "wikiwand.com",
+          "source": "https://www.wikiwand.com/en/Kenny_Howard",
+          "w": 500,
+          "h": 747,
+          "reused": "b74-0"
         }
       ],
       "vo": "vo/b79.flac",
@@ -2870,12 +2987,13 @@
             "images"
           ],
           "at": 10,
-          "src": "assets/b82-1.jpg",
-          "credit": "en.wikipedia.org",
-          "source": "https://en.wikipedia.org/wiki/Family_of_Barack_Obama",
-          "w": 1280,
-          "h": 853,
-          "unchecked": true
+          "unchecked": true,
+          "src": "assets/b168-1.jpg",
+          "credit": "pinterest.com",
+          "source": "https://www.pinterest.com/pin/third-man-records-nashville-tn--37858453095537683/",
+          "w": 1332,
+          "h": 1334,
+          "reused": "b168-1"
         }
       ],
       "vo": "vo/b82.flac",
@@ -3007,11 +3125,12 @@
           "from": [
             "images"
           ],
-          "src": "assets/b86-0.jpg",
-          "credit": "kieferauctionsupply.com",
-          "source": "https://www.kieferauctionsupply.com/products/stock-extra-bold-bid-paddles-black",
-          "w": 800,
-          "h": 800
+          "src": "assets/b95-0.jpg",
+          "credit": "Mecum Auctions",
+          "source": "https://www.mecum.com/lots/LV0119-362300/1923-ace-four-cylinder-sporting-solo/",
+          "w": 900,
+          "h": 506,
+          "reused": "b95-0"
         }
       ],
       "vo": "vo/b86.flac",
@@ -3186,7 +3305,13 @@
           "from": [
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b85-0.jpg",
+          "credit": "nationalmcmuseum.org",
+          "source": "https://nationalmcmuseum.org/2012/10/12/american-pickers-vondutch-xavw-hits-museum/",
+          "w": 1024,
+          "h": 848,
+          "reused": "b85-0"
         }
       ],
       "vo": "vo/b91.flac",
@@ -3209,12 +3334,13 @@
           "from": [
             "images"
           ],
-          "src": "assets/b92-0.jpg",
-          "credit": "sescibaba.com",
-          "source": "https://www.sescibaba.com/road-case-for-behringer-x-32-with-doghouse",
-          "w": 600,
-          "h": 600,
-          "unchecked": true
+          "unchecked": true,
+          "src": "assets/b172-0.jpg",
+          "credit": "eu.rarevinyl.com",
+          "source": "https://eu.rarevinyl.com/products/jack-white-live-at-third-man-records-us-3-lp-vinyl-album-record-triple-tmr-572-772704",
+          "w": 1000,
+          "h": 1006,
+          "reused": "b172-0"
         }
       ],
       "vo": "vo/b92.flac",
@@ -3249,7 +3375,13 @@
           "from": [
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b69-0.jpg",
+          "credit": "Invaluable",
+          "source": "https://www.invaluable.com/auction-lot/lionel-prewar-standard-gauge-stephen-girard-passe-96-c-e6f4381b24",
+          "w": 1000,
+          "h": 1000,
+          "reused": "b69-0"
         }
       ],
       "vo": "vo/b93.flac",
@@ -3282,7 +3414,13 @@
           "from": [
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b90-0.jpg",
+          "credit": "tt.leeleesforest.com",
+          "source": "https://tt.leeleesforest.com/flying-eyeball-pictures-flying-eyeball-photos-et-images-de-collection/",
+          "w": 1024,
+          "h": 683,
+          "reused": "b90-0"
         }
       ],
       "vo": "vo/b94.flac",
@@ -3557,7 +3695,13 @@
           "from": [
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b110-1.jpg",
+          "credit": "www.youtube.com",
+          "source": "https://www.youtube.com/watch?v=wFDMCi6dxyE",
+          "w": 1280,
+          "h": 720,
+          "reused": "b110-1"
         }
       ],
       "figure": {
@@ -3635,11 +3779,12 @@
             "images"
           ],
           "at": 10,
-          "src": "assets/b105-1.jpg",
-          "credit": "fineartamerica.com",
-          "source": "https://fineartamerica.com/featured/barn-find-bike-steve-mckinzie.html",
-          "w": 900,
-          "h": 600
+          "src": "assets/b101-0.jpg",
+          "credit": "roaddirt.tv",
+          "source": "https://roaddirt.tv/legendary-bikes-1923-ace-four-cylinder-sporting-solo/",
+          "w": 1024,
+          "h": 640,
+          "reused": "b101-0"
         }
       ],
       "vo": "vo/b105.flac",
@@ -3827,11 +3972,12 @@
           "from": [
             "images"
           ],
-          "src": "assets/b110-0.jpg",
-          "credit": "bidsquare.com",
-          "source": "https://www.bidsquare.com/online-auctions/dovetail-auctions/vintage-toys-9333591",
-          "w": 1024,
-          "h": 611
+          "src": "assets/b102-0.jpg",
+          "credit": "mecum.com",
+          "source": "https://www.mecum.com/lots/1140394/1923-ace-four-sports-solo/",
+          "w": 900,
+          "h": 506,
+          "reused": "b102-0"
         },
         {
           "kind": "photo",
@@ -3917,11 +4063,12 @@
           "from": [
             "images"
           ],
-          "src": "assets/b112-0.jpg",
-          "credit": "freepik.com",
-          "source": "https://www.freepik.com/premium-ai-image/vintage-motorcycle-by-rustic-barn_75670339.htm",
-          "w": 2000,
-          "h": 1256
+          "src": "assets/b108-0.jpg",
+          "credit": "www.mecum.com",
+          "source": "https://www.mecum.com/lots/284240/1920-henderson-ace/",
+          "w": 1600,
+          "h": 899,
+          "reused": "b108-0"
         }
       ],
       "vo": "vo/b112.flac",
@@ -3952,7 +4099,13 @@
           "from": [
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b118-0.jpg",
+          "credit": "www.mecum.com",
+          "source": "https://www.mecum.com/videos/mike-wolfes-1929-excelsior-super-x-custom-mecum-las-vegas-motorcycles-2023/",
+          "w": 1920,
+          "h": 1080,
+          "reused": "b118-0"
         }
       ],
       "kinetic": {
@@ -3983,12 +4136,13 @@
           "from": [
             "images"
           ],
-          "src": "assets/b114-0.jpg",
-          "credit": "pngtree.com",
-          "source": "https://pngtree.com/freepng/stack-of-dollar-bills-stock-photo_18391959.html",
-          "w": 2500,
-          "h": 2500,
-          "unchecked": true
+          "unchecked": true,
+          "src": "assets/b164-0.jpg",
+          "credit": "vecteezy.com",
+          "source": "https://www.vecteezy.com/photo/24660006-dollar-stacks-of-new-100-us-dollar-banknotes-dollar-bundles-money-printing-inflation",
+          "w": 2800,
+          "h": 1575,
+          "reused": "b164-0"
         }
       ],
       "vo": "vo/b114.flac",
@@ -4011,7 +4165,13 @@
           "from": [
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b119-0.jpg",
+          "credit": "americajr.com",
+          "source": "https://americajr.com/news/2025/11/17/over-1000-vehicles-sold-at-2025-mecum-auction-in-las-vegas/",
+          "w": 2048,
+          "h": 1536,
+          "reused": "b119-0"
         }
       ],
       "vo": "vo/b115.flac",
@@ -4285,7 +4445,13 @@
             "images"
           ],
           "at": 16,
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b129-0.jpg",
+          "credit": "cars.bonhams.com",
+          "source": "https://cars.bonhams.com/auction/23871/lot/569/1920-ace-1220cc-four-frame-no-none-visible-engine-no-a1073/",
+          "w": 2800,
+          "h": 1477,
+          "reused": "b129-0"
         }
       ],
       "vo": "vo/b124.flac",
@@ -4364,7 +4530,13 @@
           "from": [
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b67-1.jpg",
+          "credit": "onesourceauctions.com",
+          "source": "https://www.onesourceauctions.com/auction-lot/vintage-1930-s-pre-war-lionel-train-set-w-262-st_0BA450CB40",
+          "w": 2243,
+          "h": 1200,
+          "reused": "b67-1"
         }
       ],
       "vo": "vo/b126.flac",
@@ -4422,7 +4594,13 @@
           "from": [
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b136-0.jpg",
+          "credit": "www.pinterest.com",
+          "source": "https://www.pinterest.com/pin/278449189430810048/",
+          "w": 1280,
+          "h": 851,
+          "reused": "b136-0"
         }
       ],
       "vo": "vo/b128.flac",
@@ -4483,7 +4661,13 @@
           "from": [
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b124-0.jpg",
+          "credit": "mecum.com",
+          "source": "https://www.mecum.com/releases/mecum-las-vegas-2025-becomes-highest-grossing-motorcycle-auction/",
+          "w": 1200,
+          "h": 674,
+          "reused": "b124-0"
         }
       ],
       "vo": "vo/b130.flac",
@@ -4605,7 +4789,13 @@
           "from": [
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b125-0.jpg",
+          "credit": "the-sun.com",
+          "source": "https://www.the-sun.com/entertainment/9968305/american-pickers-frank-fritz-illinois-antique-store-creepy-dolls/",
+          "w": 640,
+          "h": 960,
+          "reused": "b125-0"
         },
         {
           "kind": "photo",
@@ -4754,7 +4944,13 @@
           "from": [
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b111-0.jpg",
+          "credit": "www.vecteezy.com",
+          "source": "https://www.vecteezy.com/free-photos/100-dollar-bills",
+          "w": 1049,
+          "h": 700,
+          "reused": "b111-0"
         }
       ],
       "vo": "vo/b138.flac",
@@ -4781,11 +4977,12 @@
           "from": [
             "images"
           ],
-          "src": "assets/b139-0.jpg",
-          "credit": "www.duncanwagons.com",
-          "source": "http://www.duncanwagons.com/delivery-wagons",
-          "w": 2048,
-          "h": 1536
+          "src": "assets/b140-0.jpg",
+          "credit": "pierce-arrow.com",
+          "source": "https://www.pierce-arrow.com/",
+          "w": 2102,
+          "h": 1012,
+          "reused": "b140-0"
         }
       ],
       "vo": "vo/b139.flac",
@@ -4840,12 +5037,13 @@
           "from": [
             "images"
           ],
-          "src": "assets/b141-0.jpg",
-          "credit": "lildustyonline.com",
-          "source": "https://www.lildustyonline.com/auctions/5394/lot/28657-Antique-horse-drawn-wagon",
-          "w": 768,
-          "h": 576,
-          "unchecked": true
+          "unchecked": true,
+          "src": "assets/b142-0.jpg",
+          "credit": "pierce-arrow.com",
+          "source": "https://www.pierce-arrow.com/collections/unique-special-pieces/",
+          "w": 1200,
+          "h": 675,
+          "reused": "b142-0"
         }
       ],
       "vo": "vo/b141.flac",
@@ -4964,7 +5162,13 @@
           "from": [
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b149-0.jpg",
+          "credit": "bringatrailer.com",
+          "source": "https://bringatrailer.com/2023/03/07/museum-spotlight-the-buffalo-transportation-pierce-arrow-museum/",
+          "w": 1448,
+          "h": 967,
+          "reused": "b149-0"
         }
       ],
       "vo": "vo/b145.flac",
@@ -5273,11 +5477,12 @@
           "from": [
             "images"
           ],
-          "src": "assets/b153-0.jpg",
-          "credit": "www.icollector.com",
-          "source": "https://www.icollector.com/Vintage-Horse-Drawn-Wagon_i33661337",
-          "w": 960,
-          "h": 720
+          "src": "assets/b157-0.jpg",
+          "credit": "tripadvisor.ca",
+          "source": "https://www.tripadvisor.ca/Attraction_Review-g48041-d215743-Reviews-Jell_O_Gallery_Museum-Le_Roy_New_York.html",
+          "w": 1200,
+          "h": 1200,
+          "reused": "b157-0"
         },
         {
           "kind": "photo",
@@ -5287,11 +5492,12 @@
             "images"
           ],
           "at": 12,
-          "src": "assets/b153-1.jpg",
+          "src": "assets/b215-0.jpg",
           "credit": "freepik.com",
-          "source": "https://www.freepik.com/premium-psd/money-stacks-from-dollars-isolated-dollar-finance-conceptual-isolated-transparent-background_40030508.htm",
+          "source": "https://www.freepik.com/premium-photo/stack-money-dollars-as-texture_37140164.htm",
           "w": 2000,
-          "h": 1563
+          "h": 1328,
+          "reused": "b215-0"
         }
       ],
       "vo": "vo/b153.flac",
@@ -5371,7 +5577,13 @@
           "from": [
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b120-0.jpg",
+          "credit": "www.reviewjournal.com",
+          "source": "https://www.reviewjournal.com/business/excitement-runs-high-at-mecums-vintage-motorcycle-auction-2717840/",
+          "w": 1200,
+          "h": 803,
+          "reused": "b120-0"
         }
       ],
       "vo": "vo/b155.flac",
@@ -5396,12 +5608,13 @@
           "from": [
             "images"
           ],
-          "src": "assets/b156-0.jpg",
-          "credit": "stockcake.com",
-          "source": "https://stockcake.com/i/auctioneer-holding-gavel_456577_526142",
-          "w": 512,
-          "h": 512,
-          "unchecked": true
+          "unchecked": true,
+          "src": "assets/b48-0.jpg",
+          "credit": "propco.com.au",
+          "source": "https://propco.com.au/product/auction-paddles/",
+          "w": 1280,
+          "h": 956,
+          "reused": "b48-0"
         }
       ],
       "vo": "vo/b156.flac",
@@ -5533,12 +5746,13 @@
           "from": [
             "images"
           ],
-          "src": "assets/b161-0.jpg",
-          "credit": "ebay.com",
-          "source": "https://www.ebay.com/itm/314676285944",
-          "w": 1066,
-          "h": 1600,
-          "unchecked": true
+          "unchecked": true,
+          "src": "assets/b173-0.jpg",
+          "credit": "thenashvillian.com",
+          "source": "https://thenashvillian.com/only-in-nashville-jack-white-finds-inspiration-in-music-city/",
+          "w": 1200,
+          "h": 960,
+          "reused": "b173-0"
         }
       ],
       "vo": "vo/b161.flac",
@@ -5565,7 +5779,13 @@
           "from": [
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b174-0.jpg",
+          "credit": "invaluable.com",
+          "source": "https://www.invaluable.com/auction-lot/a-wurlitzer-model-1015-bubbler-jukebox-circa-1946-277-c-153436397c",
+          "w": 1733,
+          "h": 2600,
+          "reused": "b174-0"
         }
       ],
       "vo": "vo/b162.flac",
@@ -5592,7 +5812,13 @@
           "from": [
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b55-0.jpg",
+          "credit": "vecteezy.com",
+          "source": "https://www.vecteezy.com/free-png/pile-of-money",
+          "w": 1247,
+          "h": 700,
+          "reused": "b55-0"
         }
       ],
       "vo": "vo/b163.flac",
@@ -5649,11 +5875,12 @@
           "from": [
             "images"
           ],
-          "src": "assets/b165-0.jpg",
-          "credit": "youtube.com",
-          "source": "https://www.youtube.com/watch?v=xOA8TjHP4r0",
-          "w": 1280,
-          "h": 720
+          "src": "assets/b177-0.jpg",
+          "credit": "www.mojo4music.com",
+          "source": "https://www.mojo4music.com/articles/new-music/jack-white-no-name-review/",
+          "w": 1200,
+          "h": 675,
+          "reused": "b177-0"
         }
       ],
       "vo": "vo/b165.flac",
@@ -5744,11 +5971,12 @@
           "from": [
             "images"
           ],
-          "src": "assets/b168-0.jpg",
-          "credit": "www.plaidroomrecords.com",
-          "source": "https://www.plaidroomrecords.com/products/jack-white-2-live-at-third-man-records-nashville-cass-corridor-12555561",
-          "w": 2048,
-          "h": 1363
+          "src": "assets/b179-0.jpg",
+          "credit": "www.musicinminnesota.com",
+          "source": "https://www.musicinminnesota.com/jack-whites-net-worth/",
+          "w": 640,
+          "h": 727,
+          "reused": "b179-0"
         },
         {
           "kind": "photo",
@@ -5810,7 +6038,13 @@
           "from": [
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b180-0.jpg",
+          "credit": "www.postcard.inc",
+          "source": "https://www.postcard.inc/places/third-man-records-nashville",
+          "w": 764,
+          "h": 582,
+          "reused": "b180-0"
         }
       ],
       "vo": "vo/b169.flac",
@@ -5832,7 +6066,13 @@
           "from": [
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b181-0.jpg",
+          "credit": "www.cntraveler.com",
+          "source": "https://www.cntraveler.com/story/5-nashville-must-visit-music-venues-for-folks-who-hate-country",
+          "w": 1600,
+          "h": 1068,
+          "reused": "b181-0"
         }
       ],
       "vo": "vo/b170.flac",
@@ -5862,7 +6102,13 @@
           "from": [
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b45-0.jpg",
+          "credit": "bid.kraftauctions.com",
+          "source": "https://bid.kraftauctions.com/auctions/62/landing",
+          "w": 768,
+          "h": 512,
+          "reused": "b45-0"
         }
       ],
       "figure": {
@@ -5992,11 +6238,12 @@
           "from": [
             "images"
           ],
-          "src": "assets/b175-0.jpg",
-          "credit": "wwr.com.tw",
-          "source": "https://wwr.com.tw/artists/the-dead-weather",
-          "w": 600,
-          "h": 600
+          "src": "assets/b185-1.jpg",
+          "credit": "www.videoamusement.com",
+          "source": "https://www.videoamusement.com/photo-booth-catalog/black-white-photo-booth/",
+          "w": 532,
+          "h": 800,
+          "reused": "b185-1"
         }
       ],
       "vo": "vo/b175.flac",
@@ -6095,7 +6342,13 @@
           "from": [
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b186-0.jpg",
+          "credit": "www.reddit.com",
+          "source": "https://www.reddit.com/r/vinyl/comments/yx1hw/third_man_records_nashville_tn_some_pics_i_took/",
+          "w": 2048,
+          "h": 1536,
+          "reused": "b186-0"
         }
       ],
       "vo": "vo/b178.flac",
@@ -6227,7 +6480,13 @@
           "from": [
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b187-0.jpg",
+          "credit": "do615.com",
+          "source": "https://do615.com/venues/the-blue-room-at-third-man-records",
+          "w": 1600,
+          "h": 1068,
+          "reused": "b187-0"
         }
       ],
       "kinetic": {
@@ -6253,11 +6512,12 @@
           "from": [
             "images"
           ],
-          "src": "assets/b183-0.jpg",
-          "credit": "screenrant.com",
-          "source": "https://screenrant.com/coolest-best-finds-american-pickers/",
-          "w": 1107,
-          "h": 824
+          "src": "assets/b187-1.jpg",
+          "credit": "rollingstone.com",
+          "source": "https://www.rollingstone.com/music/music-news/third-man-records-london-opening-1230480/",
+          "w": 1800,
+          "h": 1200,
+          "reused": "b187-1"
         }
       ],
       "vo": "vo/b183.flac",
@@ -6284,11 +6544,12 @@
           "from": [
             "images"
           ],
-          "src": "assets/b184-0.jpg",
-          "credit": "pixels.com",
-          "source": "https://pixels.com/featured/3-realistic-portrait-of-jack-white-edgar-dorice.html",
-          "w": 720,
-          "h": 900
+          "src": "assets/b180-0.jpg",
+          "credit": "www.postcard.inc",
+          "source": "https://www.postcard.inc/places/third-man-records-nashville",
+          "w": 764,
+          "h": 582,
+          "reused": "b180-0"
         }
       ],
       "vo": "vo/b184.flac",
@@ -6312,11 +6573,12 @@
           "from": [
             "images"
           ],
-          "src": "assets/b185-0.jpg",
-          "credit": "pinterest.com",
-          "source": "https://www.pinterest.com/pin/savannah-faux-taxidermy-mini-elephant-head-wall-dcor-in-2025--855402523014597925/",
-          "w": 778,
-          "h": 800
+          "src": "assets/b181-0.jpg",
+          "credit": "www.cntraveler.com",
+          "source": "https://www.cntraveler.com/story/5-nashville-must-visit-music-venues-for-folks-who-hate-country",
+          "w": 1600,
+          "h": 1068,
+          "reused": "b181-0"
         },
         {
           "kind": "photo",
@@ -6466,11 +6728,12 @@
           "from": [
             "images"
           ],
-          "src": "assets/b189-0.jpg",
-          "credit": "icollector.com",
-          "source": "https://www.icollector.com/Vintage-Pre-War-Lionel-Electric-Train-Set-w-Box_i19344298",
-          "w": 960,
-          "h": 609
+          "src": "assets/b260-0.jpg",
+          "credit": "www.invaluable.com",
+          "source": "https://www.invaluable.com/auction-lot/antique-lionel-train-set-track-a-1933-0-27-gauge--462-c-85a4852952",
+          "w": 1000,
+          "h": 618,
+          "reused": "b260-0"
         },
         {
           "kind": "photo",
@@ -6480,7 +6743,13 @@
             "images"
           ],
           "at": 10,
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b193-0.jpg",
+          "credit": "www.nme.com",
+          "source": "https://www.nme.com/news/music/aerosmiths-old-tour-van-discovered-in-massachusetts-forest-2364641",
+          "w": 1392,
+          "h": 884,
+          "reused": "b193-0"
         }
       ],
       "year": 2018,
@@ -6519,7 +6788,13 @@
           "from": [
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b196-0.jpg",
+          "credit": "MassLive",
+          "source": "https://www.masslive.com/entertainment/2019/07/aerosmith-original-tour-van-found-in-chesterfield-woods-showcased-on-american-pickers.html",
+          "w": 1280,
+          "h": 853,
+          "reused": "b196-0"
         }
       ],
       "vo": "vo/b190.flac",
@@ -6652,7 +6927,13 @@
           "from": [
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b198-0.jpg",
+          "credit": "faroutmagazine.co.uk",
+          "source": "https://faroutmagazine.co.uk/wild-tale-joe-perry-cocaine-roadie/",
+          "w": 1140,
+          "h": 855,
+          "reused": "b198-0"
         }
       ],
       "vo": "vo/b194.flac",
@@ -6679,12 +6960,13 @@
           "from": [
             "images"
           ],
-          "src": "assets/b195-0.jpg",
-          "credit": "Pinterest",
-          "source": "https://www.pinterest.com/piper52cs/von-dutch-aka-kenneth-howard/",
-          "w": 770,
-          "h": 509,
-          "unchecked": true
+          "unchecked": true,
+          "src": "assets/b89-0.jpg",
+          "credit": "www.pinterest.com",
+          "source": "https://www.pinterest.com/pin/von-dutch-design--294985844335754393/",
+          "w": 640,
+          "h": 960,
+          "reused": "b89-0"
         },
         {
           "kind": "photo",
@@ -6694,11 +6976,12 @@
             "images"
           ],
           "at": 11,
-          "src": "assets/b195-1.jpg",
-          "credit": "bringatrailer.com",
-          "source": "https://bringatrailer.com/listing/1964-international-harvester-metro/",
-          "w": 940,
-          "h": 627
+          "src": "assets/b200-0.jpg",
+          "credit": "people.com",
+          "source": "https://people.com/home/american-pickers-discover-original-aerosmith-tour-van-massachusetts/",
+          "w": 1920,
+          "h": 1080,
+          "reused": "b200-0"
         }
       ],
       "vo": "vo/b195.flac",
@@ -6836,12 +7119,13 @@
           "from": [
             "images"
           ],
-          "src": "assets/b199-0.jpg",
-          "credit": "www.pinterest.com",
-          "source": "https://www.pinterest.com/pin/535576580662219654/",
-          "w": 736,
-          "h": 503,
-          "unchecked": true
+          "unchecked": true,
+          "src": "assets/b203-0.jpg",
+          "credit": "pinterest.com",
+          "source": "https://www.pinterest.com/pin/the-bad-boys-from-boston-70s-aerosmith-tbt--346073552589833078/",
+          "w": 960,
+          "h": 650,
+          "reused": "b203-0"
         }
       ],
       "vo": "vo/b199.flac",
@@ -6930,11 +7214,12 @@
           "from": [
             "images"
           ],
-          "src": "assets/b202-0.jpg",
-          "credit": "www.guitarworld.com",
-          "source": "https://www.guitarworld.com/news/brad-whitford-aerosmith-tour-doubts",
-          "w": 1890,
-          "h": 1063
+          "src": "assets/b197-0.jpg",
+          "credit": "www.reddit.com",
+          "source": "https://www.reddit.com/r/OldSchoolCool/comments/7b8bgv/aerosmith_1970/",
+          "w": 2048,
+          "h": 1400,
+          "reused": "b197-0"
         }
       ],
       "year": 1971,
@@ -7028,11 +7313,12 @@
           "from": [
             "images"
           ],
-          "src": "assets/b205-0.jpg",
-          "credit": "the-sun.com",
-          "source": "https://www.the-sun.com/entertainment/6472400/american-pickers-canceled-clues-ratings-slump/",
-          "w": 1440,
-          "h": 1440
+          "src": "assets/b201-0.jpg",
+          "credit": "thebajapost.com",
+          "source": "https://thebajapost.com/2022/02/11/aerosmith-50th-anniversary/",
+          "w": 1200,
+          "h": 772,
+          "reused": "b201-0"
         }
       ],
       "kinetic": {
@@ -7058,7 +7344,13 @@
           "from": [
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b211-0.jpg",
+          "credit": "laguiadelvaron.com",
+          "source": "https://www.laguiadelvaron.com/noticias/encuentran-la-van-que-usaba-aerosmith/",
+          "w": 901,
+          "h": 500,
+          "reused": "b211-0"
         }
       ],
       "vo": "vo/b206.flac",
@@ -7122,12 +7414,13 @@
           "from": [
             "images"
           ],
-          "src": "assets/b208-0.jpg",
-          "credit": "wikiwand.com",
-          "source": "https://www.wikiwand.com/en/articles/Hope_Diamond",
-          "w": 960,
-          "h": 889,
-          "unchecked": true
+          "unchecked": true,
+          "src": "assets/b204-0.jpg",
+          "credit": "foxnews.com",
+          "source": "https://www.foxnews.com/auto/american-pickers-found-and-fixed-aerosmiths-1970s-tour-van",
+          "w": 1280,
+          "h": 720,
+          "reused": "b204-0"
         }
       ],
       "vo": "vo/b208.flac",
@@ -7191,7 +7484,13 @@
           "from": [
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b214-0.jpg",
+          "credit": "mytownsquare.com",
+          "source": "https://mytownsquare.com/aerosmiths-1970-international-harvester-metro-van/",
+          "w": 756,
+          "h": 500,
+          "reused": "b214-0"
         }
       ],
       "vo": "vo/b210.flac",
@@ -7252,7 +7551,13 @@
           "from": [
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b13-1.jpg",
+          "credit": "vecteezy.com",
+          "source": "https://www.vecteezy.com/photo/12887095-a-pile-of-one-hundred-us-banknotes-with-president-portraits-cash-of-hundred-dollar-bills-dollar-background-full-frame-image",
+          "w": 2800,
+          "h": 1867,
+          "reused": "b13-1"
         }
       ],
       "vo": "vo/b212.flac",
@@ -7279,11 +7584,12 @@
           "from": [
             "images"
           ],
-          "src": "assets/b213-0.jpg",
-          "credit": "www.rawpixel.com",
-          "source": "https://www.rawpixel.com/image/12938029/png-white-background-paper",
-          "w": 1100,
-          "h": 880
+          "src": "assets/b164-0.jpg",
+          "credit": "vecteezy.com",
+          "source": "https://www.vecteezy.com/photo/24660006-dollar-stacks-of-new-100-us-dollar-banknotes-dollar-bundles-money-printing-inflation",
+          "w": 2800,
+          "h": 1575,
+          "reused": "b164-0"
         },
         {
           "kind": "photo",
@@ -7293,7 +7599,13 @@
             "images"
           ],
           "at": 11,
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b111-0.jpg",
+          "credit": "www.vecteezy.com",
+          "source": "https://www.vecteezy.com/free-photos/100-dollar-bills",
+          "w": 1049,
+          "h": 700,
+          "reused": "b111-0"
         }
       ],
       "vo": "vo/b213.flac",
@@ -7395,11 +7707,12 @@
           "from": [
             "images"
           ],
-          "src": "assets/b216-0.jpg",
-          "credit": "stockcake.com",
-          "source": "https://stockcake.com/i/abandoned-forest-van_1396086_1135575",
-          "w": 512,
-          "h": 512
+          "src": "assets/b220-0.jpg",
+          "credit": "guitarplayer.com",
+          "source": "https://www.guitarplayer.com/players/watch-aerosmith-perform-their-first-major-hit-live-on-tv-in-1974",
+          "w": 1518,
+          "h": 854,
+          "reused": "b220-0"
         }
       ],
       "vo": "vo/b216.flac",
@@ -7572,11 +7885,12 @@
           "from": [
             "images"
           ],
-          "src": "assets/b221-0.jpg",
-          "credit": "smclassiccars.com",
-          "source": "https://smclassiccars.com/international-harvester/683631-1964-international-harvester-metro.html",
-          "w": 1200,
-          "h": 900
+          "src": "assets/b217-0.jpg",
+          "credit": "www.looper.com",
+          "source": "https://www.looper.com/255039/the-story-behind-the-aerosmith-van-on-american-pickers/",
+          "w": 1000,
+          "h": 563,
+          "reused": "b217-0"
         }
       ],
       "vo": "vo/b221.flac",
@@ -7704,7 +8018,13 @@
           "from": [
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b230-0.jpg",
+          "credit": "antiquearchaeology.com",
+          "source": "https://antiquearchaeology.com/blogs/two-lanes-blog/american-pickers-host-explains-finding-aerosmith-s-pre-fame-tour-van-and-saving-it",
+          "w": 600,
+          "h": 600,
+          "reused": "b230-0"
         }
       ],
       "vo": "vo/b225.flac",
@@ -7734,11 +8054,12 @@
           "from": [
             "images"
           ],
-          "src": "assets/b226-0.jpg",
-          "credit": "engineswapdepot.com",
-          "source": "https://engineswapdepot.com/?p=19542",
-          "w": 720,
-          "h": 540
+          "src": "assets/b222-0.jpg",
+          "credit": "logodix.com",
+          "source": "https://logodix.com/aerosmith-original",
+          "w": 901,
+          "h": 500,
+          "reused": "b222-0"
         }
       ],
       "vo": "vo/b226.flac",
@@ -7768,7 +8089,13 @@
           "from": [
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b223-0.jpg",
+          "credit": "www.imdb.com",
+          "source": "https://www.imdb.com/title/tt11278042/",
+          "w": 1000,
+          "h": 671,
+          "reused": "b223-0"
         }
       ],
       "vo": "vo/b227.flac",
@@ -7792,11 +8119,12 @@
           "from": [
             "images"
           ],
-          "src": "assets/b228-0.jpg",
-          "credit": "history.com",
-          "source": "https://www.history.com/shows/american-pickers-best-of/season-5/episode-19",
-          "w": 1920,
-          "h": 1080
+          "src": "assets/b224-0.jpg",
+          "credit": "rollingstone.com",
+          "source": "https://www.rollingstone.com/music/music-album-reviews/aerosmith-1971-road-starts-hear-review-1261908/",
+          "w": 1800,
+          "h": 1200,
+          "reused": "b224-0"
         }
       ],
       "vo": "vo/b228.flac",
@@ -7821,11 +8149,12 @@
           "from": [
             "images"
           ],
-          "src": "assets/b229-0.jpg",
-          "credit": "www.youtube.com",
-          "source": "https://www.youtube.com/watch?v=yX2hdXznDw8",
-          "w": 1280,
-          "h": 720
+          "src": "assets/b233-1.jpg",
+          "credit": "vintageguitar.com",
+          "source": "https://www.vintageguitar.com/41715/aerosmith-3/",
+          "w": 800,
+          "h": 812,
+          "reused": "b233-1"
         }
       ],
       "vo": "vo/b229.flac",
@@ -7914,7 +8243,13 @@
           "from": [
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b236-1.jpg",
+          "credit": "lasvegasdirect.com",
+          "source": "https://www.lasvegasdirect.com/hotel-information/123792/park-mgm-las-vegas.html/",
+          "w": 800,
+          "h": 500,
+          "reused": "b236-1"
         }
       ],
       "vo": "vo/b232.flac",
@@ -8005,7 +8340,13 @@
           "from": [
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b239-1.jpg",
+          "credit": "youtube.com > Melomano en Houston",
+          "source": "https://www.youtube.com/watch?v=9jtwDq2boA8",
+          "w": 1280,
+          "h": 720,
+          "reused": "b239-1"
         }
       ],
       "vo": "vo/b234.flac",
@@ -8068,11 +8409,12 @@
           "from": [
             "images"
           ],
-          "src": "assets/b236-0.jpg",
-          "credit": "chicagomusicexchange.com",
-          "source": "https://www.chicagomusicexchange.com/products/gibson-joe-perry-signature-les-paul-black-burst-1997-1586498",
-          "w": 2000,
-          "h": 2000
+          "src": "assets/b231-0.jpg",
+          "credit": "mensjournal.com",
+          "source": "https://www.mensjournal.com/news/1975-hit-named-one-of-the-greatest-guitar-solos-of-all-time-and-it-still-rocks",
+          "w": 2560,
+          "h": 1440,
+          "reused": "b231-0"
         },
         {
           "kind": "photo",
@@ -8154,7 +8496,13 @@
           "from": [
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b43-1.jpg",
+          "credit": "therealestateshop.online",
+          "source": "https://www.therealestateshop.online/gavel-auctioneer",
+          "w": 1000,
+          "h": 999,
+          "reused": "b43-1"
         }
       ],
       "vo": "vo/b238.flac",
@@ -8183,11 +8531,12 @@
           "from": [
             "images"
           ],
-          "src": "assets/b239-0.jpg",
-          "credit": "mattsguitar.shop",
-          "source": "https://www.mattsguitar.shop/en/matts-collection/gibson-les-paul-special-tribute-ex-joe-perry-aerosmith",
-          "w": 969,
-          "h": 1400
+          "src": "assets/b235-0.jpg",
+          "credit": "youtube.com > Toshi Aizawa",
+          "source": "https://www.youtube.com/watch?v=WaeS-BKwO-U",
+          "w": 1280,
+          "h": 720,
+          "reused": "b235-0"
         },
         {
           "kind": "photo",
@@ -8251,7 +8600,13 @@
           "from": [
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b233-0.jpg",
+          "credit": "countryrebel.com",
+          "source": "https://countryrebel.com/american-pickers-stars-mike-wolfe-frank-fritz-reunite-after-3-years/",
+          "w": 1092,
+          "h": 614,
+          "reused": "b233-0"
         }
       ],
       "vo": "vo/b240.flac",
@@ -8317,12 +8672,13 @@
           "from": [
             "images"
           ],
-          "src": "assets/b243-0.jpg",
-          "credit": "reviewmotors.co",
-          "source": "https://reviewmotors.co/von-dutch-volkswagen-motorcycle-value/",
-          "w": 800,
-          "h": 533,
-          "unchecked": true
+          "unchecked": true,
+          "src": "assets/b84-0.jpg",
+          "credit": "pinterest.com",
+          "source": "https://www.pinterest.com/pin/kenneth-robert-howard-von-dutch--21814379440229305/",
+          "w": 735,
+          "h": 921,
+          "reused": "b84-0"
         }
       ],
       "vo": "vo/b243.flac",
@@ -8353,7 +8709,13 @@
           "from": [
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b61-0.jpg",
+          "credit": "imdb.com",
+          "source": "https://www.imdb.com/fr-ca/title/tt2313592/",
+          "w": 1000,
+          "h": 750,
+          "reused": "b61-0"
         }
       ],
       "vo": "vo/b244.flac",
@@ -8381,12 +8743,13 @@
           "from": [
             "images"
           ],
-          "src": "assets/b245-0.jpg",
-          "credit": "stock.adobe.com",
-          "source": "https://stock.adobe.com/images/driver-s-hands-on-a-steering-wheel-of-a-car-and-woman-in-the-passenger-seat-road-trip-on-the-italians-road-at-evening-time/224230216",
-          "w": 1000,
-          "h": 562,
-          "unchecked": true
+          "unchecked": true,
+          "src": "assets/b249-0.jpg",
+          "credit": "www.pinterest.com",
+          "source": "https://www.pinterest.com/pin/iowa-sunset-farm--254946028879690328/",
+          "w": 736,
+          "h": 552,
+          "reused": "b249-0"
         }
       ],
       "vo": "vo/b245.flac",
@@ -8419,12 +8782,13 @@
           "from": [
             "images"
           ],
-          "src": "assets/b246-0.jpg",
-          "credit": "freepik.com",
-          "source": "https://www.freepik.com/premium-vector/pair-people-sitting-front-seats-car-moving-along-highway-automobile-driver-passenger-back-view-road-journey-ride-trip-trendy-colorful-vector-illustration-modern-cartoon-style_29257037.htm",
-          "w": 1800,
-          "h": 920,
-          "unchecked": true
+          "unchecked": true,
+          "src": "assets/b250-0.jpg",
+          "credit": "slashgear.com",
+          "source": "https://www.slashgear.com/1736932/american-pickers-van-model/",
+          "w": 1600,
+          "h": 899,
+          "reused": "b250-0"
         }
       ],
       "vo": "vo/b246.flac",
@@ -8962,7 +9326,13 @@
           "from": [
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b241-0.jpg",
+          "credit": "terpconsulting.com",
+          "source": "https://terpconsulting.com/portfolio_page/park-theater-las-vegas-nv/",
+          "w": 872,
+          "h": 1024,
+          "reused": "b241-0"
         }
       ],
       "vo": "vo/b261.flac",
@@ -9095,11 +9465,12 @@
           "from": [
             "images"
           ],
-          "src": "assets/b265-0.jpg",
-          "credit": "kwiktickets.net",
-          "source": "https://www.kwiktickets.net/anc-auction-paddles-7-circle-282/",
-          "w": 600,
-          "h": 600
+          "src": "assets/b124-0.jpg",
+          "credit": "mecum.com",
+          "source": "https://www.mecum.com/releases/mecum-las-vegas-2025-becomes-highest-grossing-motorcycle-auction/",
+          "w": 1200,
+          "h": 674,
+          "reused": "b124-0"
         }
       ],
       "vo": "vo/b265.flac",
@@ -9129,11 +9500,12 @@
           "from": [
             "images"
           ],
-          "src": "assets/b266-0.jpg",
-          "credit": "www.thetexasspur.com",
-          "source": "https://www.thetexasspur.com/news/history-channels-american-pickersto-film-texas-fall",
-          "w": 1982,
-          "h": 1328
+          "src": "assets/b260-1.jpg",
+          "credit": "the-sun.com",
+          "source": "https://www.the-sun.com/entertainment/7406936/american-pickers-alum-frank-fritz-resurfaces-new-video/",
+          "w": 1024,
+          "h": 579,
+          "reused": "b260-1"
         },
         {
           "kind": "photo",
@@ -9143,7 +9515,13 @@
             "images"
           ],
           "at": 14,
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b259-0.jpg",
+          "credit": "people.com",
+          "source": "https://people.com/inside-american-pickers-frank-fritz-mike-wolfe-decades-long-friendship-8721394",
+          "w": 2000,
+          "h": 1333,
+          "reused": "b259-0"
         }
       ],
       "vo": "vo/b266.flac",
@@ -9191,7 +9569,13 @@
           "from": [
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b263-0.jpg",
+          "credit": "www.masslive.com",
+          "source": "https://www.masslive.com/entertainment/2024/10/here-are-all-the-times-late-american-pickers-star-frank-fritz-visited-mass.html",
+          "w": 1280,
+          "h": 691,
+          "reused": "b263-0"
         }
       ],
       "vo": "vo/b267.flac",
@@ -9223,12 +9607,13 @@
           "from": [
             "images"
           ],
-          "src": "assets/b268-0.jpg",
-          "credit": "tv-programme.com",
-          "source": "https://tv-programme.com/american-pickers-la-brocante-made-in-usa-documentaire/american-pickers-la-brocante-made-in-usa-e1186607/casting",
-          "w": 1200,
-          "h": 1800,
-          "unchecked": true
+          "unchecked": true,
+          "src": "assets/b253-0.jpg",
+          "credit": "www.themoviedb.org",
+          "source": "https://www.themoviedb.org/person/1982425-frank-fritz",
+          "w": 500,
+          "h": 750,
+          "reused": "b253-0"
         }
       ],
       "vo": "vo/b268.flac",
@@ -9251,7 +9636,13 @@
           "from": [
             "images"
           ],
-          "tries": 1
+          "tries": 1,
+          "src": "assets/b260-0.jpg",
+          "credit": "www.invaluable.com",
+          "source": "https://www.invaluable.com/auction-lot/antique-lionel-train-set-track-a-1933-0-27-gauge--462-c-85a4852952",
+          "w": 1000,
+          "h": 618,
+          "reused": "b260-0"
         }
       ],
       "kinetic": {
